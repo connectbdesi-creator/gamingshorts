@@ -30091,5 +30091,70 @@
     ],
     "stores": [],
     "fetched_at": "2026-11-28T14:06:59.177Z"
+  },
+  {
+    "slug": "of-the-world",
+    "name": "World of Goo",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/d03/d030347839f74454afcd1008248b08ae.jpg",
+    "released": "2008-10-13",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Educational",
+      "Puzzle",
+      "Strategy",
+      "Indie",
+      "Family"
+    ],
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "iOS",
+      "Android",
+      "macOS",
+      "Linux",
+      "Wii"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/44b/44bb511be323062b35e64dac6bc4dda0.jpg",
+      "https://media.rawg.io/media/screenshots/c18/c1840fcf75ad14bcaffc5c10a2d929f3.jpg",
+      "https://media.rawg.io/media/screenshots/2c1/2c1a9ea80f4d50edc64caa5c8be9208f.jpg",
+      "https://media.rawg.io/media/screenshots/46f/46f070838b9087b8f2b44ab5aed5ba12.jpg",
+      "https://media.rawg.io/media/screenshots/dde/dde84b4351694f58b7bc28dd9c907a64.jpg",
+      "https://media.rawg.io/media/screenshots/7bb/7bb50d061107afc3680b0d31d6206a95.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-11-28T21:47:48.079Z"
+  },
+  {
+    "slug": "grand-theft-auto-2",
+    "name": "Grand Theft Auto 2",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/623/623eff489e5fcfd3d684e902d3efad8b.jpg",
+    "released": "1999-10-22",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Racing",
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation 3",
+      "PlayStation",
+      "Game Boy Color",
+      "Dreamcast"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/989/98958b3ea7aa183dc9f3963bf2ac59b2.jpg",
+      "https://media.rawg.io/media/screenshots/1f4/1f4e9f489f28cea260f5a6ee29982ea3.jpg",
+      "https://media.rawg.io/media/screenshots/25d/25dc34015c215885c9056a55bb770912.jpg",
+      "https://media.rawg.io/media/screenshots/703/7030e1bd0458c509682631df7bc22821.jpg",
+      "https://media.rawg.io/media/screenshots/906/90637bc5d974c120167683c9912a20ca.jpg",
+      "https://media.rawg.io/media/screenshots/35e/35e469f0cea01e82fd5dc9b8935d3ee0.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-11-28T21:47:49.871Z"
   }
 ]
