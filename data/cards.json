@@ -1,5 +1,376 @@
 [
   {
+    "id": "c4e372704bfc",
+    "slug": "rockstar-game-awaits-gta-6-news",
+    "headline": "Rockstar Game Awaits GTA 6 News",
+    "summary": "PC players are increasingly playing Rockstar's Red Dead Redemption 2 while waiting for news about Grand Theft Auto 6",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "VGC",
+        "url": "https://www.videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its-all-time-highest-steam-concurrent-player-count/"
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/c4e372704bfc/800/600",
+    "published_at": "2026-11-30T10:33:53.000Z",
+    "hype_signal": 50,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "red-dead-redemption-2",
+    "game_label": "Red Dead Redemption 2"
+  },
+  {
+    "id": "30ab03da85dd",
+    "slug": "fortnite-event-teaser-might-officially-give-away-captain-xs-true-ident",
+    "headline": "Fortnite Event Teaser Might Officially Give Away Captain X's True Identity",
+    "summary": "Epic Games put a billboard in Toronto to promote the upcoming Fortnite live event, but it may have just unveiled Captain X's true self.",
+    "category": "releases",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "Polygon",
+        "url": "https://www.polygon.com/fortnite-event-captain-x-teaser-toronto-drake/"
+      }
+    ],
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/captain-x-fortnite-teaser.jpg",
+    "published_at": "2026-11-30T10:26:41.000Z",
+    "hype_signal": 20,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "9805e95c5959",
+    "slug": "runescape-devs-jagex-suffer-data-breach-recommend-players-change-passw",
+    "headline": "RuneScape devs Jagex suffer data breach, recommend players change passwords and watch out for phishing",
+    "summary": "RuneScape developers Jagex have confirmed a data breach which potentially saw players' email addresses, hashed passwords, and authenticator token information accessed by an unauthorised third-party. The studio said they've \"contained the situation\", but are urging players to update their login info while watching out for phishing attempts.\nRead more",
+    "category": "releases",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing"
+      }
+    ],
+    "image_url": "https://assetsio.gnwcdn.com/runescape-2026-roadmap-01.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "published_at": "2026-11-30T10:24:30.000Z",
+    "hype_signal": 20,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "3c0e651c5f19",
+    "slug": "heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals",
+    "headline": "Here's A Handful Of The Spiciest Cyber Monday Switch 2 Deals",
+    "summary": "Updated throughout the day. It's Black Friday once more, and retailers the world over are looking to flush their inventory ahead of the holidays. There are, however, still a few spicy Switch 2 hardware and game deals peppered in there. So here we'll collect the best US and UK offers we find, updated throughout the day. Read the full article…",
+    "category": "deals",
+    "platform_tags": [
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals"
+      }
+    ],
+    "image_url": "https://images.nintendolife.com/66e38e402d7cc/large.jpg",
+    "published_at": "2026-11-30T10:10:00.000Z",
+    "hype_signal": 20,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "f484ab8e238f",
+    "slug": "pokemon-tcg-gold-mhr-cards-see-surge-in-demand-after-psa",
+    "headline": "Pokémon TCG Gold MHR Cards See Surge in Demand After PSA",
+    "summary": "Following a PSA announcement, demand for Golden MHR cards in the Pokémon Trading Card Game has increased, leading to high prices and a reduced population of cards.",
+    "category": "deals",
+    "platform_tags": [
+      "pc",
+      "switch",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "TheGamer",
+        "url": "https://www.thegamer.com/pokemon-tcg-gold-cards-surge-in-price-following-psa-decision/"
+      }
+    ],
+    "image_url": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/11/new-project-2026-11-30t092248-389.jpg",
+    "published_at": "2026-11-30T10:03:01.000Z",
+    "hype_signal": 60,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "pokemon-tcg",
+    "game_label": "Pokémon TCG"
+  },
+  {
+    "id": "baedb8370f95",
+    "slug": "pc-players-missing-out-on-gta-6-flock-to-red-dead-redemption-2-on-stea",
+    "headline": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
+    "summary": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam.\n Read more",
+    "category": "releases",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6"
+      }
+    ],
+    "image_url": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "published_at": "2026-11-30T09:25:50.000Z",
+    "hype_signal": 20,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "9a1312e7a216",
+    "slug": "red-dead-redemption-2s-player-count-hits-all-time-high-on-steam",
+    "headline": "Red Dead Redemption 2's Player Count Hits All-Time High On Steam",
+    "summary": "As GTA 6 players wait for the game to release on PC, so many people have turned to Red Dead Redemption 2 that it has set a new player record.",
+    "category": "releases",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "TheGamer",
+        "url": "https://www.thegamer.com/red-dead-redemption-2-highest-steam-player-count-ever/"
+      }
+    ],
+    "image_url": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/11/137a6c809cd715dfac2aeffd35138a8e.jpg",
+    "published_at": "2026-11-30T09:15:18.000Z",
+    "hype_signal": 35,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "c438962cba4f",
+    "slug": "dune-3-director-denis-villeneuve-on-avengers-doomsday-and-release-date",
+    "headline": "Dune 3 Director Denis Villeneuve on Avengers: Doomsday and Release Date",
+    "summary": "Director Denis Villeneuve talks about the release of Avengers: Doomsday and how it affected Dune 3's release date",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile",
+      "vr"
+    ],
+    "sources": [
+      {
+        "name": "GamesRadar+",
+        "url": "https://www.gamesradar.com/entertainment/sci-fi-movies/dune-3-director-denis-villeneuve-says-hes-still-a-bit-sad-that-avengers-doomsday-tried-to-vampire-his-release-date-but-doesnt-feel-in-competition-with-such-a-giant/"
+      }
+    ],
+    "image_url": "https://cdn.mos.cms.futurecdn.net/rzhJsqQ6uJyWoEypdioUCd-1920-80.jpg",
+    "published_at": "2026-11-30T09:00:00.000Z",
+    "hype_signal": null,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "dune-3",
+    "game_label": "Dune 3"
+  },
+  {
+    "id": "00a11cff04b6",
+    "slug": "baldurs-gate-3-adds-cut-quest-tracker-to-console",
+    "headline": "Baldur's Gate 3 Adds Cut Quest Tracker To Console",
+    "summary": "The tracker was cut during development, but has been restored and added to consoles.",
+    "category": "releases",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "TheGamer",
+        "url": "https://www.thegamer.com/baldurs-gate-3-adds-cut-quest-tracker-to-console/"
+      }
+    ],
+    "image_url": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/11/1920x1080-2026-11-30t084454-537.png",
+    "published_at": "2026-11-30T08:46:35.000Z",
+    "hype_signal": 20,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "ea920f1c37e3",
+    "slug": "make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-g",
+    "headline": " Make the PC gamer in your life very happy with the best Cyber Monday gift ideas under $50 ",
+    "summary": "The PC gamer in your life could be you, that's okay, too.",
+    "category": "releases",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50/"
+      }
+    ],
+    "image_url": "https://cdn.mos.cms.futurecdn.net/pR8MCQF3xqHu9vZk7cXK9b-1920-80.jpg",
+    "published_at": "2026-11-30T08:28:09.000Z",
+    "hype_signal": 20,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "cd1679dbc335",
+    "slug": "mortal-kombat-creators-launch-auction-to-save-6-year-old-boy-named-rai",
+    "headline": "Mortal Kombat Creators Launch Auction to Save 6-Year-Old Boy Named Raiden",
+    "summary": "The creators of Mortal Kombat are organizing an auction to raise funds for a 6-year-old boy named Raiden, who is in need of medical attention.",
+    "category": "deals",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Polygon",
+        "url": "https://www.polygon.com/mortal-kombat-fight4-raiden-charity-auction/"
+      }
+    ],
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/raiden-with-mk.png",
+    "published_at": "2026-11-30T07:11:09.000Z",
+    "hype_signal": null,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "8b3e3db6b720",
+    "slug": "bethesda-says-nobodys-forcing-anybody-to-build-anything-they-dont-want",
+    "headline": "Bethesda Says 'Nobody's Forcing Anybody to Build Anything They Don't Want to' Amid Focus on Major Franchises Like Fallout",
+    "summary": "Bethesda Softworks has declared \"nobody's forcing anybody to build anything they don't want to build\" after the studio promised to deliver a range of new Fallout games earlier this year.",
+    "category": "releases",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/bethesda-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-amid-focus-on-major-franchises-like-fallout"
+      }
+    ],
+    "image_url": "https://assets-prd.ignimgs.com/2024/04/15/fallout-new-vegas-season-2-thumb-1713210577643.jpg",
+    "published_at": "2026-11-30T06:24:02.000Z",
+    "hype_signal": 35,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "c7545de01754",
+    "slug": "ratatan-sales-surpass-200000-copies",
+    "headline": "Ratatan Sales Surpass 200,000 Copies",
+    "summary": "Rhythmic roguelike action game Ratatan has sold over 200,000 copies worldwide, according to the publisher.",
+    "category": "releases",
+    "platform_tags": [
+      "pc",
+      "switch",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/ratatan-sales-top-200000"
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/c7545de01754/800/600",
+    "published_at": "2026-11-30T03:43:44.000Z",
+    "hype_signal": 20,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "ratatan",
+    "game_label": "Ratatan"
+  },
+  {
+    "id": "7e384a73508a",
+    "slug": "how-to-get-gloves-in-gta-6-with-this-clothing-glitch",
+    "headline": "How to Get Gloves in GTA 6 With This Clothing Glitch",
+    "summary": "A clothing glitch in GTA 6 allows players to add gloves to their saved outfits for Jason and Lucia, giving them a unique look.",
+    "category": "releases",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/gta-6-how-get-black-gloves-glitch/"
+      }
+    ],
+    "image_url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/11/how-to-get-gloves-in-gta-6-featured-image.jpg",
+    "published_at": "2026-11-30T02:42:41.000Z",
+    "hype_signal": 75,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "grand-theft-auto-6",
+    "game_label": "Grand Theft Auto 6"
+  },
+  {
+    "id": "6afc6317698a",
+    "slug": "sunrise-on-the-reapings-rt-scores-reveal-a-divide-between-critics-and",
+    "headline": "Sunrise on the Reaping's RT Scores Reveal a Divide Between Critics and Fans",
+    "summary": "Hunger Games fans seem to be loving Sunrise on the Reaping, while critics aren't quite as certain.",
+    "category": "releases",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/sunrise-on-the-reapings-rt-critics-fans-divide/"
+      }
+    ],
+    "image_url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/02/lenore-dove-and-haymitch.jpg",
+    "published_at": "2026-11-30T02:30:14.000Z",
+    "hype_signal": 35,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "ce3e651c8c31",
+    "slug": "i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-how",
+    "headline": " I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day' ",
+    "summary": "\"Here's the experience we want, do we feel we're getting it?\"",
+    "category": "releases",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/"
+      }
+    ],
+    "image_url": "https://cdn.mos.cms.futurecdn.net/4Taq5FPtXRPzwaftWTkQSf-1920-80.jpg",
+    "published_at": "2026-11-30T01:23:19.000Z",
+    "hype_signal": 20,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
     "id": "6e664582a0b6",
     "slug": "steam-temporarily-delists-cult-shooter-after-original-designer-demands",
     "headline": "Steam Temporarily Delists Cult Shooter After Original Designer Demands It Be Made Free Of Charge",
@@ -1237,6 +1608,27 @@
     ],
     "image_url": "https://assetsio.gnwcdn.com/MindsEye-cover-art-showing-two-male-characters-with-their-backs-to-each-other-holding-guns-as-drones-fly-around-them.jpg?width=690&quality=85&format=jpg&auto=webp",
     "published_at": "2026-11-29T11:43:10.000Z",
+    "hype_signal": 20,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "befaffcb7ce3",
+    "slug": "cyber-monday-retro-deals-are-live-were-tracking-the-best-discounts-on",
+    "headline": " Cyber Monday retro deals are live: we're tracking the best discounts on retro gaming, vinyl, wired headphones and more ",
+    "summary": "Cyber Monday retro deals are hitting the airwaves today, with continued record-low prices on retro gaming, vinyl, cameras, wired headphones and more.",
+    "category": "deals",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "GamesRadar+",
+        "url": "https://www.gamesradar.com/live/news/cyber-monday-retro-deals-live-2026/"
+      }
+    ],
+    "image_url": "https://cdn.mos.cms.futurecdn.net/EogURbaus9o3dXdCuFAk4d-1920-80.jpg",
+    "published_at": "2026-11-29T11:40:23.000Z",
     "hype_signal": 20,
     "like_count": 0,
     "comment_count": 0,
@@ -4255,388 +4647,6 @@
     ],
     "image_url": "https://assets-prd.ignimgs.com/2026/11/27/one-bullet-blog-1795788586117.jpg",
     "published_at": "2026-11-27T16:00:00.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "ce9643db5310",
-    "slug": "review-zero-parades-directors-cut-ps5-a-riveting-spy-thriller-that-sti",
-    "headline": "Review: Zero Parades: Director's Cut (PS5) - A Riveting Spy Thriller That Still Lacks Disco Elysium's Bite",
-    "summary": "Push Square reviews the Director's Cut of Zero Parades, a spy thriller game, finding it engaging despite some shortcomings.",
-    "category": "reviews",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "Push Square",
-        "url": "https://www.pushsquare.com/reviews/ps5/zero-parades-directors-cut"
-      }
-    ],
-    "image_url": "https://images.pushsquare.com/3d4a81316b91f/large.jpg",
-    "published_at": "2026-11-27T16:00:00.000Z",
-    "hype_signal": 70,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "zero-parades-directors-cut",
-    "game_label": "Zero Parades: Director's Cut"
-  },
-  {
-    "id": "d1f0c0ba7555",
-    "slug": "go-fishing-and-fire-hornet-out-of-a-cannon-in-silksongs-december-bound",
-    "headline": "Go fishing and fire Hornet out of a cannon in Silksong's December-bound Sea of Sorrow expansion, which Team Cherry say is \"unlike anything we’ve done before\"",
-    "summary": "Honest to goodness news for Hollow Knight: Silksong expansion Sea of Sorrow? That I didn’t invent in a dream? Scarcely believable, yet entirely true. The watery DLC is releasing on December 11th 2026, a scant two weeks from now, and as with original Hollow Knight's expansions it’ll be free to those who own the base game. There’s also a new…",
-    "category": "releases",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/go-fishing-and-fire-hornet-out-of-a-cannon-in-silksongs-december-bound-sea-of-sorrow-expansion-which-team-cherry-say-is-unlike-anything-weve-done-before"
-      }
-    ],
-    "image_url": "https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Sea-of-Sorrow-trailer-reveal.jpeg?width=690&quality=85&format=jpg&auto=webp",
-    "published_at": "2026-11-27T15:58:10.000Z",
-    "hype_signal": 35,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "0a3ac2c59ec8",
-    "slug": "playtonic-games-explains-why-definitive-edition-skipping-xbox",
-    "headline": "Playtonic Games Explains Why Definitive Edition Skipping Xbox",
-    "summary": "Playtonic Games clarifies the reason behind Yooka-Laylee's Definitive Edition not being released on Xbox, citing unviable costs.",
-    "category": "deals",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "switch",
-      "mobile",
-      "vr"
-    ],
-    "sources": [
-      {
-        "name": "Pure Xbox",
-        "url": "https://www.purexbox.com/news/2026/11/yooka-laylee-developer-issues-statement-on-why-definitive-edition-is-skipping-xbox"
-      }
-    ],
-    "image_url": "https://images.purexbox.com/a6c17dd74e759/large.jpg",
-    "published_at": "2026-11-27T15:38:00.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "yooka-laylee",
-    "game_label": "Yooka-Laylee"
-  },
-  {
-    "id": "b13dfdb9eb20",
-    "slug": "hollow-knight-silksong-sea-of-sorrow-launch-trailer-finally-confirms-r",
-    "headline": "Hollow Knight: Silksong - Sea of Sorrow Launch Trailer Finally Confirms Release Date, Teases Fishing",
-    "summary": "Team Cherry's latest showcase gives us a release date for Sea of Sorrow, the free DLC expansion coming to Hollow Knight: Silksong, and a launch trailer.",
-    "category": "releases",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "IGN",
-        "url": "https://www.ign.com/articles/hollow-knight-silksong-dlc-sea-of-sorrow-release-date"
-      }
-    ],
-    "image_url": "https://assets-prd.ignimgs.com/2026/11/27/screenshot-2026-11-27-153357-1795793658837.png",
-    "published_at": "2026-11-27T15:36:31.000Z",
-    "hype_signal": 65,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "8f6f72965c6e",
-    "slug": "hollow-knight-silksong-free-sea-of-sorrow-dlc-releases-december-11",
-    "headline": "Hollow Knight: Silksong Free Sea Of Sorrow DLC Releases December 11",
-    "summary": "Hollow Knight: Silksong's Sea of Sorrow expansion will be released for free on all platforms on December 11, 2026.",
-    "category": "releases",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "TheGamer",
-        "url": "https://www.thegamer.com/hollow-knight-silksong-sea-of-sorrow-dlc-decemer-11-free/"
-      }
-    ],
-    "image_url": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/11/mixcollage-27-nov-2026-03-24-pm-3378.jpg",
-    "published_at": "2026-11-27T15:27:42.000Z",
-    "hype_signal": 50,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "f9e10b47ea94",
-    "slug": "hollow-knight-silksong-dlc-sea-of-sorrow-releases-free-for-all-players",
-    "headline": "Hollow Knight: Silksong DLC Sea Of Sorrow Releases Free For All Players And Adds Fishing",
-    "summary": "The expansion is out this December",
-    "category": "releases",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "Kotaku",
-        "url": "https://kotaku.com/hollow-knight-silksong-dlc-sea-of-sorrow-releases-free-for-all-players-and-adds-fishing-2001001319"
-      }
-    ],
-    "image_url": "https://kotaku.com/app/uploads/2026/11/sea-of-sorrow.jpg",
-    "published_at": "2026-11-27T15:25:27.000Z",
-    "hype_signal": 35,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "ef3b0373d63e",
-    "slug": "keep-the-lighthouse-on-and-the-villagers-obedient-in-glagstone-an-eeri",
-    "headline": "Keep the lighthouse on and the villagers obedient in Glagstone, an eerie island city-builder with Macintosh-style graphics",
-    "summary": "Glagstone's \"1-bit\" aesthetic is a homage to Macintosh games of the late 1980s, cut with elements of art deco, Expressionism and film noir, but it looks like that mainly because it began life on lo-fi indie handheld Playdate. In transplanting this eerie, story-driven city-builder to Steam, developers Valerii Krasnoselskii and Evgenii Kirichenko have fleshed out the tasty throwback art and…",
-    "category": "releases",
-    "platform_tags": [
-      "pc"
-    ],
-    "sources": [
-      {
-        "name": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/keep-the-lighthouse-on-and-the-villagers-obedient-in-glagstone-an-eerie-island-city-builder-with-macintosh-style-graphics"
-      }
-    ],
-    "image_url": "https://assetsio.gnwcdn.com/glagstone.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "published_at": "2026-11-27T15:22:50.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "24792ee5358f",
-    "slug": "hollow-knight-silksongs-first-big-expansion-sea-of-sorrows-comes-out-i",
-    "headline": "Hollow Knight: Silksong's first big expansion, Sea of Sorrows, comes out in two weeks - and seems to include a fishing minigame",
-    "summary": "Hollow Knight: Silksong developer Team Cherry debuted a special 'Cherry Time Special Presentation' today (27th November), with the aim of bringing more information to light about the game's first big DLC offering, Sea of Sorrows, but also provide a nice little springboard for some other indie titles.\n Read more",
-    "category": "releases",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "Eurogamer",
-        "url": "https://www.eurogamer.net/hollow-knight-silksongs-first-big-expansion-sea-of-sorrows-comes-out-in-two-weeks-and-seems-to-include-a-fishing-minigame"
-      }
-    ],
-    "image_url": "https://assetsio.gnwcdn.com/sea-of-sorrows-silksong.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "published_at": "2026-11-27T15:16:10.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "35f7e7e08b13",
-    "slug": "hollow-knight-silksong-sea-of-sorrow-dlc-finally-has-a-release-date",
-    "headline": "Hollow Knight: Silksong - Sea Of Sorrow DLC Finally Has A Release Date",
-    "summary": "The game's first free expansion. We had our fingers crossed that Team Cherry might reveal the release date for Hollow Knight: Silksong's first DLC in its special presentation today, and what do you know, it did! Sea of Sorrow will officially launch on Switch and Switch 2 on 11th December. This is a free expansion, so all those with the…",
-    "category": "releases",
-    "platform_tags": [
-      "switch"
-    ],
-    "sources": [
-      {
-        "name": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/11/hollow-knight-silksong-sea-of-sorrow-dlc-finally-has-a-release-date"
-      }
-    ],
-    "image_url": "https://images.nintendolife.com/b71d6588f7076/large.jpg",
-    "published_at": "2026-11-27T15:13:00.000Z",
-    "hype_signal": 65,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "9dda8988b31c",
-    "slug": "hollow-knight-silksong-free-expansion-sea-of-sorrow-launches-december",
-    "headline": "Hollow Knight: Silksong Free Expansion 'Sea of Sorrow' Launches December 11",
-    "summary": "Hollow Knight: Silksong is receiving a free expansion titled Sea of Sorrow, which will launch on December 11. The expansion will be available on multiple platforms.",
-    "category": "releases",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox",
-      "switch",
-      "mobile",
-      "vr"
-    ],
-    "sources": [
-      {
-        "name": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/hollow-knight-silksong-free-expansion-sea-of-sorrow-launches-december-11"
-      }
-    ],
-    "image_url": "https://picsum.photos/seed/9dda8988b31c/800/600",
-    "published_at": "2026-11-27T15:11:41.000Z",
-    "hype_signal": 50,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "hollow-knight-silksong",
-    "game_label": "Hollow Knight: Silksong"
-  },
-  {
-    "id": "c216486e59fb",
-    "slug": "gta-6-gets-unofficial-co-op-mode-with-proximity-voice-chat",
-    "headline": "GTA 6 Gets Unofficial Co-Op Mode with Proximity Voice Chat",
-    "summary": "An unauthorized mod reportedly adds online multiplayer to Grand Theft Auto 6, allowing two players to play together as Jason and Lucia.",
-    "category": "releases",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "Game Rant",
-        "url": "https://gamerant.com/gta-6-co-op-multiplayer-pc-mod-voice-chat/"
-      }
-    ],
-    "image_url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/11/gta-6-unofficial-co-op-multiplayer-mod-pc-gamerant-1.jpg",
-    "published_at": "2026-11-27T15:10:15.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "a61a93c38244",
-    "slug": "team-cherry-presents-and-makoto-koji-announce-plant-mystery-adventure",
-    "headline": "Team Cherry Presents and Makoto Koji announce plant mystery adventure game The Botanist and the Translator for PC",
-    "summary": "Team Cherry Presents, a new publishing label under Hollow Knight developer Team Cherry, and developer …",
-    "category": "releases",
-    "platform_tags": [
-      "pc"
-    ],
-    "sources": [
-      {
-        "name": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/team-cherry-presents-and-makoto-koji-announce-plant-mystery-adventure-game-the-botanist-and-the-translator-for-pc"
-      }
-    ],
-    "image_url": "https://picsum.photos/seed/a61a93c38244/800/600",
-    "published_at": "2026-11-27T15:10:07.000Z",
-    "hype_signal": 35,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "b2142640d338",
-    "slug": "team-cherry-presents-and-studio-stobie-announce-moody-platform-adventu",
-    "headline": "Team Cherry Presents and Studio Stobie announce moody platform adventure game Radio Rain for PC",
-    "summary": "Team Cherry Presents, a new publishing label under Hollow Knight developer Team Cherry, and developer …",
-    "category": "releases",
-    "platform_tags": [
-      "pc"
-    ],
-    "sources": [
-      {
-        "name": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/team-cherry-presents-and-studio-stobie-announce-moody-platform-adventure-game-radio-rain-for-pc"
-      }
-    ],
-    "image_url": "https://picsum.photos/seed/b2142640d338/800/600",
-    "published_at": "2026-11-27T15:08:06.000Z",
-    "hype_signal": 35,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "e23e9337751d",
-    "slug": "team-cherry-presents-and-rohan-fraser-announce-mysterious-puzzle-adven",
-    "headline": "Team Cherry Presents and Rohan Fraser Announce Mysterious Puzzle Adventure Game Blokkan",
-    "summary": "Team Cherry Presents, a new publishing label, partners with Rohan Fraser to announce Blokkan: Secret of the Walking City, a puzzle adventure game for PC.",
-    "category": "releases",
-    "platform_tags": [
-      "pc"
-    ],
-    "sources": [
-      {
-        "name": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/team-cherry-presents-and-rohan-fraser-announce-mystery-puzzle-adventure-game-blokkan-secret-of-the-walking-city-for-pc"
-      }
-    ],
-    "image_url": "https://picsum.photos/seed/e23e9337751d/800/600",
-    "published_at": "2026-11-27T15:05:56.000Z",
-    "hype_signal": null,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "blokkan-secret-of-the-walking-city",
-    "game_label": "Blokkan: Secret of the Walking City"
-  },
-  {
-    "id": "e8c53a7fd4d4",
-    "slug": "11-gifts-to-buy-for-the-gta-6-fan-in-your-life",
-    "headline": "11 Gifts To Buy For The GTA 6 Fan In Your Life",
-    "summary": "From cool controllers to other games to movies about crime and Miami, we've got you covered with a bunch of options to make that GTA fan happy this holiday season",
-    "category": "releases",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "Kotaku",
-        "url": "https://kotaku.com/11-gifts-to-buy-for-the-gta-6-fan-in-your-life-2001000423"
-      }
-    ],
-    "image_url": "https://kotaku.com/app/uploads/2026/11/GtA-xmas-1280x720.jpg",
-    "published_at": "2026-11-27T15:00:29.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "4e26d52f9ccc",
-    "slug": "next-week-on-xbox-new-games-for-november-30-to-december-4",
-    "headline": "Next Week on XBOX: New Games for November 30 to December 4",
-    "summary": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X|S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in! Hela: of Mice […] The post Next Week…",
-    "category": "releases",
-    "platform_tags": [
-      "xbox"
-    ],
-    "sources": [
-      {
-        "name": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/11/27/next-week-on-xbox-new-games-for-november-30-to-december-4/"
-      }
-    ],
-    "image_url": "https://picsum.photos/seed/4e26d52f9ccc/800/600",
-    "published_at": "2026-11-27T15:00:00.000Z",
-    "hype_signal": 35,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "809ffd657b6c",
-    "slug": "the-latest-pocketpair-published-indie-has-smashed-every-target-says-pa",
-    "headline": " The latest Pocketpair-published indie has \"smashed every target,\" says Palworld lead ",
-    "summary": "Clicky Islands came out on the heels of a certain game from Rockstar, too",
-    "category": "releases",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/strategy/the-latest-pocketpair-published-indie-has-smashed-every-target-says-palworld-lead-whos-proud-to-have-supported-a-real-gem/"
-      }
-    ],
-    "image_url": "https://cdn.mos.cms.futurecdn.net/m4mXxfivB5soifxGcm6w9d-1920-80.jpg",
-    "published_at": "2026-11-27T14:50:56.000Z",
     "hype_signal": 20,
     "like_count": 0,
     "comment_count": 0,
