@@ -30213,5 +30213,143 @@
     ],
     "stores": [],
     "fetched_at": "2026-11-30T10:39:57.282Z"
+  },
+  {
+    "slug": "quantum-break",
+    "name": "Quantum Break",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/a28/a289e23b4d4d84f26ab59125e3be4483.jpg",
+    "released": "2016-04-05",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Shooter",
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox One"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/a8d/a8d051a2d767577eb23f22f4375b8bf1.jpg",
+      "https://media.rawg.io/media/screenshots/36e/36e8243afbc9a3b9bc1682b9ff0017f6.jpg",
+      "https://media.rawg.io/media/screenshots/19a/19ae4da5204b36b7b75f239613d90c56.jpg",
+      "https://media.rawg.io/media/screenshots/42c/42c8a911c05a788d31b98c7d20879fb2.jpg",
+      "https://media.rawg.io/media/screenshots/65d/65dbfafdea913d17f05ae22aa178c05b.jpg",
+      "https://media.rawg.io/media/screenshots/d80/d8056ec5b3af62275619d49dfae174b6.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-11-30T23:53:01.086Z"
+  },
+  {
+    "slug": "star-wars-eclipse",
+    "name": "Star Wars Eclipse",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/8a6/8a653a4d25be50d900328953de1a7aaf.jpg",
+    "released": null,
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Adventure"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/6ca/6cae23493658ba58babd37a58557b34d.jpg",
+      "https://media.rawg.io/media/screenshots/8fa/8fa54792184340c9ef42f6df5c3b1c46.jpg",
+      "https://media.rawg.io/media/screenshots/d99/d99070678f5a4f54bdcb0fc6eeabfc5f.jpg",
+      "https://media.rawg.io/media/screenshots/97a/97a2982d746dbae07029b18843536a3c.jpg",
+      "https://media.rawg.io/media/screenshots/000/000de3c272551ba6a116fb8b84a2a214.jpg",
+      "https://media.rawg.io/media/screenshots/82d/82dec29b3c0ca4d6b66f2fc2419c9dd4.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-11-30T23:53:01.966Z"
+  },
+  {
+    "slug": "spec-ops-the-line",
+    "name": "Spec Ops: The Line",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/b49/b4912b5dbfc7ed8927b65f05b8507f6c.jpg",
+    "released": "2012-06-26",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Shooter",
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "Xbox 360",
+      "PlayStation 3"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/a17/a17ff71c8774a3b70375a869b3881244.jpg",
+      "https://media.rawg.io/media/screenshots/e5a/e5aaa5d242144ab80ef8264c96516dcc.jpg",
+      "https://media.rawg.io/media/screenshots/f36/f36e756c36d36fe8ffe73a4b39acbebf.jpg",
+      "https://media.rawg.io/media/screenshots/437/437ad0efe43adcad4284f5f48d03559f.jpg",
+      "https://media.rawg.io/media/screenshots/9e2/9e26af47a676b061f288ff269e91a8f1.jpg",
+      "https://media.rawg.io/media/screenshots/2d9/2d9a5dd6a25c04e49accca5358782152.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-11-30T23:53:04.020Z"
+  },
+  {
+    "slug": "attack-on-titan-3",
+    "name": "Attack on Titan / A.O.T. Wings of Freedom",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/6ba/6ba340160880414da6c85a9433bdc9d3.jpg",
+    "released": "2016-02-18",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "PlayStation 4",
+      "PlayStation 3",
+      "PS Vita"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/6af/6aff88fe0983faba336b0a7a20bb915e.jpg",
+      "https://media.rawg.io/media/screenshots/119/11909f4e58bcf4082479a35303f59817.jpg",
+      "https://media.rawg.io/media/screenshots/1dd/1ddfb0b36ff4415c3a3480585501e66f.jpg",
+      "https://media.rawg.io/media/screenshots/983/98383c673d33aacf5eced61cb4c085a3.jpg",
+      "https://media.rawg.io/media/screenshots/7bd/7bda900b08335651213a8e9fc13897fe.jpg",
+      "https://media.rawg.io/media/screenshots/ce6/ce6ed8f5eb74acdbf16a6095e1eb283b.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-11-30T23:53:04.499Z"
+  },
+  {
+    "slug": "jurassic-world-evolution-3",
+    "name": "Jurassic World Evolution 3",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/4f9/4f9f971562724899af0e5c8c1482bcae.jpg",
+    "released": "2025-10-21",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Strategy",
+      "Simulation"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/033/033467555eb06360db33b99212f6bd2f.jpg",
+      "https://media.rawg.io/media/screenshots/9d0/9d067fb448469b17a0afd5d027fdc0ca.jpg",
+      "https://media.rawg.io/media/screenshots/0e8/0e8508d408a2eb9d85c910f62244f646.jpg",
+      "https://media.rawg.io/media/screenshots/430/430b147638d8be63fca0719ab87c5801.jpg",
+      "https://media.rawg.io/media/screenshots/b13/b130ddb71608ba617949c75ad1dd1e86.jpg",
+      "https://media.rawg.io/media/screenshots/a1c/a1ca35fdd1f9e79871bea4cef8a4aa20.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-11-30T23:53:05.390Z"
   }
 ]
