@@ -30538,5 +30538,143 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-03T16:08:41.887Z"
+  },
+  {
+    "slug": "doom-breaker",
+    "name": "DooM BreakeR 0.4",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/0cc/0ccd2f7d0c0d7613a44d02a1b7a9e4df.jpg",
+    "released": "2021-01-20",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "macOS",
+      "Web"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/0cc/0ccd2f7d0c0d7613a44d02a1b7a9e4df.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-04T09:06:28.619Z"
+  },
+  {
+    "slug": "alien-trilogy",
+    "name": "Alien Trilogy",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/a1d/a1dfbba8dd3f243c6ee0f85d2e7e150f.jpg",
+    "released": "1996-02-29",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Shooter",
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "SEGA Saturn"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/bfa/bfada7567ba73400434f2442fe1154d2.jpg",
+      "https://media.rawg.io/media/screenshots/a1d/a1dfbba8dd3f243c6ee0f85d2e7e150f.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-04T09:06:30.743Z"
+  },
+  {
+    "slug": "divinity-original-sin-3",
+    "name": "Divinity: Original Sin",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/963/9639183ff27251b0b686acaa6aac0297.jpg",
+    "released": "2014-06-30",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Strategy",
+      "Indie",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "PlayStation 4",
+      "macOS"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/4ba/4badbf8dfdc494ad5baccf967e5ef4d4.jpg",
+      "https://media.rawg.io/media/screenshots/c1d/c1d82c7e958e2f7473fab4ef53c0a98a.jpg",
+      "https://media.rawg.io/media/screenshots/3ce/3ceb9bad5b056bdac6e50b7a1d10a8db.jpg",
+      "https://media.rawg.io/media/screenshots/00a/00a922f7f7d3e8f4ceb8b4db9e960f7c.jpg",
+      "https://media.rawg.io/media/screenshots/9fc/9fc373ec5a83688d2e8265ecbb423c9e.jpg",
+      "https://media.rawg.io/media/screenshots/c93/c93201438ca1b93e058179cb6ddb7f8b.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-04T09:06:32.887Z"
+  },
+  {
+    "slug": "divinity",
+    "name": "divinity (itch)",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/982/982962e3dc8e093bc51c1b1b55e992bc.jpg",
+    "released": "2017-05-04",
+    "developers": [],
+    "publishers": [],
+    "genres": [],
+    "platforms": [
+      "Web"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/982/982962e3dc8e093bc51c1b1b55e992bc.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-04T09:06:35.242Z"
+  },
+  {
+    "slug": "roadless",
+    "name": "Maze Roadless",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/f0e/f0ed9f347737bc85e492c0cd1a5a2ae9.jpg",
+    "released": "2022-05-29",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Puzzle"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/c73/c7373610d9c8ef9010155adf4b5cf13a.jpg",
+      "https://media.rawg.io/media/screenshots/f0e/f0ed9f347737bc85e492c0cd1a5a2ae9.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-04T09:06:35.757Z"
+  },
+  {
+    "slug": "marvels-iron-man",
+    "name": "Marvel's Iron-Man",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/ebd/ebd8b66804995b510ee13c806386036e.jpg",
+    "released": null,
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/573/5732df9397c8b091a4842a99567a7c89.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-04T09:06:36.997Z"
   }
 ]
