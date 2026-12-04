@@ -30676,5 +30676,83 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-04T09:06:36.997Z"
+  },
+  {
+    "slug": "connections",
+    "name": "Connections",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/397/397735eaee7657267c052e598227d30b.jpg",
+    "released": "1995-01-01",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Adventure"
+    ],
+    "platforms": [
+      "PC",
+      "Apple II"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/15a/15ad3d173e982ee14336451385e95f8e.jpg",
+      "https://media.rawg.io/media/screenshots/cfa/cfac2ac64ac0b2a8741d68e19b5eac9f.jpg",
+      "https://media.rawg.io/media/screenshots/792/7921deba78f1212d45295eab2c316332.jpg",
+      "https://media.rawg.io/media/screenshots/397/397735eaee7657267c052e598227d30b.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-04T18:00:06.391Z"
+  },
+  {
+    "slug": "godot",
+    "name": "Godot Engine",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/3d3/3d30645edf52e741ab158590635da7e9.jpg",
+    "released": "2016-02-23",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "macOS",
+      "Linux"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/1ae/1ae7f776fe572c23282f83a453289b70.jpg",
+      "https://media.rawg.io/media/screenshots/9a1/9a1acca15b9a932a86c32d0e5992b34d.jpg",
+      "https://media.rawg.io/media/screenshots/4c4/4c4ed935cb0f7b6328d7dab393bf8c19.jpg",
+      "https://media.rawg.io/media/screenshots/1ac/1ac5753a67bb7c832bd0a52c0be6cf39.jpg",
+      "https://media.rawg.io/media/screenshots/4ee/4ee2020ed1ba5e4c11118e494665d069.jpg",
+      "https://media.rawg.io/media/screenshots/9ad/9adfaa04f816db9984d394af281e7b6d.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-04T18:00:15.128Z"
+  },
+  {
+    "slug": "tekken-6",
+    "name": "TEKKEN 6",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/d04/d040389a4450e86fdf00face1dd84276.jpg",
+    "released": "2007-10-27",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Arcade",
+      "Fighting"
+    ],
+    "platforms": [
+      "Xbox 360",
+      "PlayStation 3"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/a61/a6159441a669f75e16f20f71dcbfaf22.jpg",
+      "https://media.rawg.io/media/screenshots/f41/f41335f5dbc1f60b5e0a2993012a5d4b.jpg",
+      "https://media.rawg.io/media/screenshots/53f/53fb0a8bc58b2e70859a3d450862faf6.jpg",
+      "https://media.rawg.io/media/screenshots/535/5359a7558e79e0d40f1c8e37767451a6.jpg",
+      "https://media.rawg.io/media/screenshots/9fa/9fa8722d5bc11161e6df03e1ddd0d3c5.jpg",
+      "https://media.rawg.io/media/screenshots/28e/28ec7e7044f36f109d98d48de8844836.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-04T18:00:16.272Z"
   }
 ]
