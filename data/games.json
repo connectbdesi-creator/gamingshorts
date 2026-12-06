@@ -31134,5 +31134,145 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-06T00:02:52.017Z"
+  },
+  {
+    "slug": "thief-the-dark-project-remastered",
+    "name": "Thief: The Dark Project Remastered",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/4c9/4c97ab19daed5334875e4af1b10d5732.jpg",
+    "released": "2026-12-02",
+    "developers": [],
+    "publishers": [],
+    "genres": [],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/5ff/5ffaaa8152315521faef0719e05b9b23.jpg",
+      "https://media.rawg.io/media/screenshots/d53/d5322a01d1aea14ffa5fccbdb1220cbd.jpg",
+      "https://media.rawg.io/media/screenshots/c0b/c0bcf42e5579712341ede5042ebbfac0.jpg",
+      "https://media.rawg.io/media/screenshots/c02/c027287a7b4fcf046ece35983de90d15.jpg",
+      "https://media.rawg.io/media/screenshots/5c2/5c22c51da5d4fd87a1a75f765a3a2360.jpg",
+      "https://media.rawg.io/media/screenshots/d10/d10c073666a2b39da795fef7b4ebe153.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-06T16:05:41.454Z"
+  },
+  {
+    "slug": "final-fantasy-pixel-remaster",
+    "name": "Final Fantasy Pixel Remaster",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/34a/34ae9518af1560ed87cb51383369390d.jpg",
+    "released": null,
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation 4",
+      "Nintendo Switch",
+      "iOS",
+      "Android"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/83e/83e28d8215cd6c9961b984fda649593d.jpg",
+      "https://media.rawg.io/media/screenshots/0c7/0c7e2527f5509c31093596d6c35c2b29.jpg",
+      "https://media.rawg.io/media/screenshots/013/0135e43a5c87b475ef675f60dee50bcd.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-06T16:05:44.487Z"
+  },
+  {
+    "slug": "tabletop-simulator",
+    "name": "Tabletop Simulator",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/f86/f869253c68b38fa789f58cc5be2cb996.jpg",
+    "released": "2015-06-05",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "RPG",
+      "Casual",
+      "Strategy",
+      "Simulation",
+      "Indie"
+    ],
+    "platforms": [
+      "PC",
+      "macOS",
+      "Linux"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/3c5/3c5e551c92850343263233d190fba360.jpg",
+      "https://media.rawg.io/media/screenshots/3a4/3a4a5f928684321441d5c0ec7eed7b33.jpg",
+      "https://media.rawg.io/media/screenshots/8ae/8aed0e38a5f5e4f36db9ae3b3f4de211.jpg",
+      "https://media.rawg.io/media/screenshots/8c0/8c074a161ba991a568f49bac6cfbb487.jpg",
+      "https://media.rawg.io/media/screenshots/60e/60eac0f3486593dfeff5917febc1b8a9.jpg",
+      "https://media.rawg.io/media/screenshots/cff/cffa54cbbf6092add276e1519d6167e7.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-06T16:05:48.654Z"
+  },
+  {
+    "slug": "resident-evil-code-veronica",
+    "name": "Resident Evil Code: Veronica",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/0a5/0a512dd1d273d1a7aba705944264ac44.jpg",
+    "released": "2000-02-03",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "platforms": [
+      "PlayStation 4",
+      "Xbox 360",
+      "PlayStation 3",
+      "PlayStation 2",
+      "GameCube",
+      "Dreamcast"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/bad/bad936fadc59741816abff3fbfb23215.jpg",
+      "https://media.rawg.io/media/screenshots/9c5/9c5b015504dedad42c3fc7a246147b3f.jpg",
+      "https://media.rawg.io/media/screenshots/914/91400c75db77a52d08ebb2a939986b6b.jpg",
+      "https://media.rawg.io/media/screenshots/db8/db8bee8a68524896734646887cd1ca31.jpg",
+      "https://media.rawg.io/media/screenshots/4ac/4ac7b539d07225adc0b9fe8dd772172d.jpg",
+      "https://media.rawg.io/media/screenshots/094/09417ac3da9ac39e58454bc0f9406ead.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-06T16:05:50.403Z"
+  },
+  {
+    "slug": "999-nine-hours-nine-persons-nine-doors",
+    "name": "999: Nine Hours, Nine Persons, Nine Doors",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/7f0/7f0c6808fa3fb0fd6a55f46037a1a327.jpg",
+    "released": "2010-11-16",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Adventure",
+      "Puzzle"
+    ],
+    "platforms": [
+      "PC",
+      "iOS",
+      "Nintendo DS",
+      "PS Vita"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/b20/b2025d24f67256b55aba127091ee1372.jpg",
+      "https://media.rawg.io/media/screenshots/d77/d77d01f5a4b7fde64d56819f93d7f5ab.jpg",
+      "https://media.rawg.io/media/screenshots/7b7/7b7a8493d0ab6802acb35041da92cb9c.jpg",
+      "https://media.rawg.io/media/screenshots/fb1/fb19b6fafa29e905840df2d5dacecc0e.jpeg",
+      "https://media.rawg.io/media/screenshots/fc9/fc9923228c2c8ea4f8ef13cad56157b4.jpeg",
+      "https://media.rawg.io/media/screenshots/0d4/0d4964ad7706fae5377e675fda81cb0f.jpeg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-06T16:05:53.317Z"
   }
 ]

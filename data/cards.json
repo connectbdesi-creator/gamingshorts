@@ -1,5 +1,618 @@
 [
   {
+    "id": "0c68486c6a12",
+    "slug": "jojo-parr-7-gets-a-new-power-that-even-time-can",
+    "headline": "JoJo Parr 7 Gets a New Power That Even Time Can",
+    "summary": "JoJo Parr 7, a game, has gained a new ability that defies time manipulation.",
+    "category": "esports",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/jojo-tusk-act-4-power-time-cant-stop/"
+      }
+    ],
+    "image_url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/11/1000033587-2.jpg",
+    "published_at": "2026-12-06T15:45:14.000Z",
+    "hype_signal": null,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "jojo-parr-7",
+    "game_label": "JoJo Parr 7"
+  },
+  {
+    "id": "09ec89f42614",
+    "slug": "crusader-kings-3-ai-controversy",
+    "headline": "Crusader Kings 3 AI Controversy",
+    "summary": "The game director of Crusader Kings 3 used generative AI to write events for the Silk & Silver DLC, but didn't get the work double-checked, sparking an AI controversy in the gaming industry.",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Polygon",
+        "url": "https://www.polygon.com/crusader-kings-3-ai-controversy/"
+      }
+    ],
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/crusader-kings-3-silk-and-silver.jpg",
+    "published_at": "2026-12-06T15:44:42.000Z",
+    "hype_signal": null,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "crusader-kings-3",
+    "game_label": "Crusader Kings 3"
+  },
+  {
+    "id": "b7f725c92b9a",
+    "slug": "spyro-a-realm-beyonds-release-date-could-be-revealed-soon",
+    "headline": "Spyro: A Realm Beyond’s Release Date Could Be Revealed Soon",
+    "summary": "One of this year’s most surprising reveals is reportedly showing up at The Game Awards with some big news.",
+    "category": "releases",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "TheGamer",
+        "url": "https://www.thegamer.com/spyro-a-realm-beyond-the-game-awards-pre-orders-editions/"
+      }
+    ],
+    "image_url": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/06/spyroarealmbeyond.jpg",
+    "published_at": "2026-12-06T15:39:11.000Z",
+    "hype_signal": 65,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "722b7c4ee709",
+    "slug": "the-walking-dead-star-confirms-surprise-gta-6-role",
+    "headline": "The Walking Dead Star Confirms Surprise GTA 6 Role",
+    "summary": "The Walking Dead star reveals their involvement in Grand Theft Auto 6, surprising fans with their cameo",
+    "category": "deals",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/gta-6-the-walking-dead-emily-kinney-role/"
+      }
+    ],
+    "image_url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/gta-6-emily-kinney-role.jpg",
+    "published_at": "2026-12-06T15:31:14.000Z",
+    "hype_signal": 20,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "grand-theft-auto-6",
+    "game_label": "Grand Theft Auto 6"
+  },
+  {
+    "id": "ee36df5f6a34",
+    "slug": "fortnite-introduces-first-person-mode-with-adjustable-fov",
+    "headline": "Fortnite Introduces First-Person Mode with Adjustable FOV",
+    "summary": "Fortnite has added a first-person mode with adjustable field of view (FOV) settings, allowing players to customize their experience.",
+    "category": "releases",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/fortnite-first-person-mode-fov-sliders/"
+      }
+    ],
+    "image_url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/12/how-to-play-fortnite-in-first-person.png",
+    "published_at": "2026-12-06T15:25:14.000Z",
+    "hype_signal": 75,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "fortnite",
+    "game_label": "Fortnite"
+  },
+  {
+    "id": "0777845b6f7f",
+    "slug": "gta-6-fans-believe-gta-7-setting-revealed-in-chapter-2-postcard",
+    "headline": "GTA 6 Fans Believe GTA 7 Setting Revealed in Chapter 2 Postcard",
+    "summary": "Grand Theft Auto fans think a postcard in Chapter 2 is hinting at Liberty City as the setting for GTA 7",
+    "category": "industry",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "TheGamer",
+        "url": "https://www.thegamer.com/grand-theft-auto-6-chapter-2-easter-egg-gta-7-setting/"
+      }
+    ],
+    "image_url": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_07.jpg",
+    "published_at": "2026-12-06T15:06:35.000Z",
+    "hype_signal": null,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "grand-theft-auto-6",
+    "game_label": "Grand Theft Auto 6"
+  },
+  {
+    "id": "1877150f5875",
+    "slug": "thief-the-dark-project-remastered-basks-in-the-shores-of-speed",
+    "headline": "Thief: The Dark Project Remastered Basks in the Shores of Speed",
+    "summary": "PC Gamer discusses the benefits of Nightdive Studios' remastered Thief game, attributing its improved speed to the team's previous experience with System Shock 2, a game on which they also worked.",
+    "category": "releases",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/"
+      }
+    ],
+    "image_url": "https://cdn.mos.cms.futurecdn.net/GyqhHc3rSUKcQ5ZKZkVHiJ-1920-80.jpg",
+    "published_at": "2026-12-06T15:04:07.000Z",
+    "hype_signal": null,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "thief-the-dark-project-remastered",
+    "game_label": "Thief: The Dark Project Remastered"
+  },
+  {
+    "id": "411edfb74ec9",
+    "slug": "final-fantasy-pixel-remaster-to-leave-xbox-game-pass",
+    "headline": "Final Fantasy Pixel Remaster to Leave Xbox Game Pass",
+    "summary": "Square Enix's Pixel Remaster version of Final Fantasy is set to leave Xbox Game Pass at the end of December.",
+    "category": "deals",
+    "platform_tags": [
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "Polygon",
+        "url": "https://www.polygon.com/final-fantasy-1-leaving-xbox-game-pass-december-2026/"
+      }
+    ],
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-02-at-2-30-19-pm.jpg",
+    "published_at": "2026-12-06T15:00:17.000Z",
+    "hype_signal": null,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "final-fantasy-pixel-remaster",
+    "game_label": "Final Fantasy Pixel Remaster"
+  },
+  {
+    "id": "ea1cd4669cce",
+    "slug": "not-all-puzzle-games-have-to-be-mind-bending-migraines-some-can-just-b",
+    "headline": " Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo ",
+    "summary": "Those geese are going to be the death of me.",
+    "category": "releases",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/puzzle/not-all-puzzle-games-have-to-be-mind-bending-migraines-some-can-just-be-straightforward-fun-like-woodo/"
+      }
+    ],
+    "image_url": "https://cdn.mos.cms.futurecdn.net/ecXkvunAJfmm43CS2cangi-1920-80.jpg",
+    "published_at": "2026-12-06T15:00:00.000Z",
+    "hype_signal": 20,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "0a8de445b5f8",
+    "slug": "bethesda-gives-terminally-ill-fan-a-chance-to-play-the-elder-scrolls-6",
+    "headline": "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
+    "summary": "A terminally ill fan was given early access to The Elder Scrolls 6: Sentinel by Bethesda, showcasing the developer's dedication to their fans.",
+    "category": "deals",
+    "platform_tags": [
+      "pc",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Polygon",
+        "url": "https://www.polygon.com/elder-scrolls-6-fan-plays-early/"
+      }
+    ],
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19958048/tes6.jpg",
+    "published_at": "2026-12-06T14:37:29.000Z",
+    "hype_signal": 80,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "the-elder-scrolls-6-sentinel",
+    "game_label": "The Elder Scrolls 6: Sentinel"
+  },
+  {
+    "id": "72952f9b7940",
+    "slug": "silver-palaces-resident-evil-inspired-multiplayer-mode-revealed",
+    "headline": "Silver Palace's Resident Evil-Inspired Multiplayer Mode Revealed",
+    "summary": "A free multiplayer mode inspired by Resident Evil is coming to PS5's Silver Palace in a future update",
+    "category": "releases",
+    "platform_tags": [
+      "playstation"
+    ],
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/silver-palaces-resident-evil-inspired-gothic-multiplayer-mode-fully-revealed-for-ps5"
+      }
+    ],
+    "image_url": "https://images.pushsquare.com/c3a44dc10f1cf/large.jpg",
+    "published_at": "2026-12-06T14:30:00.000Z",
+    "hype_signal": 20,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "silver-palace",
+    "game_label": "Silver Palace"
+  },
+  {
+    "id": "212b011e8571",
+    "slug": "the-proustian-pleasures-of-video-game-remakes",
+    "headline": "The Proustian Pleasures Of Video Game Remakes",
+    "summary": "A feature article discussing the appeal of video game remakes, with a focus on the Zelda: Ocarina of Time remake and its unlockable features.",
+    "category": "reviews",
+    "platform_tags": [
+      "switch",
+      "pc",
+      "playstation"
+    ],
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/features/the-proustian-pleasures-of-video-game-remakes"
+      }
+    ],
+    "image_url": "https://images.nintendolife.com/2a0d5fa9604c9/large.jpg",
+    "published_at": "2026-12-06T14:00:00.000Z",
+    "hype_signal": 70,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "zelda-ocarina-of-time-remake",
+    "game_label": "Zelda: Ocarina of Time - Remake"
+  },
+  {
+    "id": "ce670565738c",
+    "slug": "xbox-games-go-on-sale-with-up-to-95-off",
+    "headline": "Xbox Games Go on Sale with Up to 95% Off",
+    "summary": "Xbox is kicking off December 2026 with massive sales, featuring over 30 games discounted by 90-95%. This marks the start of the Countdown Sale, offering players a chance to snag popular titles at significantly reduced prices.",
+    "category": "deals",
+    "platform_tags": [
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/30plus-xbox-games-are-reduced-by-90-95percent-to-kick-off-the-new-month"
+      }
+    ],
+    "image_url": "https://images.purexbox.com/3b2fb0d016ec0/large.jpg",
+    "published_at": "2026-12-06T14:00:00.000Z",
+    "hype_signal": 75,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "43ad9db9e1c9",
+    "slug": "this-is-your-next-free-ps5-rpg-obsession",
+    "headline": "This Is Your Next Free PS5 RPG Obsession",
+    "summary": "Fairy tale fun. Silver Palace is capping off an extremely busy year for new PS5 releases, but it looks like it’s going to help 2026 go out with a bang. It’s coming out on 14th December. I briefly played this upcoming free-to-play RPG earlier in the year and was a little underwhelmed by its similarities to other titles in the…",
+    "category": "releases",
+    "platform_tags": [
+      "playstation"
+    ],
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/this-is-your-next-free-ps5-rpg-obsession"
+      }
+    ],
+    "image_url": "https://images.pushsquare.com/cd38db7ddb77c/large.jpg",
+    "published_at": "2026-12-06T14:00:00.000Z",
+    "hype_signal": 35,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "cc74d4ea4099",
+    "slug": "gta-6-is-still-a-power-fantasy-but-rockstar-asked-what-if-theres-somet",
+    "headline": "GTA 6 is still a power fantasy, but Rockstar asked what if there's something else?",
+    "summary": "Rockstar's co-founders discuss the evolution of Grand Theft Auto and the studio's exploration of new ideas, including a potential shift away from the series' core concept.",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile",
+      "vr"
+    ],
+    "sources": [
+      {
+        "name": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-still-meant-to-be-a-power-fantasy-but-rockstar-also-wanted-to-give-players-an-objective-that-is-larger-than-yourself/"
+      }
+    ],
+    "image_url": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
+    "published_at": "2026-12-06T13:41:46.000Z",
+    "hype_signal": null,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "grand-theft-auto",
+    "game_label": "Grand Theft Auto"
+  },
+  {
+    "id": "65fc757def71",
+    "slug": "all-8-dungeon-crawler-carl-books-ranked-by-their-goodreads-score",
+    "headline": "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score)",
+    "summary": "Matt Dinniman's hit LitRPG series keeps raising the stakes, but which Dungeon Crawler Carl book ranks highest?",
+    "category": "releases",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "Polygon",
+        "url": "https://www.polygon.com/dungeon-crawler-carl-best-books-ranked-by-their-goodreads-score/"
+      }
+    ],
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dungeon-crawler-carl.jpg",
+    "published_at": "2026-12-06T13:08:18.000Z",
+    "hype_signal": 20,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "fa74c9aaec64",
+    "slug": "tabletop-simulator-creator-denies-ai-assets-in-latest-update",
+    "headline": "Tabletop Simulator Creator Denies AI Assets in Latest Update",
+    "summary": "Tabletop Simulator creator says all game content was created by humans, amid community concerns over recent 2.0 update",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/"
+      }
+    ],
+    "image_url": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg",
+    "published_at": "2026-12-06T13:03:57.000Z",
+    "hype_signal": 20,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "tabletop-simulator",
+    "game_label": "Tabletop Simulator"
+  },
+  {
+    "id": "b54a89512457",
+    "slug": "fortnite-infinite-realistic-skins-come-under-fire-for-looking-ai-gener",
+    "headline": "Fortnite Infinite Realistic Skins Come Under Fire For Looking AI-Generated",
+    "summary": "Fortnite's new Battle Pass features hyper-realistic skins that have sparked controversy over their AI-generated appearance, sparking debate among players.",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "TheGamer",
+        "url": "https://www.thegamer.com/fortnite-infinite-new-skins-ai-generated-allegations-backlash/"
+      }
+    ],
+    "image_url": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-new-realistic-skins-in-front-of-a-hazy-sky.jpg",
+    "published_at": "2026-12-06T12:35:43.000Z",
+    "hype_signal": 80,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "fortnite-infinite",
+    "game_label": "Fortnite Infinite"
+  },
+  {
+    "id": "7fd9d85122a7",
+    "slug": "resident-evil-code-veronica-remake-teased-for-the-game-awards-2026",
+    "headline": "Resident Evil: Code Veronica Remake Teased for The Game Awards 2026",
+    "summary": "Capcom is rumored to be developing a remake of the 2000 survival horror game, set to be announced during The Game Awards 2026",
+    "category": "deals",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/resident-evil/resident-evil-code-veronica-remake-officially-teased-for-the-game-awards-show-ahead-of-the-horror-games-2027-release/"
+      }
+    ],
+    "image_url": "https://cdn.mos.cms.futurecdn.net/DwdwkTiXZjcUwNJbn4FA7D-1920-80.jpg",
+    "published_at": "2026-12-06T12:27:10.000Z",
+    "hype_signal": 70,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "resident-evil-code-veronica",
+    "game_label": "Resident Evil: Code Veronica"
+  },
+  {
+    "id": "67608b97f0e2",
+    "slug": "rockstars-past-reveals-clarity-on-gta-6s-message",
+    "headline": "Rockstar's Past Reveals Clarity on GTA 6's Message",
+    "summary": "Eurogamer explores Rockstar's recent statements on America and its impact on Grand Theft Auto 6, sparking interest in the game's themes and cultural relevance.",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america"
+      }
+    ],
+    "image_url": "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "published_at": "2026-12-06T12:14:50.000Z",
+    "hype_signal": 50,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "gta-6",
+    "game_label": "GTA 6"
+  },
+  {
+    "id": "7d916f5f0090",
+    "slug": "dd-creator-ed-greenwood-returns-to-forgotten-realms-with-new-book",
+    "headline": "D&D Creator Ed Greenwood Returns to Forgotten Realms with New Book",
+    "summary": "Polygon's Ed Greenwood discusses his new regional sourcebook for D&D, which he calls a 'glorious return to form'",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "Polygon",
+        "url": "https://www.polygon.com/dnd-forgotten-realms-guide-to-the-dalelands-ed-greenwood-review-interview/"
+      }
+    ],
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bandit-battle_chloe-andriuzzi.png",
+    "published_at": "2026-12-06T12:00:18.000Z",
+    "hype_signal": null,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "guide-to-the-dalelands",
+    "game_label": "Guide to the Dalelands"
+  },
+  {
+    "id": "2aed4a83b32b",
+    "slug": "xbox-game-pass-adds-seven-new-games",
+    "headline": "Xbox Game Pass Adds Seven New Games",
+    "summary": "Xbox Game Pass will receive seven new games in the coming days, following previously announced titles that were later removed, suggesting that the service is expanding its offerings before the end of the month.",
+    "category": "deals",
+    "platform_tags": [
+      "xbox",
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/seven-games-expected-to-join-xbox-game-pass-over-the-next-few-days"
+      }
+    ],
+    "image_url": "https://images.purexbox.com/696f292948c28/large.jpg",
+    "published_at": "2026-12-06T12:00:00.000Z",
+    "hype_signal": 40,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "xbox-game-pass",
+    "game_label": "Xbox Game Pass"
+  },
+  {
+    "id": "28b945a854d6",
+    "slug": "delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-in",
+    "headline": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler",
+    "summary": "C , at' b t r. W -- w ye . B hi oda''''s o0r a uz - ra e g me a i3 ng t th rooo x ar v s y d uc an n ng i c d s. [click click click click] A...V...0...6. [click] [vrrrrrrrrrrrrr] Cor, that's better. What was- oh, yes. Behind today’s door is…",
+    "category": "releases",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler"
+      }
+    ],
+    "image_url": "https://assetsio.gnwcdn.com/TR-49-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "published_at": "2026-12-06T12:00:00.000Z",
+    "hype_signal": 35,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "e54fe70b266f",
+    "slug": "batman-arkham-is-reportedly-getting-a-new-game-in-2028",
+    "headline": "Batman: Arkham Is Reportedly Getting A New Game In 2028",
+    "summary": "Lego Game News co-owner Zay alleges that a new mainline Arkham game is targeting a 2028 release date.",
+    "category": "releases",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "TheGamer",
+        "url": "https://www.thegamer.com/rocksteady-new-arkham-game-targeting-2028-release-date/"
+      }
+    ],
+    "image_url": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/12/arkham-asylum-batman-suicide-squad-kill-the-justice-league-batman-and-the-arkham-knight-over-gotham-in-the-black-and-white-style-of-arkham-city-with-some-colour-bleeding-through.jpg",
+    "published_at": "2026-12-06T11:39:14.000Z",
+    "hype_signal": 35,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "4a7e16b385c4",
+    "slug": "fareidolia-agf-2026-demo-gameplay-released",
+    "headline": "Fareidolia AGF 2026 Demo Gameplay Released",
+    "summary": "Nexon and IO DIVISION have released a 20-minute demo for Fareidolia AGF 2026, showcasing gameplay mechanics.",
+    "category": "releases",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/fareidolia-agf-2026-developer-commentary-demo-gameplay"
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/4a7e16b385c4/800/600",
+    "published_at": "2026-12-06T10:15:14.000Z",
+    "hype_signal": 40,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "fareidolia-agf-2026",
+    "game_label": "Fareidolia AGF 2026"
+  },
+  {
+    "id": "b5d652a9db18",
+    "slug": "poll-reveals-western-designed-box-art-wins-for-999-nine-hours-nine-per",
+    "headline": "Poll Reveals Western-Designed Box Art Wins for 999: Nine Hours, Nine Persons, Nine Doors",
+    "summary": "Nintendo Life conducted a poll to determine the best box art design for 999: Nine Hours, Nine Persons, Nine Doors, with the western design emerging as the winner.",
+    "category": "deals",
+    "platform_tags": [
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/features/poll-which-999-nine-hours-nine-persons-nine-doors-box-art-is-the-best"
+      }
+    ],
+    "image_url": "https://images.nintendolife.com/8cbc6da5de7bd/large.jpg",
+    "published_at": "2026-12-06T10:00:00.000Z",
+    "hype_signal": 50,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "999-nine-hours-nine-persons-nine-doors",
+    "game_label": "999: Nine Hours, Nine Persons, Nine Doors"
+  },
+  {
     "id": "47c3600949fc",
     "slug": "ed-boon-shuts-down-mortal-kombat-reboot-rumors",
     "headline": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
@@ -4156,623 +4769,5 @@
     "comment_count": 0,
     "game": "gta-6",
     "game_label": "GTA 6"
-  },
-  {
-    "id": "ad04fbaba3c0",
-    "slug": "marvels-wolverine-december-update-out-today-brings-expanded-combat-opt",
-    "headline": "Marvel’s Wolverine December update out today, brings expanded combat options, Permadeath mode, and more",
-    "summary": "Hey everyone! We just dropped a fresh update for Marvel’s Wolverine that brings exciting features to the game, including a new Suit, Nightmare Trials, The Death of Wolverine mode, expanded combat updates, and Quality-of-Life improvements. These inclusions follow recent updates to Senses based on player feedback, including visibility toggles to Scent Trails, Audio Cues, and […]",
-    "category": "releases",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/"
-      }
-    ],
-    "image_url": "https://picsum.photos/seed/ad04fbaba3c0/800/600",
-    "published_at": "2026-12-04T16:00:45.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "a0a990cfe167",
-    "slug": "gta-6-the-final-flush-questline-walkthrough-get-a-permanent-stamina-up",
-    "headline": "GTA 6 The Final Flush questline walkthrough: Get a permanent stamina upgrade",
-    "summary": "A VGC guide to completing the final questline in GTA 6, providing a permanent stamina upgrade",
-    "category": "releases",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox"
-    ],
-    "sources": [
-      {
-        "name": "VGC",
-        "url": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/"
-      }
-    ],
-    "image_url": "https://picsum.photos/seed/a0a990cfe167/800/600",
-    "published_at": "2026-12-04T16:00:04.000Z",
-    "hype_signal": 70,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "gta-6",
-    "game_label": "GTA 6"
-  },
-  {
-    "id": "4bc1b318e158",
-    "slug": "level-5-clarifies-online-puzzle-solution-policy",
-    "headline": "Level-5 Clarifies Online Puzzle Solution Policy",
-    "summary": "Japanese developer Level-5 has published guidelines stating that fans cannot share puzzle solutions for Professor Layton: The New World of Steam online.",
-    "category": "industry",
-    "platform_tags": [
-      "pc",
-      "switch"
-    ],
-    "sources": [
-      {
-        "name": "Push Square",
-        "url": "https://www.pushsquare.com/news/2026/12/level-5-says-you-cant-post-professor-layton-puzzle-solutions-online"
-      }
-    ],
-    "image_url": "https://images.pushsquare.com/ff64b32f90a79/large.jpg",
-    "published_at": "2026-12-04T16:00:00.000Z",
-    "hype_signal": null,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "professor-layton-the-new-world-of-steam",
-    "game_label": "Professor Layton: The New World of Steam"
-  },
-  {
-    "id": "5761f9147ece",
-    "slug": "where-winds-meets-jiangnan-expansion-arrives-on-december-25",
-    "headline": "Where Winds Meet's Jiangnan Expansion Arrives on December 25",
-    "summary": "Xbox Wire reports on the upcoming expansion of the game Where Winds Meet, set to launch on December 25, promising a new region with exploration, storytelling, and gameplay mechanics.",
-    "category": "releases",
-    "platform_tags": [
-      "pc",
-      "xbox"
-    ],
-    "sources": [
-      {
-        "name": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/"
-      }
-    ],
-    "image_url": "https://picsum.photos/seed/5761f9147ece/800/600",
-    "published_at": "2026-12-04T16:00:00.000Z",
-    "hype_signal": 40,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "where-winds-meet",
-    "game_label": "Where Winds Meet"
-  },
-  {
-    "id": "07aa06e7a5d6",
-    "slug": "gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop",
-    "headline": "Gallery: Okami Fans Will Go Nuts Over Fangamer's Latest Merch Drop",
-    "summary": "A fine way to celebrate its 20th anniversary. If you, like me, are eagerly waiting for news on Clovers' upcoming Okami sequel, then Fangamer's new merch range may help tide you over. Celebrating the 20th anniversary of Okami's original release on PS2, this range is available now in the US (with some items selling fast) and pre-orders for \"Q4 2026\"…",
-    "category": "releases",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop"
-      }
-    ],
-    "image_url": "https://images.nintendolife.com/e996bfc97c687/large.jpg",
-    "published_at": "2026-12-04T16:00:00.000Z",
-    "hype_signal": 35,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "566e94e45fd6",
-    "slug": "sean-murray-reassures-fans-hes-been-working-on-light-no-fire-every-day",
-    "headline": "Sean Murray Reassures Fans He's Been Working on Light No Fire 'Every Day for Like 7 Years Now,' and There Will Be More To See Soon",
-    "summary": "Sean Murray says that Light No Fire is still happening, and it's the \"most ambitious\" game Hello Games has ever done.",
-    "category": "releases",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "IGN",
-        "url": "https://www.ign.com/articles/sean-murray-working-on-light-no-fire-every-day"
-      }
-    ],
-    "image_url": "https://assets-prd.ignimgs.com/2023/12/08/light-no-fire-1702006722334.jpg",
-    "published_at": "2026-12-04T15:58:15.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "d0af468721f2",
-    "slug": "pubg-creators-studio-files-for-bankruptcy",
-    "headline": "PUBG Creator's Studio Files for Bankruptcy",
-    "summary": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy, effectively ending the dream of remaking the internet.",
-    "category": "industry",
-    "platform_tags": [
-      "pc",
-      "switch"
-    ],
-    "sources": [
-      {
-        "name": "Eurogamer",
-        "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy"
-      }
-    ],
-    "image_url": "https://assetsio.gnwcdn.com/brendan-greene-pubg.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "published_at": "2026-12-04T15:48:30.000Z",
-    "hype_signal": null,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "playerunknown-productions",
-    "game_label": "PlayerUnknown Productions"
-  },
-  {
-    "id": "859dbe43041f",
-    "slug": "marathon-fans-cant-believe-how-dramatically-the-game-is-about-to-chang",
-    "headline": "Marathon Fans Can’t Believe How Dramatically The Game Is About To Change",
-    "summary": "Symbiosis will completely rebalance the core extraction mode",
-    "category": "releases",
-    "platform_tags": [
-      "mobile"
-    ],
-    "sources": [
-      {
-        "name": "Kotaku",
-        "url": "https://kotaku.com/marathon-fans-cant-believe-how-dramatically-the-game-is-about-to-change-2001002734"
-      }
-    ],
-    "image_url": "https://kotaku.com/app/uploads/2026/12/Sentinel_Vignette_01_1920x1080-1280x720.jpg",
-    "published_at": "2026-12-04T15:30:55.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "3c10c734110d",
-    "slug": "gta-6-ocelot-jugular-vehicle-location",
-    "headline": "GTA 6: Ocelot Jugular vehicle location",
-    "summary": "A helpful guide for locating the Ocelot Jugular in Grand Theft Auto 6, a vehicle that respawns over time",
-    "category": "releases",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox",
-      "switch",
-      "mobile"
-    ],
-    "sources": [
-      {
-        "name": "VGC",
-        "url": "https://www.videogameschronicle.com/guide/gta-6-ocelot-jugular-vehicle-location/"
-      }
-    ],
-    "image_url": "https://picsum.photos/seed/3c10c734110d/800/600",
-    "published_at": "2026-12-04T15:30:06.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "grand-theft-auto-6",
-    "game_label": "Grand Theft Auto 6"
-  },
-  {
-    "id": "7c8bf8672a82",
-    "slug": "sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-lev",
-    "headline": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5",
-    "summary": "A true gentleman keeps his lips sealed, apparently. With mere days to go before Professor Layton and The New World of Steam finally arrives on Switch and Switch 2, Level-5 has shared its updated guidelines on what we all are and are not allowed to talk about once the game goes live. By the looks of it, you won't be…",
-    "category": "releases",
-    "platform_tags": [
-      "pc",
-      "switch"
-    ],
-    "sources": [
-      {
-        "name": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5"
-      }
-    ],
-    "image_url": "https://images.nintendolife.com/92e2dbe984b43/large.jpg",
-    "published_at": "2026-12-04T15:30:00.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "6fe149fa3f7e",
-    "slug": "gran-turismo-7-now-best-selling-game-in-series-says-creator",
-    "headline": "Gran Turismo 7 Now Best Selling Game in Series, Says Creator",
-    "summary": "Gran Turismo 7 has surpassed Gran Turismo 6 as the best-selling game in the series, according to its creator. The game's success is attributed to its improved graphics and sound effects.",
-    "category": "releases",
-    "platform_tags": [
-      "playstation"
-    ],
-    "sources": [
-      {
-        "name": "Push Square",
-        "url": "https://www.pushsquare.com/news/2026/12/ps5s-gran-turismo-7-is-now-best-selling-game-in-series-believes-creator"
-      }
-    ],
-    "image_url": "https://images.pushsquare.com/7cd10b9fac28b/large.jpg",
-    "published_at": "2026-12-04T15:30:00.000Z",
-    "hype_signal": 80,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "gran-turismo-7",
-    "game_label": "Gran Turismo 7"
-  },
-  {
-    "id": "a450530ba644",
-    "slug": "wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up",
-    "headline": " WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday ",
-    "summary": "Good (or bad) for your health.",
-    "category": "patches",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/"
-      }
-    ],
-    "image_url": "https://cdn.mos.cms.futurecdn.net/9MviixFtL2uKjrGW4rRVsA-1920-80.png",
-    "published_at": "2026-12-04T15:21:24.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "e5668dd38d3e",
-    "slug": "gta-6s-music-will-take-center-stage-at-the-game-awards",
-    "headline": "GTA 6’s Music Will Take Center Stage At The Game Awards",
-    "summary": "The year's biggest game, Grand Theft Auto 6, is officially headed to The Game Awards. A special live musical performance will be held at the show, though it's not yet clear who will be in the lineup.\n\nhttps://twitter.com/thegameawards/status/2128855367950147999\n\n\n\n\nThis is part of a longstanding tradition at The Game Awards, where artists behind the soundtracks of critically acclaimed games appear",
-    "category": "releases",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "GameSpot",
-        "url": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/"
-      }
-    ],
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=300",
-    "published_at": "2026-12-04T15:13:10.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "e42eec0978e9",
-    "slug": "uk-calls-on-gaming-industry-to-strengthen-loot-box-safeguards",
-    "headline": "UK Calls on Gaming Industry to Strengthen Loot Box Safeguards",
-    "summary": "The UK government has urged the gaming industry to improve its protection for children spending money on loot boxes, citing a lack of effective safeguards",
-    "category": "industry",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox",
-      "mobile"
-    ],
-    "sources": [
-      {
-        "name": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards"
-      }
-    ],
-    "image_url": "https://assetsio.gnwcdn.com/overwatch_loot_box.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "published_at": "2026-12-04T15:12:20.000Z",
-    "hype_signal": null,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "4bb1a309d84b",
-    "slug": "game-informer-staff-slam-gamestops-ebay-auction-plan",
-    "headline": "Game Informer Staff Slam GameStop's eBay Auction Plan",
-    "summary": "Game Informer's archive of games and developer materials is set to be auctioned off on eBay, prompting backlash from former staff members.",
-    "category": "deals",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox",
-      "switch",
-      "mobile"
-    ],
-    "sources": [
-      {
-        "name": "GameSpot",
-        "url": "https://www.gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault/"
-      }
-    ],
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Game-Inofrmer-Vault.png?w=300",
-    "published_at": "2026-12-04T15:05:27.000Z",
-    "hype_signal": 80,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "game-informer-vault",
-    "game_label": "Game Informer Vault"
-  },
-  {
-    "id": "6a4760084ba9",
-    "slug": "xbox-sales-jumped-263-in-uk-november",
-    "headline": "Xbox Sales Jumped 263% in UK November",
-    "summary": "Xbox Series X and Series S consoles saw a massive surge in sales in the UK during November, driven by strong hardware sales, according to new data from The Game Business and Nielsen IQ.",
-    "category": "industry",
-    "platform_tags": [
-      "xbox"
-    ],
-    "sources": [
-      {
-        "name": "Pure Xbox",
-        "url": "https://www.purexbox.com/news/2026/12/xbox-enjoyed-the-biggest-jump-series-xs-sales-increase-by-over-250percent-in-latest-uk-data"
-      }
-    ],
-    "image_url": "https://images.purexbox.com/63ba02d03c10f/large.jpg",
-    "published_at": "2026-12-04T15:00:00.000Z",
-    "hype_signal": null,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "e9ad0e060579",
-    "slug": "next-week-on-xbox-new-games-for-december-7-to-11",
-    "headline": "Next Week on XBOX: New Games for December 7 to 11",
-    "summary": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X|S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in! Attack on Titan […] The post Next Week…",
-    "category": "releases",
-    "platform_tags": [
-      "xbox"
-    ],
-    "sources": [
-      {
-        "name": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/"
-      }
-    ],
-    "image_url": "https://picsum.photos/seed/e9ad0e060579/800/600",
-    "published_at": "2026-12-04T15:00:00.000Z",
-    "hype_signal": 35,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "445483a080c3",
-    "slug": "dispatch-season-2-in-the-works",
-    "headline": "Dispatch Season 2 in the Works",
-    "summary": "Developer AdHoc is creating a new season of the game Dispatch, forcing players to confront consequences of their past actions.",
-    "category": "releases",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox",
-      "switch"
-    ],
-    "sources": [
-      {
-        "name": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1"
-      }
-    ],
-    "image_url": "https://assetsio.gnwcdn.com/dispatch-invisigal-will-remember-that.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "published_at": "2026-12-04T14:55:00.000Z",
-    "hype_signal": 10,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "dispatch",
-    "game_label": "Dispatch"
-  },
-  {
-    "id": "71f42d7b4f2f",
-    "slug": "build-your-own-mega-bento-bundle-offers-anime-inspired-games-at-discou",
-    "headline": "Build Your Own Mega Bento Bundle Offers Anime-Inspired Games at Discounted Price",
-    "summary": "Fanatical is offering a bundle with up to 30 anime-inspired games, including Until Then and the Gal Gun series, at a low price point of $0.95 each.",
-    "category": "deals",
-    "platform_tags": [
-      "mobile",
-      "pc"
-    ],
-    "sources": [
-      {
-        "name": "VGC",
-        "url": "https://www.videogameschronicle.com/news/fanaticals-build-your-own-mega-bento-bundle-lets-you-pick-up-to-30-anime-inspired-games-for-as-low-as-0-95-each/"
-      }
-    ],
-    "image_url": "https://picsum.photos/seed/71f42d7b4f2f/800/600",
-    "published_at": "2026-12-04T14:47:38.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "1b26f6c89911",
-    "slug": "nintendo-eyes-game-key-card-format-for-future-games",
-    "headline": "Nintendo Eyes Game-Key Card Format for Future Games",
-    "summary": "Nintendo may be considering the Game-Key Card format for future games based on its content, following the recent decision to use it for Kirby and the World Beyond",
-    "category": "deals",
-    "platform_tags": [
-      "switch"
-    ],
-    "sources": [
-      {
-        "name": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce"
-      }
-    ],
-    "image_url": "https://images.nintendolife.com/27a3a61d25a0d/large.jpg",
-    "published_at": "2026-12-04T14:45:00.000Z",
-    "hype_signal": 50,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "kirby-and-the-world-beyond",
-    "game_label": "Kirby and the World Beyond"
-  },
-  {
-    "id": "dde1d2241969",
-    "slug": "sanitarium-enhanced-launches-on-december-15",
-    "headline": "Sanitarium Enhanced Launches on December 15",
-    "summary": "DreamForge Intertainment's 1998 cult horror adventure gets a modernized update for PS5, Xbox Series, PS4, PC, and Switch",
-    "category": "releases",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox",
-      "switch"
-    ],
-    "sources": [
-      {
-        "name": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch"
-      }
-    ],
-    "image_url": "https://picsum.photos/seed/dde1d2241969/800/600",
-    "published_at": "2026-12-04T14:40:17.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "sanitarium-enhanced",
-    "game_label": "Sanitarium Enhanced"
-  },
-  {
-    "id": "9f30ee14b5bd",
-    "slug": "hear360-leads-gaming-headset-market-with-spatial-audio",
-    "headline": "Hear360 Leads Gaming Headset Market with Spatial Audio",
-    "summary": "Hear360 is improving gaming headsets with spatial audio, making for a more immersive gaming experience.",
-    "category": "industry",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox",
-      "switch"
-    ],
-    "sources": [
-      {
-        "name": "VentureBeat",
-        "url": "https://gamesbeat.com/hear360-races-ahead-with-spatial-audio-for-gaming-headsets/"
-      }
-    ],
-    "image_url": "https://picsum.photos/seed/9f30ee14b5bd/800/600",
-    "published_at": "2026-12-04T14:30:00.000Z",
-    "hype_signal": 50,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "4adffff76bd1",
-    "slug": "activision-acquires-methodical-games-to-lead-development-on-next-halo",
-    "headline": "Activision acquires Methodical Games to lead development on next Halo title",
-    "summary": "Activision has  acquired Raleigh-based Methodical Games for an undisclosed sum to lead development of the next Halo title.\n Read more",
-    "category": "industry",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title"
-      }
-    ],
-    "image_url": "https://assetsio.gnwcdn.com/images-(17).jpg?width=690&quality=85&format=jpg&auto=webp",
-    "published_at": "2026-12-04T14:15:50.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "4677fbca4e60",
-    "slug": "steam-sees-record-breaking-number-of-new-releases-yet-few-players-rema",
-    "headline": "Steam Sees Record-Breaking Number of New Releases, Yet Few Players Remain",
-    "summary": "Steam released over 11,000 new titles last month, but none of them had more than 10 concurrent players, a stark contrast to the growing number of games available",
-    "category": "releases",
-    "platform_tags": [
-      "pc",
-      "mobile"
-    ],
-    "sources": [
-      {
-        "name": "GameSpot",
-        "url": "https://www.gamespot.com/articles/more-than-9000-new-steam-releases-couldnt-find-10-players-last-month/"
-      }
-    ],
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Steam.jpg?w=300",
-    "published_at": "2026-12-04T14:14:40.000Z",
-    "hype_signal": null,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "956687893775",
-    "slug": "dressmaker-review",
-    "headline": "Dressmaker Review",
-    "summary": "Eurogamer reviews Dressmaker, a fashion sim game where players create and manage their own fashion designs, but struggles to balance time and taste.",
-    "category": "reviews",
-    "platform_tags": [
-      "pc",
-      "playstation"
-    ],
-    "sources": [
-      {
-        "name": "Eurogamer",
-        "url": "https://www.eurogamer.net/dressmaker-review"
-      }
-    ],
-    "image_url": "https://assetsio.gnwcdn.com/dressmaker-header.png?width=690&quality=85&format=jpg&auto=webp",
-    "published_at": "2026-12-04T14:12:10.000Z",
-    "hype_signal": null,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "dressmaker",
-    "game_label": "Dressmaker"
-  },
-  {
-    "id": "f1ae32906969",
-    "slug": "kojimas-next-game-will-move-you",
-    "headline": "Kojima's Next Game Will Move You",
-    "summary": "A recent podcast discussion has sparked debate about the Game Informer vault, with some arguing it's worth preserving, while others see it as a relic of the past. Meanwhile, a new game from Kojima is on the horizon, promising an emotional experience.",
-    "category": "industry",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox",
-      "switch"
-    ],
-    "sources": [
-      {
-        "name": "VGC",
-        "url": "https://www.videogameschronicle.com/blog/podcast/podcast-the-game-informer-vault-belongs-in-a-museum/"
-      }
-    ],
-    "image_url": "https://picsum.photos/seed/f1ae32906969/800/600",
-    "published_at": "2026-12-04T14:12:02.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
   }
 ]
