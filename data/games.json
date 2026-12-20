@@ -33573,5 +33573,39 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-20T15:14:29.732Z"
+  },
+  {
+    "slug": "frostbound",
+    "name": "FrostBound",
+    "description": null,
+    "background_image": null,
+    "released": "2025-11-27",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Strategy"
+    ],
+    "platforms": [],
+    "screenshots": [],
+    "stores": [],
+    "fetched_at": "2026-12-20T19:30:52.583Z"
+  },
+  {
+    "slug": "steam",
+    "name": "Steam",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/984/9842eb3b1e75a81de2fc6b72af5c6768.jpg",
+    "released": "2021-10-17",
+    "developers": [],
+    "publishers": [],
+    "genres": [],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/984/9842eb3b1e75a81de2fc6b72af5c6768.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-20T19:30:53.149Z"
   }
 ]
