@@ -1,5 +1,151 @@
 [
   {
+    "id": "3b148cbbed70",
+    "slug": "pragmata-producer-discusses-future-of-ip-beyond-one-game",
+    "headline": "Pragmata Producer Discusses Future of IP Beyond One Game",
+    "summary": "Pragmata producer Naoto Oyama says it's possible to go beyond the first game, sparking discussion about the IP's future after selling over 3 million copies worldwide.",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game"
+      }
+    ],
+    "image_url": "https://images.nintendolife.com/dbe6bf5f9e235/large.jpg",
+    "published_at": "2026-12-21T01:30:00.000Z",
+    "hype_signal": 40,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "pragmata",
+    "game_label": "Pragmata"
+  },
+  {
+    "id": "15c51b4ee6c7",
+    "slug": "ps1-classics-appear-on-steam-without-developer-credits",
+    "headline": "PS1 Classics Appear on Steam Without Developer Credits",
+    "summary": "PS1 games Alundra and Team Buddies are now available on Steam, but lack official credits for their original creators, sparking accusations of low-effort ports.",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "playstation"
+    ],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/"
+      }
+    ],
+    "image_url": "https://cdn.mos.cms.futurecdn.net/LZX2V4XU2JeBrTpea6juFZ-1920-80.jpg",
+    "published_at": "2026-12-21T01:05:14.000Z",
+    "hype_signal": 30,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "alundra",
+    "game_label": "Alundra"
+  },
+  {
+    "id": "94cb3d7f2dd3",
+    "slug": "soulcalibur-30th-anniversary-celebrations-begin",
+    "headline": "Soulcalibur 30th Anniversary Celebrations Begin",
+    "summary": "Bandai Namco starts 30-year anniversary celebrations for its popular fighting game series Soulcalibur, marking a significant milestone in the series' history.",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal"
+      }
+    ],
+    "image_url": "https://images.nintendolife.com/5768ef0150e91/large.jpg",
+    "published_at": "2026-12-21T00:30:00.000Z",
+    "hype_signal": 30,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "soulcalibur",
+    "game_label": "Soulcalibur"
+  },
+  {
+    "id": "d6c141220f54",
+    "slug": "playstation-is-handing-out-a-new-free-spider-man-gift-redeem-by-decemb",
+    "headline": "PlayStation Is Handing Out a New Free Spider-Man Gift, Redeem By December 31",
+    "summary": "Sony's latest Spider-Man promotion gives PS4 and PS5 owners a chance to claim a bonus freebie even without a PlayStation Plus subscription.",
+    "category": "releases",
+    "platform_tags": [
+      "playstation"
+    ],
+    "sources": [
+      {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/playstation-free-spider-man-gift-redeem-december-31/"
+      }
+    ],
+    "image_url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/spider-man-headshot-from-brand-new-day-poster-looking-toward-playstation-logo-ps-submark-composite.jpg",
+    "published_at": "2026-12-20T23:41:39.000Z",
+    "hype_signal": 20,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": null,
+    "game_label": null
+  },
+  {
+    "id": "a1f66d16b418",
+    "slug": "saros-star-rahul-kohli-explains-how-the-game-broke-him-out-of-typecast",
+    "headline": "Saros Star Rahul Kohli Explains How the Game Broke Him Out of Typecasting",
+    "summary": "Rahul Kohli shares his perspective on the creative decisions behind Saros's character in an interview",
+    "category": "esports",
+    "platform_tags": [
+      "playstation",
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/saros-rahul-kohli-game-broke-typecasting/"
+      }
+    ],
+    "image_url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/saros-press-image-8.jpg",
+    "published_at": "2026-12-20T23:20:10.000Z",
+    "hype_signal": 50,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "saros",
+    "game_label": "Saros"
+  },
+  {
+    "id": "dfaf9e1b5803",
+    "slug": "take-two-cracks-down-on-gta-6-pc-fan-made-ports",
+    "headline": "Take-Two Cracks Down on GTA 6 PC Fan-Made Ports",
+    "summary": "Take-Two Interactive is targeting fans who create unofficial PC ports of Grand Theft Auto 6, issuing cease-and-desist notices to prevent unauthorized distribution.",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/gta-6-pc-port-cease-and-desist-take-two/"
+      }
+    ],
+    "image_url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/gta-6-pc-port-work-draws-cease-and-desist-notices-from-take-two.jpg",
+    "published_at": "2026-12-20T23:17:11.000Z",
+    "hype_signal": 60,
+    "like_count": 0,
+    "comment_count": 0,
+    "game": "grand-theft-auto-6",
+    "game_label": "Grand Theft Auto 6"
+  },
+  {
     "id": "9ec82a74a04e",
     "slug": "marvels-spider-man-2-is-now-33-off-on-steam-until-january-4",
     "headline": "Marvel's Spider-Man 2 Is Now 33% Off on Steam Until January 4",
@@ -4468,146 +4614,5 @@
     "comment_count": 0,
     "game": "vampire-survivors",
     "game_label": "Vampire Survivors"
-  },
-  {
-    "id": "e39305b301d2",
-    "slug": "stranger-than-heavens-ps5-demo-receives-poor-reception-amid-controvers",
-    "headline": "Stranger Than Heaven's PS5 Demo Receives Poor Reception Amid Controversy",
-    "summary": "RGG Studio's PS5 demo for Stranger Than Heaven has faced backlash over its poor quality and boss Masayoshi Yokoyama's comments, leading to a mixed reaction from the gaming community.",
-    "category": "reviews",
-    "platform_tags": [
-      "playstation"
-    ],
-    "sources": [
-      {
-        "name": "Push Square",
-        "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast"
-      }
-    ],
-    "image_url": "https://images.pushsquare.com/1b2c01ecf45fb/large.jpg",
-    "published_at": "2026-12-18T18:45:00.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "stranger-than-heaven",
-    "game_label": "Stranger Than Heaven"
-  },
-  {
-    "id": "030eeebaa141",
-    "slug": "vampire-survivors-maker-releases-a-surprise-party-game-about-throwing",
-    "headline": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
-    "summary": "Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christmas treat: Vampire Party.\n Read more",
-    "category": "releases",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "Eurogamer",
-        "url": "https://www.eurogamer.net/vampire-survivors-party-game-free"
-      }
-    ],
-    "image_url": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-    "published_at": "2026-12-18T18:36:00.000Z",
-    "hype_signal": 35,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "da1b3dce445e",
-    "slug": "gta-6s-unofficial-pc-ports-already-have-mods",
-    "headline": "GTA 6's Unofficial PC Ports Already Have Mods",
-    "summary": "Unofficial PC mods for GTA 6, created from a leaked Xbox build, are already adding new content including home ownership and Star Wars vehicles.",
-    "category": "industry",
-    "platform_tags": [
-      "pc"
-    ],
-    "sources": [
-      {
-        "name": "Kotaku",
-        "url": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775"
-      }
-    ],
-    "image_url": "https://kotaku.com/app/uploads/2026/12/GTa-6-modding.jpg",
-    "published_at": "2026-12-18T18:30:03.000Z",
-    "hype_signal": 60,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "gta-6",
-    "game_label": "GTA 6"
-  },
-  {
-    "id": "59b7f0affcf3",
-    "slug": "a-scorecard-on-ai-disclosures-on-steam-for-gen-ai-disclosed-usage-vs-n",
-    "headline": "A scorecard on AI disclosures on Steam for Gen AI disclosed usage vs no AI | Amir Satvat",
-    "summary": "Gaming data guru Amir Satvat has created a scoreboard on the AI disclosures of generative AI usage in games on Steam. You can see...\nThe post A scorecard on AI disclosures on Steam for Gen AI disclosed usage vs no AI | Amir Satvat appeared first on GamesBeat.",
-    "category": "releases",
-    "platform_tags": [
-      "pc"
-    ],
-    "sources": [
-      {
-        "name": "VentureBeat",
-        "url": "https://gamesbeat.com/a-scorecard-on-ai-disclosures-on-steam-for-gen-ai-disclosed-usage-vs-no-ai-amir-satvat/"
-      }
-    ],
-    "image_url": "https://picsum.photos/seed/59b7f0affcf3/800/600",
-    "published_at": "2026-12-18T18:29:00.000Z",
-    "hype_signal": 20,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
-  },
-  {
-    "id": "2f5bce1f6964",
-    "slug": "biowares-star-wars-knights-of-the-old-republic-remake-addresses-fan-co",
-    "headline": "BioWare's Star Wars: Knights of the Old Republic Remake Addresses Fan Concerns",
-    "summary": "BioWare's upcoming Star Wars: Knights of the Old Republic remake has revealed several features that fans believed didn't exist in the original game",
-    "category": "releases",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox",
-      "switch",
-      "mobile"
-    ],
-    "sources": [
-      {
-        "name": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/rpg/kotor-remake-has-a-couple-of-things-the-fandom-imagined-over-the-years-that-didnt-even-exist-in-biowares-star-wars-rpg-lead-says/"
-      }
-    ],
-    "image_url": "https://cdn.mos.cms.futurecdn.net/MGtajybgCrzrtgXtxwwx5m-1920-80.jpg",
-    "published_at": "2026-12-18T18:17:01.000Z",
-    "hype_signal": 60,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": "star-wars-knights-of-the-old-republic",
-    "game_label": "Star Wars: Knights of the Old Republic"
-  },
-  {
-    "id": "0a25964ee7e6",
-    "slug": "vampire-survivors-devs-new-party-game-is-free-for-a-limited-time",
-    "headline": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
-    "summary": "The studio behind the mega-hit Vampire Survivors has surprise-launched a new game, and it's free for a limited time. Vampire Party is now available on Steam and is free through December 20. The regular price, which was briefly displayed before Poncle adjusted it to be free, appears to be $2. Vampire Party is a simple game modeled after classic N64…",
-    "category": "releases",
-    "platform_tags": [
-      "pc",
-      "playstation"
-    ],
-    "sources": [
-      {
-        "name": "GameSpot",
-        "url": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/"
-      }
-    ],
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?w=300",
-    "published_at": "2026-12-18T18:03:44.000Z",
-    "hype_signal": 35,
-    "like_count": 0,
-    "comment_count": 0,
-    "game": null,
-    "game_label": null
   }
 ]
