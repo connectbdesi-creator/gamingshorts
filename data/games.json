@@ -33931,5 +33931,80 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-21T18:22:54.344Z"
+  },
+  {
+    "slug": "harry-potter-and-the-sorcerers-stone",
+    "name": "Harry Potter and the Sorcerer's Stone",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/fd6/fd6e2692bd4eeb470bccbf282155839b.jpg",
+    "released": "2001-11-16",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Platformer",
+      "Arcade",
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox",
+      "PlayStation 2",
+      "PlayStation",
+      "GameCube",
+      "Game Boy Advance",
+      "Game Boy",
+      "Classic Macintosh"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/d16/d16fb6f5b7a05f23efe5e584423d9607.jpg",
+      "https://media.rawg.io/media/screenshots/c38/c383ffbc5ee7b4c93aec5622abab9cba.jpg",
+      "https://media.rawg.io/media/screenshots/723/723f7759487600ce46b1b608c9cd2ce2.jpg",
+      "https://media.rawg.io/media/screenshots/22a/22a7bb558d043a838dab6d251734c681.jpg",
+      "https://media.rawg.io/media/screenshots/2a6/2a6398f6149455c9eb093f9bb7d45635.jpg",
+      "https://media.rawg.io/media/screenshots/e21/e21c3393e658b2333d26563ab8fdedc3.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-22T00:56:06.484Z"
+  },
+  {
+    "slug": "hyrule-warriors-age-of-imprisonment",
+    "name": "Hyrule Warriors: Age of Imprisonment",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/480/4801940e86df11f8aa92b3c988fe92fc.jpg",
+    "released": "2025-11-06",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Action"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "screenshots": [],
+    "stores": [],
+    "fetched_at": "2026-12-22T00:56:08.754Z"
+  },
+  {
+    "slug": "terror-endless-night",
+    "name": "Terror: Endless Night",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/d58/d58e72addf28ba2e83761e23b7e5eb6a.jpg",
+    "released": null,
+    "developers": [],
+    "publishers": [],
+    "genres": [],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/374/374e91bbef656300f7111809e3af9094.jpg",
+      "https://media.rawg.io/media/screenshots/617/617aa041903a02dbadf8f5a427f434ed.jpg",
+      "https://media.rawg.io/media/screenshots/25b/25bee5af8c445a8aa62ba5594accbdcf.jpg",
+      "https://media.rawg.io/media/screenshots/b6a/b6a9f4e88ff9577a6feb519bf843cf71.jpg",
+      "https://media.rawg.io/media/screenshots/cb4/cb4bfaa8f7bb17d0989ce5b1b6d2f80f.jpg",
+      "https://media.rawg.io/media/screenshots/3d9/3d99ce8a3dd681587cce936eded78b87.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-22T00:56:18.499Z"
   }
 ]
