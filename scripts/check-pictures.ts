@@ -1,6 +1,9 @@
-// Loads every published story's picture the way a visitor's browser would, and fails if one is missing.
+// Loads every published story's picture the way a visitor's browser would, and fails if one is missing or too big.
 import { getAllCards, getStoryPicture } from "../src/lib/cards";
 import { getSiteUrl } from "../src/lib/site";
+
+/** Bigger pictures make the page slow, above all on phones. */
+const MAX_KB = 1000;
 
 async function check(url: string): Promise<string | null> {
   try {
@@ -10,7 +13,9 @@ async function check(url: string): Promise<string | null> {
     });
     const type = response.headers.get("content-type") ?? "";
     if (!response.ok || !type.startsWith("image/")) return `${response.status} ${type}`;
-    console.log(`ok     ${Math.round((await response.arrayBuffer()).byteLength / 1024)} KB ${url}`);
+    const kb = Math.round((await response.arrayBuffer()).byteLength / 1024);
+    if (kb > MAX_KB) return `${kb} KB is too big`;
+    console.log(`ok     ${kb} KB ${url}`);
     return null;
   } catch (err) {
     return (err as Error).message;
