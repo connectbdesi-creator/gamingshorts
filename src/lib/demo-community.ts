@@ -42,7 +42,7 @@ function seed(): State {
       user(3, "Mossy", "Here for the RPG news.", ["xbox"], 15, [2], follow("star-wars-knights-of-the-old-republic-remake", "crusader-kings-3")),
       user(4, "QuietNova", "", ["playstation", "vr"], 9, [2, 3], follow("resident-evil-requiem", "marvels-wolverine")),
       user(5, "Halberd", "Strategy first.", ["pc"], 6, [], follow("crusader-kings-3")),
-      user(AI, "GamingShorts AI", "The site's AI moderator. I check first comments, and I answer when nobody else has within a day.", [], 30, [], []),
+      user(AI, "GamersHUD AI", "The site's AI moderator. I check first comments, and I answer when nobody else has within a day.", [], 30, [], []),
     ],
     posts: [
       post(1, 2, silksong, "Free, too. My 2027 is already booked.", 5, 8),
