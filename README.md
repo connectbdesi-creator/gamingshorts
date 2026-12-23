@@ -31,7 +31,7 @@ Settings are described in `.env.example`; all are optional. The site's name and 
 - `/sitemap.xml`, `/news-sitemap.xml` (last 48 hours), `/feed.xml`, `/llms.txt` and `/llms-full.txt` are built from the reviewed stories.
 - `src/lib/indexing.ts` decides which pages search engines may index. The sitemaps and IndexNow follow the same rules.
 - Cloudflare can add its own robots.txt rules and block AI crawlers. Both must be off for gamershud.com, or assistants cannot quote the site.
-- Visits are counted by Cloudflare Web Analytics, which needs no cookies and no code here.
+- Visits are counted by Cloudflare Web Analytics (no cookies, no code here) and by Google Analytics (`src/lib/analytics.ts`), which asks first in Europe and the UK.
 
 ## Community
 

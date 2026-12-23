@@ -53,6 +53,13 @@ export default function PrivacyPolicyPage() {
             visits for us without cookies and without tracking you across sites.
           </p>
           <p>
+            <strong className="text-foreground">Google Analytics.</strong> It uses cookies (their names start with
+            &quot;_ga&quot;) to show us which pages get read and how people find the site. In Europe and the UK it
+            loads only if you allow it. Everywhere, it stays off if your browser sends the Global Privacy Control
+            signal, and you can turn it on or off under &quot;Cookie settings&quot; at the bottom of any page. We have
+            turned off its advertising features.
+          </p>
+          <p>
             <strong className="text-foreground">Local storage &amp; cookies.</strong>{" "}
             We use your browser&apos;s local storage to remember preferences
             such as light/dark theme and, if you are not signed in, the games you follow. If you
@@ -102,9 +109,9 @@ export default function PrivacyPolicyPage() {
         <Section title="Third-party services">
           <p>
             We use third-party services to run the site, including Cloudflare for hosting
-            and storing accounts and comments, Google for signing in, a game database (RAWG) whose pictures
+            and storing accounts and comments, Google for signing in and counting visits, a game database (RAWG) whose pictures
             your browser loads directly, and (optionally)
-            analytics and advertising providers. These services may process
+            advertising providers. These services may process
             data on our behalf under their own privacy policies.
           </p>
         </Section>
@@ -118,6 +125,7 @@ export default function PrivacyPolicyPage() {
 
         <Section title="Your choices">
           <ul className="list-disc space-y-1 pl-5">
+            <li>Turn Google Analytics on or off under &quot;Cookie settings&quot; at the bottom of any page.</li>
             <li>Clear local storage/cookies via your browser settings to reset preferences.</li>
             <li>Edit your profile or delete any comment at any time.</li>
             <li>Delete your account on the account page. That removes your profile, comments, reviews, votes and tips from our database at once.</li>
