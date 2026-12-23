@@ -61,6 +61,7 @@ How it was set up:
 - **Outlets:** look for at least two that cover the same news, read each one, and give each a `note` on what it adds. When they disagree on a fact, check the official source and use what it says. A story with one outlet can be published, but stays out of search until a second is added with the `update` action.
 - Never delete a published story: its address is permanent.
 - **Pictures:** every story has a real one, with a credit. Stories use the game's picture from RAWG; when there is none, or the story isn't about a game, give it an `image` from an official source (a store page, a press site, the platform holder's blog) or a freely licensed photo, and two stories side by side never share one. Never use a news outlet's or photo agency's picture: a credit is not permission.
+- **Checking pictures without a browser:** find Steam pictures through `https://store.steampowered.com/api/appdetails?appids=<id>`. Before pushing to `main`, push the stories to the `check/pictures` branch and run "Check story pictures" on it: it loads every picture and fails if one is missing or over 1 MB. That branch never goes live.
 - News only, for gamers in Western countries: no guides, how-tos, deals, prices or rankings. Dates and spelling follow US style.
 - Every game and platform gets equal room: no single game in the menu.
 - Leaks go in the `leaks` category, which marks them unconfirmed. Never publish stolen files or leaked footage.
