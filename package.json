@@ -1,15 +1,17 @@
 {
-  "name": "gamingshorts",
+  "name": "gamershud",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build && node scripts/prune-export.mjs",
-    "preview": "wrangler d1 migrations apply gamingshorts-community --local && wrangler dev",
+    "preview": "wrangler d1 migrations apply gamershud-community --local && wrangler dev",
     "lint": "eslint",
     "typecheck": "tsc && tsc -p worker",
     "test": "tsx --test scripts/ingest/ingest.test.ts worker/community.test.ts",
     "ingest": "tsx scripts/ingest/run.ts",
+    "indexnow": "tsx scripts/indexnow.ts",
+    "feeds": "tsx scripts/ingest/check-feeds.ts",
     "review": "tsx scripts/review.ts"
   },
   "dependencies": {

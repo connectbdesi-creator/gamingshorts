@@ -1,16 +1,18 @@
 import type { Metadata } from "next";
 import { CONTACT_EMAIL, SITE_OPERATOR } from "@/lib/legal";
-import { pageAlternates } from "@/lib/site";
+import { JsonLd } from "@/components/seo/json-ld";
+import { pageSchema } from "@/lib/schema";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Contact Us",
-  description: `Get in touch with ${SITE_OPERATOR} — corrections, takedown requests, partnerships, and general questions.`,
-  alternates: pageAlternates("/contact"),
-};
+const TITLE = "Contact Us";
+const DESCRIPTION = `Get in touch with ${SITE_OPERATOR} about corrections, takedown requests, partnerships or anything else.`;
+
+export const metadata: Metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, pathname: "/contact" });
 
 export default function ContactPage() {
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-10">
+      <JsonLd data={pageSchema({ type: "ContactPage", name: TITLE, description: DESCRIPTION, pathname: "/contact" })} />
       <h1 className="mb-6 text-2xl font-bold text-foreground">Contact Us</h1>
 
       <div className="flex flex-col gap-5 text-sm leading-relaxed text-foreground-muted">

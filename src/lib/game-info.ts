@@ -22,6 +22,11 @@ export function smallImage(url: string): string {
   return url.replace("media.rawg.io/media/", "media.rawg.io/media/resize/640/-/");
 }
 
+/** And a 1280px-wide copy. */
+export function largeImage(url: string): string {
+  return url.replace(/media\.rawg\.io\/media\/(?:resize\/\d+\/-\/)?/, "media.rawg.io/media/resize/1280/-/");
+}
+
 /** RAWG screenshots that don't suit a news story. */
 const SKIPPED_IMAGES = ["5983ffe274a237b33e0f0452364fba78", "db2c206e7896ddc846c60f5d315ecfc3"];
 

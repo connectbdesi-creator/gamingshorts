@@ -2,22 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { RemoteImage } from "@/components/media/remote-image";
 import { formatMonth } from "@/lib/format";
-import { getUpcomingGames, hasPlaceholderDate } from "@/lib/game-info";
-import { pageAlternates } from "@/lib/site";
+import { getUpcomingGames, hasPlaceholderDate, smallImage } from "@/lib/game-info";
+import { JsonLd } from "@/components/seo/json-ld";
+import { gameId, pageSchema } from "@/lib/schema";
+import { getSiteUrl, pageMetadata } from "@/lib/site";
 import type { GameInfo } from "@/types/game-info";
 
-export const metadata: Metadata = {
-  title: "Release Calendar",
-  description:
-    "Upcoming video game release dates for PC, PlayStation, Xbox, Switch, mobile and VR.",
-  alternates: pageAlternates("/release-calendar"),
-  openGraph: {
-    type: "website",
-    title: "Release Calendar",
-    description: "Upcoming video game releases across every platform.",
-    images: ["/opengraph-image.png"],
-  },
-};
+const TITLE = "Video Game Release Calendar";
+const DESCRIPTION = "Upcoming video game release dates by month for PC, PlayStation, Xbox, Nintendo Switch, mobile and VR.";
+const GAMES_IN_SCHEMA = 50;
+
+export const metadata: Metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, pathname: "/release-calendar" });
 
 function formatDay(released: string): string {
   return new Date(released).toLocaleDateString("en-US", {
@@ -41,7 +36,28 @@ export default function ReleaseCalendarPage() {
 
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-6">
-      <h1 className="headline text-4xl text-foreground">Release Calendar</h1>
+      <JsonLd
+        data={pageSchema({
+          type: "CollectionPage",
+          name: TITLE,
+          description: DESCRIPTION,
+          pathname: "/release-calendar",
+          items: upcoming
+            .filter((game) => !hasPlaceholderDate(game.released!))
+            .slice(0, GAMES_IN_SCHEMA)
+            .map((game) => ({
+              item: {
+                "@type": "VideoGame",
+                "@id": gameId(game.slug),
+                name: game.name,
+                url: `${getSiteUrl()}/game/${game.slug}`,
+                datePublished: game.released,
+                gamePlatform: game.platforms.length > 0 ? game.platforms : undefined,
+              },
+            })),
+        })}
+      />
+      <h1 className="headline text-4xl text-foreground">{TITLE}</h1>
       <p className="mt-2 text-sm text-foreground-muted">
         Upcoming games we have a release date for. Dates come from{" "}
         <a
@@ -76,7 +92,7 @@ export default function ReleaseCalendarPage() {
                   >
                     <div className="relative size-14 shrink-0 overflow-hidden rounded-chip bg-background-elevated">
                       {game.background_image && (
-                        <RemoteImage src={game.background_image} alt="" />
+                        <RemoteImage src={smallImage(game.background_image)} alt="" />
                       )}
                     </div>
                     <div className="min-w-0 flex-1">

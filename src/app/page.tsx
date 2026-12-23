@@ -7,10 +7,13 @@ import { YourGames } from "@/components/home/your-games";
 import { getAllCards, getBrief, LIST_LIMIT } from "@/lib/cards";
 import { formatDate } from "@/lib/format";
 import { getTopGames } from "@/lib/games";
-import { pageAlternates } from "@/lib/site";
+import { JsonLd } from "@/components/seo/json-ld";
+import { listPageSchema } from "@/lib/schema";
+import { pageMetadata, SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  alternates: pageAlternates("/"),
+  ...pageMetadata({ title: `${SITE_NAME}: ${SITE_TAGLINE}`, description: SITE_DESCRIPTION, pathname: "" }),
+  title: { absolute: `${SITE_NAME}: ${SITE_TAGLINE}` },
 };
 
 const FOLLOWABLE_STORIES = 100;
@@ -24,12 +27,13 @@ export default function HomePage() {
 
   return (
     <div className="mx-auto flex w-full max-w-6xl flex-col gap-14 px-4 py-8">
+      <JsonLd data={listPageSchema(`${SITE_NAME}: ${SITE_TAGLINE}`, SITE_DESCRIPTION, "", brief)} />
       <Brief cards={brief} dateLabel={formatDate(cards[0]?.published_at ?? new Date().toISOString())} />
 
       <section aria-labelledby="latest">
         <h2 id="latest" className="headline mb-4 text-2xl text-foreground">Latest news</h2>
         <FilterableCardGrid cards={cards.filter((c) => !inBrief.has(c.id)).slice(0, LIST_LIMIT)} showCategoryTabs />
-        <Link href="/archive" className="mt-8 inline-block text-sm font-semibold text-accent hover:text-accent-hover">
+        <Link href="/archive" className="mt-6 inline-block py-2 text-sm font-semibold text-accent hover:text-accent-hover">
           Browse all stories
         </Link>
       </section>

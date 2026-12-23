@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { getGameImages } from "@/lib/game-info";
+import { getGameImages, largeImage } from "@/lib/game-info";
 import { rankByImportance } from "@/lib/scoring";
 import type { Card } from "@/types/card";
 
@@ -68,6 +68,12 @@ export function getRelatedCards(card: Card, limit: number): Card[] {
   const sameGame = card.game ? others.filter((c) => c.game === card.game) : [];
   const sameCategory = others.filter((c) => c.category === card.category);
   return Array.from(new Set([...sameGame, ...sameCategory, ...others.slice(0, limit)])).slice(0, limit);
+}
+
+/** The story's picture, wide enough to fill a page or a share card, and who to credit for it. */
+export function getStoryPicture(card: Pick<Card, "image" | "game_image">): { url: string; credit: string } | null {
+  if (card.image) return card.image;
+  return card.game_image ? { url: largeImage(card.game_image), credit: "RAWG" } : null;
 }
 
 /** Months that have stories, newest first, as "2026-12". */

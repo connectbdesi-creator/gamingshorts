@@ -1,8 +1,12 @@
 {
   // Cloudflare: the exported site as static files, plus the community API (worker/). Not deployed yet.
-  "name": "gamingshorts",
+  "name": "gamershud",
   "main": "worker/index.ts",
   "compatibility_date": "2026-12-17",
+  // Only the real address: a second public copy would compete with it in search.
+  "routes": [{ "pattern": "gamershud.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": {
     "directory": "./out",
     "binding": "ASSETS",
@@ -15,7 +19,7 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "gamingshorts-community",
+      "database_name": "gamershud-community",
       // Placeholder until the database is created at the first deploy.
       "database_id": "00000000-0000-0000-0000-000000000000",
       "migrations_dir": "migrations"

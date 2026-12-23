@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { CONTACT_EMAIL, LEGAL_LAST_UPDATED, SITE_OPERATOR } from "@/lib/legal";
-import { pageAlternates } from "@/lib/site";
+import { JsonLd } from "@/components/seo/json-ld";
+import { pageSchema } from "@/lib/schema";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy",
-  description: `How ${SITE_OPERATOR} collects, uses, and protects your information.`,
-  alternates: pageAlternates("/privacy-policy"),
-};
+const TITLE = "Privacy Policy";
+const DESCRIPTION = `What information ${SITE_OPERATOR} collects from readers and members, how it is used, and how to have it removed.`;
+
+export const metadata: Metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, pathname: "/privacy-policy" });
 
 function Section({
   title,
@@ -28,6 +29,7 @@ function Section({
 export default function PrivacyPolicyPage() {
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-10">
+      <JsonLd data={pageSchema({ name: TITLE, description: DESCRIPTION, pathname: "/privacy-policy" })} />
       <h1 className="mb-2 text-2xl font-bold text-foreground">Privacy Policy</h1>
       <p className="mb-8 text-xs text-foreground-subtle">
         Last updated: {LEGAL_LAST_UPDATED}
@@ -47,8 +49,8 @@ export default function PrivacyPolicyPage() {
           <p>
             <strong className="text-foreground">Usage data.</strong> Standard
             technical data such as pages visited, referring site, device/
-            browser type, and approximate location (from IP address), typically
-            collected via analytics tooling.
+            browser type, and approximate country. Cloudflare Web Analytics counts
+            visits for us without cookies and without tracking you across sites.
           </p>
           <p>
             <strong className="text-foreground">Local storage &amp; cookies.</strong>{" "}

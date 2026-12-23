@@ -7,7 +7,18 @@ import { cn } from "@/lib/utils";
  * A game picture from RAWG. Removes itself if it cannot load, so a dead link
  * leaves the parent's plain background rather than a broken-image icon.
  */
-export function RemoteImage({ src, alt, className }: { src: string; alt: string; className?: string }) {
+export function RemoteImage({
+  src,
+  alt,
+  priority = false,
+  className,
+}: {
+  src: string;
+  alt: string;
+  /** For the picture at the top of a page: loads straight away instead of waiting for the layout. */
+  priority?: boolean;
+  className?: string;
+}) {
   const [failed, setFailed] = useState(false);
   if (failed) return null;
 
@@ -21,7 +32,8 @@ export function RemoteImage({ src, alt, className }: { src: string; alt: string;
       }}
       src={src}
       alt={alt}
-      loading="lazy"
+      loading={priority ? "eager" : "lazy"}
+      fetchPriority={priority ? "high" : "auto"}
       decoding="async"
       onError={() => setFailed(true)}
       className={cn("absolute inset-0 size-full object-cover", className)}

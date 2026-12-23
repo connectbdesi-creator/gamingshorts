@@ -2,7 +2,7 @@ import { ExternalLink } from "lucide-react";
 import { PictureCredit } from "@/components/media/picture-credit";
 import { RemoteImage } from "@/components/media/remote-image";
 import { formatDate } from "@/lib/format";
-import { hasPlaceholderDate, smallImage } from "@/lib/game-info";
+import { hasPlaceholderDate, largeImage, smallImage } from "@/lib/game-info";
 import { cn } from "@/lib/utils";
 import type { CardImage } from "@/types/card";
 import type { GameInfo } from "@/types/game-info";
@@ -29,7 +29,7 @@ export function GameInfoPanel({ name, info, image }: { name: string; info?: Game
     <div className={cn("mb-10 grid overflow-hidden rounded-card border border-border bg-surface", picture && "md:grid-cols-[1.4fr_1fr]")}>
       {picture && (
         <div className="relative aspect-video w-full overflow-hidden bg-background-elevated md:aspect-auto md:min-h-72">
-          <RemoteImage src={picture} alt={`${name} artwork`} />
+          <RemoteImage src={largeImage(picture)} alt={`${name} artwork`} priority />
         </div>
       )}
 

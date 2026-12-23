@@ -28,7 +28,7 @@ export function Discussed() {
       <ul className="mt-4 grid gap-x-12 border-t border-border lg:grid-cols-2">
         {pages.map((p) => (
           <li key={p.page} className="border-b border-border py-3">
-            <Link href={p.page} prefetch={false} className="headline text-xl text-foreground hover:text-accent">{p.title}</Link>
+            <Link href={p.page} prefetch={false} className="headline inline-block py-1 text-xl text-foreground hover:text-accent">{p.title}</Link>
             <PageActions page={p.page} className="mt-1" />
           </li>
         ))}

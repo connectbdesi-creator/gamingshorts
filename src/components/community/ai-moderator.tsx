@@ -9,7 +9,7 @@ export function AiModerator() {
       <h2 id="moderator" className="font-bold text-foreground">Your moderator is an AI</h2>
       <p className="mt-1 text-sm leading-relaxed text-foreground-muted">
         <Link href={`/member?id=${AI_MEMBER_ID}`} prefetch={false} className="font-semibold text-accent hover:text-accent-hover">
-          GamingShorts AI
+          GamersHUD AI
         </Link>{" "}
         checks first comments and tips. Conversations are yours: it joins in only when a comment has had no reply for a
         day. Its replies are always marked as AI.
