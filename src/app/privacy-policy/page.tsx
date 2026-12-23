@@ -53,7 +53,7 @@ export default function PrivacyPolicyPage() {
           <p>
             <strong className="text-foreground">Local storage &amp; cookies.</strong>{" "}
             We use your browser&apos;s local storage to remember preferences
-            such as light/dark theme.
+            such as light/dark theme and the games you follow. That list is never sent to us.
           </p>
           <p>
             <strong className="text-foreground">Comments.</strong> If the site
@@ -89,15 +89,6 @@ export default function PrivacyPolicyPage() {
             your browser loads directly, and (optionally)
             analytics and advertising providers. These services may process
             data on our behalf under their own privacy policies.
-          </p>
-        </Section>
-
-        <Section title="Affiliate links">
-          <p>
-            Some cards, particularly in the Deals &amp; Sales category, may
-            contain affiliate links (e.g. to Steam, Epic, Instant Gaming,
-            Eneba, or Amazon). If you make a purchase through one of these
-            links, we may earn a commission at no extra cost to you.
           </p>
         </Section>
 

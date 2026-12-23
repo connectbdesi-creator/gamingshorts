@@ -35,5 +35,5 @@ export function CardGrid({
     }
   });
 
-  return <div className="columns-1 gap-4 sm:columns-2 lg:columns-3 xl:columns-4">{elements}</div>;
+  return <div className="grid gap-x-5 gap-y-7 sm:grid-cols-2 lg:grid-cols-3">{elements}</div>;
 }

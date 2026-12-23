@@ -38,7 +38,7 @@ export function GET() {
   <channel>
     <title>${SITE_NAME}</title>
     <link>${base}</link>
-    <description>Video game news, reviews, patches and deals in 60 words or fewer.</description>
+    <description>Video game news, releases, reviews and updates in 60 words or fewer.</description>
     <language>en</language>
     <atom:link href="${base}/feed.xml" rel="self" type="application/rss+xml" />${items}
   </channel>

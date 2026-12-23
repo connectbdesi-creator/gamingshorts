@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 function formatDay(released: string): string {
-  return new Date(released).toLocaleDateString("en-GB", {
+  return new Date(released).toLocaleDateString("en-US", {
     weekday: "short",
     day: "numeric",
     month: "short",
@@ -40,7 +40,7 @@ export default function ReleaseCalendarPage() {
 
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-6">
-      <h1 className="text-2xl font-bold text-foreground">Release Calendar</h1>
+      <h1 className="headline text-4xl text-foreground">Release Calendar</h1>
       <p className="mt-2 text-sm text-foreground-muted">
         Upcoming games we have a release date for. Dates come from{" "}
         <a
@@ -62,7 +62,7 @@ export default function ReleaseCalendarPage() {
         <div className="mt-8 flex flex-col gap-8">
           {Array.from(byMonth.entries()).map(([month, games]) => (
             <section key={month}>
-              <h2 className="mb-3 text-sm font-semibold uppercase tracking-wide text-foreground-subtle">
+              <h2 className="mb-3 text-lg font-bold text-foreground">
                 {month}
               </h2>
               <div className="flex flex-col gap-2">

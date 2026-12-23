@@ -89,99 +89,6 @@
   },
   {
     "card": {
-      "id": "33c68b1e0324",
-      "slug": "zelda-movie-trailer-10-hidden-game-references",
-      "headline": "Zelda Movie Trailer: 10 Hidden Game References",
-      "summary": "The Legend of Zelda movie trailer contains multiple game references and details, including a memorable scene from Ocarina of Time.",
-      "category": "industry",
-      "platform_tags": [
-        "pc",
-        "playstation",
-        "xbox",
-        "switch"
-      ],
-      "sources": [
-        {
-          "name": "GamesRadar+",
-          "url": "https://www.gamesradar.com/entertainment/fantasy-movies/the-legend-of-zelda-movie-trailer-breakdown-game-references/"
-        }
-      ],
-      "published_at": "2026-12-22T16:29:52.000Z",
-      "hype_signal": 70,
-      "game": "the-legend-of-zelda",
-      "game_label": "The Legend of Zelda",
-      "checked": false
-    },
-    "source_headlines": [
-      " The Legend of Zelda movie trailer breakdown: 10 game references and details you might have missed "
-    ],
-    "flags": [],
-    "created_at": "2026-12-23T05:55:51.665Z"
-  },
-  {
-    "card": {
-      "id": "4c18a93f4771",
-      "slug": "attack-on-titan-3s-best-gear-revealed",
-      "headline": "Attack on Titan 3's Best Gear Revealed",
-      "summary": "Attack on Titan 3's best gear is the Refinement sets, which surpass free New-Style gear",
-      "category": "reviews",
-      "platform_tags": [
-        "pc",
-        "playstation",
-        "xbox",
-        "switch",
-        "mobile"
-      ],
-      "sources": [
-        {
-          "name": "Game Rant",
-          "url": "https://gamerant.com/attack-on-titan-3-best-gear/"
-        }
-      ],
-      "published_at": "2026-12-23T01:10:43.000Z",
-      "hype_signal": 40,
-      "game": "attack-on-titan-3",
-      "game_label": "Attack on Titan 3",
-      "checked": false
-    },
-    "source_headlines": [
-      "Attack on Titan 3 Best Gear: Predator, Paladin, Skymaster, and New-Style"
-    ],
-    "flags": [],
-    "created_at": "2026-12-23T05:55:51.665Z"
-  },
-  {
-    "card": {
-      "id": "477efa747887",
-      "slug": "unlocking-motive-in-silver-palace",
-      "headline": "Unlocking Motive in Silver Palace",
-      "summary": "The article provides tips on building Hugin or Munin in Silver Palace to access Motive, Implements, team, and combos.",
-      "category": "releases",
-      "platform_tags": [
-        "pc",
-        "playstation",
-        "xbox"
-      ],
-      "sources": [
-        {
-          "name": "TheGamer",
-          "url": "https://www.thegamer.com/silver-palace-best-detective-build-guide/"
-        }
-      ],
-      "published_at": "2026-12-23T05:12:32.000Z",
-      "hype_signal": 60,
-      "game": "silver-palace",
-      "game_label": "Silver Palace",
-      "checked": false
-    },
-    "source_headlines": [
-      "What To Equip For The Detective In Silver Palace"
-    ],
-    "flags": [],
-    "created_at": "2026-12-23T05:55:51.665Z"
-  },
-  {
-    "card": {
       "id": "13e63a162f24",
       "slug": "hollow-knight-silksong-expansion-steelslayer-announced",
       "headline": "Hollow Knight: Silksong Expansion 'Steelslayer' Announced",
@@ -216,7 +123,7 @@
       "slug": "sony-wins-ps5-tariff-refund-lawsuit",
       "headline": "Sony Wins PS5 Tariff Refund Lawsuit",
       "summary": "Judge rules in Sony's favor, upholds $500M refund",
-      "category": "deals",
+      "category": "industry",
       "platform_tags": [
         "playstation"
       ],
@@ -352,35 +259,6 @@
     },
     "source_headlines": [
       " Zelda: Majora's Mask remake is unlikely, says ex-Nintendo dev "
-    ],
-    "flags": [],
-    "created_at": "2026-12-23T05:55:51.665Z"
-  },
-  {
-    "card": {
-      "id": "e97d8519bb91",
-      "slug": "black-clover-7-characters-with-unique-magic-attributes",
-      "headline": "Black Clover: 7 Characters With Unique Magic Attributes",
-      "summary": "Black Clover characters with two magic attributes are ranked.",
-      "category": "industry",
-      "platform_tags": [
-        "pc",
-        "switch"
-      ],
-      "sources": [
-        {
-          "name": "Game Rant",
-          "url": "https://gamerant.com/black-clover-characters-two-magic-attributes-ranked/"
-        }
-      ],
-      "published_at": "2026-12-22T22:26:14.000Z",
-      "hype_signal": 50,
-      "game": "black-clover",
-      "game_label": "Black Clover",
-      "checked": false
-    },
-    "source_headlines": [
-      "Black Clover: 7 Characters With Two Magic Attributes, Ranked"
     ],
     "flags": [],
     "created_at": "2026-12-23T05:55:51.665Z"
@@ -620,7 +498,7 @@
       "slug": "story-of-seasons-grand-bazaar-tops-one-million-shipments",
       "headline": "Story of Seasons: Grand Bazaar Tops One Million Shipments",
       "summary": "Story of Seasons: Grand Bazaar has surpassed one million total shipments and digital sales",
-      "category": "deals",
+      "category": "industry",
       "platform_tags": [
         "pc",
         "playstation",

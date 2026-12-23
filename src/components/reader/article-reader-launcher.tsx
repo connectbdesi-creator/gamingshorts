@@ -24,10 +24,10 @@ export function ArticleReaderLauncher({
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="inline-flex items-center gap-2 self-start rounded-chip border border-border bg-surface px-3 py-1.5 text-sm font-medium text-foreground-muted transition-colors hover:border-accent/50 hover:text-foreground"
+        className="inline-flex min-h-11 items-center gap-2 rounded-chip border border-border bg-surface px-4 text-sm font-semibold text-foreground transition-colors hover:border-accent"
       >
         <Rows3 className="size-4" />
-        Read in swipe view
+        Swipe through stories
       </button>
 
       {open && (

@@ -27,7 +27,17 @@ export function formatRelativeTime(isoDate: string, now = new Date()) {
 
 /** "2026-12" to "December 2026". */
 export function formatMonth(month: string): string {
-  return new Date(`${month}-01`).toLocaleDateString("en-GB", {
+  return new Date(`${month}-01`).toLocaleDateString("en-US", {
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+}
+
+/** "2026-12-23" to "December 23, 2026". */
+export function formatDate(date: string): string {
+  return new Date(date).toLocaleDateString("en-US", {
+    day: "numeric",
     month: "long",
     year: "numeric",
     timeZone: "UTC",

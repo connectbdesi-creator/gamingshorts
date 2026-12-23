@@ -1,5 +1,7 @@
 import { ExternalLink } from "lucide-react";
 import { RemoteImage } from "@/components/media/remote-image";
+import { formatDate } from "@/lib/format";
+import { hasPlaceholderDate, smallImage } from "@/lib/game-info";
 import type { GameInfo } from "@/types/game-info";
 
 function InfoRow({ label, value }: { label: string; value: string }) {
@@ -36,7 +38,7 @@ export function GameInfoPanel({ info }: { info: GameInfo }) {
         )}
 
         <div className="flex flex-col gap-1.5">
-          {info.released && <InfoRow label="Released" value={info.released} />}
+          {info.released && <InfoRow label="Release date" value={hasPlaceholderDate(info.released) ? info.released.slice(0, 4) : formatDate(info.released)} />}
           {info.developers.length > 0 && (
             <InfoRow label="Developer(s)" value={info.developers.join(", ")} />
           )}
@@ -56,7 +58,7 @@ export function GameInfoPanel({ info }: { info: GameInfo }) {
                 key={url}
                 className="relative aspect-video w-40 shrink-0 overflow-hidden rounded-chip bg-background-elevated"
               >
-                <RemoteImage src={url} alt={`${info.name} screenshot ${index + 1}`} />
+                <RemoteImage src={smallImage(url)} alt={`${info.name} screenshot ${index + 1}`} />
               </div>
             ))}
           </div>

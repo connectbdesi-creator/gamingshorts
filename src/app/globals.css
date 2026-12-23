@@ -1,41 +1,46 @@
 @import "tailwindcss";
 
 /*
-  Dark is the default theme (gaming-audience expectation). Light mode is
-  opt-in via next-themes, which toggles the `.light` class on <html>.
-  Tokens are defined as plain CSS custom properties, then re-exposed to
-  Tailwind via @theme inline so utilities like `bg-surface` / `text-muted`
-  are generated from them.
+  Colours come from the first handheld consoles: grey casing, navy print and
+  magenta buttons. Light follows the casing, dark follows the print. The
+  system setting picks one; next-themes puts `.dark` on <html>.
+  Tokens are re-exposed to Tailwind through @theme inline below.
 */
 
 :root {
-  --background: #09090b;
-  --background-elevated: #101014;
-  --surface: #17171c;
-  --surface-hover: #1f1f26;
-  --border: #27272f;
+  --background: #dfe1e6;
+  --background-elevated: #ebedf1;
+  --surface: #ffffff;
+  --surface-hover: #f4f5f8;
+  --border: #c5c9d4;
 
-  --foreground: #f4f4f5;
-  --foreground-muted: #a1a1aa;
-  --foreground-subtle: #71717a;
+  --foreground: #1b2250;
+  --foreground-muted: #434a6e;
+  --foreground-subtle: #565c7c;
 
-  --accent: #7c5cff;
+  --accent: #a81650;
   --accent-foreground: #ffffff;
-  --accent-hover: #8f73ff;
+  --accent-hover: #870f3e;
 
-  /* Category colors */
-  --cat-releases: #22c55e;
-  --cat-reviews: #f5b301;
-  --cat-patches: #38bdf8;
-  --cat-industry: #a1a1aa;
-  --cat-esports: #f472b6;
-  --cat-deals: #fb923c;
+  /* Category colours */
+  --cat-releases: #0c6b3a;
+  --cat-reviews: #7a5200;
+  --cat-patches: #075e8c;
+  --cat-industry: #565c7c;
+  --cat-esports: #a02a80;
 
-  --radius-card: 1rem;
-  --radius-chip: 999px;
+  /* Story artwork: the same in both themes, always under white text. */
+  --art-releases: #17824c;
+  --art-reviews: #a8700c;
+  --art-patches: #0f78ad;
+  --art-industry: #4a559a;
+  --art-esports: #a93a89;
 
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* The casing's one big corner. */
+  --radius-card: 0.375rem 0.375rem 1.75rem 0.375rem;
+  --radius-chip: 0.375rem;
+
+  --font-sans: var(--font-archivo);
 
   /* Actual measured height of the sticky header (see
      header-height-observer.tsx) — the swipe reader uses this to sit below
@@ -44,20 +49,26 @@
   --header-h: 64px;
 }
 
-.light {
-  --background: #fafafa;
-  --background-elevated: #ffffff;
-  --surface: #ffffff;
-  --surface-hover: #f4f4f5;
-  --border: #e4e4e7;
+.dark {
+  --background: #12152b;
+  --background-elevated: #181c38;
+  --surface: #1e2344;
+  --surface-hover: #272d55;
+  --border: #353c6a;
 
-  --foreground: #18181b;
-  --foreground-muted: #52525b;
-  --foreground-subtle: #71717a;
+  --foreground: #eceef8;
+  --foreground-muted: #b5bbd9;
+  --foreground-subtle: #969dc1;
 
-  --accent: #6d28d9;
-  --accent-foreground: #ffffff;
-  --accent-hover: #5b21b6;
+  --accent: #ff7ba5;
+  --accent-foreground: #12152b;
+  --accent-hover: #ff9dbd;
+
+  --cat-releases: #5fd694;
+  --cat-reviews: #f0bd4f;
+  --cat-patches: #6cc4f2;
+  --cat-industry: #b5bbd9;
+  --cat-esports: #f094d2;
 }
 
 @theme inline {
@@ -80,19 +91,31 @@
   --color-cat-patches: var(--cat-patches);
   --color-cat-industry: var(--cat-industry);
   --color-cat-esports: var(--cat-esports);
-  --color-cat-deals: var(--cat-deals);
 
   --radius-card: var(--radius-card);
   --radius-chip: var(--radius-chip);
 
   --font-sans: var(--font-sans);
-  --font-mono: var(--font-mono);
 }
 
 body {
   background: var(--color-background);
   color: var(--color-foreground);
   font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Headlines: the same typeface, narrower and heavier. */
+@utility headline {
+  font-stretch: 80%;
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.005em;
+  text-wrap: balance;
 }
 
 /* Hide scrollbar for the swipe reader's snap track, keep it scrollable */

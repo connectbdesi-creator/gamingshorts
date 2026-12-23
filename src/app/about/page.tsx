@@ -17,7 +17,7 @@ export default function AboutPage() {
       <div className="flex flex-col gap-5 text-sm leading-relaxed text-foreground-muted">
         <p>
           {SITE_OPERATOR} covers video game news in 60 words or fewer: releases, reviews,
-          patches, esports, industry news and deals.
+          patches, esports and industry news. News only: no guides, no deals.
         </p>
 
         <p>
@@ -30,7 +30,7 @@ export default function AboutPage() {
         </h2>
         <p>
           Releases &amp; launches, reviews, patches &amp; updates, industry
-          &amp; business news, esports, and deals &amp; sales — tagged by
+          &amp; business news, and esports, tagged by
           platform (PC, PlayStation, Xbox, Nintendo, Mobile, VR) so you can
           filter down to what you actually play.
         </p>

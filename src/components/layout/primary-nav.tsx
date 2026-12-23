@@ -16,6 +16,8 @@ export function PrimaryNav() {
           <Link
             key={item.href}
             href={item.href}
+            // The export leaves out prefetch files for game pages (scripts/prune-export.mjs).
+            prefetch={item.href.startsWith("/game/") ? false : undefined}
             aria-current={active ? "page" : undefined}
             className={cn(
               "shrink-0 rounded-chip px-3 py-1.5 transition-colors",

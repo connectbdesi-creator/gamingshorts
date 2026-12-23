@@ -15,6 +15,10 @@ export function RemoteImage({ src, alt, className }: { src: string; alt: string;
     // The site is exported as static files, so there is no server for next/image to resize on.
     // eslint-disable-next-line @next/next/no-img-element
     <img
+      // It may have failed before React attached onError.
+      ref={(img) => {
+        if (img?.complete && img.naturalWidth === 0) setFailed(true);
+      }}
       src={src}
       alt={alt}
       loading="lazy"

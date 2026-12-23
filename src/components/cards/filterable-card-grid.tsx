@@ -15,6 +15,8 @@ import { getTopGames } from "@/lib/games";
 import type { PlatformSlug } from "@/lib/platforms";
 import type { Card } from "@/types/card";
 
+const PAGE_SIZE = 12;
+
 // Loaded only when a card is opened, to keep the first page load small.
 const SwipeReader = dynamic(
   () => import("@/components/reader/swipe-reader").then((mod) => mod.SwipeReader),
@@ -23,7 +25,7 @@ const SwipeReader = dynamic(
 
 /**
  * Client-side grid + filter + reader orchestrator used by the homepage,
- * category pages, and the deals page. Category/platform/game filtering and
+ * and the category pages. Category/platform/game filtering and
  * search all happen in-memory (no navigation) so they stay instant; opening
  * a card pushes a real history entry for its permanent /news/[slug] URL so
  * the browser back button and shared links both behave correctly, without a
@@ -44,6 +46,7 @@ export function FilterableCardGrid({
   const [platforms, setPlatforms] = useState<Set<PlatformSlug>>(new Set());
   const [game, setGame] = useState<GameFilterValue>("all");
   const [search, setSearch] = useState("");
+  const [shown, setShown] = useState(PAGE_SIZE);
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   const games = useMemo(() => getTopGames(cards, 10), [cards]);
@@ -118,7 +121,17 @@ export function FilterableCardGrid({
           {showGameFilter && <SearchInput value={search} onChange={setSearch} />}
         </div>
       )}
-      <CardGrid cards={filteredCards} onOpen={openCard} />
+      <CardGrid cards={filteredCards.slice(0, shown)} onOpen={openCard} />
+
+      {filteredCards.length > shown && (
+        <button
+          type="button"
+          onClick={() => setShown(shown + PAGE_SIZE)}
+          className="mt-4 min-h-11 self-center rounded-chip border border-border bg-surface px-6 text-sm font-bold text-foreground transition-colors hover:border-accent"
+        >
+          Show more stories
+        </button>
+      )}
 
       {openIndex !== null && (
         <SwipeReader

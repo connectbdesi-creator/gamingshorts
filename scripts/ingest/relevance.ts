@@ -21,3 +21,21 @@ export function isClearlyNotGaming(article: { title: string; content: string }):
     !GAMING_KEYWORDS.some((kw) => text.includes(kw)) && NON_GAMING_KEYWORDS.some((kw) => text.includes(kw))
   );
 }
+
+const NOT_NEWS = [
+  // Guides
+  /\bhow to\b/i, /\bwhere to (?:find|get|buy|farm)\b/i, /\b(?:guide|walkthrough|tier list|interactive map)\b/i,
+  /\b(?:safe|promo|redeem|locker) codes?\b/i, /\bcodes? \(/i, /\b(?:hints|answers?) (?:for|and)\b/i,
+  /\bbest (?:\w+ ){0,2}(?:builds?|gear|weapons?|teams?|loadouts?|settings|perks|armou?r|characters)\b/i,
+  /\bwhat to equip\b/i, /\ball \w+(?: \w+)? locations\b/i,
+  // Shopping. "sales" is left alone: "one million sales" is news.
+  /\b\d+% off\b/i, /\bsave (?:up to )?[$£€\d]/i, /\b(?:on|winter|summer|spring|autumn|holiday) sale\b/i,
+  /\bdeals\b/i, /\blowest price\b/i, /\bblack friday\b/i,
+  // Lists
+  /^\W*(?:the )?\d+ (?:\w+ )?(?:best|worst)\b/i, /\branked\W*$/i,
+];
+
+/** Guides, shopping posts and rankings, judged by the outlet's own headline. */
+export function isNotNews(headline: string): boolean {
+  return NOT_NEWS.some((pattern) => pattern.test(headline));
+}

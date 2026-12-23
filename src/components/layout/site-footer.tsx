@@ -20,7 +20,7 @@ export async function SiteFooter() {
         </div>
 
         <div className="flex flex-col gap-3">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-foreground-subtle">
+          <h2 className="text-sm font-bold text-foreground">
             Platforms
           </h2>
           <nav className="flex flex-col gap-2 text-sm text-foreground-muted">
@@ -33,7 +33,7 @@ export async function SiteFooter() {
         </div>
 
         <div className="flex flex-col gap-3">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-foreground-subtle">
+          <h2 className="text-sm font-bold text-foreground">
             Explore
           </h2>
           <nav className="flex flex-col gap-2 text-sm text-foreground-muted">
@@ -41,7 +41,7 @@ export async function SiteFooter() {
               Home
             </Link>
             {PRIMARY_NAV.map((item) => (
-              <Link key={item.href} href={item.href} className="w-fit hover:text-foreground">
+              <Link key={item.href} href={item.href} prefetch={false} className="w-fit hover:text-foreground">
                 {item.label}
               </Link>
             ))}
@@ -52,8 +52,8 @@ export async function SiteFooter() {
         </div>
 
         <div className="flex flex-col gap-3">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-foreground-subtle">
-            Top Games
+          <h2 className="text-sm font-bold text-foreground">
+            Top games
           </h2>
           {topGames.length > 0 ? (
             <nav className="flex flex-col gap-2 text-sm text-foreground-muted">
@@ -77,7 +77,11 @@ export async function SiteFooter() {
       <div className="border-t border-border">
         <div className="mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-3 px-4 py-5 text-xs text-foreground-subtle sm:flex-row">
           <p>
-            © {new Date().getFullYear()} {SITE_OPERATOR}. All rights reserved.
+            Game pictures and data from{" "}
+            <a href="https://rawg.io/" target="_blank" rel="noopener" className="underline hover:text-foreground">
+              RAWG
+            </a>
+            . © {new Date().getFullYear()} {SITE_OPERATOR}. All rights reserved.
           </p>
           <nav className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
             {FOOTER_LEGAL_NAV.map((item) => (

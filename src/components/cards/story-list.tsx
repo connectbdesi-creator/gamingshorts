@@ -10,7 +10,7 @@ export function StoryList({ cards }: { cards: Card[] }) {
       {cards.map((card) => (
         <li key={card.id} className="flex items-baseline gap-4 py-2.5 text-sm">
           <time dateTime={card.published_at} className="w-14 shrink-0 text-foreground-subtle">
-            {new Date(card.published_at).toLocaleDateString("en-GB", {
+            {new Date(card.published_at).toLocaleDateString("en-US", {
               day: "numeric",
               month: "short",
               timeZone: "UTC",

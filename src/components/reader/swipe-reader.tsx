@@ -124,7 +124,7 @@ export function SwipeReader({
           ref={trackRef}
           className="no-scrollbar h-full snap-y snap-mandatory overflow-y-scroll scroll-smooth"
         >
-          {cards.map((card) => (
+          {cards.map((card, i) => (
             <section
               key={card.id}
               className="relative flex h-full w-full snap-start flex-col [scroll-snap-stop:always]"
@@ -146,7 +146,13 @@ export function SwipeReader({
                   reliably fits the space instead; overflow-hidden is a
                   clipping safety net, not a scrollbar, if it doesn't. */}
               <div className="flex flex-1 flex-col gap-2 overflow-hidden px-5 py-3 sm:gap-3 sm:py-4">
-                <h1 className="line-clamp-2 text-lg font-bold leading-snug text-foreground sm:text-xl">
+                <div className="flex items-center gap-3 text-xs font-semibold tabular-nums text-foreground-muted">
+                  <span aria-hidden className="h-1 flex-1 overflow-hidden rounded-full bg-border">
+                    <span className="block h-full bg-accent" style={{ width: `${((i + 1) / cards.length) * 100}%` }} />
+                  </span>
+                  {i + 1} of {cards.length}
+                </div>
+                <h1 className="headline line-clamp-3 text-2xl text-foreground sm:text-3xl">
                   {card.headline}
                 </h1>
 
@@ -158,7 +164,7 @@ export function SwipeReader({
                   />
                 )}
 
-                <p className="line-clamp-4 text-sm leading-relaxed text-foreground-muted sm:line-clamp-none">
+                <p className="line-clamp-4 text-base leading-relaxed text-foreground sm:line-clamp-none">
                   {card.summary}
                 </p>
 
@@ -179,7 +185,7 @@ export function SwipeReader({
                       rel="noopener noreferrer"
                       className="font-medium text-accent hover:text-accent-hover"
                     >
-                      Read full story →
+                      Full report
                     </a>
                   </div>
                   <div className="flex justify-center">

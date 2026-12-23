@@ -1,9 +1,10 @@
 export const PRIMARY_NAV = [
   { href: "/trending", label: "Trending" },
+  { href: "/game/grand-theft-auto-6", label: "GTA 6" },
   { href: "/category/releases", label: "Releases" },
   { href: "/category/reviews", label: "Reviews" },
-  { href: "/deals", label: "Deals" },
-  { href: "/release-calendar", label: "Release Calendar" },
+  { href: "/category/industry", label: "Industry" },
+  { href: "/release-calendar", label: "Release dates" },
 ] as const;
 
 export const FOOTER_LEGAL_NAV = [

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { findCopiedRun, isSameHeadline } from "./lib/copy-check";
-import { isClearlyNotGaming } from "./relevance";
+import { isClearlyNotGaming, isNotNews } from "./relevance";
 import { slugify } from "./slugify";
 import { gameLabel, gameSlug } from "@/lib/game-names";
 
@@ -34,4 +34,23 @@ test("film news from gaming outlets is recognised", () => {
 
 test("a repeated headline gets its own address", () => {
   assert.equal(slugify("Big News!", new Set(["big-news", "big-news-2"])), "big-news-3");
+});
+
+test("guides, shopping posts and rankings are not news", () => {
+  for (const headline of [
+    "Attack on Titan 3 Best Gear: Predator, Paladin and New-Style",
+    "How to find every safe in GTA 6",
+    "Save 50% Off Hyrule Warriors: Age of Imprisonment",
+    "Many Of 2026's Biggest Games Are On Sale On PS5 Right Now",
+    "10 Worst Games of 2026 Revealed",
+    "Black Clover: 7 Characters With Two Magic Attributes, Ranked",
+  ])
+    assert.equal(isNotNews(headline), true, headline);
+  for (const headline of [
+    "Mortal Shell II Surpasses One Million Sales",
+    "Microsoft closes deal to buy studio",
+    "Overwatch gets a new ranked mode",
+    "Silksong expansion announced for 2027",
+  ])
+    assert.equal(isNotNews(headline), false, headline);
 });
