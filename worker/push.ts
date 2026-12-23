@@ -69,7 +69,13 @@ export async function sendPushes(db: D1Database, endpoints: string[], topic: "re
   let delivered = 0;
   await Promise.all(
     endpoints.map(async (endpoint) => {
-      const headers = { Authorization: authorizations.get(new URL(endpoint).origin)!, TTL: String(TTL_HOURS * 60 * 60), Topic: topic };
+      const headers = {
+        Authorization: authorizations.get(new URL(endpoint).origin)!,
+        TTL: String(TTL_HOURS * 60 * 60),
+        Topic: topic,
+        // Otherwise a phone that is asleep gets it whenever it next wakes up.
+        Urgency: "high",
+      };
       const res = await send(endpoint, { method: "POST", headers }).catch(() => null);
       if (res?.ok) delivered++;
       else if (res?.status === 404 || res?.status === 410) gone.push(endpoint);

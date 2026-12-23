@@ -316,6 +316,7 @@ test("replies notify the member they answer", async () => {
   await pushNewReplies(env.DB, send(201));
   await pushNewReplies(env.DB, send(201));
   assert.equal(sent.length, 1, "each reply is pushed once");
+  assert.equal(sent[0].headers.get("Urgency"), "high");
 
   const { publicKey } = await getPushKey(env.DB);
   const [, token, key] = sent[0].headers.get("Authorization")!.match(/^vapid t=(.+), k=(.+)$/)!;
