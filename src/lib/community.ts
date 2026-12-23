@@ -5,18 +5,9 @@ import type { Me } from "@/types/community";
 
 /** Calls the community API (worker/community.ts). Throws an Error whose message can be shown to the reader. */
 export async function api<T>(path: string, body?: object): Promise<T> {
-  let res: Response;
-  try {
-    res = await fetch(`/api${path}`, {
-      method: body ? "POST" : "GET",
-      ...(body ? { headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : {}),
-    });
-  } catch {
-    throw new Error("You seem to be offline. Please try again.");
-  }
-  const data = (await res.json().catch(() => null)) as (T & { error?: string }) | null;
-  if (!res.ok || !data) throw new Error(data?.error ?? "The community isn't available right now.");
-  return data;
+  // Preview branch: sample members instead of the real API.
+  const { demoApi } = await import("@/lib/demo-community");
+  return (await demoApi(path, body as Record<string, unknown> | undefined)) as T;
 }
 
 export function errorMessage(error: unknown): string {
@@ -61,7 +52,7 @@ export function loadSession(): Promise<void> {
 
 function mayBeSignedIn(): boolean {
   try {
-    return localStorage.getItem(SIGNED_IN_KEY) !== null;
+    return true;
   } catch {
     return false;
   }
