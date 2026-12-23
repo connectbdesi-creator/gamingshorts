@@ -7,12 +7,13 @@ import {
   type SummarizedArticle,
   type SummarizeOutcome,
 } from "./card-schema";
+import { findCopiedRun, isSameHeadline } from "./lib/copy-check";
 import { ollamaProvider } from "./providers/ollama-provider";
-import { hasConfidentNonGamingSignal, ruleBasedClassify } from "./rule-based";
+import { isWorkersAiConfigured, workersAiProvider } from "./providers/workers-ai-provider";
+import { isClearlyNotGaming } from "./relevance";
 import { MAX_SUMMARY_WORDS, countWords } from "@/types/card";
 
-export type { SummarizeOutcome } from "./card-schema";
-
+const provider = isWorkersAiConfigured() ? workersAiProvider : ollamaProvider;
 const MAX_ATTEMPTS = 2;
 
 function skipReason(raw: Record<string, unknown>): string {
@@ -32,13 +33,6 @@ function normalizeNullableString(value: unknown): string | null {
   return !trimmed || trimmed.toLowerCase() === "null" ? null : trimmed;
 }
 
-// Defense in depth against a real bug found in production: an RSS item
-// with an empty (not missing) content field fed an empty "article content"
-// into the prompt, and both the rule-based fallback and — separately — a
-// model response ended up with an empty summary end to end. Rejecting an
-// empty headline/summary here means a response like that gets treated the
-// same as an invalid category (fall through to the next attempt/provider)
-// instead of silently publishing a blank card.
 function isBlank(value: unknown): boolean {
   return typeof value !== "string" || value.trim() === "";
 }
@@ -54,121 +48,70 @@ function toSummarizedArticle(raw: Record<string, unknown>): SummarizedArticle {
   };
 }
 
-/**
- * Summarizes one article into card fields via a local Ollama call.
- * Retries once if the model goes over the word cap; if it's still over
- * after that, hard-truncates at the word boundary rather than dropping the
- * article — CLAUDE.md's 60-word cap is "no exceptions", so the guarantee
- * has to hold even when the model doesn't cooperate. Rejects articles the
- * model judges aren't actually gaming news, or are sensitive/ambiguous (see
- * the publish/skip/needs_review status in card-schema.ts) — several sources
- * (Kotaku, Polygon, etc.) run a general entertainment/tech feed alongside
- * their gaming coverage, not just games.
- *
- * Falls back to keyword-based rule classification (rule-based.ts) only if
- * Ollama itself fails to respond at all (down, timed out, out of memory) —
- * this should be rare since there's no billing or rate limit to hit, unlike
- * a hosted API.
- */
-export async function summarizeArticle(article: {
+interface SourceArticle {
   title: string;
   content: string;
   sourceName: string;
-}): Promise<SummarizeOutcome> {
-  let feedback: string | undefined;
-  let lastResult: SummarizedArticle | null = null;
-
-  for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
-    const raw = await ollamaProvider.callForCard(buildPrompt(article, feedback));
-    if (!raw) break;
-
-    if (raw.status === "skip" || raw.status === "needs_review") {
-      return { status: "skipped", reason: skipReason(raw), providerUsed: "ollama" };
-    }
-
-    if (raw.status !== "publish" || !isValidCategory(raw.category) || isBlank(raw.headline) || isBlank(raw.summary)) {
-      console.error(
-        `  ! Ollama returned an invalid response for "${article.title}" (status=${String(raw.status)}, category=${String(raw.category)}, headline blank=${isBlank(raw.headline)}, summary blank=${isBlank(raw.summary)})`
-      );
-      break;
-    }
-
-    // Double-check even a "publish" verdict against the original article's
-    // own text — a small local model is more prone than a hosted one to
-    // mistaking a gaming outlet's general-entertainment coverage (movie/TV
-    // articles Polygon, Kotaku, etc. run alongside their game news) for
-    // actual gaming news. Checked here, not just in the rule-based fallback,
-    // so it also catches Ollama's own misses, not only Ollama-down cases.
-    if (hasConfidentNonGamingSignal(article)) {
-      return {
-        status: "skipped",
-        reason: "skip: failed rule-based relevance double-check (zero gaming keyword hits)",
-        providerUsed: "ollama",
-      };
-    }
-
-    const input = toSummarizedArticle(raw);
-    lastResult = input;
-
-    if (countWords(input.summary) <= MAX_SUMMARY_WORDS) {
-      return { status: "ok", card: input, providerUsed: "ollama" };
-    }
-
-    feedback = `Your previous summary was ${countWords(input.summary)} words — over the ${MAX_SUMMARY_WORDS}-word limit. Rewrite it shorter.`;
-  }
-
-  if (lastResult) {
-    lastResult.summary = truncateToWordLimit(lastResult.summary, MAX_SUMMARY_WORDS);
-    return { status: "ok", card: lastResult, providerUsed: "ollama" };
-  }
-
-  console.error(`  ! Ollama unavailable for "${article.title}" — using rule-based fallback`);
-  return ruleBasedClassify(article);
 }
 
+const COPIED_FLAG = "Wording is too close to the source";
+const HEADLINE_FLAG = "Headline repeats the source's headline";
+
 /**
- * Combines multiple already-classified articles about the same story (see
- * dedup.ts) into a single card via one Ollama call, instead of picking one
- * arbitrarily or publishing several near-duplicates. Every contributing
- * article has already individually passed summarizeArticle's
- * classification, so this doesn't re-check status — buildMergePrompt tells
- * the model they're pre-confirmed clean.
- *
- * Returns null (rather than a rule-based merge) on failure — there's no
- * reasonable keyword-based way to combine multiple articles into one
- * synthesized summary, so the caller (run.ts) publishes each article in the
- * cluster as its own card instead, which is a fine fallback since every one
- * of them already has a real per-article summary from summarizeArticle.
+ * Asks the model for a card, retrying once with feedback if it runs long or
+ * copies the source. Problems that survive the retry become flags, which block
+ * approval until someone rewrites the story (see scripts/review.ts).
  */
-export async function mergeArticles(
-  articles: { title: string; content: string; sourceName: string }[]
-): Promise<SummarizedArticle | null> {
+async function draftCard(
+  makePrompt: (feedback?: string) => string,
+  articles: SourceArticle[]
+): Promise<SummarizeOutcome> {
   let feedback: string | undefined;
-  let lastResult: SummarizedArticle | null = null;
+  let best: { card: SummarizedArticle; flags: string[] } | null = null;
 
   for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
-    const raw = await ollamaProvider.callForCard(buildMergePrompt(articles, feedback));
+    const raw = await provider.callForCard(makePrompt(feedback));
     if (!raw) break;
-
-    if (!isValidCategory(raw.category) || isBlank(raw.headline) || isBlank(raw.summary)) {
-      console.error(`  ! Ollama returned an invalid response for merged cluster`);
-      break;
+    if (raw.status === "skip" || raw.status === "needs_review") {
+      return { status: "skipped", reason: skipReason(raw) };
+    }
+    if (raw.status !== "publish" || !isValidCategory(raw.category) || isBlank(raw.headline) || isBlank(raw.summary)) {
+      console.error(`  ! ${provider.name} returned an unusable answer`);
+      continue;
     }
 
-    const input = toSummarizedArticle(raw);
-    lastResult = input;
-
-    if (countWords(input.summary) <= MAX_SUMMARY_WORDS) {
-      return input;
+    const card = toSummarizedArticle(raw);
+    const problems: string[] = [];
+    const flags: string[] = [];
+    if (countWords(card.summary) > MAX_SUMMARY_WORDS) {
+      problems.push(`The summary was ${countWords(card.summary)} words; the limit is ${MAX_SUMMARY_WORDS}.`);
+    }
+    const copied = findCopiedRun(card.summary, articles.flatMap((a) => [a.title, a.content]));
+    if (copied) {
+      flags.push(COPIED_FLAG);
+      problems.push(`The summary copied "${copied}" from the article.`);
+    }
+    if (articles.some((a) => isSameHeadline(card.headline, a.title))) {
+      flags.push(HEADLINE_FLAG);
+      problems.push("The headline repeats the original.");
     }
 
-    feedback = `Your previous summary was ${countWords(input.summary)} words — over the ${MAX_SUMMARY_WORDS}-word limit. Rewrite it shorter.`;
+    if (!best || flags.length <= best.flags.length) best = { card, flags };
+    if (problems.length === 0) break;
+    feedback = `Your previous answer had problems. ${problems.join(" ")} Fix them.`;
   }
 
-  if (lastResult) {
-    lastResult.summary = truncateToWordLimit(lastResult.summary, MAX_SUMMARY_WORDS);
-    return lastResult;
-  }
+  if (!best) return { status: "failed" };
+  best.card.summary = truncateToWordLimit(best.card.summary, MAX_SUMMARY_WORDS);
+  return { status: "ok", ...best };
+}
 
-  return null;
+export async function summarizeArticle(article: SourceArticle): Promise<SummarizeOutcome> {
+  if (isClearlyNotGaming(article)) return { status: "skipped", reason: "skip: not about games" };
+  return draftCard((feedback) => buildPrompt(article, feedback), [article]);
+}
+
+/** One card for several articles that already passed summarizeArticle. */
+export async function mergeArticles(articles: SourceArticle[]): Promise<SummarizeOutcome> {
+  return draftCard((feedback) => buildMergePrompt(articles, feedback), articles);
 }

@@ -1,0 +1,26 @@
+"use client";
+
+import { useState } from "react";
+import { cn } from "@/lib/utils";
+
+/**
+ * A game picture from RAWG. Removes itself if it cannot load, so a dead link
+ * leaves the parent's plain background rather than a broken-image icon.
+ */
+export function RemoteImage({ src, alt, className }: { src: string; alt: string; className?: string }) {
+  const [failed, setFailed] = useState(false);
+  if (failed) return null;
+
+  return (
+    // The site is exported as static files, so there is no server for next/image to resize on.
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={src}
+      alt={alt}
+      loading="lazy"
+      decoding="async"
+      onError={() => setFailed(true)}
+      className={cn("absolute inset-0 size-full object-cover", className)}
+    />
+  );
+}

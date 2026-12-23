@@ -2,10 +2,8 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { FilterableCardGrid } from "@/components/cards/filterable-card-grid";
 import { CATEGORIES, getCategory } from "@/lib/categories";
-import { getAllCards } from "@/lib/cards";
+import { getAllCards, LIST_LIMIT } from "@/lib/cards";
 import { pageAlternates } from "@/lib/site";
-
-export const revalidate = 7200;
 
 type Props = { params: Promise<{ category: string }> };
 
@@ -30,7 +28,7 @@ export default async function CategoryPage({ params }: Props) {
   const info = getCategory(category);
   if (!info) notFound();
 
-  const cards = getAllCards().filter((c) => c.category === category);
+  const cards = getAllCards().filter((c) => c.category === category).slice(0, LIST_LIMIT);
   const showPlatformFilter = category === "releases" || category === "reviews";
 
   return (

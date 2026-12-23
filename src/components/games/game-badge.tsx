@@ -14,6 +14,7 @@ export function GameBadge({
   return (
     <Link
       href={`/game/${slug}`}
+      prefetch={false}
       onClick={(e) => e.stopPropagation()}
       className={className ?? "text-xs font-medium text-accent hover:text-accent-hover"}
     >

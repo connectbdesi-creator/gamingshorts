@@ -1,65 +1,60 @@
 import type { SummarizedArticle } from "../card-schema";
 import { isSameStory } from "../dedup";
 import { mergeArticles } from "../summarize";
-import { hashId, slugify, slugifyGameName } from "../slugify";
+import { hashId, slugify } from "../slugify";
 import { isWithinHours } from "@/lib/format";
-import type { Card, CardSource } from "@/types/card";
-import type { Draft, FeedItem, MergedClusterLogEntry } from "./types";
+import { gameLabel, gameSlug } from "@/lib/game-names";
+import type { Card, CardSource, PendingStory } from "@/types/card";
+import type { Draft, MergedClusterLogEntry } from "./types";
 
-// How far back to look — among both this run's survivors and already-
-// published cards — when clustering same-story coverage together.
-const CLUSTER_WINDOW_HOURS = 12;
+// How far back to look, among published and waiting stories, for coverage of
+// the same news.
+const CLUSTER_WINDOW_HOURS = 24;
 
-function extractImage(item: FeedItem, seed: string): string {
-  const fromEnclosure = item.enclosure?.url;
-  const fromMedia = item.mediaContent?.[0]?.$?.url;
-  return fromEnclosure || fromMedia || `https://picsum.photos/seed/${seed}/800/600`;
-}
-
-function buildCard(
-  primary: { candidate: Draft["candidate"]; summary: SummarizedArticle },
-  sources: CardSource[],
-  publishedAt: string,
+function buildPending(
+  summary: SummarizedArticle,
+  flags: string[],
+  drafts: Draft[],
   usedSlugs: Set<string>
-): Card {
-  const primaryLink = sources[0].url;
-  const id = hashId(primaryLink);
-  const slug = slugify(primary.summary.headline, usedSlugs);
+): PendingStory {
+  const slug = slugify(summary.headline, usedSlugs);
   usedSlugs.add(slug);
 
   return {
-    id,
-    slug,
-    headline: primary.summary.headline,
-    summary: primary.summary.summary,
-    category: primary.summary.category,
-    platform_tags: primary.summary.platform_tags,
-    sources,
-    image_url: extractImage(primary.candidate.item, id),
-    published_at: publishedAt,
-    hype_signal: primary.summary.hype_signal,
-    like_count: 0,
-    comment_count: 0,
-    game: primary.summary.game_label ? slugifyGameName(primary.summary.game_label) : null,
-    game_label: primary.summary.game_label,
+    card: {
+      id: hashId(drafts[0].candidate.link),
+      slug,
+      headline: summary.headline,
+      summary: summary.summary,
+      category: summary.category,
+      platform_tags: summary.platform_tags,
+      sources: drafts.map(toSource),
+      published_at: drafts[0].publishedAt,
+      hype_signal: summary.hype_signal,
+      game: summary.game_label ? gameSlug(summary.game_label) : null,
+      game_label: summary.game_label ? gameLabel(summary.game_label) : null,
+      checked: false,
+    },
+    source_headlines: drafts.map((d) => d.candidate.title),
+    flags,
+    created_at: new Date().toISOString(),
   };
 }
 
+function toSource(draft: Draft): CardSource {
+  return { name: draft.candidate.source.name, url: draft.candidate.link };
+}
+
 export interface ClusterResult {
-  newCards: Card[];
+  newStories: PendingStory[];
   mergedClustersLog: MergedClusterLogEntry[];
   timingMs: number;
 }
 
 /**
- * Clusters every draft from every shard (must see the FULL merged set —
- * two articles about the same story can land in different matrix shards
- * during classification, see lib/classify.ts) against already-published
- * recent cards, then against each other, then builds the final Card for
- * every resulting cluster. Purely rule-based matching (dedup.ts's
- * isSameStory) — the only remaining AI call in this phase is
- * mergeArticles(), and only for a cluster with more than one draft (rare;
- * most drafts are standalone stories and never call it).
+ * Groups drafts that cover the same news into one story each. A draft matching
+ * a story we already have only adds its outlet to that story's sources
+ * (`existingCards` is edited in place). Needs every shard's drafts at once.
  */
 export async function clusterAndBuildCards(
   drafts: Draft[],
@@ -84,10 +79,7 @@ export async function clusterAndBuildCards(
 
     if (match) {
       const alreadyCredited = match.sources.some((s) => s.url === draft.candidate.link);
-      if (!alreadyCredited) match.sources.push({ name: draft.candidate.source.name, url: draft.candidate.link });
-      if (new Date(draft.publishedAt).getTime() > new Date(match.published_at).getTime()) {
-        match.published_at = draft.publishedAt;
-      }
+      if (!alreadyCredited) match.sources.push(toSource(draft));
       console.log(`  = Merged into existing card (+${draft.candidate.source.name}): "${match.headline}"`);
       mergedClustersLog.push({
         headline: match.headline,
@@ -127,60 +119,28 @@ export async function clusterAndBuildCards(
     clusters.push(group);
   }
 
-  // Turn each cluster into its final card — a single-draft cluster is
-  // already a finished card, a multi-draft cluster gets one combined
-  // summary via mergeArticles().
-  const usedSlugs = new Set<string>(existingCards.map((c) => c.slug));
-  const newCards: Card[] = [];
-  for (const group of clusters) {
-    if (group.length === 1) {
-      const draft = group[0];
-      newCards.push(
-        buildCard(
-          draft,
-          [{ name: draft.candidate.source.name, url: draft.candidate.link }],
-          draft.publishedAt,
-          usedSlugs
-        )
+  const usedSlugs = new Set(existingCards.map((c) => c.slug));
+  const newStories: PendingStory[] = [];
+  for (const unsorted of clusters) {
+    const group = unsorted.sort((a, b) => Date.parse(a.publishedAt) - Date.parse(b.publishedAt));
+    if (group.length > 1) {
+      console.log(`- Merging ${group.length} articles: ${group.map((d) => `"${d.candidate.title}"`).join("; ")}`);
+      const merged = await mergeArticles(
+        group.map((d) => ({ title: d.candidate.title, content: d.content, sourceName: d.candidate.source.name }))
       );
-      continue;
-    }
-
-    const sortedByTime = [...group].sort(
-      (a, b) => new Date(a.publishedAt).getTime() - new Date(b.publishedAt).getTime()
-    );
-    const primaryDraft = sortedByTime[0];
-    const latestPublishedAt = sortedByTime[sortedByTime.length - 1].publishedAt;
-    const sources: CardSource[] = group.map((d) => ({ name: d.candidate.source.name, url: d.candidate.link }));
-
-    console.log(
-      `- Merging ${group.length} articles into one card: ${group.map((d) => `"${d.candidate.title}" (${d.candidate.source.name})`).join("; ")}`
-    );
-    const merged = await mergeArticles(
-      group.map((d) => ({ title: d.candidate.title, content: d.content, sourceName: d.candidate.source.name }))
-    );
-
-    if (merged) {
-      newCards.push(
-        buildCard({ candidate: primaryDraft.candidate, summary: merged }, sources, latestPublishedAt, usedSlugs)
-      );
-      console.log(`  = Merged card: "${merged.headline}" [${sources.map((s) => s.name).join(", ")}]`);
-      mergedClustersLog.push({
-        headline: merged.headline,
-        sources: sources.map((s) => s.name),
-        mode: "new-cluster",
-      });
-    } else {
-      // Merge call failed — publish each individually rather than losing
-      // valid gaming news over an LLM hiccup.
-      console.error(`  ! Merge call failed for cluster, publishing ${group.length} articles separately`);
-      for (const d of group) {
-        newCards.push(
-          buildCard(d, [{ name: d.candidate.source.name, url: d.candidate.link }], d.publishedAt, usedSlugs)
-        );
+      if (merged.status === "ok") {
+        newStories.push(buildPending(merged.card, merged.flags, group, usedSlugs));
+        mergedClustersLog.push({
+          headline: merged.card.headline,
+          sources: group.map((d) => d.candidate.source.name),
+          mode: "new-cluster",
+        });
+        continue;
       }
+      console.error("  ! Merge failed: queueing the articles separately");
     }
+    for (const draft of group) newStories.push(buildPending(draft.summary, draft.flags, [draft], usedSlugs));
   }
 
-  return { newCards, mergedClustersLog, timingMs: Date.now() - startedAt };
+  return { newStories, mergedClustersLog, timingMs: Date.now() - startedAt };
 }

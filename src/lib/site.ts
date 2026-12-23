@@ -1,25 +1,24 @@
 import type { Metadata } from "next";
 
+/** The one place to change the site's name. */
+export const SITE_NAME = "GamingShorts";
+export const SITE_TAGLINE = "Gaming news in 60 words";
+
 const DEFAULT_SITE_URL = "http://localhost:3000";
 
 export function getSiteUrl(): string {
-  // `??` only catches null/undefined — Vercel can hand this an empty
-  // string (e.g. the env var exists but has no value set yet), which
-  // `new URL("")` in the root layout's metadataBase then throws on.
-  const value = process.env.NEXT_PUBLIC_SITE_URL?.trim();
-  return value ? value : DEFAULT_SITE_URL;
+  // `||` rather than `??`: a host can define the variable with an empty value,
+  // which `new URL("")` would throw on.
+  return (process.env.NEXT_PUBLIC_SITE_URL?.trim() || DEFAULT_SITE_URL).replace(/\/+$/, "");
 }
 
 /**
- * A page's own `alternates` metadata entirely replaces the root layout's
- * (Next.js doesn't deep-merge it), so any page that needs a canonical URL
- * has to also repeat the RSS feed link here or it silently disappears from
- * that page's <head> — this keeps both together in one place instead of
- * every page needing to remember that.
+ * A page's own `alternates` replaces the root layout's entirely, so the RSS
+ * link has to be repeated alongside every canonical URL.
  */
 export function pageAlternates(pathname: string): Metadata["alternates"] {
   return {
     canonical: `${getSiteUrl()}${pathname}`,
-    types: { "application/rss+xml": [{ url: "/feed.xml", title: "GameShorts RSS Feed" }] },
+    types: { "application/rss+xml": [{ url: "/feed.xml", title: `${SITE_NAME} RSS Feed` }] },
   };
 }

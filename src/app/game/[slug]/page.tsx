@@ -1,32 +1,44 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { FilterableCardGrid } from "@/components/cards/filterable-card-grid";
-import { FollowButton } from "@/components/engagement/follow-button";
-import { NotificationToggle } from "@/components/engagement/notification-toggle";
+import { StoryList } from "@/components/cards/story-list";
 import { GameInfoPanel } from "@/components/games/game-info-panel";
-import { getAllCards } from "@/lib/cards";
-import { getGameInfo } from "@/lib/game-info";
-import { getGame, getGameIndex } from "@/lib/games";
+import { JsonLd } from "@/components/seo/json-ld";
+import { getAllCards, LIST_LIMIT } from "@/lib/cards";
+import { getGameInfo, getUpcomingGames } from "@/lib/game-info";
+import { getGameIndex } from "@/lib/games";
 import { getSiteUrl, pageAlternates } from "@/lib/site";
-
-export const revalidate = 7200;
 
 type Props = { params: Promise<{ slug: string }> };
 
+/** Every game with stories, plus every game the release calendar links to. */
 export function generateStaticParams() {
-  return getGameIndex(getAllCards()).map((g) => ({ slug: g.slug }));
+  const slugs = new Set([
+    ...getGameIndex(getAllCards()).map((g) => g.slug),
+    ...getUpcomingGames().map((g) => g.slug),
+  ]);
+  return Array.from(slugs, (slug) => ({ slug }));
+}
+
+function getGamePage(slug: string) {
+  const cards = getAllCards().filter((c) => c.game === slug);
+  const info = getGameInfo(slug);
+  const label = cards[0]?.game_label ?? info?.name;
+  return label ? { label, cards, info } : null;
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const game = getGame(getAllCards(), slug);
+  const game = getGamePage(slug);
   if (!game) return {};
 
-  const description = `All ${game.label} news, summarized in 60 words, updated every 2 hours.`;
+  const description = `${game.label} news in 60 words or fewer, plus release date and platforms.`;
 
   return {
     title: game.label,
     description,
+    // Nothing for a searcher until a reviewed story exists.
+    ...(game.cards.some((c) => c.checked) ? {} : { robots: { index: false } }),
     alternates: pageAlternates(`/game/${slug}`),
     openGraph: { type: "website", title: game.label, description },
   };
@@ -34,12 +46,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function GamePage({ params }: Props) {
   const { slug } = await params;
-  const allCards = getAllCards();
-  const game = getGame(allCards, slug);
+  const game = getGamePage(slug);
   if (!game) notFound();
 
-  const cards = allCards.filter((c) => c.game === slug);
-  const info = getGameInfo(slug);
+  const { cards, info } = game;
   const url = `${getSiteUrl()}/game/${slug}`;
 
   const jsonLd = {
@@ -48,7 +58,7 @@ export default async function GamePage({ params }: Props) {
       {
         "@type": "CollectionPage",
         name: `${game.label} news`,
-        description: `All ${game.label} news, summarized in 60 words.`,
+        description: `${game.label} news in 60 words or fewer.`,
         url,
         ...(info?.background_image ? { image: info.background_image } : {}),
       },
@@ -85,27 +95,17 @@ export default async function GamePage({ params }: Props) {
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 py-6">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
 
-      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h1 className="text-xl font-bold text-foreground">{game.label}</h1>
-          <p className="text-sm text-foreground-subtle">
-            {game.cardCount} {game.cardCount === 1 ? "story" : "stories"}
-          </p>
-        </div>
-        <div className="flex items-center gap-2">
-          <FollowButton gameSlug={game.slug} />
-          <NotificationToggle />
-        </div>
-      </div>
+      <h1 className="text-xl font-bold text-foreground">{game.label}</h1>
+      <p className="mb-4 text-sm text-foreground-subtle">
+        {cards.length} {cards.length === 1 ? "story" : "stories"}
+      </p>
 
       {info && <GameInfoPanel info={info} />}
 
-      <FilterableCardGrid cards={cards} showPlatformFilter={false} />
+      <FilterableCardGrid cards={cards.slice(0, LIST_LIMIT)} showPlatformFilter={false} />
+      <StoryList cards={cards.slice(LIST_LIMIT)} />
     </div>
   );
 }

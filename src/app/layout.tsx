@@ -3,11 +3,11 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { GoogleAnalytics } from "@/components/analytics/google-analytics";
 import { InstallPrompt } from "@/components/install/install-prompt";
-import { SiteChrome } from "@/components/layout/site-chrome";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
+import { JsonLd } from "@/components/seo/json-ld";
 import { ThemeProvider } from "@/components/theme/theme-provider";
-import { getSiteUrl } from "@/lib/site";
+import { getSiteUrl, SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -20,27 +20,27 @@ const geistMono = Geist_Mono({
 });
 
 const SITE_DESCRIPTION =
-  "Video game industry news, reviews, patches, and deals summarized into 60-word cards. Refreshed every 2 hours.";
+  "Video game news, reviews, patches and deals in 60 words or fewer, each linked to the original report.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
   title: {
-    default: "GameShorts — Gaming News in 60 Words",
-    template: "%s | GameShorts",
+    default: `${SITE_NAME}: ${SITE_TAGLINE}`,
+    template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
   alternates: {
-    types: { "application/rss+xml": [{ url: "/feed.xml", title: "GameShorts RSS Feed" }] },
+    types: { "application/rss+xml": [{ url: "/feed.xml", title: `${SITE_NAME} RSS Feed` }] },
   },
   openGraph: {
     type: "website",
-    siteName: "GameShorts",
-    title: "GameShorts — Gaming News in 60 Words",
+    siteName: SITE_NAME,
+    title: `${SITE_NAME}: ${SITE_TAGLINE}`,
     description: SITE_DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
-    title: "GameShorts — Gaming News in 60 Words",
+    title: `${SITE_NAME}: ${SITE_TAGLINE}`,
     description: SITE_DESCRIPTION,
   },
 };
@@ -57,16 +57,16 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebSite",
-      name: "GameShorts",
+      name: SITE_NAME,
       url: getSiteUrl(),
       description: SITE_DESCRIPTION,
       inLanguage: "en",
     },
     {
       "@type": "Organization",
-      name: "GameShorts",
+      name: SITE_NAME,
       url: getSiteUrl(),
-      logo: `${getSiteUrl()}/favicon.ico`,
+      logo: `${getSiteUrl()}/icon-512.png`,
     },
   ],
 };
@@ -80,19 +80,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <GoogleAnalytics />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
+        <JsonLd data={jsonLd} />
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"
           themes={["dark", "light"]}
           enableSystem={false}
         >
-          <SiteChrome header={<SiteHeader />} footer={<SiteFooter />} installPrompt={<InstallPrompt />}>
-            {children}
-          </SiteChrome>
+          <SiteHeader />
+          <main className="flex flex-1 flex-col">{children}</main>
+          <SiteFooter />
+          <InstallPrompt />
         </ThemeProvider>
       </body>
     </html>

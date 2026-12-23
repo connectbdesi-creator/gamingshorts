@@ -1,15 +1,12 @@
 "use client";
 
-import { MessageCircle, X } from "lucide-react";
-import Link from "next/link";
+import { X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { CategoryBadge } from "@/components/cards/category-badge";
 import { PlatformChip } from "@/components/cards/platform-chip";
-import { FollowButton } from "@/components/engagement/follow-button";
-import { LikeButton } from "@/components/engagement/like-button";
 import { RelativeTime } from "@/components/format/relative-time";
 import { GameBadge } from "@/components/games/game-badge";
-import { FallbackImage } from "@/components/media/fallback-image";
+import { StoryArt } from "@/components/media/story-art";
 import { ShareButtons } from "@/components/share/share-buttons";
 import { formatSourceNames } from "@/lib/format";
 import { getSiteUrl } from "@/lib/site";
@@ -127,25 +124,13 @@ export function SwipeReader({
           ref={trackRef}
           className="no-scrollbar h-full snap-y snap-mandatory overflow-y-scroll scroll-smooth"
         >
-          {cards.map((card, index) => (
+          {cards.map((card) => (
             <section
               key={card.id}
               className="relative flex h-full w-full snap-start flex-col [scroll-snap-stop:always]"
             >
               <div className="relative h-[30%] w-full shrink-0 sm:h-[50%]">
-                <FallbackImage
-                  src={card.image_url}
-                  alt={card.headline}
-                  fill
-                  sizes="100vw"
-                  className="object-cover"
-                  // Every card in the track renders up front (no
-                  // virtualization), so only the card actually being opened
-                  // should preload eagerly — marking all of them priority
-                  // forces the browser to fetch every image at once.
-                  priority={index === initialIndex}
-                />
-                <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-background to-transparent" />
+                <StoryArt card={card} size="lg" className="size-full" />
                 <div className="absolute left-4 top-4">
                   <CategoryBadge category={card.category} />
                 </div>
@@ -165,26 +150,13 @@ export function SwipeReader({
                   {card.headline}
                 </h1>
 
-                <div className="flex flex-wrap items-center gap-3">
-                  {card.game && card.game_label && (
-                    <>
-                      <GameBadge
-                        slug={card.game}
-                        label={card.game_label}
-                        className="text-sm font-semibold text-accent hover:text-accent-hover"
-                      />
-                      <FollowButton gameSlug={card.game} />
-                    </>
-                  )}
-                  <LikeButton cardId={card.id} initialCount={card.like_count} />
-                  <Link
-                    href={`/news/${card.slug}#comments`}
-                    className="flex items-center gap-1.5 text-sm text-foreground-muted hover:text-foreground"
-                  >
-                    <MessageCircle className="size-4" />
-                    {card.comment_count}
-                  </Link>
-                </div>
+                {card.game && card.game_label && (
+                  <GameBadge
+                    slug={card.game}
+                    label={card.game_label}
+                    className="text-sm font-semibold text-accent hover:text-accent-hover"
+                  />
+                )}
 
                 <p className="line-clamp-4 text-sm leading-relaxed text-foreground-muted sm:line-clamp-none">
                   {card.summary}

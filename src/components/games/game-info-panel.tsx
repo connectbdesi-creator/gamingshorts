@@ -1,5 +1,5 @@
 import { ExternalLink } from "lucide-react";
-import { FallbackImage } from "@/components/media/fallback-image";
+import { RemoteImage } from "@/components/media/remote-image";
 import type { GameInfo } from "@/types/game-info";
 
 function InfoRow({ label, value }: { label: string; value: string }) {
@@ -23,14 +23,7 @@ export function GameInfoPanel({ info }: { info: GameInfo }) {
     <div className="mb-6 overflow-hidden rounded-card border border-border bg-surface">
       {info.background_image && (
         <div className="relative aspect-[21/9] w-full overflow-hidden bg-background-elevated">
-          <FallbackImage
-            src={info.background_image}
-            alt={`${info.name} artwork`}
-            fill
-            sizes="(min-width: 1024px) 1024px, 100vw"
-            className="object-cover"
-            priority
-          />
+          <RemoteImage src={info.background_image} alt={`${info.name} artwork`} />
           <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-surface to-transparent" />
         </div>
       )}
@@ -63,13 +56,7 @@ export function GameInfoPanel({ info }: { info: GameInfo }) {
                 key={url}
                 className="relative aspect-video w-40 shrink-0 overflow-hidden rounded-chip bg-background-elevated"
               >
-                <FallbackImage
-                  src={url}
-                  alt={`${info.name} screenshot ${index + 1}`}
-                  fill
-                  sizes="160px"
-                  className="object-cover"
-                />
+                <RemoteImage src={url} alt={`${info.name} screenshot ${index + 1}`} />
               </div>
             ))}
           </div>
@@ -94,6 +81,18 @@ export function GameInfoPanel({ info }: { info: GameInfo }) {
             ))}
           </div>
         )}
+
+        <p className="text-xs text-foreground-subtle">
+          Game details and pictures from{" "}
+          <a
+            href="https://rawg.io/"
+            target="_blank"
+            rel="noopener"
+            className="font-medium text-accent hover:text-accent-hover"
+          >
+            RAWG
+          </a>
+        </p>
       </div>
     </div>
   );

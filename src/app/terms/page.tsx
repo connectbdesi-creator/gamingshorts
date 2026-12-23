@@ -48,7 +48,7 @@ export default function TermsPage() {
           <p>
             {SITE_OPERATOR} publishes short, rewritten summaries of video
             game industry news sourced from third-party publishers. We are a
-            curation and summarization service, not a original-reporting
+            curation and summarization service, not an original-reporting
             outlet — every card links to the original source.
           </p>
         </Section>
@@ -66,14 +66,14 @@ export default function TermsPage() {
         <Section title="Intellectual property">
           <p>
             The {SITE_OPERATOR} name, design, and summary text are our own
-            work. Article headlines, images, and reporting linked from this
+            work. Reporting linked from this
             site remain the property of their respective publishers.
           </p>
         </Section>
 
         <Section title="User conduct">
           <p>
-            If the site allows likes or comments, you agree not to post
+            If the site allows comments, you agree not to post
             unlawful, abusive, or infringing content. We reserve the right to
             remove content or restrict access at our discretion.
           </p>

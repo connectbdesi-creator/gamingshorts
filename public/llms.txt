@@ -1,28 +1,26 @@
-# GameShorts
+# GamingShorts
 
-> Video game industry news, reviews, patches, and deals, summarized into
-> strict 60-word cards. Refreshed on a 2-hour cron from RSS feeds across
-> the games press. Every card links back to its original source article.
-
-Content is organized by category (Releases & Launches, Reviews, Patches &
-Updates, Industry & Business, Esports, Deals & Sales) and by the specific
-game it's about, where applicable.
+> Video game news in 60 words or fewer. Every story links to the outlet that
+> reported it.
 
 ## Key pages
 
-- [Homepage](/): latest cards across all categories
-- [Trending](/trending): highest-signal current stories
-- [Hot Topics](/hot-topics): stories generating the most likes and discussion
-- [Deals & Sales](/deals): current game/hardware deals
-- Category pages at /category/[releases|reviews|patches|industry|esports|deals]
-- Platform pages at /platform/[pc|playstation|xbox|switch|mobile|vr]
-- [RSS feed](/feed.xml): machine-readable feed of the latest cards
-- [Sitemap](/sitemap.xml): full list of indexed pages
+- [Homepage](/): latest stories
+- [Trending](/trending): the most important current stories
+- [Deals & Sales](/deals)
+- [Release calendar](/release-calendar): upcoming games and dates
+- [All stories](/archive): everything published, by month
+- /category/[releases|reviews|patches|industry|esports|deals]
+- /platform/[pc|playstation|xbox|switch|mobile|vr]
+- /game/[slug]: all stories about one game
+- [RSS feed](/feed.xml)
+- [Sitemap](/sitemap.xml)
 
-## Notes for automated systems
+## How stories are made
 
-- Each card's summary is an original, independently-written paraphrase of
-  its source article, capped at 60 words — not copied text.
-- Each `/news/[slug]` page carries NewsArticle structured data (schema.org
-  JSON-LD) with the original source cited via `isBasedOn`/`citation`.
-- Each `/game/[slug]` page aggregates all coverage of one specific game.
+- Drafts are written with AI from reporting by established gaming outlets. A
+  second AI review compares each one with the original report before publication.
+- Stories marked "never checked" predate that process and are kept out of the
+  sitemap and the feed.
+- Each /news page lists its sources in NewsArticle structured data
+  (`isBasedOn` and `citation`).

@@ -24,3 +24,12 @@ export function formatRelativeTime(isoDate: string, now = new Date()) {
   const diffDay = Math.round(diffHr / 24);
   return `${diffDay}d ago`;
 }
+
+/** "2026-12" to "December 2026". */
+export function formatMonth(month: string): string {
+  return new Date(`${month}-01`).toLocaleDateString("en-GB", {
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+}

@@ -53,16 +53,7 @@ export default function PrivacyPolicyPage() {
           <p>
             <strong className="text-foreground">Local storage &amp; cookies.</strong>{" "}
             We use your browser&apos;s local storage to remember preferences
-            such as light/dark theme. If you like a card or follow a game,
-            that action is tied to an anonymous device identifier rather than
-            an account.
-          </p>
-          <p>
-            <strong className="text-foreground">Push notifications.</strong>{" "}
-            If you opt in to notifications for a followed game, your
-            browser&apos;s push subscription endpoint is stored so we can
-            deliver that notification. You can revoke this at any time from
-            your browser settings.
+            such as light/dark theme.
           </p>
           <p>
             <strong className="text-foreground">Comments.</strong> If the site
@@ -94,8 +85,8 @@ export default function PrivacyPolicyPage() {
         <Section title="Third-party services">
           <p>
             We use third-party services to run the site, including hosting
-            and edge infrastructure, a database provider for likes/follows,
-            a game-metadata API for game info panels, and (optionally)
+            and edge infrastructure, a game database (RAWG) whose pictures
+            your browser loads directly, and (optionally)
             analytics and advertising providers. These services may process
             data on our behalf under their own privacy policies.
           </p>
@@ -119,8 +110,7 @@ export default function PrivacyPolicyPage() {
 
         <Section title="Your choices">
           <ul className="list-disc space-y-1 pl-5">
-            <li>Clear local storage/cookies via your browser settings to reset preferences and follows.</li>
-            <li>Revoke push notification permission from your browser at any time.</li>
+            <li>Clear local storage/cookies via your browser settings to reset preferences.</li>
             <li>Opt out of personalized ads via Google Ads Settings (linked above).</li>
           </ul>
         </Section>

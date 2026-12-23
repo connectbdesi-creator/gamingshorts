@@ -1,9 +1,9 @@
 // Job 2 of the matrix pipeline (see .github/workflows/ingest.yml): one of
 // N parallel runners, each taking an even slice of the candidates written
 // by fetch-candidates.ts and classifying/summarizing just that slice
-// against its own local Ollama instance. Clustering is deliberately NOT
+// Clustering is deliberately NOT
 // done here — it needs the full merged candidate set to catch a story
-// split across two shards (see merge-and-publish.ts).
+// split across two shards (see merge-and-queue.ts).
 import type { Candidate } from "./lib/types";
 import { classifyCandidates } from "./lib/classify";
 import { CANDIDATES_PATH, readJson, shardResultPath, writeJson } from "./lib/io";
@@ -38,7 +38,7 @@ async function main() {
   });
 
   console.log(
-    `\nShard ${shardIndex} done in ${(result.timingMs / 1000).toFixed(1)}s — ${result.drafts.length} draft(s), ${result.skippedLog.length} skipped. Provider usage — ollama: ${result.providerBreakdown.ollama}, rule-based: ${result.providerBreakdown["rule-based"]}.`
+    `\nShard ${shardIndex} done in ${(result.timingMs / 1000).toFixed(1)}s — ${result.drafts.length} draft(s), ${result.skippedLog.length} skipped, ${result.unprocessed} left for the next run.`
   );
 }
 

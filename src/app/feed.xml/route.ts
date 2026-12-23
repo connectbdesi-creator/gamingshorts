@@ -1,6 +1,6 @@
-import { getAllCards } from "@/lib/cards";
+import { getCheckedCards } from "@/lib/cards";
 import { formatSourceNames } from "@/lib/format";
-import { getSiteUrl } from "@/lib/site";
+import { getSiteUrl, SITE_NAME } from "@/lib/site";
 
 function escapeXml(text: string): string {
   return text
@@ -11,11 +11,11 @@ function escapeXml(text: string): string {
     .replace(/'/g, "&apos;");
 }
 
-export const revalidate = 7200;
+export const dynamic = "force-static";
 
 export function GET() {
   const base = getSiteUrl();
-  const cards = getAllCards().slice(0, 50);
+  const cards = getCheckedCards().slice(0, 50);
 
   const items = cards
     .map((card) => {
@@ -36,9 +36,9 @@ export function GET() {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>GameShorts</title>
+    <title>${SITE_NAME}</title>
     <link>${base}</link>
-    <description>Video game industry news, reviews, patches, and deals summarized into 60-word cards.</description>
+    <description>Video game news, reviews, patches and deals in 60 words or fewer.</description>
     <language>en</language>
     <atom:link href="${base}/feed.xml" rel="self" type="application/rss+xml" />${items}
   </channel>

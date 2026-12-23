@@ -1,32 +1,25 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CategoryBadge } from "@/components/cards/category-badge";
+import { NewsCard } from "@/components/cards/news-card";
 import { PlatformChip } from "@/components/cards/platform-chip";
-import { CommentCountBadge } from "@/components/comments/comment-count-badge";
+import { UncheckedNote } from "@/components/cards/unchecked-note";
 import { Comments } from "@/components/comments/comments";
-import { FollowButton } from "@/components/engagement/follow-button";
-import { LikeButton } from "@/components/engagement/like-button";
 import { RelativeTime } from "@/components/format/relative-time";
 import { GameBadge } from "@/components/games/game-badge";
-import { FallbackImage } from "@/components/media/fallback-image";
+import { StoryArt } from "@/components/media/story-art";
 import { ArticleReaderLauncher } from "@/components/reader/article-reader-launcher";
-import { EmbedButton } from "@/components/share/embed-button";
+import { JsonLd } from "@/components/seo/json-ld";
 import { ShareButtons } from "@/components/share/share-buttons";
 import { getCategory } from "@/lib/categories";
-import { getAllCards } from "@/lib/cards";
+import { getAllCards, getCard, getRelatedCards } from "@/lib/cards";
 import { formatSourceNames } from "@/lib/format";
-import { getSiteUrl, pageAlternates } from "@/lib/site";
+import { getSiteUrl, pageAlternates, SITE_NAME } from "@/lib/site";
 
-// New cards get their own static page on the next rebuild the ingestion
-// workflow triggers; this revalidate is a same-build content freshness
-// safety net for pages that already exist.
-export const revalidate = 7200;
+const READER_LENGTH = 12;
+const RELATED_SHOWN = 3;
 
 type Props = { params: Promise<{ slug: string }> };
-
-function getCard(slug: string) {
-  return getAllCards().find((c) => c.slug === slug);
-}
 
 export function generateStaticParams() {
   return getAllCards().map((c) => ({ slug: c.slug }));
@@ -38,9 +31,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!card) return {};
 
   const url = `${getSiteUrl()}/news/${card.slug}`;
+  const image = `/og/${card.category}.png`;
 
   return {
     title: card.headline,
+    ...(card.checked ? {} : { robots: { index: false } }),
     description: card.summary,
     alternates: pageAlternates(`/news/${card.slug}`),
     openGraph: {
@@ -48,14 +43,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: card.headline,
       description: card.summary,
       url,
-      images: [{ url: card.image_url }],
+      images: [{ url: image, width: 1200, height: 630 }],
       publishedTime: card.published_at,
     },
     twitter: {
       card: "summary_large_image",
       title: card.headline,
       description: card.summary,
-      images: [card.image_url],
+      images: [image],
     },
   };
 }
@@ -65,9 +60,8 @@ export default async function NewsCardPage({ params }: Props) {
   const card = getCard(slug);
   if (!card) notFound();
 
-  const allCards = getAllCards();
   const categoryInfo = getCategory(card.category);
-  const cardIndex = allCards.findIndex((c) => c.id === card.id);
+  const related = getRelatedCards(card, READER_LENGTH);
   const url = `${getSiteUrl()}/news/${card.slug}`;
 
   const jsonLd = {
@@ -77,7 +71,7 @@ export default async function NewsCardPage({ params }: Props) {
         "@type": "NewsArticle",
         headline: card.headline,
         description: card.summary,
-        image: [card.image_url],
+        image: [`${getSiteUrl()}/og/${card.category}.png`],
         datePublished: card.published_at,
         dateModified: card.published_at,
         articleSection: categoryInfo?.label ?? card.category,
@@ -86,11 +80,11 @@ export default async function NewsCardPage({ params }: Props) {
           .join(", "),
         isBasedOn: card.sources.map((s) => s.url),
         citation: card.sources.map((s) => s.url),
-        author: { "@type": "Organization", name: "GameShorts" },
+        author: { "@type": "Organization", name: SITE_NAME },
         publisher: {
           "@type": "Organization",
-          name: "GameShorts",
-          logo: { "@type": "ImageObject", url: `${getSiteUrl()}/favicon.ico` },
+          name: SITE_NAME,
+          logo: { "@type": "ImageObject", url: `${getSiteUrl()}/icon-512.png` },
         },
         mainEntityOfPage: { "@type": "WebPage", "@id": url },
       },
@@ -112,20 +106,10 @@ export default async function NewsCardPage({ params }: Props) {
 
   return (
     <div className="mx-auto w-full max-w-2xl px-4 py-6">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
 
-      <div className="relative aspect-[16/10] w-full overflow-hidden rounded-card bg-background-elevated">
-        <FallbackImage
-          src={card.image_url}
-          alt={card.headline}
-          fill
-          sizes="(min-width: 768px) 672px, 100vw"
-          className="object-cover"
-          priority
-        />
+      <div className="relative">
+        <StoryArt card={card} size="lg" className="aspect-[16/9] w-full rounded-card" />
         <div className="absolute left-3 top-3">
           <CategoryBadge category={card.category} />
         </div>
@@ -136,13 +120,12 @@ export default async function NewsCardPage({ params }: Props) {
       </h1>
 
       {card.game && card.game_label && (
-        <div className="mt-2 flex items-center gap-3">
+        <div className="mt-2">
           <GameBadge
             slug={card.game}
             label={card.game_label}
             className="text-sm font-semibold text-accent hover:text-accent-hover"
           />
-          <FollowButton gameSlug={card.game} />
         </div>
       )}
 
@@ -153,6 +136,8 @@ export default async function NewsCardPage({ params }: Props) {
       <p className="mt-4 text-base leading-relaxed text-foreground-muted">
         {card.summary}
       </p>
+
+      {!card.checked && <UncheckedNote />}
 
       {card.platform_tags.length > 0 && (
         <div className="mt-4 flex flex-wrap gap-2">
@@ -176,30 +161,26 @@ export default async function NewsCardPage({ params }: Props) {
             </a>
           ))}
         </div>
-        <div className="flex items-center gap-4">
-          <LikeButton cardId={card.id} initialCount={card.like_count} size="lg" />
-          <a
-            href="#comments"
-            className="flex items-center gap-1.5 text-base font-medium text-foreground hover:text-accent"
-          >
-            <CommentCountBadge initialCount={card.comment_count} />
-          </a>
-        </div>
       </div>
 
       <div className="mt-4 flex items-center justify-center gap-2 border-y border-border py-3">
         <ShareButtons url={url} title={card.headline} />
-        <EmbedButton slug={card.slug} siteUrl={getSiteUrl()} />
       </div>
 
       <div className="mt-6">
-        <ArticleReaderLauncher cards={allCards} startIndex={cardIndex} />
+        <ArticleReaderLauncher cards={[card, ...related]} startIndex={0} />
       </div>
 
-      <div id="comments" className="mt-10 scroll-mt-28">
-        <h2 className="mb-4 text-lg font-semibold text-foreground">Comments</h2>
-        <Comments term={card.slug} />
-      </div>
+      <section className="mt-10">
+        <h2 className="mb-4 text-lg font-semibold text-foreground">More stories</h2>
+        <div className="grid gap-x-4 sm:grid-cols-3">
+          {related.slice(0, RELATED_SHOWN).map((c) => (
+            <NewsCard key={c.id} card={c} />
+          ))}
+        </div>
+      </section>
+
+      <Comments term={card.slug} />
     </div>
   );
 }
