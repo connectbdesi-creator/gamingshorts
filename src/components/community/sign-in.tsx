@@ -78,7 +78,8 @@ export function SignIn({ label = "Sign in with Google" }: { label?: string }) {
           {step === "loading" ? "Loading…" : label}
         </button>
       )}
-      <div ref={box} />
+      {/* Without this, browsers paint a white box behind Google's button on the dark theme. */}
+      <div ref={box} style={{ colorScheme: "light" }} />
       {error && <p role="alert" className="mt-2 text-sm font-semibold text-accent">{error}</p>}
     </div>
   );
