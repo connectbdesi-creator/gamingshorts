@@ -2243,7 +2243,7 @@
       "https://media.rawg.io/media/screenshots/8ce/8ce4e7bb82a54f2580d85c8be56a653c.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-09T07:36:50.471Z"
+    "fetched_at": "2026-12-23T21:02:33.222Z"
   },
   {
     "slug": "tides-of-annihilation",
@@ -2903,7 +2903,7 @@
       "https://media.rawg.io/media/screenshots/978/978bc4a870fdc0d9c1d4e553a429efbd_tpwSd3n.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-29T13:53:02.682Z"
+    "fetched_at": "2026-12-23T21:02:22.153Z"
   },
   {
     "slug": "dark-souls",
@@ -3567,7 +3567,7 @@
       "https://media.rawg.io/media/screenshots/d69/d69eb749a78f58e238bb7973c108382c.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-31T17:51:51.917Z"
+    "fetched_at": "2026-12-23T21:02:22.842Z"
   },
   {
     "slug": "world-of-warcraft",
@@ -3714,25 +3714,30 @@
     "slug": "fateextra-record",
     "name": "Fate/Extra Record",
     "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/947/9478fca3933e32465b8b155729f0281c.jpg",
-    "released": null,
+    "background_image": "https://media.rawg.io/media/screenshots/47f/47f31d81b54f801f61c350c82aea5bd4.jpg",
+    "released": "2027-01-28",
     "developers": [],
     "publishers": [],
     "genres": [
       "Action",
       "RPG"
     ],
-    "platforms": [],
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "PlayStation 4",
+      "Nintendo Switch"
+    ],
     "screenshots": [
-      "https://media.rawg.io/media/screenshots/b64/b64a3079a873ec2f1c0860c81357fae7.jpg",
-      "https://media.rawg.io/media/screenshots/d59/d59bca4087ed7c07bfb33f6d5d387e2e.jpg",
-      "https://media.rawg.io/media/screenshots/6c1/6c1a807c029bdf90a682cc1341c03871.jpg",
-      "https://media.rawg.io/media/screenshots/8a5/8a5b33bedb027a9b46d84097cd6530a3.jpg",
-      "https://media.rawg.io/media/screenshots/4d9/4d9b4970887d14d3145d3945d1c03f48.jpg",
-      "https://media.rawg.io/media/screenshots/a91/a91c113beac0530b9d6fb34bd721f080.jpg"
+      "https://media.rawg.io/media/screenshots/55a/55ae2f956a6b73d750c9446b00c34b69.jpg",
+      "https://media.rawg.io/media/screenshots/c85/c8580ae37c9bd3a2263c9a1ef39c3538.jpg",
+      "https://media.rawg.io/media/screenshots/a5c/a5ce7ab8980d220e8b27648aa02ec1fc.jpg",
+      "https://media.rawg.io/media/screenshots/6a7/6a724397913881579e8d3855d2034f1d.jpg",
+      "https://media.rawg.io/media/screenshots/3f5/3f567b901c6b77eb7512acbefe9a9a89.jpg",
+      "https://media.rawg.io/media/screenshots/7e0/7e0b233d640ac19dad458c8fffa98f53.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-01T06:07:37.559Z"
+    "fetched_at": "2026-12-23T21:02:23.971Z"
   },
   {
     "slug": "wonder-woman",
@@ -4204,7 +4209,7 @@
     "name": "Cronos: Lazarus",
     "description": null,
     "background_image": "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg",
-    "released": null,
+    "released": "2026-12-03",
     "developers": [],
     "publishers": [],
     "genres": [
@@ -4222,13 +4227,13 @@
       "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-02T12:08:36.560Z"
+    "fetched_at": "2026-12-23T21:02:24.780Z"
   },
   {
     "slug": "tomb-raider-legacy-of-atlantis",
     "name": "Tomb Raider: Legacy of Atlantis",
     "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/800/80071c998f39d56db9e18d27fd558b97.jpg",
+    "background_image": "https://media.rawg.io/media/games/c2b/c2b8a3ef89b3edd35c1804dc0d68d7bb.jpg",
     "released": "2027-02-12",
     "developers": [],
     "publishers": [],
@@ -4241,10 +4246,13 @@
       "Xbox Series S/X"
     ],
     "screenshots": [
-      "https://media.rawg.io/media/screenshots/800/80071c998f39d56db9e18d27fd558b97.jpg"
+      "https://media.rawg.io/media/screenshots/170/170814188bccbba7f01e9ceb2a4851ef.jpg",
+      "https://media.rawg.io/media/screenshots/592/592ec8a5c2a2d631782a0272453a1563.jpg",
+      "https://media.rawg.io/media/screenshots/9c8/9c8fce6e814a2be1abf263694519b660.jpg",
+      "https://media.rawg.io/media/screenshots/325/325fad0830b1f6ee130bde43bc44ccbf.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-02T14:09:42.450Z"
+    "fetched_at": "2026-12-23T21:02:25.674Z"
   },
   {
     "slug": "sleeping-dogs",
@@ -4558,8 +4566,8 @@
     "slug": "until-dawn-2",
     "name": "Until Dawn 2",
     "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/984/9844663f1c966cecc686b9cd2b4df10d.jpg",
-    "released": null,
+    "background_image": "https://media.rawg.io/media/games/145/145c294309a243d11c95f176e29e62e0.jpg",
+    "released": "2027-01-28",
     "developers": [],
     "publishers": [],
     "genres": [
@@ -4572,7 +4580,7 @@
       "https://media.rawg.io/media/screenshots/984/9844663f1c966cecc686b9cd2b4df10d.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-03T13:55:54.753Z"
+    "fetched_at": "2026-12-23T21:02:26.329Z"
   },
   {
     "slug": "destiny",
@@ -4669,7 +4677,7 @@
       "https://media.rawg.io/media/screenshots/436/4360a3bf87b28931fc34554e0124f079.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-03T14:25:09.148Z"
+    "fetched_at": "2026-12-23T21:02:26.881Z"
   },
   {
     "slug": "borderlands-4",
@@ -4718,7 +4726,7 @@
       "https://media.rawg.io/media/screenshots/dd4/dd48c3927a02fcae0ca1a6aa82593df3.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-03T16:52:14.207Z"
+    "fetched_at": "2026-12-23T21:02:27.950Z"
   },
   {
     "slug": "digimon-story-time-stranger",
@@ -4759,7 +4767,7 @@
     "platforms": [],
     "screenshots": [],
     "stores": [],
-    "fetched_at": "2026-09-03T18:37:34.359Z"
+    "fetched_at": "2026-12-23T21:02:28.573Z"
   },
   {
     "slug": "final-fantasy-7-revelation",
@@ -4779,10 +4787,15 @@
       "Nintendo Switch"
     ],
     "screenshots": [
-      "https://media.rawg.io/media/screenshots/bd6/bd6f13e500300836b12916ff162c87cb.jpg"
+      "https://media.rawg.io/media/screenshots/bd6/bd6f13e500300836b12916ff162c87cb.jpg",
+      "https://media.rawg.io/media/screenshots/400/4005f3502d152b6a3e1fb6c82dcc0cd1.jpg",
+      "https://media.rawg.io/media/screenshots/777/777a1d7107957d65a65d3a4fbf379f35_zIyL33H.jpg",
+      "https://media.rawg.io/media/screenshots/603/603a3ecac03ff0353b2f93b0fe501a73.jpg",
+      "https://media.rawg.io/media/screenshots/3f8/3f8cca002af892fe72bceaac0727eda4.jpg",
+      "https://media.rawg.io/media/screenshots/b1e/b1e1faf6f5741749b19bd9cb6748db5b.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-03T18:37:40.986Z"
+    "fetched_at": "2026-12-23T21:02:29.278Z"
   },
   {
     "slug": "mycopunk",
@@ -4860,7 +4873,7 @@
       "https://media.rawg.io/media/screenshots/787/787673759fb316bc1f2b117e5543f909.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-04T13:39:39.072Z"
+    "fetched_at": "2026-12-23T21:02:29.880Z"
   },
   {
     "slug": "final-fantasy-brave-exvius",
@@ -5130,7 +5143,7 @@
     ],
     "screenshots": [],
     "stores": [],
-    "fetched_at": "2026-09-05T15:22:48.304Z"
+    "fetched_at": "2026-12-23T21:02:30.545Z"
   },
   {
     "slug": "runescape",
@@ -5392,7 +5405,7 @@
       "https://media.rawg.io/media/screenshots/a4e/a4ed7cc06528f6c70a37c039e61f649f.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-07T05:38:05.791Z"
+    "fetched_at": "2026-12-23T21:02:31.502Z"
   },
   {
     "slug": "killzone",
@@ -5780,12 +5793,25 @@
     "developers": [],
     "publishers": [],
     "genres": [
-      "Action"
+      "Indie",
+      "Adventure",
+      "Action",
+      "RPG"
     ],
-    "platforms": [],
-    "screenshots": [],
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/55e/55ea3acc81e2c46aa2ce6ab12bfaf1b0.jpg",
+      "https://media.rawg.io/media/screenshots/56f/56ff7ab99fd56381c1ea7e16930ac888.jpg",
+      "https://media.rawg.io/media/screenshots/44b/44b93905cf0c5ef7478f2f62235fb099.jpg",
+      "https://media.rawg.io/media/screenshots/3ac/3ace5cec448b85584a95658dbd870dd9.jpg",
+      "https://media.rawg.io/media/screenshots/f1b/f1b45a6f3a0b4d88432c246f47bfa50f.jpg"
+    ],
     "stores": [],
-    "fetched_at": "2026-09-08T15:09:48.583Z"
+    "fetched_at": "2026-12-23T21:02:32.199Z"
   },
   {
     "slug": "call-of-duty-2",
@@ -5971,7 +5997,7 @@
       "https://media.rawg.io/media/screenshots/11b/11b89c4c459bd7f8bb118907bcb96af0.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-09T11:40:04.123Z"
+    "fetched_at": "2026-12-23T21:02:33.981Z"
   },
   {
     "slug": "pokemon-sword-and-shield",
@@ -6269,7 +6295,7 @@
       "https://media.rawg.io/media/screenshots/e43/e43b547155e69d9f3df4c243d238a0a3.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-09T17:37:09.741Z"
+    "fetched_at": "2026-12-23T21:02:34.588Z"
   },
   {
     "slug": "destiny-2",
@@ -6346,7 +6372,7 @@
     ],
     "screenshots": [],
     "stores": [],
-    "fetched_at": "2026-09-09T19:38:44.503Z"
+    "fetched_at": "2026-12-23T21:02:35.330Z"
   },
   {
     "slug": "fatal-fury-city-of-the-wolves",
@@ -6558,7 +6584,7 @@
     ],
     "screenshots": [],
     "stores": [],
-    "fetched_at": "2026-09-10T11:54:11.797Z"
+    "fetched_at": "2026-12-23T21:02:36.028Z"
   },
   {
     "slug": "age-of-empires-3-definitive-edition",
@@ -6607,7 +6633,7 @@
       "https://media.rawg.io/media/screenshots/9fb/9fb9923b79626161f4721b672a9b47d5.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-10T19:55:14.023Z"
+    "fetched_at": "2026-12-23T21:02:36.783Z"
   },
   {
     "slug": "metal-gear",
@@ -9302,7 +9328,7 @@
       "https://media.rawg.io/media/screenshots/c9a/c9a2f66e3f837076786c6f60aee41ce3.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-21T09:37:41.789Z"
+    "fetched_at": "2026-12-23T21:02:37.749Z"
   },
   {
     "slug": "x-men",
@@ -10165,7 +10191,7 @@
       "https://media.rawg.io/media/screenshots/e9c/e9ca169ff83e253d32ce61170043e27e.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-24T21:38:46.211Z"
+    "fetched_at": "2026-12-23T21:02:38.498Z"
   },
   {
     "slug": "star-wars-galactic-racer",
@@ -10367,7 +10393,7 @@
       "https://media.rawg.io/media/screenshots/abb/abb5e0169fec031b797173ee0a1c36ad.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-25T13:40:25.688Z"
+    "fetched_at": "2026-12-23T21:02:47.542Z"
   },
   {
     "slug": "tokyo-xtreme-racer",
@@ -10449,7 +10475,7 @@
       "https://media.rawg.io/media/screenshots/7f2/7f2b647a659c31514b1dada87193f6c5.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-25T15:38:18.310Z"
+    "fetched_at": "2026-12-23T21:02:49.307Z"
   },
   {
     "slug": "fable-legends",
@@ -10475,7 +10501,7 @@
       "https://media.rawg.io/media/screenshots/d5f/d5f8e998c29a7145d54e1c0b2e915ae8.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-09-25T16:07:23.549Z"
+    "fetched_at": "2026-12-23T21:02:50.359Z"
   },
   {
     "slug": "astro-bot",
@@ -22651,5 +22677,386 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-23T15:27:09.187Z"
+  },
+  {
+    "slug": "brotato",
+    "name": "Brotato",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/ed8/ed8a780ca2d64dcd38f8ff3bcecf050a.jpg",
+    "released": "2022-09-27",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Casual",
+      "Indie",
+      "Action",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "macOS",
+      "Linux"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/777/777335ba50c29af00fb75b860079c80c.jpg",
+      "https://media.rawg.io/media/screenshots/b05/b05bd8d32f2c265567102ceb79a17935.jpg",
+      "https://media.rawg.io/media/screenshots/f80/f802c85d212a07da732c80db41984dca.jpg",
+      "https://media.rawg.io/media/screenshots/6cb/6cb3d259bac4252481a3ae93dbfd4e23.jpg",
+      "https://media.rawg.io/media/screenshots/ed8/ed8a780ca2d64dcd38f8ff3bcecf050a.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T21:01:52.128Z"
+  },
+  {
+    "slug": "final-fantasy-14",
+    "name": "Final Fantasy XIV",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/8f7/8f73b974f60a58362532440e9183188c.jpg",
+    "released": "2010-09-30",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Massively Multiplayer",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation 3"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/354/35467301174318349f20e36612aa7f11.jpg",
+      "https://media.rawg.io/media/screenshots/3ce/3ce468691fcb5eb3b9013b94e94c34e1.jpg",
+      "https://media.rawg.io/media/screenshots/55f/55f4b1c495c74828da32f81463efafa3.jpg",
+      "https://media.rawg.io/media/screenshots/301/301c42e44ffa51a10e7e60b76029e833.jpg",
+      "https://media.rawg.io/media/screenshots/7ac/7acdc7db26d7e94c5a5e07cd615d6eef.jpg",
+      "https://media.rawg.io/media/screenshots/b7b/b7b251629c267863beca8b32c7ece561.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T21:01:52.884Z"
+  },
+  {
+    "slug": "star-wars-kotor-2",
+    "name": "Star Wars KOTOR II",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/45f/45ffc233ee58999c7d0fe176d4bb3cee.jpg",
+    "released": "2018-04-23",
+    "developers": [],
+    "publishers": [],
+    "genres": [],
+    "platforms": [
+      "Xbox One"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/da5/da5a9b46eb456f8c8400388190fbf9b2.jpg",
+      "https://media.rawg.io/media/screenshots/399/399c13746cdfcfb2f0a58f4fbef3b88c.jpg",
+      "https://media.rawg.io/media/screenshots/fd7/fd73e130c002f028d96710aae2c57e3f.jpg",
+      "https://media.rawg.io/media/screenshots/b66/b663a4e651b1aba8dfc6681eb4d7b018.jpg",
+      "https://media.rawg.io/media/screenshots/a05/a05fcfb7a7acc8c1e8933471b0579b3d.jpg",
+      "https://media.rawg.io/media/screenshots/60a/60a07a9a048f1b7abad9ea4ef7978bee.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T21:01:53.382Z"
+  },
+  {
+    "slug": "the-legend-of-zelda-a-link-to-the-past",
+    "name": "The Legend of Zelda: A Link to the Past",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/087/08727beb32c364d30e8b2a1aa8595f8e.jpg",
+    "released": "1991-11-21",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "platforms": [
+      "Nintendo Switch",
+      "Nintendo 3DS",
+      "Wii U",
+      "Wii",
+      "Game Boy Advance",
+      "SNES"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/6b9/6b95d7910d73bccfcbfc6e4320a9a7bc.jpg",
+      "https://media.rawg.io/media/screenshots/4d1/4d15cc7dd7c52d91b8977cb8d2eeeee4.jpg",
+      "https://media.rawg.io/media/screenshots/356/3562bd0826e570e38654ab3c7db2bb15.jpg",
+      "https://media.rawg.io/media/screenshots/0a4/0a44cffe293f45d0afadf5374f2699f7.jpg",
+      "https://media.rawg.io/media/screenshots/72e/72edd98f79c53067e61e72a465ee8566.jpg",
+      "https://media.rawg.io/media/screenshots/333/333fae9eb69f9f56639f0de9ac0315ee.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T21:01:54.271Z"
+  },
+  {
+    "slug": "american-truck-simulator",
+    "name": "American Truck Simulator",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/135/135a00cf33b0c860fcb366747e95b89b.jpg",
+    "released": "2016-02-02",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Indie",
+      "Simulation"
+    ],
+    "platforms": [
+      "PC",
+      "macOS",
+      "Linux"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/9a9/9a9479dc9dcbb7d61dea813b23ae6cce.jpg",
+      "https://media.rawg.io/media/screenshots/688/688b783bdebf6338ce3fa89b03c69cfe.jpg",
+      "https://media.rawg.io/media/screenshots/c3c/c3c4a0b57fd9ad6cfde030b867caaa26.jpg",
+      "https://media.rawg.io/media/screenshots/6bd/6bd81bee0bd00852589c2337aea92c25.jpg",
+      "https://media.rawg.io/media/screenshots/cab/cab03797b6e84b32e1cd44c6b87275e7.jpg",
+      "https://media.rawg.io/media/screenshots/ebd/ebdd1966b383228db01dea22b2d98bc4.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T21:01:55.444Z"
+  },
+  {
+    "slug": "vampire-therapist",
+    "name": "Vampire Therapist",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/36e/36efc81338c5c1f3a7e63e7eb12e372f.jpg",
+    "released": "2024-07-17",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Indie",
+      "Simulation"
+    ],
+    "platforms": [
+      "PC",
+      "macOS",
+      "Linux"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/8fe/8fe5c77ebc6d48eb3d2ec2a5e0058b23.jpg",
+      "https://media.rawg.io/media/screenshots/9c0/9c0750df10b3ae033a3f3d7cdfd52c1c.jpg",
+      "https://media.rawg.io/media/screenshots/1be/1be4dadad8c6b1ef4555fd8171fe376f.jpg",
+      "https://media.rawg.io/media/screenshots/511/511a329e498db8d2faae07b33319f98c.jpg",
+      "https://media.rawg.io/media/screenshots/39d/39da9d852164a1cdbb8cc95a431f11ef.jpg",
+      "https://media.rawg.io/media/screenshots/3f8/3f8fe8e1ef7550546fdab822e55bfd1a.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T21:01:56.808Z"
+  },
+  {
+    "slug": "jurassic-park-survival",
+    "name": "Jurassic Park: Survival",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/19b/19b3a3bdf6100ee6b8eaaf8d9a7bc112.jpg",
+    "released": null,
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/19b/19b3a3bdf6100ee6b8eaaf8d9a7bc112.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T21:02:02.129Z"
+  },
+  {
+    "slug": "star-fox",
+    "name": "Star Fox",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/bac/bacf2182d40d3785051a2161f7a3aa84.jpg",
+    "released": "2026-06-25",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Action"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "screenshots": [],
+    "stores": [],
+    "fetched_at": "2026-12-23T21:02:05.148Z"
+  },
+  {
+    "slug": "feed-the-scorchpot",
+    "name": "Feed the Scorchpot",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/54b/54bbbf4f33776916b27185024aeefa9c.jpg",
+    "released": "2026-08-19",
+    "developers": [],
+    "publishers": [],
+    "genres": [],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/01e/01e80e855f42981ef110504dfb3dc448.jpg",
+      "https://media.rawg.io/media/screenshots/572/57292d942be8ce131026d6b2e68c9192.jpg",
+      "https://media.rawg.io/media/screenshots/587/58782792c653a5d9ea4c700b900bb165.jpg",
+      "https://media.rawg.io/media/screenshots/5c6/5c69f61bb18aceb134870af562e1e195.jpg",
+      "https://media.rawg.io/media/screenshots/067/0675f721cb8b0258cd0416dfacb6a971.jpg",
+      "https://media.rawg.io/media/screenshots/54b/54bbbf4f33776916b27185024aeefa9c.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T21:02:06.011Z"
+  },
+  {
+    "slug": "fugitive",
+    "name": "Fugitive",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/24e/24e718cc0505e74d7597c9b4974d969e.jpg",
+    "released": "2017-02-27",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Shooter",
+      "Platformer"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/ef7/ef77539eaa8c2a4336b57d474633bac8.jpg",
+      "https://media.rawg.io/media/screenshots/f4a/f4af3811d563edd1360c52ffae5c0303.jpg",
+      "https://media.rawg.io/media/screenshots/24e/24e718cc0505e74d7597c9b4974d969e.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T21:02:11.008Z"
+  },
+  {
+    "slug": "warhounds",
+    "name": "Warhounds",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/03c/03ca1537eb5cc338d20138c9924d8990.jpg",
+    "released": "2026-08-10",
+    "developers": [],
+    "publishers": [],
+    "genres": [],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/09b/09b1e2d2838cd092af2fecd43ea5f725.jpg",
+      "https://media.rawg.io/media/screenshots/907/9071c34b8849d03e1f5db7cc1d45f75b.jpg",
+      "https://media.rawg.io/media/screenshots/cf2/cf28bffd568016abfef52abf5b7fa4dc.jpg",
+      "https://media.rawg.io/media/screenshots/260/2603811dfb7aa5e2f5c2c66ca0f9ad00.jpg",
+      "https://media.rawg.io/media/screenshots/ae8/ae84d79d9d626a36818a125889f5222d.jpg",
+      "https://media.rawg.io/media/screenshots/e00/e001484e7589894366969502a53c477d.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T21:02:11.438Z"
+  },
+  {
+    "slug": "ancient-dungeon-vr",
+    "name": "Ancient Dungeon VR",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/5dc/5dc78d6dc7f93940d789a9ded5bab348.jpg",
+    "released": null,
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Indie",
+      "Adventure",
+      "Action",
+      "RPG"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/c9b/c9bf29486ddc3ea04852e5b518766504.jpg",
+      "https://media.rawg.io/media/screenshots/b3a/b3a7897dc26f24a531968551e49d9a19.jpg",
+      "https://media.rawg.io/media/screenshots/af7/af7f243cac443263bea82114ae91a555.jpg",
+      "https://media.rawg.io/media/screenshots/940/940988fce5e0a6e37a95f89a85c50ac0.jpg",
+      "https://media.rawg.io/media/screenshots/320/320b39dce0c87db237995b1d39ef86be.jpg",
+      "https://media.rawg.io/media/screenshots/2f1/2f1b63b94a0caff1f52c1d65f6c3381c.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T21:02:13.176Z"
+  },
+  {
+    "slug": "cthulhu",
+    "name": "cthulhu",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/501/501b86ae41bde6032029d35c30328aee.jpg",
+    "released": "2018-08-19",
+    "developers": [],
+    "publishers": [],
+    "genres": [],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/501/501b86ae41bde6032029d35c30328aee.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T21:02:16.786Z"
+  },
+  {
+    "slug": "spongebob-squarepants-battle-for-bikini-bottom-rehydrated",
+    "name": "SpongeBob SquarePants: Battle for Bikini Bottom — Rehydrated",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/793/79307648580a262f6cac402c3007efe0.jpg",
+    "released": "2020-06-23",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Family",
+      "Platformer",
+      "Adventure",
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "PlayStation 4",
+      "Nintendo Switch",
+      "iOS",
+      "Android"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/cb6/cb6d428ab55b3af5f1b6016d6d82795e.jpg",
+      "https://media.rawg.io/media/screenshots/ab7/ab70ac3a91f590907e75e3ebede374c0.jpg",
+      "https://media.rawg.io/media/screenshots/ab5/ab5df64c3a9524107fd367fa8c046834.jpg",
+      "https://media.rawg.io/media/screenshots/353/353312237703a60f5a44b946fc79f0a4.jpg",
+      "https://media.rawg.io/media/screenshots/92e/92e229c28bd8b424b80bc2f937ffad44.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T21:02:20.292Z"
+  },
+  {
+    "slug": "dungeons-of-eternity",
+    "name": "Dungeons of Eternity",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/8f9/8f9170f3e53d5daa26198271798bfdd7.jpg",
+    "released": "2025-09-11",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Indie",
+      "Adventure",
+      "Action",
+      "RPG"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/cb1/cb1333436bf121ed612a81ebe7c6a3e3.jpg",
+      "https://media.rawg.io/media/screenshots/424/424a515bdea4bb3c7990733e02cd122b.jpg",
+      "https://media.rawg.io/media/screenshots/4aa/4aaa14a80b3f917b568e5117e12f4dc0.jpg",
+      "https://media.rawg.io/media/screenshots/45f/45fa6efe1127cda3f0f8f45345b3cdbd.jpg",
+      "https://media.rawg.io/media/screenshots/c4e/c4e97b0f4a9b4b8a92949ffe2ed0b47c.jpg",
+      "https://media.rawg.io/media/screenshots/85c/85c0edd3fe9c2f731c31b195ee3bb19f.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T21:02:21.683Z"
   }
 ]
