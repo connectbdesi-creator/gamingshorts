@@ -13,7 +13,7 @@ import { GameQuestions } from "@/components/games/game-questions";
 import { ComingUp } from "@/components/home/coming-up";
 import { JsonLd } from "@/components/seo/json-ld";
 import { getAllCards, LIST_LIMIT } from "@/lib/cards";
-import { getGameInfo, getUndatedGames, getUpcomingGames, isRatable } from "@/lib/game-info";
+import { getGameInfo, getUndatedGames, getUpcomingGames, getUpcomingPorts, isRatable } from "@/lib/game-info";
 import { getGameQuestions, type GameQuestion } from "@/lib/game-questions";
 import { getGameIndex } from "@/lib/games";
 import { isGameIndexable, NOINDEX } from "@/lib/indexing";
@@ -30,7 +30,7 @@ type Props = { params: Promise<{ slug: string }> };
 export function generateStaticParams() {
   const slugs = new Set([
     ...getGameIndex(getAllCards()).map((g) => g.slug),
-    ...[...getUpcomingGames(), ...getUndatedGames()].map((g) => g.slug),
+    ...[...getUpcomingGames(), ...getUpcomingPorts(), ...getUndatedGames()].map((g) => g.slug),
   ]);
   return Array.from(slugs, (slug) => ({ slug }));
 }
