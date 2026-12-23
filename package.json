@@ -9,6 +9,7 @@
     "lint": "eslint",
     "test": "tsx --test scripts/**/*.test.ts",
     "ingest": "tsx scripts/ingest/run.ts",
+    "feeds": "tsx scripts/ingest/check-feeds.ts",
     "review": "tsx scripts/review.ts"
   },
   "dependencies": {
