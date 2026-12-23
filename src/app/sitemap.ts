@@ -37,6 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: newest((c) => c.published_at.startsWith(month)),
       priority: 0.3,
     })),
+    { url: `${base}/app`, changeFrequency: "monthly", priority: 0.4 },
     { url: `${base}/about`, changeFrequency: "monthly", priority: 0.3 },
     { url: `${base}/contact`, changeFrequency: "monthly", priority: 0.3 },
     { url: `${base}/privacy-policy`, changeFrequency: "yearly", priority: 0.2 },

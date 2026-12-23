@@ -59,7 +59,7 @@ export function loadSession(): Promise<void> {
   return request;
 }
 
-function mayBeSignedIn(): boolean {
+export function mayBeSignedIn(): boolean {
   try {
     return localStorage.getItem(SIGNED_IN_KEY) !== null;
   } catch {

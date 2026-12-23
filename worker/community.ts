@@ -27,6 +27,8 @@ import {
   type PageVote,
   type Profile,
 } from "@/types/community";
+import { MAX_FOLLOWED_GAMES } from "@/types/alerts";
+import { countOpened, saveAlerts, takeAlert } from "./alerts";
 import type { Env } from "./env";
 import { verifyGoogleToken } from "./google";
 import { getPushKey, isPushEndpoint } from "./push";
@@ -36,7 +38,6 @@ const SESSION_DAYS = 30;
 const COMMENTS_PER_DAY = 20;
 const TIPS_PER_DAY = 5;
 const REPORTS_TO_HIDE = 3;
-const MAX_FOLLOWED_GAMES = 200;
 const MAX_FOLLOWED_USERS = 500;
 const MAX_PAGE_STATS = 1000;
 const MAX_PAGE_VOTES = 1000;
@@ -570,6 +571,16 @@ async function getNotifications(env: Env, user: UserRow): Promise<Response> {
   return json({ notifications });
 }
 
+/** Story alerts work without an account: the endpoint is a secret that only this browser and we know. */
+async function handleAlerts(env: Env, endpoint: string, body: Record<string, unknown>): Promise<Response> {
+  const browser = String(body.endpoint ?? "");
+  if (!isPushEndpoint(browser)) throw new ApiError(400, "This browser's notifications aren't supported.");
+  if (endpoint === "POST /alerts/next") return json({ alert: await takeAlert(env.DB, browser) });
+  if (endpoint === "POST /alerts/opened") await countOpened(env.DB, browser);
+  else await saveAlerts(env.DB, browser, body);
+  return json({});
+}
+
 async function savePushSubscription(env: Env, user: UserRow, body: Record<string, unknown>): Promise<Response> {
   const endpoint = String(body.endpoint ?? "");
   if (body.on === false) {
@@ -725,6 +736,9 @@ async function route(request: Request, env: Env): Promise<Response> {
   if (endpoint === "GET /stats") return getPageStats(env);
   if (endpoint === "GET /discussed") return getMostDiscussed(env);
 
+  if (endpoint === "GET /push") return json({ key: (await getPushKey(env.DB)).publicKey });
+  if (["POST /alerts", "POST /alerts/next", "POST /alerts/opened"].includes(endpoint)) return handleAlerts(env, endpoint, body);
+
   const user = await getUser(env, request);
   switch (endpoint) {
     case "GET /me":
@@ -753,8 +767,6 @@ async function route(request: Request, env: Env): Promise<Response> {
     case "POST /notifications/read":
       await env.DB.prepare("UPDATE notifications SET read_at = ? WHERE user_id = ? AND read_at IS NULL").bind(now(), user.id).run();
       return json({});
-    case "GET /push":
-      return json({ key: (await getPushKey(env.DB)).publicKey });
     case "POST /push":
       return savePushSubscription(env, user, body);
     case "GET /me/votes":

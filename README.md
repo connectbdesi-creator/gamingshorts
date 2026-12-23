@@ -44,6 +44,8 @@ Comments, profiles, followed games, top commenters and tips run on one Cloudflar
 - **Player reviews** are comments with stars, one per member and game, open once a game is out (`isRatable`).
 - **AI moderator:** the "GamersHUD AI" account, always marked as AI. What it may answer, and how: `docs/moderator.md`.
 - **Notifications** for replies show in the header, and as browser notifications for members who turn them on (`worker/push.ts`).
+- **Story alerts** need no account: the day's top story, or stories about followed games, sent between 8 AM and 10 PM the reader's time (`worker/alerts.ts`). Readers turn them on at `/app`, which also explains how to install the site as an app. The Worker compares `/alerts.json` with the stories it has seen, so publish a batch in one push. Correcting a published story alerts nobody, as long as its `id` stays the same. `SELECT * FROM alert_days` shows how many were sent and opened.
+- **Limits:** a free Worker can send 40 notifications every five minutes, about 480 an hour. Past roughly 3,000 subscribers, move to the paid plan and raise `PUSHES_PER_RUN`.
 - **Points** are worked out from comments, upvotes and tips by the `point_events` view, so nothing can drift out of step.
 
 How it was set up:

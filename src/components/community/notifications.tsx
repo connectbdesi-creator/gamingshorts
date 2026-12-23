@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { AlertSwitches } from "@/components/alerts/alert-switches";
 import { CommentList } from "@/components/community/comment-list";
 import { SignIn } from "@/components/community/sign-in";
 import { SECONDARY_BUTTON } from "@/components/community/styles";
@@ -11,8 +12,15 @@ import type { Me, Notification } from "@/types/community";
 export function Notifications() {
   const { status, me } = useSession();
   if (status === "loading") return <p className="text-sm text-foreground-muted">Loading…</p>;
-  if (!me) return <SignIn label="Sign in to see your notifications" />;
-  return <Replies key={me.id} me={me} />;
+  return (
+    <div className="flex flex-col gap-10">
+      {me ? <Replies key={me.id} me={me} /> : <SignIn label="Sign in to see replies to your comments" />}
+      <section>
+        <h2 className="headline mb-3 text-2xl text-foreground">Story alerts</h2>
+        <AlertSwitches />
+      </section>
+    </div>
+  );
 }
 
 function Replies({ me }: { me: Me }) {

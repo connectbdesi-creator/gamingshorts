@@ -2,49 +2,12 @@
 
 import { useSyncExternalStore } from "react";
 import { api, setMe, useSession } from "@/lib/community";
+import { createStoredValue } from "@/lib/stored-value";
 import type { FollowedGame, Me } from "@/types/community";
 
 // Members' followed games live in their account; everyone else's stay in this browser.
-const KEY = "followed-games";
 const NONE: FollowedGame[] = [];
-const listeners = new Set<() => void>();
-let lastRaw: string | null = null;
-let lastValue = NONE;
-
-function read(): FollowedGame[] {
-  let raw: string | null = null;
-  try {
-    raw = localStorage.getItem(KEY);
-  } catch {
-    // Storage is blocked: behave as if nothing is followed.
-  }
-  if (raw === lastRaw) return lastValue;
-  lastRaw = raw;
-  try {
-    lastValue = raw ? (JSON.parse(raw) as FollowedGame[]) : NONE;
-  } catch {
-    lastValue = NONE;
-  }
-  return lastValue;
-}
-
-function write(games: FollowedGame[]) {
-  try {
-    localStorage.setItem(KEY, JSON.stringify(games));
-  } catch {
-    return;
-  }
-  listeners.forEach((listener) => listener());
-}
-
-function subscribe(listener: () => void) {
-  listeners.add(listener);
-  window.addEventListener("storage", listener);
-  return () => {
-    listeners.delete(listener);
-    window.removeEventListener("storage", listener);
-  };
-}
+const { read, write, subscribe, readEmpty } = createStoredValue("followed-games", NONE);
 
 function toggled(games: FollowedGame[], game: FollowedGame): FollowedGame[] {
   return games.some((g) => g.slug === game.slug)
@@ -74,7 +37,7 @@ export async function moveGamesToAccount(me: Me) {
 
 export function useFollowedGames() {
   const { me } = useSession({ onlyIfReturning: true });
-  const local = useSyncExternalStore(subscribe, read, () => NONE);
+  const local = useSyncExternalStore(subscribe, read, readEmpty);
   const games = me ? me.games : local;
 
   function toggle(game: FollowedGame) {

@@ -1,6 +1,7 @@
+import { sendStoryAlerts } from "./alerts";
 import { handleCommunity } from "./community";
 import type { Env } from "./env";
-import { pushNewReplies } from "./push";
+import { PUSHES_PER_RUN, pushNewReplies } from "./push";
 
 // Static pages are served without running this: only /api/* gets here (wrangler.jsonc).
 export default {
@@ -23,6 +24,7 @@ export default {
 
   // Every few minutes (wrangler.jsonc).
   async scheduled(_event, env) {
-    await pushNewReplies(env.DB);
+    const sent = await pushNewReplies(env.DB);
+    await sendStoryAlerts(env, PUSHES_PER_RUN - sent);
   },
 } satisfies ExportedHandler<Env>;
