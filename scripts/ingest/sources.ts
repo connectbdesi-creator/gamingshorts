@@ -46,7 +46,6 @@ export const RSS_SOURCES: RssSource[] = [
   // Official sources
   { name: "PlayStation Blog", url: "https://blog.playstation.com/feed/" },
   { name: "Xbox Wire", url: "https://news.xbox.com/en-us/feed/" },
-  { name: "Steam", url: "https://store.steampowered.com/feeds/news.xml", defaultCategory: "deals" },
 
   // Trade / industry
   { name: "GamesIndustry.biz", url: "https://www.gamesindustry.biz/feed", defaultCategory: "industry" },

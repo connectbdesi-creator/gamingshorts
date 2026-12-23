@@ -8,7 +8,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: `${SITE_NAME}: ${SITE_TAGLINE}`,
     short_name: SITE_NAME,
     description:
-      "Video game news, reviews, patches and deals in 60 words or fewer.",
+      "Video game news, releases, reviews and updates in 60 words or fewer.",
     start_url: "/",
     display: "standalone",
     background_color: "#12152b",

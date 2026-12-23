@@ -25,7 +25,7 @@ Settings are described in `.env.example`; all are optional except `NEXT_PUBLIC_S
 
 - Never delete a published story: its address is permanent.
 - Never show a news outlet's photo. Stories use the game's picture from RAWG, or our own artwork when there is none (`src/components/media/story-art.tsx`). The footer must keep its RAWG credit link.
-- `/gta-6` states facts by hand in `src/lib/gta6.ts`. Re-check every row against its source before moving `CHECKED_ON` forward.
+- News only, for gamers in Western countries: no guides, how-tos, deals, prices or rankings. Dates and spelling follow US style.
 - Colours and type are set once, in `src/app/globals.css`. Use its tokens rather than one-off colours.
 - Use `gameSlug()` for every game name, so "GTA 6" and "Grand Theft Auto VI" share one page.
 - Put structured data on a page only through `JsonLd`, which escapes text from outside feeds.

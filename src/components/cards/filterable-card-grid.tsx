@@ -25,7 +25,7 @@ const SwipeReader = dynamic(
 
 /**
  * Client-side grid + filter + reader orchestrator used by the homepage,
- * category pages, and the deals page. Category/platform/game filtering and
+ * and the category pages. Category/platform/game filtering and
  * search all happen in-memory (no navigation) so they stay instant; opening
  * a card pushes a real history entry for its permanent /news/[slug] URL so
  * the browser back button and shared links both behave correctly, without a

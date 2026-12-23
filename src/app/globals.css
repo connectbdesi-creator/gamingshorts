@@ -28,7 +28,6 @@
   --cat-patches: #075e8c;
   --cat-industry: #565c7c;
   --cat-esports: #a02a80;
-  --cat-deals: #9c430a;
 
   /* Story artwork: the same in both themes, always under white text. */
   --art-releases: #17824c;
@@ -36,7 +35,6 @@
   --art-patches: #0f78ad;
   --art-industry: #4a559a;
   --art-esports: #a93a89;
-  --art-deals: #bd5214;
 
   /* The casing's one big corner. */
   --radius-card: 0.375rem 0.375rem 1.75rem 0.375rem;
@@ -71,7 +69,6 @@
   --cat-patches: #6cc4f2;
   --cat-industry: #b5bbd9;
   --cat-esports: #f094d2;
-  --cat-deals: #ffa066;
 }
 
 @theme inline {
@@ -94,7 +91,6 @@
   --color-cat-patches: var(--cat-patches);
   --color-cat-industry: var(--cat-industry);
   --color-cat-esports: var(--cat-esports);
-  --color-cat-deals: var(--cat-deals);
 
   --radius-card: var(--radius-card);
   --radius-chip: var(--radius-chip);

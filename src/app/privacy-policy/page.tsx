@@ -92,15 +92,6 @@ export default function PrivacyPolicyPage() {
           </p>
         </Section>
 
-        <Section title="Affiliate links">
-          <p>
-            Some cards, particularly in the Deals &amp; Sales category, may
-            contain affiliate links (e.g. to Steam, Epic, Instant Gaming,
-            Eneba, or Amazon). If you make a purchase through one of these
-            links, we may earn a commission at no extra cost to you.
-          </p>
-        </Section>
-
         <Section title="Children's privacy">
           <p>
             This site is not directed at children under 13, and we do not

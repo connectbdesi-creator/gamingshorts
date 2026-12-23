@@ -16,7 +16,7 @@ const archivo = Archivo({
 });
 
 const SITE_DESCRIPTION =
-  "Video game news, reviews, patches and deals in 60 words or fewer, each linked to the original report.";
+  "Video game news, releases, reviews and updates in 60 words or fewer, each linked to the original report.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),

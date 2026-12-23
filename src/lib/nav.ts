@@ -1,8 +1,9 @@
 export const PRIMARY_NAV = [
-  { href: "/gta-6", label: "GTA 6" },
   { href: "/trending", label: "Trending" },
+  { href: "/game/grand-theft-auto-6", label: "GTA 6" },
+  { href: "/category/releases", label: "Releases" },
   { href: "/category/reviews", label: "Reviews" },
-  { href: "/deals", label: "Deals" },
+  { href: "/category/industry", label: "Industry" },
   { href: "/release-calendar", label: "Release dates" },
 ] as const;
 

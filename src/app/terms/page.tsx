@@ -81,11 +81,9 @@ export default function TermsPage() {
 
         <Section title="Third-party links & advertising">
           <p>
-            This site contains links to third-party sites (news sources,
-            deal/affiliate links) and may display third-party advertising.
+            This site contains links to third-party sites (such as news sources) and may display third-party advertising.
             We aren&apos;t responsible for the content, accuracy, or
-            practices of those third parties. Some links may be affiliate
-            links — see our{" "}
+            practices of those third parties. See our{" "}
             <a href="/privacy-policy" className="font-medium text-accent hover:text-accent-hover">
               Privacy Policy
             </a>{" "}

@@ -41,7 +41,7 @@ export async function SiteFooter() {
               Home
             </Link>
             {PRIMARY_NAV.map((item) => (
-              <Link key={item.href} href={item.href} className="w-fit hover:text-foreground">
+              <Link key={item.href} href={item.href} prefetch={false} className="w-fit hover:text-foreground">
                 {item.label}
               </Link>
             ))}

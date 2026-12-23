@@ -10,7 +10,7 @@ import {
 import { findCopiedRun, isSameHeadline } from "./lib/copy-check";
 import { ollamaProvider } from "./providers/ollama-provider";
 import { isWorkersAiConfigured, workersAiProvider } from "./providers/workers-ai-provider";
-import { isClearlyNotGaming } from "./relevance";
+import { isClearlyNotGaming, isNotNews } from "./relevance";
 import { MAX_SUMMARY_WORDS, countWords } from "@/types/card";
 
 const provider = isWorkersAiConfigured() ? workersAiProvider : ollamaProvider;
@@ -108,6 +108,7 @@ async function draftCard(
 
 export async function summarizeArticle(article: SourceArticle): Promise<SummarizeOutcome> {
   if (isClearlyNotGaming(article)) return { status: "skipped", reason: "skip: not about games" };
+  if (isNotNews(article.title)) return { status: "skipped", reason: "skip: guide, deal or list" };
   return draftCard((feedback) => buildPrompt(article, feedback), [article]);
 }
 

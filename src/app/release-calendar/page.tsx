@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 function formatDay(released: string): string {
-  return new Date(released).toLocaleDateString("en-GB", {
+  return new Date(released).toLocaleDateString("en-US", {
     weekday: "short",
     day: "numeric",
     month: "short",

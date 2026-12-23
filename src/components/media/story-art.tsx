@@ -1,4 +1,4 @@
-import { BriefcaseBusiness, Rocket, Star, Tag, Trophy, Wrench, type LucideIcon } from "lucide-react";
+import { BriefcaseBusiness, Rocket, Star, Trophy, Wrench, type LucideIcon } from "lucide-react";
 import { RemoteImage } from "@/components/media/remote-image";
 import { getCategory, type CategorySlug } from "@/lib/categories";
 import { cn } from "@/lib/utils";
@@ -10,7 +10,6 @@ const ICONS: Record<CategorySlug, LucideIcon> = {
   patches: Wrench,
   industry: BriefcaseBusiness,
   esports: Trophy,
-  deals: Tag,
 };
 
 const LINE = "rgb(255 255 255 / 0.13)";

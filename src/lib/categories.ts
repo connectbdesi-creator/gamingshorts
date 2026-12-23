@@ -29,12 +29,6 @@ export const CATEGORIES = [
     shortLabel: "Esports",
     colorVar: "var(--color-cat-esports)",
   },
-  {
-    slug: "deals",
-    label: "Deals & Sales",
-    shortLabel: "Deals",
-    colorVar: "var(--color-cat-deals)",
-  },
 ] as const;
 
 export type CategorySlug = (typeof CATEGORIES)[number]["slug"];

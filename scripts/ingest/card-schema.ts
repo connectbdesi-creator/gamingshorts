@@ -22,8 +22,8 @@ export type SummarizeOutcome =
   | { status: "failed" };
 
 const SYSTEM_PREAMBLE = `Classify the article below for a video game news site, status:
-- "publish": substantively about video games (release, review, patch, esports, industry/business, or a game deal).
-- "skip": clearly not gaming news (movies, TV, comics, celebrity), even from a gaming outlet, even if a game is mentioned in passing.
+- "publish": news about video games: something that happened or was announced (release, review, patch, esports, industry/business).
+- "skip": not gaming news (movies, TV, comics, celebrity), even from a gaming outlet, even if a game is mentioned in passing. Also skip guides and how-tos (walkthroughs, builds, locations, codes, tips), sales, discounts and price offers, "best of" lists and rankings, and opinion pieces with no news in them.
 - "needs_review": gaming-adjacent but sensitive (arrests, harassment, protests, NSFW/leaked content, real-world violence), or genuinely ambiguous.
 
 If "publish": fill in headline, summary, category, platform_tags, hype_signal, game_label. Else: set reason, leave those null/empty.
