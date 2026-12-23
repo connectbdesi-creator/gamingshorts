@@ -94,7 +94,7 @@ export default async function GamePage({ params }: Props) {
               url,
               name: info.name,
               description: info.description ?? undefined,
-              image: info.background_image ?? undefined,
+              image: info.background_image ?? info.image?.url,
               datePublished: info.released ?? undefined,
               genre: info.genres.length > 0 ? info.genres : undefined,
               publisher: organizations(info.publishers),

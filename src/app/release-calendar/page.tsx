@@ -3,7 +3,8 @@ import Link from "next/link";
 import { RemoteImage } from "@/components/media/remote-image";
 import { getAllCards } from "@/lib/cards";
 import { formatMonth } from "@/lib/format";
-import { getUndatedGames, getUpcomingGames, smallImage } from "@/lib/game-info";
+import { kebabCase } from "@/lib/game-names";
+import { getFeaturedGames, getUndatedGames, getUpcomingGames, getUpcomingPorts, smallImage } from "@/lib/game-info";
 import { JsonLd } from "@/components/seo/json-ld";
 import { gameId, pageSchema } from "@/lib/schema";
 import { getSiteUrl, pageMetadata } from "@/lib/site";
@@ -11,7 +12,7 @@ import type { GameInfo } from "@/types/game-info";
 
 const TITLE = "Video Game Release Calendar";
 const DESCRIPTION = "Upcoming video game release dates by month for PC, PlayStation, Xbox, Nintendo Switch, mobile and VR.";
-const GAMES_IN_SCHEMA = 50;
+const GAMES_IN_SCHEMA = 100;
 
 export const metadata: Metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, pathname: "/release-calendar" });
 
@@ -27,10 +28,12 @@ function formatDay(released: string): string {
 export default function ReleaseCalendarPage() {
   const upcoming = getUpcomingGames();
   const undated = getUndatedGames();
-  /** From the game's latest story when RAWG has no picture. */
-  const picture = (game: GameInfo) => game.background_image ?? getAllCards().find((c) => c.game === game.slug && c.image)?.image?.url;
+  const featured = getFeaturedGames();
+  const listed = [...upcoming, ...getUpcomingPorts()].sort((a, b) => a.released.localeCompare(b.released));
+  /** From the game's latest story when neither RAWG nor we have one. */
+  const picture = (game: GameInfo) => game.background_image ?? game.image?.url ?? getAllCards().find((c) => c.game === game.slug && c.image)?.image?.url;
   const byMonth = new Map<string, GameInfo[]>();
-  for (const game of upcoming) {
+  for (const game of listed) {
     const month = formatMonth(game.released.slice(0, 7));
     byMonth.set(month, [...(byMonth.get(month) ?? []), game]);
   }
@@ -60,7 +63,7 @@ export default function ReleaseCalendarPage() {
       />
       <h1 className="headline text-4xl text-foreground">{TITLE}</h1>
       <p className="mt-2 text-sm text-foreground-muted">
-        Upcoming games with an announced date or window. Dates come from outlets&rsquo; reports and{" "}
+        Upcoming games with an announced date or window. Dates come from official store pages, outlets&rsquo; reports and{" "}
         <a
           href="https://rawg.io/"
           target="_blank"
@@ -77,43 +80,85 @@ export default function ReleaseCalendarPage() {
           No upcoming release dates yet.
         </p>
       ) : (
-        <div className="mt-8 flex flex-col gap-8">
-          {Array.from(byMonth.entries()).map(([month, games]) => (
-            <section key={month}>
-              <h2 className="mb-3 text-lg font-bold text-foreground">
-                {month}
-              </h2>
-              <div className="flex flex-col gap-2">
-                {games.map((game) => {
+        <>
+          {featured.length > 0 && (
+            <section aria-labelledby="featured" className="mt-8">
+              <h2 id="featured" className="headline mb-3 text-2xl text-foreground">Biggest games on the way</h2>
+              <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+                {featured.map((game) => {
                   const image = picture(game);
                   return (
-                    <Link
-                      key={game.slug}
-                      href={`/game/${game.slug}`}
-                      prefetch={false}
-                      className="flex items-center gap-4 rounded-card border border-border bg-surface p-3 transition-colors hover:border-accent/50"
-                    >
-                      <div className="relative size-14 shrink-0 overflow-hidden rounded-chip bg-background-elevated">
-                        {image && <RemoteImage src={smallImage(image)} alt="" />}
-                      </div>
-                      <div className="min-w-0 flex-1">
-                        <div className="truncate font-semibold text-foreground">{game.name}</div>
-                        {game.platforms.length > 0 && (
-                          <div className="truncate text-xs text-foreground-subtle">
-                            {game.platforms.join(", ")}
+                    <li key={game.slug}>
+                      <Link
+                        href={`/game/${game.slug}`}
+                        prefetch={false}
+                        className="flex h-full flex-col overflow-hidden rounded-card border border-border bg-surface transition-colors hover:border-accent/50"
+                      >
+                        <div className="relative aspect-video bg-background-elevated">
+                          {image && <RemoteImage src={smallImage(image)} alt="" />}
+                        </div>
+                        <div className="p-3">
+                          <div className="font-semibold leading-snug text-foreground">{game.name}</div>
+                          <div className="mt-1 text-sm font-medium text-accent">
+                            {game.released ? formatDay(game.released) : game.release_window}
                           </div>
-                        )}
-                      </div>
-                      <div className="shrink-0 text-right text-sm font-medium text-accent">
-                        {game.released ? formatDay(game.released) : game.release_window}
-                      </div>
-                    </Link>
+                        </div>
+                      </Link>
+                    </li>
                   );
                 })}
-              </div>
+              </ul>
             </section>
-          ))}
-        </div>
+          )}
+          <nav aria-label="Months" className="mt-10 flex flex-wrap gap-2">
+            {Array.from(byMonth.keys(), (month) => (
+              <a
+                key={month}
+                href={`#${kebabCase(month)}`}
+                className="rounded-chip border border-border px-3 py-1.5 text-sm font-medium text-foreground-muted hover:border-accent/50 hover:text-foreground"
+              >
+                {month}
+              </a>
+            ))}
+          </nav>
+          <div className="mt-8 flex flex-col gap-8">
+            {Array.from(byMonth.entries()).map(([month, games]) => (
+              <section key={month} aria-labelledby={kebabCase(month)}>
+                <h2 id={kebabCase(month)} className="mb-3 scroll-mt-24 text-lg font-bold text-foreground">
+                  {month}
+                </h2>
+                <div className="flex flex-col gap-2">
+                  {games.map((game) => {
+                    const image = picture(game);
+                    return (
+                      <Link
+                        key={`${game.slug}-${game.released}`}
+                        href={`/game/${game.slug}`}
+                        prefetch={false}
+                        className="flex items-center gap-4 rounded-card border border-border bg-surface p-3 transition-colors hover:border-accent/50"
+                      >
+                        <div className="relative size-14 shrink-0 overflow-hidden rounded-chip bg-background-elevated">
+                          {image && <RemoteImage src={smallImage(image)} alt="" />}
+                        </div>
+                        <div className="min-w-0 flex-1">
+                          <div className="truncate font-semibold text-foreground">{game.name}</div>
+                          {game.platforms.length > 0 && (
+                            <div className="truncate text-xs text-foreground-subtle">
+                              {[game.note, game.platforms.join(", ")].filter(Boolean).join(" · ")}
+                            </div>
+                          )}
+                        </div>
+                        <div className="shrink-0 text-right text-sm font-medium text-accent">
+                          {game.released ? formatDay(game.released) : game.release_window}
+                        </div>
+                      </Link>
+                    );
+                  })}
+                </div>
+              </section>
+            ))}
+          </div>
+        </>
       )}
     </div>
   );

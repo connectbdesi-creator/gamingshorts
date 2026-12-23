@@ -33,11 +33,12 @@ function blankGame(name: string): GameInfo {
 /** RAWG details with our own corrections on top. */
 export function mergeCorrections(games: GameInfo[], corrections: GameCorrection[]): GameInfo[] {
   const merged = new Map(games.map((g) => [g.slug, withoutPlaceholderDate(g)]));
-  for (const { game, released, window, platforms, source } of corrections) {
+  for (const { game, released, window, platforms, source, ...extras } of corrections) {
     const slug = gameSlug(game);
     const info = merged.get(slug) ?? blankGame(game);
     merged.set(slug, {
       ...info,
+      ...extras,
       ...(released !== undefined || window ? { released: released ?? null, release_window: window, date_source: source } : {}),
       ...(platforms ? { platforms } : {}),
     });
@@ -106,6 +107,17 @@ export function getUpcomingGames(now = new Date()): DatedGame[] {
   return getAllGameInfo()
     .filter((g): g is DatedGame => g.released !== null && g.released >= today)
     .sort((a, b) => a.released.localeCompare(b.released));
+}
+
+/** The biggest games on the way: dated ones first, soonest first. */
+export function getFeaturedGames(now = new Date()): GameInfo[] {
+  return [...getUpcomingGames(now), ...getUndatedGames()].filter((g) => g.featured);
+}
+
+/** Games already out, or out sooner elsewhere, that reach another platform later. */
+export function getUpcomingPorts(now = new Date()): DatedGame[] {
+  const today = now.toISOString().slice(0, 10);
+  return getAllGameInfo().flatMap((g) => (g.ports ?? []).filter((p) => p.released >= today).map((port) => ({ ...g, ...port })));
 }
 
 /** Games announced for a year or season, with no exact date. */

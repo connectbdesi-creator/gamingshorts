@@ -1,5 +1,6 @@
-// Loads every published story's picture the way a visitor's browser would, and fails if one is missing or too big.
+// Loads every published story's and upcoming game's picture the way a visitor's browser would, and fails if one is missing or too big.
 import { getAllCards, getStoryPicture } from "../src/lib/cards";
+import { getUndatedGames, getUpcomingGames } from "../src/lib/game-info";
 import { getSiteUrl } from "../src/lib/site";
 
 /** Bigger pictures make the page slow, above all on phones. */
@@ -32,6 +33,12 @@ async function main() {
     console.log(`FAILED ${card.slug}: ${problem} ${picture?.url ?? ""}`);
   }
   console.log(`${getAllCards().length - failed} of ${getAllCards().length} pictures load.`);
+  for (const game of [...getUpcomingGames(), ...getUndatedGames()]) {
+    const problem = game.image ? await check(game.image.url) : null;
+    if (!problem) continue;
+    failed++;
+    console.log(`FAILED release calendar, ${game.name}: ${problem} ${game.image?.url}`);
+  }
   if (failed > 0) process.exit(1);
 }
 

@@ -1,3 +1,5 @@
+import type { CardImage } from "@/types/card";
+
 /**
  * Best-effort game metadata from RAWG (scripts/ingest/game-info.ts),
  * cached in data/games.json. Every field beyond slug/name/fetched_at is
@@ -22,6 +24,19 @@ export interface GameInfo {
   release_window?: string;
   /** The report behind a date we corrected. */
   date_source?: { name: string; url: string };
+  /** An official picture, for when RAWG has none. */
+  image?: CardImage;
+  /** "Early Access", when that is what the date is for. */
+  note?: string;
+  /** One of the biggest games on the way: shown first on the release calendar and in "Coming up". */
+  featured?: boolean;
+  /** Later releases on other platforms. */
+  ports?: GamePort[];
+}
+
+export interface GamePort {
+  released: string;
+  platforms: string[];
 }
 
 /** A fact RAWG has wrong or late, checked by us: data/release-dates.json. Whatever is set wins over RAWG. */
@@ -31,5 +46,9 @@ export interface GameCorrection {
   released?: string | null;
   window?: string;
   platforms?: string[];
+  image?: CardImage;
+  note?: string;
+  featured?: boolean;
+  ports?: GamePort[];
   source: { name: string; url: string };
 }

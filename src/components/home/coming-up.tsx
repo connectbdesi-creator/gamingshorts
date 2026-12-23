@@ -5,9 +5,9 @@ function formatDay(date: string): string {
   return new Date(date).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
 }
 
-/** The next games out, by date. */
+/** The next big games out, by date. */
 export function ComingUp({ limit }: { limit: number }) {
-  const games = getUpcomingGames().slice(0, limit);
+  const games = getUpcomingGames().filter((g) => g.featured).slice(0, limit);
   if (games.length === 0) return null;
 
   return (

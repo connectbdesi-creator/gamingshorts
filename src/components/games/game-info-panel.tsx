@@ -21,7 +21,8 @@ function InfoRow({ label, value }: { label: string; value: string }) {
  * picture, the official one from the game's latest story. Many games have no
  * RAWG entry, so either may be missing.
  */
-export function GameInfoPanel({ name, info, image }: { name: string; info?: GameInfo; image?: CardImage }) {
+export function GameInfoPanel({ name, info, image: storyImage }: { name: string; info?: GameInfo; image?: CardImage }) {
+  const image = info?.image ?? storyImage;
   const picture = info?.background_image ?? image?.url;
   if (!picture && !info) return null;
 
@@ -60,7 +61,10 @@ function Details({ info }: { info: GameInfo }) {
       )}
 
       <div className="flex flex-col gap-1.5">
-        {releaseDate && <InfoRow label="Release date" value={releaseDate} />}
+        {releaseDate && <InfoRow label="Release date" value={info.note ? `${releaseDate} (${info.note})` : releaseDate} />}
+        {info.ports?.map((port) => (
+          <InfoRow key={port.released} label="Also coming" value={`${port.platforms.join(", ")}, ${formatDate(port.released)}`} />
+        ))}
         {info.developers.length > 0 && (
           <InfoRow label="Developer(s)" value={info.developers.join(", ")} />
         )}

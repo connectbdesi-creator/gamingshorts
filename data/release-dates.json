@@ -11,7 +11,8 @@
     "source": {
       "name": "TechPowerUp",
       "url": "https://www.techpowerup.com/355724/warner-bros-games-announces-injustice-3"
-    }
+    },
+    "featured": true
   },
   {
     "game": "Danganronpa 2×2",
@@ -34,7 +35,8 @@
     "source": {
       "name": "Game Informer",
       "url": "https://gameinformer.com/2026/11/04/god-of-war-laufey-delayed-to-may"
-    }
+    },
+    "featured": true
   },
   {
     "game": "Daba: Land of Water Scar",
@@ -68,6 +70,12 @@
     "source": {
       "name": "Game Informer",
       "url": "https://gameinformer.com/2027"
+    },
+    "featured": true,
+    "image": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/store/software/switch2/70010000135071/f067f6f0cb7770ec655a06f152a9c9513fecc5c3ccb745012bf3167990eb023d",
+      "credit": "Nintendo",
+      "credit_url": "https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/"
     }
   },
   {
@@ -79,7 +87,8 @@
     "source": {
       "name": "Game Informer",
       "url": "https://gameinformer.com/2027"
-    }
+    },
+    "featured": true
   },
   {
     "game": "Metro 2039",
@@ -92,7 +101,8 @@
     "source": {
       "name": "Game Informer",
       "url": "https://gameinformer.com/2027"
-    }
+    },
+    "featured": true
   },
   {
     "game": "Persona 4 Revival",
@@ -105,7 +115,16 @@
     "source": {
       "name": "Game Informer",
       "url": "https://gameinformer.com/2027"
-    }
+    },
+    "featured": true,
+    "ports": [
+      {
+        "released": "2027-05-20",
+        "platforms": [
+          "Nintendo Switch 2"
+        ]
+      }
+    ]
   },
   {
     "game": "Ananta",
@@ -130,6 +149,12 @@
     "source": {
       "name": "Game Informer",
       "url": "https://gameinformer.com/2027"
+    },
+    "featured": true,
+    "image": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/store/software/switch2/70010000098071/b4a509ca6251b0991669964b342635ec231e7f8a9cd0119f29c4ecbaeca5a916",
+      "credit": "Nintendo",
+      "credit_url": "https://www.nintendo.com/us/store/products/the-duskbloods-switch-2/"
     }
   },
   {
@@ -153,7 +178,8 @@
     "source": {
       "name": "Game Informer",
       "url": "https://gameinformer.com/2027"
-    }
+    },
+    "featured": true
   },
   {
     "game": "Eternal Anima",
@@ -191,7 +217,8 @@
     "source": {
       "name": "Game Informer",
       "url": "https://gameinformer.com/2027"
-    }
+    },
+    "featured": true
   },
   {
     "game": "Final Fantasy VII: Revelation",
@@ -204,7 +231,8 @@
     "source": {
       "name": "Game Informer",
       "url": "https://gameinformer.com/2027"
-    }
+    },
+    "featured": true
   },
   {
     "game": "007 First Light",
@@ -217,7 +245,15 @@
     "source": {
       "name": "Game Informer",
       "url": "https://gameinformer.com/2027"
-    }
+    },
+    "ports": [
+      {
+        "released": "2027-03-18",
+        "platforms": [
+          "Nintendo Switch 2"
+        ]
+      }
+    ]
   },
   {
     "game": "Pragmata",
@@ -256,6 +292,1247 @@
     "source": {
       "name": "Nintendo Life",
       "url": "https://www.nintendolife.com/games/nintendo-switch-2/resident-evil-requiem-echoes-of-spencer"
+    }
+  },
+  {
+    "game": "Armatus",
+    "released": "2027-01-07",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3660710/b5b7ba15558e1c278799ff66092b2ff4b5decc20/header.jpg",
+      "credit": "Fictions, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3660710/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3660710/"
+    }
+  },
+  {
+    "game": "Terranigma",
+    "released": "2027-01-14",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "PlayStation 4",
+      "Nintendo Switch 2",
+      "Nintendo Switch",
+      "Xbox One"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4193690/63da8fd5fade5c90ce08726099bff431ce4ec351/header.jpg",
+      "credit": "Clear River Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4193690/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4193690/"
+    }
+  },
+  {
+    "game": "TankRat",
+    "released": "2027-01-15",
+    "platforms": [
+      "PC",
+      "PlayStation 5"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1637460/2c6d522ef6026113b561b60000c813d7e2df6a93/header.jpg",
+      "credit": "Kepler Interactive, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1637460/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1637460/"
+    }
+  },
+  {
+    "game": "Usual June",
+    "released": "2027-01-20",
+    "platforms": [
+      "PC",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2702430/f5861a31e05de5499d9f392fa9a37732eed2783f/header.jpg",
+      "credit": "Finji, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2702430/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2702430/"
+    }
+  },
+  {
+    "game": "Arizona Sunshine",
+    "released": "2027-01-21",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4308420/efdd952517dca2bbe84428c381d023ce71cc3c1d/header.jpg",
+      "credit": "Vertigo Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4308420/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4308420/"
+    }
+  },
+  {
+    "game": "Prison of Husks",
+    "released": "2027-01-27",
+    "platforms": [
+      "PC",
+      "PlayStation 5"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2975260/a2d7147668ccf811747a0d49e31127144c3e4b20/header.jpg",
+      "credit": "Glass Head Dolls, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2975260/"
+    },
+    "source": {
+      "name": "Game Informer",
+      "url": "https://gameinformer.com/2027"
+    }
+  },
+  {
+    "game": "Rockbeasts",
+    "released": "2027-01-27",
+    "platforms": [
+      "PC",
+      "PlayStation 5"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1445880/47b18f84e32e83e9d41fb40843f3cae272191e93/header_alt_assets_1.jpg",
+      "credit": "Lichthund, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1445880/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1445880/"
+    }
+  },
+  {
+    "game": "Fate/Extra Record",
+    "released": "2027-01-28",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "PlayStation 4",
+      "Nintendo Switch 2",
+      "Nintendo Switch"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2155070/be0b6645d5593ad4b38feaa57ebb6a324c7d04cf/header.jpg",
+      "credit": "Aniplex, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2155070/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2155070/"
+    }
+  },
+  {
+    "game": "Tropico 7",
+    "released": "2027-01-28",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1853440/cfa41f10c2e878497d77e100f9be08224eb686b9/header.jpg",
+      "credit": "Kalypso Media, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1853440/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1853440/"
+    }
+  },
+  {
+    "game": "Warhammer 40,000: Dark Heresy",
+    "released": "2027-01-28",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg",
+      "credit": "Owlcat Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3710600/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3710600/"
+    }
+  },
+  {
+    "game": "Witchbrook",
+    "released": "2027-01-28",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2",
+      "Nintendo Switch",
+      "Xbox One"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1846700/957b7e61bf8cb5e91f5dce21403a4288d78fb7b7/header.jpg",
+      "credit": "Chucklefish, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1846700/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1846700/"
+    }
+  },
+  {
+    "game": "Elta: Defy All Gods",
+    "released": "2027-02-02",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2659410/b6b5c2d1f413b7b1d300d652ca9ff5679d47249f/header_alt_assets_0.jpg",
+      "credit": "Focus Entertainment, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2659410/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2659410/"
+    }
+  },
+  {
+    "game": "He-Man and the Masters of the Universe: Dragon Pearl of Destruction",
+    "released": "2027-02-04",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3749580/310735219717dd5819f980b086d6caa944c0bf55/header.jpg",
+      "credit": "Clear River Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3749580/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3749580/"
+    }
+  },
+  {
+    "game": "Muramasa: Revenant Blades",
+    "released": "2027-02-04",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Nintendo Switch 2",
+      "Nintendo Switch"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4253770/5707e55c90a88cfa12e2931fd9a5b0ec7af8529d/header.jpg",
+      "credit": "XSEED Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4253770/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4253770/"
+    }
+  },
+  {
+    "game": "Romancing SaGa 3: Destinies United",
+    "released": "2027-02-04",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "PlayStation 4",
+      "Nintendo Switch 2",
+      "Nintendo Switch"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4214960/ed8b297631e87b3983714a901cef852f3f8c84b5/header.jpg",
+      "credit": "Square Enix, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4214960/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4214960/"
+    }
+  },
+  {
+    "game": "Demi and the Fractured Dream",
+    "released": "2027-02-11",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2",
+      "Nintendo Switch"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1725710/e2d7133adcb26a70c9648cf7a83c67a0bfc2f4d1/header.jpg",
+      "credit": "Annapurna Interactive, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1725710/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1725710/"
+    }
+  },
+  {
+    "game": "Yu-Gi-Oh! Tag Force GX",
+    "released": "2027-02-16",
+    "platforms": [
+      "PC",
+      "Nintendo Switch 2",
+      "Nintendo Switch"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4416300/95163803bcc15b0147bd0bd8e63a77c4d3bbcd09/header.jpg",
+      "credit": "Konami, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4416300/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4416300/"
+    }
+  },
+  {
+    "game": "Among Us Story: On Guard",
+    "released": "2027-02-17",
+    "platforms": [
+      "PC",
+      "Nintendo Switch 2",
+      "Nintendo Switch",
+      "iOS",
+      "Android"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842310/f5bf9ac0824fbae657ad87a590f6a1e85c4b02e8/header.jpg",
+      "credit": "Innersloth, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2842310/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2842310/"
+    }
+  },
+  {
+    "game": "Final Fantasy XIV: Evercold",
+    "released": "2027-02-23",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "PlayStation 4",
+      "Xbox One"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4634220/f22fbd05b908649cdf3f106c022cd0f788dd4978/header.jpg",
+      "credit": "Square Enix, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4634220/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4634220/"
+    }
+  },
+  {
+    "game": "Atelier Karia: The Night Kingdom & the Guide of Memories",
+    "released": "2027-02-25",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4532500/39221620452ae3554b46f514a5192c674ec651e3/header.jpg",
+      "credit": "Koei Tecmo, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4532500/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4532500/"
+    }
+  },
+  {
+    "game": "State of Decay 3",
+    "released": "2027-03-02",
+    "platforms": [
+      "PC"
+    ],
+    "note": "Early Access",
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1340720/45dc128cbf1d0498c8ca15663d60aafbf33690e6/header.jpg",
+      "credit": "Secret Mode, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1340720/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1340720/"
+    }
+  },
+  {
+    "game": "Cassette Beasts 2002",
+    "released": "2027-03-04",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3802140/e0be1cf638b8e24fcc65092980f1ff6ffca636fc/header.jpg",
+      "credit": "Raw Fury, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3802140/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3802140/"
+    }
+  },
+  {
+    "game": "Trine 6: Together in Time",
+    "released": "2027-03-04",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2",
+      "Nintendo Switch"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2932260/dc0f3dfe24ec2e83b5cf40680c29bc5034798534/header.jpg",
+      "credit": "Cooldown Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2932260/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2932260/"
+    }
+  },
+  {
+    "game": "Wo Long 2: Wings of Ember",
+    "released": "2027-03-04",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "featured": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4507990/7e7746ce07e19dc3a0e7f9b08546b9ffb9cbefd0/header.jpg",
+      "credit": "Koei Tecmo, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4507990/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4507990/"
+    }
+  },
+  {
+    "game": "Clutch",
+    "released": "2027-03-08",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3061930/c1d668f5c568850683c01d5e5a7a19d0e1d8bbbb/header.jpg",
+      "credit": "Focus Entertainment, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3061930/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3061930/"
+    }
+  },
+  {
+    "game": "Petal Runner",
+    "released": "2027-03-08",
+    "platforms": [
+      "PC",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2795110/header.jpg",
+      "credit": "iam8bit Presents, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2795110/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2795110/"
+    }
+  },
+  {
+    "game": "Grave Seasons",
+    "released": "2027-03-09",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3255110/4147ac320e25fa3728e80dc0a14608d28a93d49a/header.jpg",
+      "credit": "Blumhouse Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3255110/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3255110/"
+    }
+  },
+  {
+    "game": "Shadow of the Road",
+    "released": "2027-03-10",
+    "platforms": [
+      "PC"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1173980/6c1ef91b03a8585504ec3606088adccc6514d4d7/header.jpg",
+      "credit": "Owlcat Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1173980/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1173980/"
+    }
+  },
+  {
+    "game": "Road Kings",
+    "released": "2027-03-11",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2141130/595b8c0564da20f99b548fe8088652db08ffb1a4/header.jpg",
+      "credit": "Focus Entertainment, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2141130/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2141130/"
+    }
+  },
+  {
+    "game": "The Talos Principle 3",
+    "released": "2027-03-11",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3703630/1585834a5d472da0123a0e2d016b526d558714af/header.jpg",
+      "credit": "Devolver Digital, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3703630/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3703630/"
+    }
+  },
+  {
+    "game": "Humankind 2",
+    "released": "2027-03-16",
+    "platforms": [
+      "PC"
+    ],
+    "note": "Early Access",
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2581850/0f791d00cda696baab2225f7b497408ad381f3ca/header.jpg",
+      "credit": "Amplitude Studios, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2581850/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2581850/"
+    }
+  },
+  {
+    "game": "The Apothecary Diaries: The False Imperial Brother",
+    "released": "2027-03-18",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Nintendo Switch 2",
+      "Nintendo Switch"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4905780/1aa8ffeedba87fc91d1f8873e476ed9e95c0a6db/header.jpg",
+      "credit": "Koei Tecmo, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4905780/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4905780/"
+    }
+  },
+  {
+    "game": "Spyro: A Realm Beyond",
+    "released": "2027-04-02",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "featured": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4245560/d2cee0772014e74c490a964cb2f22c1012adf9a2/header.jpg",
+      "credit": "Activision, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4245560/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4245560/"
+    }
+  },
+  {
+    "game": "Exodus",
+    "released": "2027-04-07",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "featured": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3230960/c7daff445142b7d24677b2e962bd84314da0b813/header.jpg",
+      "credit": "Wizards of the Coast, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3230960/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3230960/"
+    }
+  },
+  {
+    "game": "Stronghold 4",
+    "released": "2027-04-20",
+    "platforms": [
+      "PC"
+    ],
+    "note": "Early Access",
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2153760/c10b801e40c8e04cd8a46f363639837b4921eeb2/header.jpg",
+      "credit": "Firefly Studios, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2153760/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2153760/"
+    }
+  },
+  {
+    "game": "Mega Man: Dual Override",
+    "released": "2027-04-23",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "PlayStation 4",
+      "Nintendo Switch 2",
+      "Nintendo Switch",
+      "Xbox One"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4223290/114281b3bfaf6f8d3bdd74b732a265b2bed423fc/header.jpg",
+      "credit": "Capcom, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4223290/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4223290/"
+    }
+  },
+  {
+    "game": "Mariachi Legends",
+    "released": "2027-04-27",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2376260/07112e2fd4a5272bb6baa895ca302b1bd1caf387/header.jpg",
+      "credit": "Halberd Studios, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2376260/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2376260/"
+    }
+  },
+  {
+    "game": "Pony Island 2: Panda Circus",
+    "released": "2027-04-27",
+    "platforms": [
+      "PC"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2017940/header.jpg",
+      "credit": "Daniel Mullins Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2017940/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2017940/"
+    }
+  },
+  {
+    "game": "Lords of the Fallen II",
+    "released": "2027-04-29",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4767480/a34e3c4d4088e71c7d2cdc5445dc950abd2521db/header.jpg",
+      "credit": "CI Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4767480/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4767480/"
+    }
+  },
+  {
+    "game": "The Eminence in Shadow: Phantom Echoes",
+    "released": "2027-05-13",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4900380/a449ff1e67e10568a3161b81d5cb97841d7b8f80/header.jpg",
+      "credit": "NIS America, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4900380/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4900380/"
+    }
+  },
+  {
+    "game": "Back 4 Blood 2",
+    "released": "2027-05-27",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2411680/6ba12a972d1cba6c548321d53b4ca29acec4180b/header.jpg",
+      "credit": "Turtle Rock Studios, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2411680/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2411680/"
+    }
+  },
+  {
+    "game": "Sword & Fairy: The Twin Blades",
+    "released": "2027-05-28",
+    "platforms": [
+      "PC",
+      "PlayStation 5"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4454130/e5db8f27ec957af06584089f5d90ee5a17b6c3cc/header.jpg",
+      "credit": "CubeGame, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4454130/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4454130/"
+    }
+  },
+  {
+    "game": "Corpse Party II: Darkness Distortion",
+    "released": "2027-07-22",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "PlayStation 4",
+      "Nintendo Switch 2",
+      "Nintendo Switch"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3254990/header.jpg",
+      "credit": "XSEED Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3254990/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3254990/"
+    }
+  },
+  {
+    "game": "Showa American Story",
+    "released": "2027-10-28",
+    "platforms": [
+      "PC",
+      "PlayStation 5"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687540/ce4d0d62bcc4d558977f34685bb52e65f788a3f0/header.jpg",
+      "credit": "4Divinity, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1687540/"
+    },
+    "source": {
+      "name": "Game Informer",
+      "url": "https://gameinformer.com/2027"
+    }
+  },
+  {
+    "game": "The Expanse: Osiris Reborn",
+    "window": "spring 2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3727390/29369846b5ba94b2b1620eb8dd5aa8488f058d90/header.jpg",
+      "credit": "Owlcat Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3727390/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3727390/"
+    }
+  },
+  {
+    "game": "Turok: Origins",
+    "window": "spring 2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1967610/2812e87028a98ee3ee38ec107f88c9e343023263/header.jpg",
+      "credit": "Saber Interactive, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1967610/"
+    },
+    "source": {
+      "name": "Nintendo Life",
+      "url": "https://www.nintendolife.com/guides/nintendo-switch-2-all-confirmed-games-and-release-dates"
+    }
+  },
+  {
+    "game": "Kingdom Hearts IV",
+    "window": "late 2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "featured": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg",
+      "credit": "Square Enix, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3216600/"
+    },
+    "source": {
+      "name": "GamesRadar+",
+      "url": "https://www.gamesradar.com/uk/upcoming-ps5-games/"
+    }
+  },
+  {
+    "game": "Marvel's Iron Man",
+    "window": "2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "featured": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2494670/2bd96560c8a763dface06028212bb476cb4aed53/header.jpg",
+      "credit": "Electronic Arts, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2494670/"
+    },
+    "source": {
+      "name": "TechPowerUp",
+      "url": "https://www.techpowerup.com/355454/ea-and-marvel-games-announce-marvels-iron-man-arriving-in-2027"
+    }
+  },
+  {
+    "game": "Resident Evil Veronica",
+    "window": "2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4824610/28045d733a3ada082858b5b1a5149e33ee40f378/header.jpg",
+      "credit": "Capcom, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4824610/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4824610/"
+    }
+  },
+  {
+    "game": "Monster Hunter Wilds: Ascendance",
+    "window": "2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4829700/6a3eec73bed78fafa128e24dddb872df87832dff/header.jpg",
+      "credit": "Capcom, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4829700/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4829700/"
+    }
+  },
+  {
+    "game": "The Witcher 3: Wild Hunt - Songs of the Past",
+    "window": "2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5006530/aa82bdf347becaa26859e7fd9576af87a6c1345e/header_alt_assets_0.jpg",
+      "credit": "CD Projekt Red, via Steam",
+      "credit_url": "https://store.steampowered.com/app/5006530/"
+    },
+    "source": {
+      "name": "GamesBeat",
+      "url": "https://gamesbeat.com/the-witcher-3s-new-songs-of-the-past-expansion-launches-in-2027/"
+    }
+  },
+  {
+    "game": "The Simpsons: Hit & Run",
+    "window": "2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4231510/8bd3efe535e928bc8d5bd19bdc44cfe6df36142b/header.jpg",
+      "credit": "Activision, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4231510/"
+    },
+    "source": {
+      "name": "Nintendo Life",
+      "url": "https://www.nintendolife.com/guides/nintendo-switch-2-all-confirmed-games-and-release-dates"
+    }
+  },
+  {
+    "game": "The Wolf Among Us 2",
+    "window": "2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "PlayStation 4",
+      "Nintendo Switch 2",
+      "Xbox One"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1884870/0d38aba1b9452dff25993cf241211c2c8c85221c/header.jpg",
+      "credit": "Telltale, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1884870/"
+    },
+    "source": {
+      "name": "Nintendo Life",
+      "url": "https://www.nintendolife.com/guides/nintendo-switch-2-all-confirmed-games-and-release-dates"
+    }
+  },
+  {
+    "game": "Tales of the Abyss Reprise",
+    "window": "2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2574710/e3c14fea128f3a508f3eca2fe7b251e7e22bb13c/header.jpg",
+      "credit": "Bandai Namco, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2574710/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2574710/"
+    }
+  },
+  {
+    "game": "Tom Clancy's Rainbow Six Tactics",
+    "window": "2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3621390/3303c97cf93ecd09a429bb7799dbabb8abefa5fb/header.jpg",
+      "credit": "Ubisoft, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3621390/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3621390/"
+    }
+  },
+  {
+    "game": "Armored Core Prisoner's Vigil",
+    "window": "2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4413800/e35fa9639eae51b5a1ca87bf7773ff3dd07ab4d1/header.jpg",
+      "credit": "FromSoftware, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4413800/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4413800/"
+    }
+  },
+  {
+    "game": "Judas",
+    "window": "2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/388860/93e7815cd551e5e796310ae2a8c6efd980b463dc/header.jpg",
+      "credit": "Ghost Story Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/388860/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/388860/"
+    }
+  },
+  {
+    "game": "Crazy Taxi: World Tour",
+    "window": "2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2924540/7ccfd3f4ac88238c6719e5e161d57b0524e18bce/header.jpg",
+      "credit": "Sega, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2924540/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2924540/"
+    }
+  },
+  {
+    "game": "Bloodstained: The Scarlet Engagement",
+    "window": "2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1883810/cf4155889450fce024dcba66f9e311bfe23341b4/header.jpg",
+      "credit": "505 Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1883810/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1883810/"
+    }
+  },
+  {
+    "game": "Heroes of Might and Magic III Remake",
+    "window": "2027",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3809850/eebf4f5c1cbf7c97a0c1391db9ae644ac48eec10/header.jpg",
+      "credit": "Ubisoft, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3809850/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3809850/"
+    }
+  },
+  {
+    "game": "Kirby and the World Beyond",
+    "released": "2027-03-04",
+    "platforms": [
+      "Nintendo Switch 2"
+    ],
+    "featured": true,
+    "image": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/store/software/switch2/70010000135065/eb70e658b976eace2e7028f4c2fe1dd8a431919403bb3ed03c1c2fb4f69d8dd6",
+      "credit": "Nintendo",
+      "credit_url": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/"
+    },
+    "source": {
+      "name": "Nintendo",
+      "url": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/"
+    }
+  },
+  {
+    "game": "Hyrule Warriors: Age of Calamity - Definitive Edition",
+    "released": "2027-02-25",
+    "platforms": [
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/store/software/switch2/70010000133213/f8a0202f92623f0f4e06970ce7e76eb99997b6620752fbc2cf633735119e3ae8",
+      "credit": "Nintendo",
+      "credit_url": "https://www.nintendo.com/us/store/products/hyrule-warriors-age-of-calamity-definitive-edition-switch-2/"
+    },
+    "source": {
+      "name": "Nintendo",
+      "url": "https://www.nintendo.com/us/store/products/hyrule-warriors-age-of-calamity-definitive-edition-switch-2/"
+    }
+  },
+  {
+    "game": "Pokémon Winds",
+    "window": "2027",
+    "platforms": [
+      "Nintendo Switch 2"
+    ],
+    "featured": true,
+    "image": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/store/software/switch2/70010000122035/eb06dba54a9672912f6792e1aa71ada36b1672eb126bbdc1d503436cd784ae4f",
+      "credit": "Nintendo",
+      "credit_url": "https://www.nintendo.com/us/store/products/pokemon-winds-switch-2/"
+    },
+    "source": {
+      "name": "Nintendo",
+      "url": "https://www.nintendo.com/us/store/products/pokemon-winds-switch-2/"
+    }
+  },
+  {
+    "game": "Pokémon Waves",
+    "window": "2027",
+    "platforms": [
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/store/software/switch2/70010000122028/fd160cf10c87a7f6b8b21b19ce113d071bee18e407090a2bb62500dcc08297a7",
+      "credit": "Nintendo",
+      "credit_url": "https://www.nintendo.com/us/store/products/pokemon-waves-switch-2/"
+    },
+    "source": {
+      "name": "Nintendo",
+      "url": "https://www.nintendo.com/us/store/products/pokemon-waves-switch-2/"
+    }
+  },
+  {
+    "game": "Xenoblade Genesis",
+    "window": "2027",
+    "platforms": [
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/store/software/switch2/70010000130289/763ada1052f5bf7b46b69a190f0646bc60f00b61f6b3a106a3f3331273194cb3",
+      "credit": "Nintendo",
+      "credit_url": "https://www.nintendo.com/us/store/products/xenoblade-genesis-switch-2/"
+    },
+    "source": {
+      "name": "Nintendo",
+      "url": "https://www.nintendo.com/us/store/products/xenoblade-genesis-switch-2/"
+    }
+  },
+  {
+    "game": "Fable",
+    "featured": true,
+    "source": {
+      "name": "Game Informer",
+      "url": "https://gameinformer.com/2027"
+    }
+  },
+  {
+    "game": "Forza Horizon 6",
+    "ports": [
+      {
+        "released": "2027-01-26",
+        "platforms": [
+          "PlayStation 5"
+        ]
+      }
+    ],
+    "source": {
+      "name": "Game Informer",
+      "url": "https://gameinformer.com/2027"
+    }
+  },
+  {
+    "game": "Nioh 3",
+    "ports": [
+      {
+        "released": "2027-01-28",
+        "platforms": [
+          "Xbox Series S/X"
+        ]
+      }
+    ],
+    "source": {
+      "name": "Game Informer",
+      "url": "https://gameinformer.com/2027"
     }
   }
 ]

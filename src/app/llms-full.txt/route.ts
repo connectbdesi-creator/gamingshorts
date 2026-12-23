@@ -1,7 +1,7 @@
 import { getCategory } from "@/lib/categories";
 import { getCheckedCards } from "@/lib/cards";
 import { formatDate } from "@/lib/format";
-import { getUpcomingGames } from "@/lib/game-info";
+import { getUndatedGames, getUpcomingGames } from "@/lib/game-info";
 import { getPlatform } from "@/lib/platforms";
 import { getSiteUrl, SITE_NAME } from "@/lib/site";
 
@@ -33,6 +33,8 @@ export function GET() {
     );
   const releases = getUpcomingGames().map((g) => `- ${formatDate(g.released)}: ${g.name}${g.platforms.length > 0 ? ` (${g.platforms.join(", ")})` : ""}`);
 
+  const undated = getUndatedGames().map((g) => `- ${g.release_window}: ${g.name}`);
+
   const text = `# ${SITE_NAME}: full text
 
 > Every reviewed story in 60 words or fewer, newest first, then upcoming release dates. A short guide to the site is at ${base}/llms.txt.
@@ -45,9 +47,10 @@ ${stories.join("\n\n")}
 
 ## Upcoming release dates
 
-From RAWG (https://rawg.io/), corrected from outlets' reports when a date moves. Dates can change.
+From RAWG (https://rawg.io/), official store pages and outlets' reports. Dates can change.
 
 ${releases.join("\n")}
+${undated.join("\n")}
 `;
   return new Response(text, { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 }

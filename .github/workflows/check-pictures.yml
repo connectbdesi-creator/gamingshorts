@@ -1,10 +1,11 @@
-# Loads every story's picture whenever stories change.
+# Loads every story's and upcoming game's picture whenever either changes.
 name: Check story pictures
 
 on:
   push:
     paths:
       - data/cards.json
+      - data/release-dates.json
       - scripts/check-pictures.ts
       - .github/workflows/check-pictures.yml
   workflow_dispatch:
