@@ -359,7 +359,7 @@ test("the AI moderator may answer only day-old comments without a reply, and is 
   answer(lonely.id);
   answer(lonely.id);
   const replies = (await comments()).filter((c) => c.parentId === lonely.id);
-  assert.deepEqual(replies.map((c) => [c.author.name, c.author.ai]), [["GamingShorts AI", true]]);
+  assert.deepEqual(replies.map((c) => [c.author.name, c.author.ai]), [["GamersHUD AI", true]]);
   assert.equal((await call<{ me: Me }>("/me", ann)).data.me.unread, 2);
   assert.equal((await call("/me", bob, { name: "Gaming Shorts A.I", bio: "", platforms: [] })).status, 400);
 });

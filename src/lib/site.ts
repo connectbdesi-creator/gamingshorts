@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 
 /** The one place to change the site's name. */
-export const SITE_NAME = "GamingShorts";
+export const SITE_NAME = "GamersHUD";
 export const SITE_TAGLINE = "Gaming news in 60 words";
 
-const DEFAULT_SITE_URL = "http://localhost:3000";
+const DEFAULT_SITE_URL = "https://gamershud.com";
 
 export function getSiteUrl(): string {
   // `||` rather than `??`: a host can define the variable with an empty value,

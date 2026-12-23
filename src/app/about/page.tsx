@@ -62,7 +62,7 @@ export default function AboutPage() {
           The community and its AI moderator
         </h2>
         <p>
-          Comments and player reviews are written by members. GamingShorts AI is an AI account that checks first
+          Comments and player reviews are written by members. GamersHUD AI is an AI account that checks first
           comments and tips, and replies to a comment only when nobody else has within a day. Its replies are always
           marked as AI, and it can be wrong.
         </p>

@@ -1,4 +1,4 @@
-# GamingShorts
+# GamersHUD
 
 Video game news in 60 words or fewer, each story linked to the outlet that reported it.
 
@@ -31,13 +31,13 @@ Comments, profiles, followed games, top commenters and tips run on one Cloudflar
 - **Tips** are private until a staff member links one to the story it led to. The story and the member's profile then show the credit.
 - **Votes and counts:** stories and games can be voted on. Triggers keep the totals in `pages`, so lists read one small table.
 - **Player reviews** are comments with stars, one per member and game, open once a game is out (`isRatable`).
-- **AI moderator:** the "GamingShorts AI" account, always marked as AI. What it may answer, and how: `docs/moderator.md`.
+- **AI moderator:** the "GamersHUD AI" account, always marked as AI. What it may answer, and how: `docs/moderator.md`.
 - **Notifications** for replies show in the header, and as browser notifications for members who turn them on (`worker/push.ts`).
 - **Points** are worked out from comments, upvotes and tips by the `point_events` view, so nothing can drift out of step.
 
 To set it up once:
 
-1. `wrangler d1 create gamingshorts-community`, put its id in `wrangler.jsonc`, then `wrangler d1 migrations apply gamingshorts-community --remote`.
+1. `wrangler d1 create gamershud-community`, put its id in `wrangler.jsonc`, then `wrangler d1 migrations apply gamershud-community --remote`.
 2. In Google Cloud, create an OAuth client for a web application, add the site's address as an authorized JavaScript origin, and put the client ID in `GOOGLE_CLIENT_ID` in `wrangler.jsonc`.
 3. Sign in on the site, then make that account staff: `UPDATE users SET staff = 1 WHERE name = '...'`.
 

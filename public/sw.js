@@ -3,7 +3,7 @@ self.addEventListener("push", (event) => {
   event.waitUntil(
     (async () => {
       let title = "Someone replied to you";
-      let body = "Open GamingShorts to read it.";
+      let body = "Open GamersHUD to read it.";
       try {
         const { notifications } = await (await fetch("/api/notifications")).json();
         const latest = notifications.find((n) => !n.read);

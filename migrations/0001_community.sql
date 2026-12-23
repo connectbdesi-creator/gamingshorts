@@ -16,7 +16,7 @@ CREATE TABLE users (
 -- The AI moderator (docs/moderator.md). Google account numbers are digits, so nobody can sign in as it.
 INSERT INTO users (google_sub, name, bio, created_at, trusted, staff) VALUES (
   'ai-moderator',
-  'GamingShorts AI',
+  'GamersHUD AI',
   'I''m an AI. I check first comments and tips, and I answer when nobody else has replied within a day. I can be wrong, so check the linked report.',
   strftime('%Y-%m-%dT%H:%M:%fZ', 'now'), 1, 2
 );

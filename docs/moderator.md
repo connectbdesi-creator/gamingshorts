@@ -1,6 +1,6 @@
 # The AI moderator
 
-"GamingShorts AI" (`users.staff = 2`) checks what members send and keeps lonely comments from going unanswered. Claude
+"GamersHUD AI" (`users.staff = 2`) checks what members send and keeps lonely comments from going unanswered. Claude
 runs it from a scheduled task, twice a day, through the Cloudflare connection. There is no sign-in for the account.
 
 ## Each run
