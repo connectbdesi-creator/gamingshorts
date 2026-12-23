@@ -44,7 +44,7 @@ To set it up once:
 ## Rules worth keeping
 
 - Never delete a published story: its address is permanent.
-- Never show a news outlet's photo. Stories use the game's picture from RAWG, or our own artwork when there is none (`src/components/media/story-art.tsx`). The footer must keep its RAWG credit link.
+- **Pictures:** every story has a real one, with a credit. Stories use the game's picture from RAWG; when there is none, or the story isn't about a game, give it an `image` from an official source (a store page, a press site, the platform holder's blog) or a freely licensed photo, and two stories side by side never share one. Never use a news outlet's or photo agency's picture: a credit is not permission.
 - News only, for gamers in Western countries: no guides, how-tos, deals, prices or rankings. Dates and spelling follow US style.
 - Every game and platform gets equal room: no single game in the menu.
 - Leaks go in the `leaks` category, which marks them unconfirmed. Never publish stolen files or leaked footage.

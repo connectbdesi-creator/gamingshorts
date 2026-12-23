@@ -23,6 +23,7 @@ export function getAllCards(): Card[] {
   // when newer ones arrive.
   const used = new Map<string, number>();
   for (const card of cache.toReversed()) {
+    if (card.image) continue;
     const images = card.game ? getGameImages(card.game) : [];
     if (images.length === 0) continue;
     const turn = used.get(card.game!) ?? 0;

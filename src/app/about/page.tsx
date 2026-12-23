@@ -71,11 +71,12 @@ export default function AboutPage() {
           Game pictures and details
         </h2>
         <p>
-          Pictures, release dates and other game details come from{" "}
+          Release dates, game details and most pictures come from{" "}
           <a href="https://rawg.io/" target="_blank" rel="noopener" className="font-medium text-accent hover:text-accent-hover">
             RAWG
           </a>
-          , a video game database. Game names, artwork and screenshots belong to their publishers and developers.
+          , a video game database. Other pictures come from official store pages, press sites and free photo libraries, and
+          are credited on the story. Game names, artwork and screenshots belong to their publishers and developers.
         </p>
 
         <h2 className="mt-2 text-lg font-semibold text-foreground">

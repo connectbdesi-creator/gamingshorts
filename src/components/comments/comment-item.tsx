@@ -104,7 +104,15 @@ export function CommentItem({
         {message && <p role="status" className="text-sm font-semibold text-foreground">{message}</p>}
         {replying && me && (
           <div className="mt-2">
-            <CommentForm page={page} me={me} parentId={c.id} onPosted={onChange} />
+            <CommentForm
+              page={page}
+              me={me}
+              parentId={c.id}
+              onPosted={(pending) => {
+                if (!pending) setReplying(false);
+                onChange();
+              }}
+            />
           </div>
         )}
       </div>

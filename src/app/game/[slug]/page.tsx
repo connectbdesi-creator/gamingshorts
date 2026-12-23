@@ -9,6 +9,7 @@ import { PageActions } from "@/components/community/page-actions";
 import { FollowButton } from "@/components/games/follow-button";
 import { GameInfoPanel } from "@/components/games/game-info-panel";
 import { GameQuestions } from "@/components/games/game-questions";
+import { ComingUp } from "@/components/home/coming-up";
 import { JsonLd } from "@/components/seo/json-ld";
 import { getAllCards, LIST_LIMIT } from "@/lib/cards";
 import { getGameInfo, getUpcomingGames, hasPlaceholderDate, isRatable } from "@/lib/game-info";
@@ -112,34 +113,42 @@ export default async function GamePage({ params }: Props) {
         <FollowButton game={{ slug, label: game.label }} />
       </div>
 
-      {info && <GameInfoPanel info={info} />}
+      <GameInfoPanel name={game.label} info={info} image={cards.find((c) => c.image)?.image} />
 
-      <section aria-labelledby="stories">
-        <h2 id="stories" className="headline mb-4 text-2xl text-foreground">Latest news</h2>
-        {cards.length === 0 ? (
-          <p className="text-foreground-muted">
-            No news on {game.label} yet. Follow the game to see new stories about it on the homepage.
-          </p>
-        ) : (
-          <>
-            <FilterableCardGrid cards={cards.slice(0, LIST_LIMIT)} showPlatformFilter={false} />
-            <StoryList cards={cards.slice(LIST_LIMIT)} />
-          </>
-        )}
-      </section>
-      <LazySection id="reviews" title="Player reviews">
-        {ratable ? (
-          <PlayerReviews slug={slug} label={game.label} />
-        ) : (
-          <p className="text-foreground-muted">
-            Player reviews open once {game.label} is out. Until then, vote and share your hopes below.
-          </p>
-        )}
-      </LazySection>
-      <LazySection id="comments" title="Discussion">
-        <CommentThread page={page} />
-      </LazySection>
-      {info && <GameQuestions name={game.label} info={info} />}
+      <div className="grid gap-x-12 lg:grid-cols-[minmax(0,1fr)_19rem]">
+        <div>
+          <section aria-labelledby="stories">
+            <h2 id="stories" className="headline mb-4 text-2xl text-foreground">Latest news</h2>
+            {cards.length === 0 ? (
+              <p className="text-foreground-muted">
+                No news on {game.label} yet. Follow the game to see new stories about it on the homepage.
+              </p>
+            ) : (
+              <>
+                <FilterableCardGrid cards={cards.slice(0, LIST_LIMIT)} columns={2} showPlatformFilter={false} />
+                <StoryList cards={cards.slice(LIST_LIMIT)} />
+              </>
+            )}
+          </section>
+          <LazySection id="reviews" title="Player reviews">
+            {ratable ? (
+              <PlayerReviews slug={slug} label={game.label} />
+            ) : (
+              <p className="text-foreground-muted">
+                Player reviews open once {game.label} is out. Until then, vote and share your hopes below.
+              </p>
+            )}
+          </LazySection>
+          <LazySection id="comments" title="Discussion">
+            <CommentThread page={page} />
+          </LazySection>
+        </div>
+
+        <aside className="mt-14 flex flex-col gap-12 lg:mt-0">
+          {info && <GameQuestions name={game.label} info={info} />}
+          <ComingUp limit={6} />
+        </aside>
+      </div>
     </div>
   );
 }

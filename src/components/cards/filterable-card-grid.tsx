@@ -51,11 +51,13 @@ const SwipeReader = dynamic(
  */
 export function FilterableCardGrid({
   cards,
+  columns,
   showCategoryTabs = false,
   showPlatformFilter = true,
   showGameFilter = showPlatformFilter,
 }: {
   cards: Card[];
+  columns?: 2 | 3;
   showCategoryTabs?: boolean;
   showPlatformFilter?: boolean;
   showGameFilter?: boolean;
@@ -149,7 +151,7 @@ export function FilterableCardGrid({
           {showGameFilter && <SearchInput value={search} onChange={setSearch} />}
         </div>
       )}
-      <CardGrid cards={filteredCards.slice(0, shown)} onOpen={openCard} />
+      <CardGrid cards={filteredCards.slice(0, shown)} columns={columns} onOpen={openCard} />
 
       {filteredCards.length > shown && (
         <button

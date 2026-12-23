@@ -47,10 +47,11 @@ export function isRatable(slug: string, cards: Pick<Card, "category">[]): boolea
   return cards.some((c) => c.category === "reviews" || c.category === "releases" || c.category === "patches");
 }
 
-/** Games not out yet, soonest first. */
+/** Games not out yet, soonest first. RAWG lists some games twice under different slugs: the first one counts. */
 export function getUpcomingGames(now = new Date()): GameInfo[] {
   const today = now.toISOString().slice(0, 10);
   return getAllGameInfo()
     .filter((g) => g.released && g.released >= today)
+    .filter((g, i, all) => all.findIndex((other) => other.name === g.name) === i)
     .sort((a, b) => a.released!.localeCompare(b.released!));
 }

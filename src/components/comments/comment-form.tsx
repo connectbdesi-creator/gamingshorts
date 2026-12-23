@@ -15,7 +15,8 @@ export function CommentForm({
   page: string;
   me: Me;
   parentId?: number;
-  onPosted: () => void;
+  /** `pending`: it waits for a check, and the form says so. */
+  onPosted: (pending: boolean) => void;
 }) {
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
@@ -36,7 +37,7 @@ export function CommentForm({
       });
       form.reset();
       setMessage(pending ? "Sent. It shows up for everyone once we've checked it." : "");
-      onPosted();
+      onPosted(pending);
     } catch (e) {
       setMessage(errorMessage(e));
     } finally {

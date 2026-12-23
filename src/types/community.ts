@@ -61,7 +61,11 @@ export interface CommentPreview {
 
 export interface PageStats {
   score: number;
+  /** Player reviews are counted apart, as ratings. */
   comments: number;
+  ratings: number;
+  /** All ratings added up. */
+  stars: number;
 }
 
 export interface Notification extends CommentPreview {

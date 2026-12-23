@@ -7,6 +7,7 @@ import { PlatformChip } from "@/components/cards/platform-chip";
 import { PageActions } from "@/components/community/page-actions";
 import { RelativeTime } from "@/components/format/relative-time";
 import { GameBadge } from "@/components/games/game-badge";
+import { PictureCredit } from "@/components/media/picture-credit";
 import { StoryArt } from "@/components/media/story-art";
 import { ReaderComments } from "@/components/reader/reader-comments";
 import { ShareButtons } from "@/components/share/share-buttons";
@@ -140,6 +141,10 @@ export function SwipeReader({
                 <div className="absolute left-4 top-4">
                   <CategoryBadge category={card.category} />
                 </div>
+                <PictureCredit
+                  card={card}
+                  className="absolute bottom-2 right-2 rounded-chip bg-black/60 px-2 py-0.5 text-white [&_a:hover]:text-white"
+                />
               </div>
 
               {/* No overflow-y-auto here on purpose — a scrollable region
@@ -158,7 +163,7 @@ export function SwipeReader({
                   </span>
                   {i + 1} of {cards.length}
                 </div>
-                <h1 className="headline line-clamp-3 text-2xl text-foreground sm:text-3xl">
+                <h1 className="headline line-clamp-3 shrink-0 text-2xl text-foreground sm:text-3xl">
                   {card.headline}
                 </h1>
 
@@ -194,7 +199,7 @@ export function SwipeReader({
                       Full report
                     </a>
                   </div>
-                  <div className="flex items-center justify-between gap-3">
+                  <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
                     <PageActions page={`/news/${card.slug}`} onOpenComments={() => setCommentsOpen(true)} />
                     <ShareButtons
                       url={`${getSiteUrl()}/news/${card.slug}`}

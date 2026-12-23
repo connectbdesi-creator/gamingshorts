@@ -12,6 +12,7 @@ import { PlayerReviews } from "@/components/comments/player-reviews";
 import { PageActions } from "@/components/community/page-actions";
 import { FollowButton } from "@/components/games/follow-button";
 import { GameBadge } from "@/components/games/game-badge";
+import { PictureCredit } from "@/components/media/picture-credit";
 import { StoryArt } from "@/components/media/story-art";
 import { ArticleReaderLauncher } from "@/components/reader/article-reader-launcher";
 import { JsonLd } from "@/components/seo/json-ld";
@@ -106,7 +107,10 @@ export default async function NewsCardPage({ params }: Props) {
       <JsonLd data={jsonLd} />
 
       <article className="grid items-start gap-6 lg:grid-cols-[1fr_1.1fr] lg:gap-10">
-        <StoryArt card={card} size="lg" className="aspect-[16/9] w-full rounded-card lg:aspect-[4/3]" />
+        <div>
+          <StoryArt card={card} size="lg" className="aspect-[16/9] w-full rounded-card lg:aspect-[4/3]" />
+          <PictureCredit card={card} className="mt-2" />
+        </div>
 
         <div>
           <StoryMeta card={card} />
@@ -162,11 +166,6 @@ export default async function NewsCardPage({ params }: Props) {
         </div>
       </article>
 
-      <section className="mt-14">
-        <h2 className="headline mb-4 text-2xl text-foreground">Read next</h2>
-        <CardGrid cards={related.slice(0, RELATED_SHOWN)} />
-      </section>
-
       {card.category === "reviews" && card.game && card.game_label && (
         <LazySection id="reviews" title={`Player reviews of ${card.game_label}`}>
           <PlayerReviews slug={card.game} label={card.game_label} />
@@ -175,6 +174,11 @@ export default async function NewsCardPage({ params }: Props) {
       <LazySection id="comments" title="Comments">
         <CommentThread page={`/news/${card.slug}`} />
       </LazySection>
+
+      <section className="mt-14">
+        <h2 className="headline mb-4 text-2xl text-foreground">Read next</h2>
+        <CardGrid cards={related.slice(0, RELATED_SHOWN)} />
+      </section>
     </div>
   );
 }

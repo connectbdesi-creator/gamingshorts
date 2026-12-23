@@ -231,24 +231,24 @@ test("votes and comment counts on stories and games", async () => {
 
   await vote(ann, story, 1);
   await vote(ann, story, 1);
-  assert.deepEqual((await vote(bob, story, 99)).data, { score: 1, comments: 0, myVote: 0 });
-  assert.deepEqual((await vote(bob, story, -1)).data, { score: 0, comments: 0, myVote: -1 });
-  assert.deepEqual((await vote(bob, story, 1)).data, { score: 2, comments: 0, myVote: 1 });
+  assert.deepEqual((await vote(bob, story, 99)).data, { score: 1, comments: 0, ratings: 0, stars: 0, myVote: 0 });
+  assert.deepEqual((await vote(bob, story, -1)).data, { score: 0, comments: 0, ratings: 0, stars: 0, myVote: -1 });
+  assert.deepEqual((await vote(bob, story, 1)).data, { score: 2, comments: 0, ratings: 0, stars: 0, myVote: 1 });
   assert.deepEqual((await call("/me/votes", bob)).data, { votes: { [story]: 1 } });
 
   await post(ann, "Worth talking about");
   await post(bob, "Agreed", { page: "/game/hades-2" });
   await post(bob, "On both pages");
-  assert.deepEqual(await stats(), { [story]: { score: 2, comments: 2 }, "/game/hades-2": { score: 0, comments: 1 } });
+  assert.deepEqual(await stats(), { [story]: { score: 2, comments: 2, ratings: 0, stars: 0 }, "/game/hades-2": { score: 0, comments: 1, ratings: 0, stars: 0 } });
   const { pages } = (await call<{ pages: DiscussedPage[] }>("/discussed")).data;
   assert.deepEqual(pages.map((p) => [p.page, p.comments]), [[story, 2], ["/game/hades-2", 1]]);
 
   const own = (await comments(ann)).find((c) => c.mine)!;
   await call(`/comments/${own.id}/delete`, ann, {});
-  assert.deepEqual((await stats())[story], { score: 2, comments: 1 });
+  assert.deepEqual((await stats())[story], { score: 2, comments: 1, ratings: 0, stars: 0 });
 
   await call("/me/delete", ann, {});
-  assert.deepEqual((await stats())[story], { score: 1, comments: 1 });
+  assert.deepEqual((await stats())[story], { score: 1, comments: 1, ratings: 0, stars: 0 });
   const bobs = (await comments()).find((c) => c.author.name === "Bob")!;
   await call(`/moderation/comments/${bobs.id}`, staff, { action: "ban" });
   assert.deepEqual(await stats(), {});
@@ -268,13 +268,13 @@ test("player reviews: one per game, only once it is out", async () => {
 
   await rate(ann, 5, "Loved it");
   assert.deepEqual((await rate(newbie, 2)).data, { pending: false });
-  assert.deepEqual(totals(), { comments: 2, ratings: 2, stars: 7 });
+  assert.deepEqual(totals(), { comments: 0, ratings: 2, stars: 7 });
   await rate(ann, 3, "Changed my mind");
   assert.deepEqual((await reviews()).map((c) => c.stars), [2, 3]);
-  assert.deepEqual(totals(), { comments: 2, ratings: 2, stars: 5 });
+  assert.deepEqual(totals(), { comments: 0, ratings: 2, stars: 5 });
 
   assert.deepEqual((await rate(newbie, 1, "My first words")).data, { pending: true });
-  assert.deepEqual(totals(), { comments: 1, ratings: 1, stars: 3 });
+  assert.deepEqual(totals(), { comments: 0, ratings: 1, stars: 3 });
 
   const own = (await reviews())[0];
   db.prepare("UPDATE comments SET status = 'hidden' WHERE id = ?").run(own.id);

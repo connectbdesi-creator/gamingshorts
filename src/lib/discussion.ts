@@ -13,7 +13,7 @@ interface Discussion {
   votes: VotesByPage;
 }
 
-const NO_STATS: PageStats = { score: 0, comments: 0 };
+const NO_STATS: PageStats = { score: 0, comments: 0, ratings: 0, stars: 0 };
 const EMPTY: Discussion = { stats: {}, votes: {} };
 let discussion = EMPTY;
 let statsRequest: Promise<void> | null = null;
@@ -52,9 +52,11 @@ export async function getStatsSnapshot(): Promise<StatsByPage> {
   return discussion.stats;
 }
 
-export function setCommentCount(page: string, comments: number) {
+/** After loading a page's own comments, which are newer than the shared counts. */
+export function setCounts(page: string, counts: Omit<PageStats, "score">) {
   const current = discussion.stats[page] ?? NO_STATS;
-  if (current.comments !== comments) update({ stats: { ...discussion.stats, [page]: { ...current, comments } } });
+  if (current.comments === counts.comments && current.ratings === counts.ratings && current.stars === counts.stars) return;
+  update({ stats: { ...discussion.stats, [page]: { ...current, ...counts } } });
 }
 
 /** `page` is a path: "/news/…" or "/game/…". */
@@ -70,10 +72,10 @@ export function useDiscussion(page: string) {
   }, [memberId]);
 
   async function vote(value: 1 | -1) {
-    const result = await api<PageVote>("/vote", { page, value: myVote === value ? 0 : value });
+    const { myVote: newVote, ...counts } = await api<PageVote>("/vote", { page, value: myVote === value ? 0 : value });
     update({
-      stats: { ...discussion.stats, [page]: { score: result.score, comments: result.comments } },
-      votes: { ...discussion.votes, [page]: result.myVote },
+      stats: { ...discussion.stats, [page]: counts },
+      votes: { ...discussion.votes, [page]: newVote },
     });
   }
 

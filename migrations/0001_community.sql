@@ -74,18 +74,18 @@ CREATE TRIGGER page_vote_removed AFTER DELETE ON page_votes BEGIN
   UPDATE pages SET score = score - OLD.value WHERE path = OLD.page;
 END;
 CREATE TRIGGER comment_added AFTER INSERT ON comments WHEN NEW.status = 'live' BEGIN
-  UPDATE pages SET comments = comments + 1, ratings = ratings + (NEW.stars IS NOT NULL), stars = stars + COALESCE(NEW.stars, 0)
+  UPDATE pages SET comments = comments + (NEW.stars IS NULL), ratings = ratings + (NEW.stars IS NOT NULL), stars = stars + COALESCE(NEW.stars, 0)
     WHERE path = NEW.page;
 END;
 CREATE TRIGGER comment_changed AFTER UPDATE OF status, stars ON comments BEGIN
   UPDATE pages SET
-    comments = comments + (NEW.status = 'live') - (OLD.status = 'live'),
+    comments = comments + (NEW.status = 'live' AND NEW.stars IS NULL) - (OLD.status = 'live' AND OLD.stars IS NULL),
     ratings = ratings + (NEW.status = 'live' AND NEW.stars IS NOT NULL) - (OLD.status = 'live' AND OLD.stars IS NOT NULL),
     stars = stars + (NEW.status = 'live') * COALESCE(NEW.stars, 0) - (OLD.status = 'live') * COALESCE(OLD.stars, 0)
     WHERE path = NEW.page;
 END;
 CREATE TRIGGER comment_deleted AFTER DELETE ON comments WHEN OLD.status = 'live' BEGIN
-  UPDATE pages SET comments = comments - 1, ratings = ratings - (OLD.stars IS NOT NULL), stars = stars - COALESCE(OLD.stars, 0)
+  UPDATE pages SET comments = comments - (OLD.stars IS NULL), ratings = ratings - (OLD.stars IS NOT NULL), stars = stars - COALESCE(OLD.stars, 0)
     WHERE path = OLD.page;
 END;
 

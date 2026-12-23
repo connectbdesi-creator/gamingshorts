@@ -6,6 +6,14 @@ export interface CardSource {
   url: string;
 }
 
+export interface CardImage {
+  url: string;
+  /** Who made it, and where it's from: "Nexon, via Steam". */
+  credit: string;
+  /** The page it comes from. */
+  credit_url: string;
+}
+
 /**
  * One published story. Field names match the JSON in data/cards.json.
  * Published stories are permanent: nothing in the pipeline deletes them.
@@ -28,6 +36,11 @@ export interface Card {
   /** Canonical slug from src/lib/game-names.ts, or null if not about one game. */
   game: string | null;
   game_label: string | null;
+  /**
+   * An official picture (a store page, a press site, the platform holder's own blog) or a freely licensed photo.
+   * Needed when RAWG has no picture of the game. Never a news outlet's photo.
+   */
+  image?: CardImage;
   /** RAWG picture of the game. Added by src/lib/cards.ts, never stored in cards.json. */
   game_image?: string;
   /**

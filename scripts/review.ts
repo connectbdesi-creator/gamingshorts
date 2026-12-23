@@ -5,7 +5,8 @@
 //
 // decisions.json: [{ "id": "...", "action": "approve" | "reject", ...edits }]
 // where edits are any of headline, summary, category, platform_tags, game_label,
-// sources. A story of our own, such as one from a member's tip, has no id:
+// sources, image. A story needs an image ({ url, credit, credit_url }) unless RAWG has
+// a picture of its game: see "Pictures" in README.md. A story of our own, such as one from a member's tip, has no id:
 // { "action": "add", "headline", "summary", "category", "sources": [{ "name", "url" }], ... }
 // Also works on published stories that were never checked.
 import fs from "node:fs";
@@ -13,8 +14,9 @@ import { isValidCategory, sanitizePlatformTags } from "./ingest/card-schema";
 import { isSameHeadline } from "./ingest/lib/copy-check";
 import { CARDS_PATH, PENDING_PATH, readJson, writeJson } from "./ingest/lib/io";
 import { hashId, slugify } from "./ingest/slugify";
+import { getGameImages } from "@/lib/game-info";
 import { gameLabel, gameSlug } from "@/lib/game-names";
-import { MAX_SUMMARY_WORDS, countWords, type Card, type CardSource, type PendingStory } from "@/types/card";
+import { MAX_SUMMARY_WORDS, countWords, type Card, type CardImage, type CardSource, type PendingStory } from "@/types/card";
 
 interface Decision {
   id?: string;
@@ -25,6 +27,7 @@ interface Decision {
   platform_tags?: string[];
   game_label?: string | null;
   sources?: CardSource[];
+  image?: CardImage;
 }
 
 const cards = readJson<Card[]>(CARDS_PATH, []);
@@ -52,6 +55,7 @@ function applyEdits(card: Card, d: Decision): Card {
     game: label ? gameSlug(label) : null,
     game_label: label ? gameLabel(label) : null,
     sources: d.sources ?? card.sources,
+    image: d.image ?? card.image,
     checked: true,
   };
   if (!edited.headline || !edited.summary) throw new Error(`${d.id}: headline and summary are required`);
@@ -60,6 +64,13 @@ function applyEdits(card: Card, d: Decision): Card {
   }
   if (edited.sources.length === 0 || edited.sources.some((s) => !s.name || !/^https:\/\//.test(s.url))) {
     throw new Error(`${d.id}: every story needs a named source with an https address`);
+  }
+  const { image } = edited;
+  if (image && (!image.credit || ![image.url, image.credit_url].every((url) => /^https:\/\//.test(url)))) {
+    throw new Error(`${edited.headline}: an image needs an https address, a credit and the page it comes from`);
+  }
+  if (!image && (!edited.game || getGameImages(edited.game).length === 0)) {
+    throw new Error(`${edited.headline}: RAWG has no picture of this game, so the story needs an image`);
   }
   return edited;
 }

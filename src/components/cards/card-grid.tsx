@@ -1,14 +1,18 @@
 import { NewsCard } from "@/components/cards/news-card";
 import { SponsoredCard } from "@/components/cards/sponsored-card";
-import { PictureCredit } from "@/components/media/picture-credit";
+import { PicturesCredit } from "@/components/media/picture-credit";
 import { ACTIVE_SPONSORED_CARDS, SPONSORED_CARD_INTERVAL } from "@/lib/sponsors";
+import { cn } from "@/lib/utils";
 import type { Card } from "@/types/card";
 
 export function CardGrid({
   cards,
+  columns = 3,
   onOpen,
 }: {
   cards: Card[];
+  /** On wide screens. 2 where the list shares the page with a sidebar. */
+  columns?: 2 | 3;
   onOpen?: (card: Card) => void;
 }) {
   if (cards.length === 0) {
@@ -38,8 +42,8 @@ export function CardGrid({
 
   return (
     <div>
-      <div className="grid gap-x-5 gap-y-7 sm:grid-cols-2 lg:grid-cols-3">{elements}</div>
-      {cards.some((c) => c.game_image) && <PictureCredit className="mt-6" />}
+      <div className={cn("grid gap-x-5 gap-y-7 sm:grid-cols-2", columns === 3 && "lg:grid-cols-3")}>{elements}</div>
+      <PicturesCredit cards={cards} className="mt-6" />
     </div>
   );
 }

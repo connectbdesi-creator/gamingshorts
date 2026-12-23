@@ -76,8 +76,8 @@ function json(data: unknown, status = 200, headers: Record<string, string> = {})
   return Response.json(data, { status, headers: { "Cache-Control": "no-store", ...headers } });
 }
 
-/** For answers that are the same for everyone: worker/index.ts keeps them for a minute. */
-const SHARED = { "Cache-Control": "public, max-age=0, s-maxage=60" };
+/** For answers that are the same for everyone: worker/index.ts keeps them for a few seconds. */
+const SHARED = { "Cache-Control": "public, max-age=0, s-maxage=20" };
 
 function toHex(bytes: Uint8Array): string {
   return Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
@@ -516,19 +516,19 @@ async function actOnComment(
 /** Score and comment count of every page people have reacted to, newest pages first. */
 async function getPageStats(env: Env): Promise<Response> {
   const { results } = await env.DB.prepare(
-    "SELECT path, score, comments FROM pages WHERE score != 0 OR comments > 0 ORDER BY rowid DESC LIMIT ?"
+    "SELECT path, score, comments, ratings, stars FROM pages WHERE score != 0 OR comments > 0 OR ratings > 0 ORDER BY rowid DESC LIMIT ?"
   )
     .bind(MAX_PAGE_STATS)
     .all<PageStats & { path: string }>();
-  const stats = Object.fromEntries(results.map(({ path, score, comments }) => [path, { score, comments }]));
+  const stats = Object.fromEntries(results.map(({ path, ...counts }) => [path, counts]));
   return json({ stats }, 200, SHARED);
 }
 
 /** The pages with the most comments this week. The counts shown are for all time. */
 async function getMostDiscussed(env: Env): Promise<Response> {
   const { results } = await env.DB.prepare(
-    `SELECT p.path AS page, p.title, p.score, p.comments FROM comments c JOIN pages p ON p.path = c.page
-     WHERE c.created_at > ? AND c.status = 'live' GROUP BY p.path ORDER BY COUNT(*) DESC, p.score DESC LIMIT 6`
+    `SELECT p.path AS page, p.title, p.score, p.comments, p.ratings, p.stars FROM comments c JOIN pages p ON p.path = c.page
+     WHERE c.created_at > ? AND c.status = 'live' AND c.stars IS NULL GROUP BY p.path ORDER BY COUNT(*) DESC, p.score DESC LIMIT 6`
   )
     .bind(ago(7 * DAY_MS))
     .all<DiscussedPage>();
@@ -552,7 +552,7 @@ async function votePage(env: Env, request: Request, user: UserRow, body: Record<
       ? [env.DB.prepare("INSERT INTO page_votes (page, user_id, value, created_at) VALUES (?, ?, ?, ?)").bind(page, user.id, value, now())]
       : []),
   ]);
-  const stats = await env.DB.prepare("SELECT score, comments FROM pages WHERE path = ?").bind(page).first<PageStats>();
+  const stats = await env.DB.prepare("SELECT score, comments, ratings, stars FROM pages WHERE path = ?").bind(page).first<PageStats>();
   const vote: PageVote = { ...stats!, myVote: value };
   return json(vote);
 }

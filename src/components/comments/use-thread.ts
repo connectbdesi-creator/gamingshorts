@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { api, errorMessage, useSession } from "@/lib/community";
-import { setCommentCount } from "@/lib/discussion";
+import { setCounts } from "@/lib/discussion";
 import type { Comment, Member } from "@/types/community";
 
 interface Thread {
@@ -24,7 +24,13 @@ export function useThread(page: string) {
       .then((data) => {
         if (!current) return;
         setThread(data);
-        setCommentCount(page, data.comments.filter((c) => !c.pending).length);
+        const live = data.comments.filter((c) => !c.pending);
+        const reviews = live.filter((c) => c.stars !== null);
+        setCounts(page, {
+          comments: live.length - reviews.length,
+          ratings: reviews.length,
+          stars: reviews.reduce((sum, c) => sum + c.stars!, 0),
+        });
       })
       .catch((e) => current && setError(errorMessage(e)));
     return () => {

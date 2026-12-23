@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { FilterableCardGrid } from "@/components/cards/filterable-card-grid";
+import { NoStories } from "@/components/cards/no-stories";
 import { ComingUp } from "@/components/home/coming-up";
 import { JsonLd } from "@/components/seo/json-ld";
 import { CATEGORIES, getCategory } from "@/lib/categories";
@@ -39,7 +40,7 @@ export default async function CategoryPage({ params }: Props) {
       <JsonLd data={listPageSchema(info.label, info.description, `/category/${category}`, cards)} />
       <h1 className="headline text-4xl text-foreground">{info.label}</h1>
       <p className="mb-5 mt-2 max-w-2xl text-foreground-muted">{info.description}</p>
-      <FilterableCardGrid cards={cards} />
+      {cards.length > 0 ? <FilterableCardGrid cards={cards} /> : <NoStories label={info.shortLabel.toLowerCase()} />}
       {category === "upcoming" && (
         <div className="mt-12 max-w-2xl">
           <ComingUp limit={10} />
