@@ -64,7 +64,7 @@ export function InstallPrompt() {
           <p className="text-xs text-foreground-subtle">{state === "installed" ? "Hear when there's news about your games." : "Free, with alerts for your games."}</p>
         </div>
         {state === "ready" ? (
-          <button type="button" onClick={() => void install().then(dismiss)} className={ACTION}>Install</button>
+          <button type="button" onClick={() => void install().then((yes) => yes || dismiss())} className={ACTION}>Install</button>
         ) : (
           <Link href="/app" onClick={dismiss} className={ACTION}>Show me</Link>
         )}

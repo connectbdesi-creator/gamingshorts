@@ -48,12 +48,15 @@ export function useInstallState(): InstallState | null {
   return useSyncExternalStore(subscribe, getState, () => null);
 }
 
-export async function install(): Promise<void> {
+/** Returns whether the reader said yes. */
+export async function install(): Promise<boolean> {
   const event = offer;
-  if (!event) return;
+  if (!event) return false;
   // An offer works once, whatever the answer.
   offer = null;
   await event.prompt();
-  await event.userChoice;
+  const { outcome } = await event.userChoice;
+  installed ||= outcome === "accepted";
   changed();
+  return installed;
 }
