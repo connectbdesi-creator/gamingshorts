@@ -71,8 +71,10 @@ export default function PrivacyPolicyPage() {
           </p>
           <p>
             <strong className="text-foreground">Notifications.</strong> If you turn on notifications for a device, we
-            store the address your browser gives us for sending them. It goes when you turn them off or delete your
-            account.
+            store the address your browser gives us for sending them. For story alerts we also store which games you want
+            to hear about and your time zone, without linking them to your account. We count how many alerts are sent and
+            opened, not who opened them. All of it goes when you turn notifications off, and the address for replies also
+            goes when you delete your account.
           </p>
           <p>
             <strong className="text-foreground">AI moderation.</strong> An AI reads new comments, reviews and tips to

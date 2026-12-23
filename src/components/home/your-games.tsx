@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import { AlertsLink } from "@/components/alerts/alerts-link";
 import { RelativeTime } from "@/components/format/relative-time";
-import { FollowButton } from "@/components/games/follow-button";
+import { GamePicker } from "@/components/games/game-picker";
 import { useFollowedGames } from "@/lib/followed-games";
 import type { Card } from "@/types/card";
 import type { FollowedGame } from "@/types/community";
@@ -16,7 +17,6 @@ export function YourGames({ stories, suggestions }: { stories: GameStory[]; sugg
   const { games } = useFollowedGames();
   const followed = new Set(games.map((g) => g.slug));
   const mine = stories.filter((s) => s.game && followed.has(s.game)).slice(0, STORIES_SHOWN);
-  const choices = [...games, ...suggestions.filter((g) => !followed.has(g.slug))];
 
   return (
     <section aria-labelledby="your-games">
@@ -28,11 +28,8 @@ export function YourGames({ stories, suggestions }: { stories: GameStory[]; sugg
             ? "No stories about your games yet. We'll list them here when there are."
             : "The latest on the games you follow."}
       </p>
-      <div className="mt-4 flex flex-wrap gap-2">
-        {choices.map((game) => (
-          <FollowButton key={game.slug} game={game} showName />
-        ))}
-      </div>
+      <div className="mt-4"><GamePicker suggestions={suggestions} /></div>
+      <AlertsLink />
       {mine.length > 0 && (
         <ul className="mt-4 divide-y divide-border border-y border-border">
           {mine.map((story) => (

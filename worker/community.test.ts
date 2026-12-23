@@ -2,7 +2,9 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import { DatabaseSync, type SQLInputValue } from "node:sqlite";
 import { beforeEach, test } from "node:test";
+import type { AlertStory, StoryAlert } from "@/types/alerts";
 import type { Comment, DiscussedPage, LeaderboardRow, Me, ModerationQueue, Notification, PageStats, Profile } from "@/types/community";
+import { sendStoryAlerts } from "./alerts";
 import { handleCommunity } from "./community";
 import type { Env } from "./env";
 import { verifyGoogleToken } from "./google";
@@ -18,6 +20,7 @@ const PAGES: Record<string, string> = {
 
 let db: DatabaseSync;
 let env: Env;
+let liveStories: AlertStory[] = [];
 
 /** The parts of D1 the API uses, on Node's own SQLite. */
 function createD1(sqlite: DatabaseSync): D1Database {
@@ -70,12 +73,14 @@ const post = (as: Member, body: string, more = {}) => call("/comments", as, { pa
 
 beforeEach(() => {
   db = new DatabaseSync(":memory:");
-  db.exec(fs.readFileSync("migrations/0001_community.sql", "utf8"));
+  for (const file of fs.readdirSync("migrations").sort()) db.exec(fs.readFileSync(`migrations/${file}`, "utf8"));
+  liveStories = [];
   env = {
     DB: createD1(db),
     GOOGLE_CLIENT_ID: "client",
     ASSETS: {
       fetch: async (input: RequestInfo | URL) => {
+        if (String(input).endsWith("/alerts.json")) return Response.json(liveStories);
         const title = PAGES[new URL(String(input)).pathname];
         const ratable = title === "Hades II" ? `<meta name="game-ratable" content="yes"/>` : "";
         return new Response(title && `<meta property="og:title" content="${title}"/>${ratable}`, { status: title ? 200 : 404 });
@@ -328,6 +333,88 @@ test("replies notify the member they answer", async () => {
   await post(bob, "Still there?", { parentId: parent.id });
   await pushNewReplies(env.DB, send(410));
   assert.equal(db.prepare("SELECT COUNT(*) AS n FROM push_subscriptions").get()!.n, 0, "gone browsers are forgotten");
+});
+
+// 3 PM in London, 10 AM in New York, 7 AM in Los Angeles.
+const MORNING = new Date("2026-12-24T15:00:00Z");
+const later = (hours: number) => new Date(MORNING.getTime() + hours * 60 * 60 * 1000);
+const story = (id: string, game: string | null = null): AlertStory => ({ id, slug: `${id}-slug`, headline: `Headline ${id}`, game, gameLabel: game && "Hades II" });
+const browser = (name: string) => `https://fcm.googleapis.com/fcm/send/${name}`;
+
+async function startAlerts() {
+  liveStories = [story("old", "hades-2")];
+  await sendStoryAlerts(env, 40, async () => new Response(null, { status: 201 }), later(-1));
+}
+
+async function addBrowser(name: string, wants: object, timeZone = "America/New_York") {
+  assert.equal((await call("/alerts", null, { endpoint: browser(name), daily: false, games: [], timeZone, ...wants })).status, 200);
+  db.prepare("UPDATE alert_subscriptions SET checked_at = ? WHERE endpoint = ?").run(later(-1).toISOString(), browser(name));
+}
+
+/** Runs the alerts and returns what each browser that was woken up then shows. */
+async function runAlerts(at: Date, { limit = 40, status = 201 } = {}) {
+  const woken: string[] = [];
+  await sendStoryAlerts(env, limit, async (url) => {
+    woken.push(String(url));
+    return new Response(null, { status });
+  }, at);
+  const shown: Record<string, StoryAlert | null> = {};
+  for (const endpoint of woken) {
+    shown[endpoint.split("/").pop()!] = (await call<{ alert: StoryAlert | null }>("/alerts/next", null, { endpoint })).data.alert;
+  }
+  return shown;
+}
+
+test("story alerts: the top story once a day, and stories about followed games", async () => {
+  await startAlerts();
+  await addBrowser("daily", { daily: true });
+  await addBrowser("hades", { games: ["hades-2"] });
+  await addBrowser("other", { games: ["not-out"] });
+  assert.deepEqual(await runAlerts(MORNING), {}, "stories from before alerts existed are not news");
+
+  liveStories = [story("a"), story("b", "hades-2"), ...liveStories];
+  assert.deepEqual(await runAlerts(MORNING), {
+    daily: { title: "Headline a", body: "Today's top story. 1 more new story on the site.", url: "/news/a-slug" },
+    hades: { title: "Headline b", body: "You follow Hades II.", url: "/news/b-slug" },
+  });
+  assert.deepEqual(await runAlerts(later(1)), {}, "each story is announced once");
+  assert.equal((await call("/alerts/next", null, { endpoint: browser("daily") })).data.alert, null);
+
+  liveStories = [story("c", "hades-2"), { ...liveStories[0], slug: "moved", headline: "Corrected" }, ...liveStories.slice(1)];
+  assert.deepEqual(Object.keys(await runAlerts(later(2))), ["hades"], "one top story a day, and corrections are not news");
+  liveStories = [story("d"), ...liveStories];
+  assert.deepEqual(Object.keys(await runAlerts(later(24))), ["daily"]);
+});
+
+test("story alerts wait for the reader's morning, and old news is dropped", async () => {
+  await startAlerts();
+  await addBrowser("la", { daily: true }, "America/Los_Angeles");
+  await addBrowser("tokyo", { daily: true }, "Asia/Tokyo");
+  await addBrowser("nowhere", { daily: true }, "Not/AZone");
+  liveStories = [story("a"), ...liveStories];
+  assert.deepEqual(Object.keys(await runAlerts(MORNING)), ["nowhere"], "7 AM in LA, midnight in Tokyo, UTC for a made-up zone");
+  assert.deepEqual(Object.keys(await runAlerts(later(1))), ["la"]);
+  assert.deepEqual(Object.keys(await runAlerts(later(8))), ["tokyo"]);
+  await addBrowser("asleep", { daily: true });
+  assert.deepEqual(await runAlerts(later(22)), {}, "older than 12 hours");
+});
+
+test("story alerts keep to the limit, forget gone browsers and count opens once", async () => {
+  await startAlerts();
+  for (const name of ["one", "two", "three"]) await addBrowser(name, { daily: true });
+  liveStories = [story("a"), ...liveStories];
+  const first = Object.keys(await runAlerts(MORNING, { limit: 2 }));
+  assert.equal(first.length, 2);
+  for (let i = 0; i < 2; i++) await call("/alerts/opened", null, { endpoint: browser(first[0]) });
+  await call("/alerts/opened", null, { endpoint: browser("stranger") });
+  assert.equal(db.prepare("SELECT SUM(sent) AS n FROM alert_days").get()!.n, 2);
+  assert.equal(db.prepare("SELECT SUM(opened) AS n FROM alert_days").get()!.n, 1);
+  assert.equal(Object.keys(await runAlerts(MORNING, { status: 410 })).length, 1);
+  assert.equal(db.prepare("SELECT COUNT(*) AS n FROM alert_subscriptions").get()!.n, 2);
+
+  await call("/alerts", null, { endpoint: browser(first[0]), on: false });
+  assert.equal(db.prepare("SELECT COUNT(*) AS n FROM alert_subscriptions").get()!.n, 1);
+  assert.equal((await call("/alerts", null, { endpoint: "https://evil.test/x", daily: true })).status, 400);
 });
 
 test("only the browser makers' push servers are called", () => {

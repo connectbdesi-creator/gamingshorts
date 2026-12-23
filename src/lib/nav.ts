@@ -44,6 +44,7 @@ export const FOOTER_NAV = [
   {
     title: "About",
     links: [
+      { href: "/app", label: "Get the app" },
       { href: "/about", label: "About us" },
       { href: "/contact", label: "Contact us" },
       { href: "/privacy-policy", label: "Privacy policy" },

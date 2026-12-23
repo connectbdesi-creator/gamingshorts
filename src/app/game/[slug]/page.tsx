@@ -6,6 +6,7 @@ import { CommentThread } from "@/components/comments/comment-thread";
 import { LazySection } from "@/components/comments/lazy-section";
 import { PlayerReviews } from "@/components/comments/player-reviews";
 import { PageActions } from "@/components/community/page-actions";
+import { AlertsLink } from "@/components/alerts/alerts-link";
 import { FollowButton } from "@/components/games/follow-button";
 import { GameInfoPanel } from "@/components/games/game-info-panel";
 import { GameQuestions } from "@/components/games/game-questions";
@@ -127,7 +128,10 @@ export default async function GamePage({ params }: Props) {
           {questions.length > 0 && <p className="mt-2 max-w-2xl text-lg text-foreground-muted">{questions[0].answer}</p>}
           <PageActions page={page} className="mt-1" />
         </div>
-        <FollowButton game={{ slug, label: game.label }} />
+        <div className="flex flex-wrap items-center gap-x-4">
+          <FollowButton game={{ slug, label: game.label }} />
+          <AlertsLink />
+        </div>
       </div>
 
       <GameInfoPanel name={game.label} info={info} image={cards.find((c) => c.image)?.image} />
@@ -138,7 +142,7 @@ export default async function GamePage({ params }: Props) {
             <h2 id="stories" className="headline mb-4 text-2xl text-foreground">Latest news</h2>
             {cards.length === 0 ? (
               <p className="text-foreground-muted">
-                No news on {game.label} yet. Follow the game to see new stories about it on the homepage.
+                No news on {game.label} yet. Follow the game to see new stories about it on the homepage, or get an alert.
               </p>
             ) : (
               <>
