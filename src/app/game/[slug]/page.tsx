@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { FilterableCardGrid } from "@/components/cards/filterable-card-grid";
 import { StoryList } from "@/components/cards/story-list";
+import { FollowButton } from "@/components/games/follow-button";
 import { GameInfoPanel } from "@/components/games/game-info-panel";
 import { JsonLd } from "@/components/seo/json-ld";
 import { getAllCards, LIST_LIMIT } from "@/lib/cards";
@@ -97,10 +98,15 @@ export default async function GamePage({ params }: Props) {
     <div className="mx-auto w-full max-w-6xl px-4 py-6">
       <JsonLd data={jsonLd} />
 
-      <h1 className="text-xl font-bold text-foreground">{game.label}</h1>
-      <p className="mb-4 text-sm text-foreground-subtle">
-        {cards.length} {cards.length === 1 ? "story" : "stories"}
-      </p>
+      <div className="mb-5 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h1 className="headline text-4xl text-foreground">{game.label}</h1>
+          <p className="mt-1 text-sm text-foreground-muted">
+            {cards.length} {cards.length === 1 ? "story" : "stories"}
+          </p>
+        </div>
+        <FollowButton game={{ slug, label: game.label }} />
+      </div>
 
       {info && <GameInfoPanel info={info} />}
 

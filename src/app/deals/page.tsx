@@ -18,7 +18,7 @@ export default function DealsPage() {
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 py-6">
-      <h1 className="mb-4 text-xl font-bold text-foreground">Deals & Sales</h1>
+      <h1 className="mb-4 headline text-4xl text-foreground">Deals & Sales</h1>
 
       {storeLinks.length > 0 && (
         <div className="mb-6 flex flex-wrap items-center gap-2 rounded-card border border-border bg-surface p-3">

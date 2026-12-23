@@ -16,6 +16,23 @@ export function getGameInfo(slug: string): GameInfo | undefined {
   return getAllGameInfo().find((g) => g.slug === slug);
 }
 
+/** RAWG serves a 640px-wide copy of every picture under /media/resize/640/-/. */
+export function smallImage(url: string): string {
+  return url.replace("media.rawg.io/media/", "media.rawg.io/media/resize/640/-/");
+}
+
+/** RAWG screenshots that don't suit a news story. */
+const SKIPPED_IMAGES = ["5983ffe274a237b33e0f0452364fba78", "db2c206e7896ddc846c60f5d315ecfc3"];
+
+export function getGameImages(slug: string): string[] {
+  const info = getGameInfo(slug);
+  if (!info) return [];
+  return [info.background_image, ...info.screenshots]
+    .filter((url) => url !== null)
+    .filter((url) => !SKIPPED_IMAGES.some((id) => url.includes(id)))
+    .map(smallImage);
+}
+
 /** RAWG uses 31 December as a stand-in for "sometime this year". */
 export function hasPlaceholderDate(released: string): boolean {
   return released.endsWith("-12-31");

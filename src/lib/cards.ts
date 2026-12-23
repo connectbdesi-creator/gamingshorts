@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { getGameImages } from "@/lib/game-info";
 import { rankByImportance } from "@/lib/scoring";
 import type { Card } from "@/types/card";
 
@@ -16,6 +17,18 @@ export function getAllCards(): Card[] {
   if (cache) return cache;
   const cards = JSON.parse(fs.readFileSync(CARDS_JSON_PATH, "utf8")) as Card[];
   cache = cards.sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
+
+  // Each game's stories take turns through its pictures, so neighbours in a
+  // list differ. Counting from the oldest keeps a story's picture the same
+  // when newer ones arrive.
+  const used = new Map<string, number>();
+  for (const card of cache.toReversed()) {
+    const images = card.game ? getGameImages(card.game) : [];
+    if (images.length === 0) continue;
+    const turn = used.get(card.game!) ?? 0;
+    card.game_image = images[turn % images.length];
+    used.set(card.game!, turn + 1);
+  }
   return cache;
 }
 
@@ -30,6 +43,22 @@ export function getCard(slug: string): Card | undefined {
 
 export function getTrendingCards(): Card[] {
   return rankByImportance(getAllCards().slice(0, TRENDING_POOL)).slice(0, LIST_LIMIT);
+}
+
+/**
+ * The brief: the most important recent stories, at most one per game, so one
+ * big release cannot fill it.
+ */
+export function getBrief(limit = 5): Card[] {
+  const games = new Set<string>();
+  return getTrendingCards()
+    .filter((card) => {
+      if (!card.game) return true;
+      if (games.has(card.game)) return false;
+      games.add(card.game);
+      return true;
+    })
+    .slice(0, limit);
 }
 
 /** Up to `limit` stories to read after `card`: same game first, then same category. */

@@ -32,7 +32,7 @@ export default async function PlatformPage({ params }: Props) {
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 py-6">
-      <h1 className="mb-4 text-xl font-bold text-foreground">{info.label} News</h1>
+      <h1 className="mb-4 headline text-4xl text-foreground">{info.label} News</h1>
       <FilterableCardGrid cards={cards} showCategoryTabs showPlatformFilter={false} />
     </div>
   );

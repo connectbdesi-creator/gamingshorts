@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticPages: MetadataRoute.Sitemap = [
     { url: base, changeFrequency: "hourly", priority: 1 },
+    { url: `${base}/gta-6`, changeFrequency: "daily", priority: 0.9 },
     { url: `${base}/trending`, changeFrequency: "hourly", priority: 0.9 },
     { url: `${base}/deals`, changeFrequency: "hourly", priority: 0.8 },
     { url: `${base}/release-calendar`, changeFrequency: "daily", priority: 0.8 },

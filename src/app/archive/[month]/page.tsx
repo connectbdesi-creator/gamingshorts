@@ -26,7 +26,7 @@ export default async function ArchiveMonthPage({ params }: Props) {
 
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-6">
-      <h1 className="mb-4 text-xl font-bold text-foreground">{formatMonth(month)}</h1>
+      <h1 className="mb-4 headline text-4xl text-foreground">{formatMonth(month)}</h1>
       <StoryList cards={getAllCards().filter((c) => c.published_at.startsWith(month))} />
     </div>
   );

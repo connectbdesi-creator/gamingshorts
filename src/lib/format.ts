@@ -33,3 +33,13 @@ export function formatMonth(month: string): string {
     timeZone: "UTC",
   });
 }
+
+/** "2026-12-23" to "23 December 2026". */
+export function formatDate(date: string): string {
+  return new Date(date).toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+}

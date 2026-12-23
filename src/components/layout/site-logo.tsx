@@ -5,7 +5,7 @@ import { SITE_NAME } from "@/lib/site";
 export function SiteLogo() {
   const [, first, second] = /^(.[^A-Z]*)(.*)$/.exec(SITE_NAME)!;
   return (
-    <Link href="/" className="text-lg font-bold tracking-tight text-foreground">
+    <Link href="/" className="headline text-2xl text-foreground">
       {first}
       <span className="text-accent">{second}</span>
     </Link>

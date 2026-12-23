@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Archivo } from "next/font/google";
 import "./globals.css";
 import { GoogleAnalytics } from "@/components/analytics/google-analytics";
 import { InstallPrompt } from "@/components/install/install-prompt";
@@ -9,14 +9,10 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { ThemeProvider } from "@/components/theme/theme-provider";
 import { getSiteUrl, SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const archivo = Archivo({
+  variable: "--font-archivo",
   subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  axes: ["wdth"],
 });
 
 const SITE_DESCRIPTION =
@@ -45,11 +41,11 @@ export const metadata: Metadata = {
   },
 };
 
-// Matches the manifest's background_color — dark is the only default
-// theme (ThemeProvider has enableSystem={false}), so a single static
-// color is correct rather than a prefers-color-scheme-based one.
 export const viewport: Viewport = {
-  themeColor: "#09090b",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#dfe1e6" },
+    { media: "(prefers-color-scheme: dark)", color: "#12152b" },
+  ],
 };
 
 const jsonLd = {
@@ -76,16 +72,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${archivo.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <GoogleAnalytics />
         <JsonLd data={jsonLd} />
         <ThemeProvider
           attribute="class"
-          defaultTheme="dark"
-          themes={["dark", "light"]}
-          enableSystem={false}
+          defaultTheme="system"
+          enableSystem
         >
           <SiteHeader />
           <main className="flex flex-1 flex-col">{children}</main>

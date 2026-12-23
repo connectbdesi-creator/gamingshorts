@@ -1,4 +1,5 @@
 import { BriefcaseBusiness, Rocket, Star, Tag, Trophy, Wrench, type LucideIcon } from "lucide-react";
+import { RemoteImage } from "@/components/media/remote-image";
 import { getCategory, type CategorySlug } from "@/lib/categories";
 import { cn } from "@/lib/utils";
 import type { Card } from "@/types/card";
@@ -12,7 +13,7 @@ const ICONS: Record<CategorySlug, LucideIcon> = {
   deals: Tag,
 };
 
-const LINE = "color-mix(in srgb, var(--art) 22%, transparent)";
+const LINE = "rgb(255 255 255 / 0.13)";
 const PATTERNS: React.CSSProperties[] = [
   { backgroundImage: `repeating-linear-gradient(135deg, ${LINE} 0 2px, transparent 2px 18px)` },
   { backgroundImage: `radial-gradient(${LINE} 2px, transparent 2.5px)`, backgroundSize: "18px 18px" },
@@ -30,16 +31,16 @@ function hash(text: string): number {
 }
 
 /**
- * Our own artwork for a story, drawn in CSS from its category and game. Used
- * instead of publishers' photos, which we have no licence to show. The same
- * game always gets the same pattern. Decorative: the headline sits beside it.
+ * A story's picture: the game's picture from RAWG when there is one, over our
+ * own artwork, which shows if there is none or it fails to load. Publishers'
+ * photos are never used. Decorative: the headline sits beside it.
  */
 export function StoryArt({
   card,
   size = "md",
   className,
 }: {
-  card: Pick<Card, "id" | "category" | "game" | "game_label">;
+  card: Pick<Card, "id" | "category" | "game" | "game_label" | "game_image">;
   size?: "md" | "lg";
   className?: string;
 }) {
@@ -59,26 +60,26 @@ export function StoryArt({
       className={cn("@container relative overflow-hidden", className)}
       style={
         {
-          "--art": category?.colorVar,
-          background: "linear-gradient(150deg, color-mix(in srgb, var(--art) 42%, #0b0b10), #0b0b10 78%)",
+          "--art": `var(--art-${card.category})`,
+          background: "linear-gradient(150deg, var(--art), color-mix(in srgb, var(--art) 45%, #12152b))",
         } as React.CSSProperties
       }
     >
       <div className="absolute inset-0" style={PATTERNS[hash(card.game ?? card.id) % PATTERNS.length]} />
       <Icon
-        className={cn("absolute -bottom-4 -right-3 opacity-25", large ? "size-44" : "size-28")}
-        style={{ color: "var(--art)" }}
-        strokeWidth={1.25}
+        className={cn("absolute -bottom-4 -right-3 text-white opacity-20", large ? "size-44" : "size-28")}
+                strokeWidth={1.25}
       />
       <span
         className={cn(
-          "absolute line-clamp-2 break-words font-black uppercase leading-[1.05] tracking-tight text-white",
+          "headline absolute hidden break-words uppercase text-white @[10rem]:line-clamp-2",
           large ? "bottom-6 left-6 right-20" : "bottom-4 left-4 right-12",
           titleSize
         )}
       >
         {title}
       </span>
+      {card.game_image && <RemoteImage src={large ? card.game_image.replace("/resize/640/", "/resize/1280/") : card.game_image} alt="" />}
     </div>
   );
 }

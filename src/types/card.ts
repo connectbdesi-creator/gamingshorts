@@ -28,6 +28,8 @@ export interface Card {
   /** Canonical slug from src/lib/game-names.ts, or null if not about one game. */
   game: string | null;
   game_label: string | null;
+  /** RAWG picture of the game. Added by src/lib/cards.ts, never stored in cards.json. */
+  game_image?: string;
   /**
    * True once a reviewer has compared the story with its sources and approved it. Unchecked stories (left over
    * from the old automatic pipeline) are labelled and kept out of search.

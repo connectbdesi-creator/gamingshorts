@@ -53,7 +53,7 @@ export default function PrivacyPolicyPage() {
           <p>
             <strong className="text-foreground">Local storage &amp; cookies.</strong>{" "}
             We use your browser&apos;s local storage to remember preferences
-            such as light/dark theme.
+            such as light/dark theme and the games you follow. That list is never sent to us.
           </p>
           <p>
             <strong className="text-foreground">Comments.</strong> If the site
