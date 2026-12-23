@@ -1,5 +1,5 @@
 {
-  // Cloudflare: the exported site as static files, plus the community API (worker/). Not deployed yet.
+  // Cloudflare: the exported site as static files, plus the community API (worker/).
   "name": "gamershud",
   "main": "worker/index.ts",
   "compatibility_date": "2026-12-17",
@@ -20,8 +20,7 @@
     {
       "binding": "DB",
       "database_name": "gamershud-community",
-      // Placeholder until the database is created at the first deploy.
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "dd43ef5e-0e0a-4cbc-a949-ffd3f781a4d4",
       "migrations_dir": "migrations"
     }
   ],
