@@ -1,5 +1,84 @@
 [
   {
+    "id": "863069ca668b",
+    "slug": "platinumgames-puts-project-gg-on-hold-after-six-years",
+    "headline": "PlatinumGames puts Project G.G. on hold after six years",
+    "summary": "PlatinumGames has suspended Project G.G., the hero game it announced in February 2020 under Hideki Kamiya, who left the studio in 2023. Studio head Atsushi Inaba said building it the old way exposed a weak foundation. Executive Takao Yamane wouldn’t rule out a return, but said nothing is planned. The studio is working on several other projects.",
+    "category": "industry",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg"
+      },
+      {
+        "name": "PlatinumGames",
+        "url": "https://www.platinumgames.com/official-blog/article/14112"
+      }
+    ],
+    "published_at": "2026-12-23T08:22:27.554Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://www.platinumgames.com/official-blog/wp-content/uploads/sites/2/2026/12/DSC7484_s.jpg",
+      "credit": "PlatinumGames",
+      "credit_url": "https://www.platinumgames.com/official-blog/article/14112"
+    }
+  },
+  {
+    "id": "16a90cc4cc9f",
+    "slug": "valve-wont-allow-stand-ins-for-februarys-canceled-steam-next-fest",
+    "headline": "Valve won’t allow stand-ins for February’s canceled Steam Next Fest",
+    "summary": "Valve says it won’t approve third-party demo festivals meant to replace February’s Steam Next Fest. It canceled that event on November 30 because a surge of new games and demos had slowed its review process, and stand-ins would hit the same backlog. Other outside events now need a clear theme, genre or audience, with little overlap.",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30233/valve-will-not-approve-third-party-steam-demo-events-to-replace-cancelled-next-fest"
+      },
+      {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements"
+      }
+    ],
+    "published_at": "2026-12-23T08:22:26.554Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://cdn.fastly.steamstatic.com/steamdeck/images/press/renderings/press_oled_top.jpg",
+      "credit": "Valve, Steam Deck press kit",
+      "credit_url": "https://www.steamdeck.com/en/press"
+    }
+  },
+  {
+    "id": "35565a82c35d",
+    "slug": "100-thieves-sweep-fnatic-to-win-the-sen-city-classic",
+    "headline": "100 Thieves sweep Fnatic to win the SEN City Classic",
+    "summary": "100 Thieves won the SEN City Classic, a Valorant off-season event at Sentinels’ headquarters in Los Angeles, beating Fnatic in the final without dropping a map. Cryocells led the way on Lotus with 17 kills. Fnatic, whose new lineup is led in game by valyn, had knocked out hosts Sentinels in the semifinal.",
+    "category": "esports",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Esports Insider",
+        "url": "https://esportsinsider.com/2026/12/100-thieves-sweep-fnatic-in-sen-city-classic-final-ending-rebuilt-rosters-title-run"
+      }
+    ],
+    "published_at": "2026-12-23T08:22:25.554Z",
+    "hype_signal": null,
+    "game": "valorant",
+    "game_label": "Valorant",
+    "checked": true
+  },
+  {
     "id": "13e63a162f24",
     "slug": "silksong-is-getting-a-second-free-expansion-steelslayer-in-2027",
     "headline": "Silksong is getting a second free expansion, Steelslayer, in 2027",
