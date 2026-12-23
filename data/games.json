@@ -190,7 +190,7 @@
     ],
     "screenshots": [],
     "stores": [],
-    "fetched_at": "2026-08-25T10:35:17.255Z"
+    "fetched_at": "2026-12-23T15:27:10.883Z"
   },
   {
     "slug": "metal-gear-solid",
@@ -416,7 +416,7 @@
       "https://media.rawg.io/media/screenshots/1f4/1f475f1671ad353617ef297024fafa11.jpeg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-25T10:35:25.660Z"
+    "fetched_at": "2026-12-23T15:27:11.340Z"
   },
   {
     "slug": "control",
@@ -472,7 +472,7 @@
       "https://media.rawg.io/media/screenshots/8c1/8c1d9d1bbadd3927a5005a6b1879d4d9.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-25T10:35:27.213Z"
+    "fetched_at": "2026-12-23T15:27:12.021Z"
   },
   {
     "slug": "the-elder-scrolls-4-oblivion",
@@ -558,7 +558,7 @@
       "https://media.rawg.io/media/screenshots/389/389b7d6dfc634460a28ff0011bc91a9c.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-26T04:46:03.864Z"
+    "fetched_at": "2026-12-23T15:27:12.781Z"
   },
   {
     "slug": "honkai-star-rail",
@@ -649,8 +649,8 @@
     "slug": "metro-2039",
     "name": "Metro 2039",
     "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/ab1/ab1ae298a818be904320eb347aa5b93f.jpg",
-    "released": null,
+    "background_image": "https://media.rawg.io/media/games/4a5/4a5865eca8376e08a8e31ce278b5248f.jpg",
+    "released": "2027-02-04",
     "developers": [],
     "publishers": [],
     "genres": [
@@ -665,7 +665,7 @@
       "https://media.rawg.io/media/screenshots/ab1/ab1ae298a818be904320eb347aa5b93f.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-26T07:10:22.943Z"
+    "fetched_at": "2026-12-23T15:27:13.289Z"
   },
   {
     "slug": "sea-of-remnants",
@@ -693,7 +693,7 @@
       "https://media.rawg.io/media/screenshots/68f/68ffe28b113c128f6378451c58039e02.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-26T07:10:24.527Z"
+    "fetched_at": "2026-12-23T15:27:14.902Z"
   },
   {
     "slug": "afterworld",
@@ -738,7 +738,7 @@
       "https://media.rawg.io/media/screenshots/726/7264effcddc03c46cd68e561eeb00814.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-26T07:10:26.903Z"
+    "fetched_at": "2026-12-23T15:27:15.612Z"
   },
   {
     "slug": "gears-of-war-e-day",
@@ -812,7 +812,7 @@
       "https://media.rawg.io/media/screenshots/4d5/4d56eeee012e84180480474df83aafe1.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-26T07:10:30.742Z"
+    "fetched_at": "2026-12-23T15:27:17.588Z"
   },
   {
     "slug": "forza-horizon-6",
@@ -933,7 +933,7 @@
       "https://media.rawg.io/media/screenshots/5ea/5ea479b5e1d76762cc3376fbf056eae8.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-26T08:33:56.040Z"
+    "fetched_at": "2026-12-23T15:27:19.923Z"
   },
   {
     "slug": "crimson-desert",
@@ -996,17 +996,20 @@
   },
   {
     "slug": "ananta",
-    "name": "Ananta",
+    "name": "ananta",
     "description": null,
     "background_image": "https://media.rawg.io/media/screenshots/21f/21ffdb58671720697c5e7382b021755b.jpg",
-    "released": null,
+    "released": "2027-01-15",
     "developers": [],
     "publishers": [],
     "genres": [
       "Action"
     ],
     "platforms": [
-      "PC"
+      "PC",
+      "PlayStation 5",
+      "iOS",
+      "Android"
     ],
     "screenshots": [
       "https://media.rawg.io/media/screenshots/740/74058dd6785c148cc8490b25939661cf.jpg",
@@ -1017,14 +1020,14 @@
       "https://media.rawg.io/media/screenshots/21f/21ffdb58671720697c5e7382b021755b.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-26T08:33:58.311Z"
+    "fetched_at": "2026-12-23T15:27:20.913Z"
   },
   {
     "slug": "aniimo",
     "name": "Aniimo",
     "description": null,
-    "background_image": null,
-    "released": null,
+    "background_image": "https://media.rawg.io/media/screenshots/21b/21b53e57144d6fc9b7c07d51b56e5da7.jpg",
+    "released": "2026-09-16",
     "developers": [],
     "publishers": [],
     "genres": [
@@ -1034,12 +1037,21 @@
     ],
     "platforms": [
       "PC",
+      "PlayStation 5",
       "Xbox Series S/X",
-      "iOS"
+      "iOS",
+      "Android"
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/d7a/d7a87ed2311ea664c0720c6b9cd3a1eb.jpg",
+      "https://media.rawg.io/media/screenshots/f5a/f5afa6321aaff528f3d4446fb9e0c0cb.jpg",
+      "https://media.rawg.io/media/screenshots/d04/d045ca996900bf6930643b41b5a53992.jpg",
+      "https://media.rawg.io/media/screenshots/606/606f23923089ceaa6735db0bbee03b02.jpg",
+      "https://media.rawg.io/media/screenshots/a7a/a7adf59e14bbc5cfc1d57fd8c001877d.jpg",
+      "https://media.rawg.io/media/screenshots/21b/21b53e57144d6fc9b7c07d51b56e5da7.jpg"
+    ],
     "stores": [],
-    "fetched_at": "2026-08-26T08:34:04.891Z"
+    "fetched_at": "2026-12-23T15:27:22.865Z"
   },
   {
     "slug": "iron-man",
@@ -1264,18 +1276,22 @@
     "name": "The Witcher 3: Songs of the Past",
     "description": null,
     "background_image": "https://media.rawg.io/media/screenshots/472/472189e44b839e676ba32c56f01dd1c5.jpg",
-    "released": null,
+    "released": "2027-12-31",
     "developers": [],
     "publishers": [],
     "genres": [
       "RPG"
     ],
-    "platforms": [],
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
     "screenshots": [
       "https://media.rawg.io/media/screenshots/472/472189e44b839e676ba32c56f01dd1c5.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-26T10:51:38.140Z"
+    "fetched_at": "2026-12-23T15:27:23.817Z"
   },
   {
     "slug": "dragon-ball",
@@ -1291,7 +1307,7 @@
     "platforms": [],
     "screenshots": [],
     "stores": [],
-    "fetched_at": "2026-08-26T10:51:38.767Z"
+    "fetched_at": "2026-12-23T15:27:24.472Z"
   },
   {
     "slug": "kingdom-hearts",
@@ -1323,7 +1339,7 @@
     "slug": "fable",
     "name": "Fable",
     "description": null,
-    "background_image": "https://media.rawg.io/media/games/705/7052ebf19b7b57ada5eeb21dea59f0e7.jpg",
+    "background_image": "https://media.rawg.io/media/games/e06/e06a04ece5555c8c15a7c68e22649f0c.jpg",
     "released": "2027-02-23",
     "developers": [],
     "publishers": [],
@@ -1345,7 +1361,7 @@
       "https://media.rawg.io/media/screenshots/f91/f91b1a2e762b183bf540adddb631bf46.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-26T10:51:41.175Z"
+    "fetched_at": "2026-12-23T15:27:25.126Z"
   },
   {
     "slug": "pragmata",
@@ -1394,7 +1410,7 @@
       "https://media.rawg.io/media/screenshots/322/3225bdc4ee8f3c84a0e4059a7e649fe4.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-26T10:51:42.220Z"
+    "fetched_at": "2026-12-23T15:27:26.245Z"
   },
   {
     "slug": "the-witcher-3-wild-hunt",
@@ -1444,7 +1460,7 @@
       "https://media.rawg.io/media/screenshots/7ae/7ae90da8257556877d0e75f30e587abb.jpeg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-26T10:51:45.667Z"
+    "fetched_at": "2026-12-23T15:27:27.050Z"
   },
   {
     "slug": "drapline",
@@ -1527,7 +1543,7 @@
       "https://media.rawg.io/media/screenshots/efa/efa4f91331940b078b8bca6e7f4a471b.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-26T10:51:49.932Z"
+    "fetched_at": "2026-12-23T15:27:28.051Z"
   },
   {
     "slug": "onimusha-way-of-the-sword",
@@ -1609,7 +1625,7 @@
       "https://media.rawg.io/media/screenshots/c56/c56fe0145a3e68010ebf3b7b68260315.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-26T10:51:52.107Z"
+    "fetched_at": "2026-12-23T15:27:28.588Z"
   },
   {
     "slug": "warlock",
@@ -2017,8 +2033,8 @@
     "slug": "guns-of-eschaton",
     "name": "Guns of Eschaton",
     "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/7d4/7d41a69870954437c619fc7762169b71.jpg",
-    "released": null,
+    "background_image": "https://media.rawg.io/media/games/b03/b03195ee349fdfe45e12a0352adb3162.jpg",
+    "released": "2026-12-08",
     "developers": [],
     "publishers": [],
     "genres": [
@@ -2039,7 +2055,7 @@
       "https://media.rawg.io/media/screenshots/cb6/cb6b2d6507fe401313b9adf012f5febc.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-26T20:04:23.700Z"
+    "fetched_at": "2026-12-23T15:27:29.502Z"
   },
   {
     "slug": "where-winds-meet",
@@ -2179,7 +2195,7 @@
       "https://media.rawg.io/media/screenshots/a4b/a4bf44cf18632db07ba929759ec041f3.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-27T07:34:02.386Z"
+    "fetched_at": "2026-12-23T15:27:30.554Z"
   },
   {
     "slug": "silent-hill",
@@ -2255,7 +2271,7 @@
       "https://media.rawg.io/media/screenshots/9f2/9f20a2fa3ecdd23aaa67b23a3f255c9a.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-27T13:26:48.295Z"
+    "fetched_at": "2026-12-23T15:27:32.388Z"
   },
   {
     "slug": "scott-pilgrim-ex",
@@ -2316,7 +2332,7 @@
     "name": "Usual June",
     "description": null,
     "background_image": "https://media.rawg.io/media/screenshots/0ae/0ae34654385319030dae9890f1c7e4c6.jpg",
-    "released": null,
+    "released": "2027-01-19",
     "developers": [],
     "publishers": [],
     "genres": [
@@ -2324,7 +2340,8 @@
       "Action"
     ],
     "platforms": [
-      "PC"
+      "PC",
+      "macOS"
     ],
     "screenshots": [
       "https://media.rawg.io/media/screenshots/a50/a5074167936971ea32e07996c17e5faa.jpg",
@@ -2334,7 +2351,7 @@
       "https://media.rawg.io/media/screenshots/0ae/0ae34654385319030dae9890f1c7e4c6.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-27T19:55:25.092Z"
+    "fetched_at": "2026-12-23T15:27:33.158Z"
   },
   {
     "slug": "grand-theft-auto",
@@ -2689,7 +2706,7 @@
     ],
     "screenshots": [],
     "stores": [],
-    "fetched_at": "2026-08-28T19:53:38.475Z"
+    "fetched_at": "2026-12-23T15:27:33.774Z"
   },
   {
     "slug": "rayman-legends-retold",
@@ -2790,7 +2807,7 @@
     "platforms": [],
     "screenshots": [],
     "stores": [],
-    "fetched_at": "2026-08-29T11:52:19.955Z"
+    "fetched_at": "2026-12-23T15:27:34.406Z"
   },
   {
     "slug": "join-us",
@@ -2848,7 +2865,7 @@
     "name": "Alien: Isolation 2",
     "description": null,
     "background_image": "https://media.rawg.io/media/screenshots/002/002bbf2bd221182361a9440741a827ba.jpg",
-    "released": null,
+    "released": "2027-12-31",
     "developers": [],
     "publishers": [],
     "genres": [
@@ -2860,7 +2877,7 @@
       "https://media.rawg.io/media/screenshots/002/002bbf2bd221182361a9440741a827ba.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-08-29T13:53:01.292Z"
+    "fetched_at": "2026-12-23T15:27:36.005Z"
   },
   {
     "slug": "squadron-42",
@@ -22397,5 +22414,242 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-23T05:55:56.887Z"
+  },
+  {
+    "slug": "raiden-dx",
+    "name": "Raiden DX",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/2f0/2f0aa92799a98ce065d0be8931e54ac3.jpg",
+    "released": "1997-04-11",
+    "developers": [],
+    "publishers": [],
+    "genres": [],
+    "platforms": [
+      "PlayStation"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/32a/32ac4b17e605db8f0b31de3df17bef84.jpg",
+      "https://media.rawg.io/media/screenshots/869/8692663d0ed7b78fd818809d690288b3.jpg",
+      "https://media.rawg.io/media/screenshots/789/789edf51fe310ebacea8a6c5e71c92bb.jpg",
+      "https://media.rawg.io/media/screenshots/a79/a79335b701f94bb345c16854d2542668.jpg",
+      "https://media.rawg.io/media/screenshots/ddc/ddc19524a239136e4ec9d3b4b61aa3aa.jpg",
+      "https://media.rawg.io/media/screenshots/45c/45c62573d7fb6bace3e421bf6d33fd53.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T15:26:53.038Z"
+  },
+  {
+    "slug": "real-vr-fishing",
+    "name": "Real VR Fishing",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/2cd/2cd59b479d06c25fce983bbac25ab66b.jpg",
+    "released": "2024-12-06",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Casual",
+      "Massively Multiplayer",
+      "Simulation",
+      "Sports"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/9b9/9b91aec1c16f08f99d3350d054164d56.jpg",
+      "https://media.rawg.io/media/screenshots/e06/e067f5eea27b53b22a681745813ef2f8.jpg",
+      "https://media.rawg.io/media/screenshots/1ec/1ecb1d644b59293d062ddab9abedc8a3.jpg",
+      "https://media.rawg.io/media/screenshots/b13/b1318a4fd415fe4973c4f0ee88ecf1c5.jpg",
+      "https://media.rawg.io/media/screenshots/2cd/2cd59b479d06c25fce983bbac25ab66b.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T15:26:55.320Z"
+  },
+  {
+    "slug": "guild-wars-2",
+    "name": "Guild Wars 2",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/420/4205650e0fd16a5ba7bf4f8524fac1f1.jpg",
+    "released": "2012-08-28",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Massively Multiplayer",
+      "Adventure",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "macOS"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/fe0/fe049adffbab7c068e9ce11ff1bc7492.jpg",
+      "https://media.rawg.io/media/screenshots/2f1/2f189c6a0aff974bdc2a40bed48e2585.jpg",
+      "https://media.rawg.io/media/screenshots/9a9/9a940aa40142b5cae33b0c10672fdd8b.jpg",
+      "https://media.rawg.io/media/screenshots/2f2/2f2fc39864c911f9b08937253c2f714c.jpg",
+      "https://media.rawg.io/media/screenshots/cd8/cd86cc3f742c1696d75bc50cbb8da816.jpg",
+      "https://media.rawg.io/media/screenshots/7de/7de2b33abb6743d53bfb175e75171754.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T15:26:57.220Z"
+  },
+  {
+    "slug": "the-legend-of-zelda-twilight-princess",
+    "name": "The Legend of Zelda: Twilight Princess",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/dd1/dd167cf8753db3748a975d61cc926e54.jpg",
+    "released": "2006-11-19",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "platforms": [
+      "Wii U",
+      "Wii",
+      "GameCube"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/e9e/e9e7d1b82c9b6283a5dcfc884fad318c.jpg",
+      "https://media.rawg.io/media/screenshots/459/459b9e27b1490254c78a1926e55e5c68.jpg",
+      "https://media.rawg.io/media/screenshots/d07/d07efee9b28bfc7725ee1d6928917757.jpg",
+      "https://media.rawg.io/media/screenshots/cb7/cb75a188c2591b2c626048db6190feb2.jpg",
+      "https://media.rawg.io/media/screenshots/af4/af4efc6ddfc8c47b64cfe7388894a75f.jpg",
+      "https://media.rawg.io/media/screenshots/4c4/4c4c850cc5f00781afa34866e237fc55.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T15:27:01.767Z"
+  },
+  {
+    "slug": "sandustry",
+    "name": "Sandustry",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/0db/0db3e4f60898624b5bf100ca27a73953.jpg",
+    "released": "2026-08-12",
+    "developers": [],
+    "publishers": [],
+    "genres": [],
+    "platforms": [],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/4d2/4d2a9b017e1b2b18536bbf48211dde7c.jpg",
+      "https://media.rawg.io/media/screenshots/cb3/cb39836e1ed90c3285d2b26fcec4261d.jpg",
+      "https://media.rawg.io/media/screenshots/bb3/bb31d33a800d63444272afcd2b945322.jpg",
+      "https://media.rawg.io/media/screenshots/b44/b44bb912bb0be0e03e0c053802f8da5b.jpg",
+      "https://media.rawg.io/media/screenshots/be7/be73035c65149935da5f15e5c2ed8148.jpg",
+      "https://media.rawg.io/media/screenshots/b9f/b9fda1c205cc72c34d3e586355d28369.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T15:27:02.547Z"
+  },
+  {
+    "slug": "monster-hunter-rise",
+    "name": "Monster Hunter Rise",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/dbb/dbba6100aae179b5f24052c9141d426d.jpg",
+    "released": "2021-03-26",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox One",
+      "PlayStation 4",
+      "Xbox Series S/X",
+      "Nintendo Switch"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/4fd/4fde628fb5a29a98d806fb2a71f3bfd1.jpg",
+      "https://media.rawg.io/media/screenshots/7d2/7d21ff31e4adec7363214a11e3bfb560.jpg",
+      "https://media.rawg.io/media/screenshots/0c1/0c14820a685d353cd3b53d5a9659f5bb.jpg",
+      "https://media.rawg.io/media/screenshots/070/07003d74cfd13122d08c1c587594204c.jpg",
+      "https://media.rawg.io/media/screenshots/bfd/bfd2effb4293b71322b6fbacad6cfd75.jpg",
+      "https://media.rawg.io/media/screenshots/818/818de548a199e35e3c08e7a0cfae5bc6.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T15:27:03.582Z"
+  },
+  {
+    "slug": "persona-5-the-phantom-x",
+    "name": "Persona 5: The Phantom X",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/9bc/9bc792af8edc4d52fb93dc3336479d5a.jpg",
+    "released": null,
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "iOS",
+      "Android"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/5cd/5cdfe436af89dde917608f09b691563c.jpg",
+      "https://media.rawg.io/media/screenshots/6c5/6c552d279d68b1e6f83b4a8ae87ddd8f.jpg",
+      "https://media.rawg.io/media/screenshots/522/5229502310b4bc16b342c2f1235680d2.jpg",
+      "https://media.rawg.io/media/screenshots/105/105756a684a3cd696f61754cc2c76ba0_7GeOoJr.jpg",
+      "https://media.rawg.io/media/screenshots/148/148d85dbe68e21fb6531b81dc2a510d7.jpg",
+      "https://media.rawg.io/media/screenshots/b49/b49f637b219e7a00144d5045d87d11ae.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T15:27:05.250Z"
+  },
+  {
+    "slug": "star-citizen",
+    "name": "Star Citizen",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/926/9268bcfde5bea6f457a6833a55b653e9.jpg",
+    "released": "2025-12-11",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Shooter",
+      "Adventure",
+      "Action",
+      "Simulation"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/135/135bfdfec6fb5c5a4541c8cafcd069dd.jpg",
+      "https://media.rawg.io/media/screenshots/cb4/cb4f28ec91b657d6de8434334f79e94d.jpg",
+      "https://media.rawg.io/media/screenshots/919/919e33af4d7378adce12a3778636b7b7.jpg",
+      "https://media.rawg.io/media/screenshots/bbf/bbf63e2947f38b58700558a4da417e61.jpg",
+      "https://media.rawg.io/media/screenshots/26b/26b992c35bdcbdfeccf9a8706fcf00be.jpg",
+      "https://media.rawg.io/media/screenshots/577/5775a19c52b4746305067ab3e07dd3a3.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T15:27:06.185Z"
+  },
+  {
+    "slug": "league-of-legends-esports-manager",
+    "name": "League of Legends Esports Manager",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/87f/87fa64c0a77c58ab06ee8c8bd3f4a2b0.jpg",
+    "released": "2022-07-05",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Card",
+      "Strategy",
+      "Simulation"
+    ],
+    "platforms": [
+      "PC",
+      "iOS",
+      "Android"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/a7c/a7caf261fe4fc03f7566ca62c7a69435.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T15:27:09.187Z"
   }
 ]

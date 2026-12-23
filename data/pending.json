@@ -1,1 +1,1856 @@
-[]
+[
+  {
+    "card": {
+      "id": "54cb7f4e6a2f",
+      "slug": "bleszinski-claims-all-game-devs-using-ai",
+      "headline": "Bleszinski Claims All Game Devs Using AI",
+      "summary": "Cliff Bleszinski says everyone is secretly using AI in game development",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/gears-of-war-creator-everyone-is-using-ai"
+        }
+      ],
+      "published_at": "2026-12-23T12:54:50.000Z",
+      "hype_signal": 50,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Cliff Bleszinski Compares Developers Using AI to Hollywood and Ozempic"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.012Z"
+  },
+  {
+    "card": {
+      "id": "0c6f087c6ba0",
+      "slug": "ai-detection-software-sparks-harassment-concerns",
+      "headline": "AI Detection Software Sparks Harassment Concerns",
+      "summary": "AI detection software used to combat harassment in fanfiction now being misused, sparking concerns over its accuracy",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/ai-is-ruining-fanfiction-and-pangram-is-ruining-it-right-back-2001012311"
+        }
+      ],
+      "published_at": "2026-12-23T15:09:27.000Z",
+      "hype_signal": 40,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "AI Is Ruining Fanfiction And Pangram Is Ruining It Right Back"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.013Z"
+  },
+  {
+    "card": {
+      "id": "55f45d86be58",
+      "slug": "hollow-knight-silksongs-next-dlc-announced",
+      "headline": "Hollow Knight: Silksong's Next DLC Announced",
+      "summary": "Upcoming free DLC for 2017 teased game",
+      "category": "upcoming",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/hollow-night-silksong-steelslayer-dlc-free-team-cherry-teaser-trailer-2001012911"
+        }
+      ],
+      "published_at": "2026-12-23T12:15:13.000Z",
+      "hype_signal": null,
+      "game": "hollow-knight-silksong",
+      "game_label": "Hollow Knight: Silksong",
+      "checked": false
+    },
+    "source_headlines": [
+      "Steel Yourself: Hollow Knight: Silksong’s Next Free DLC Announced For 2027"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.013Z"
+  },
+  {
+    "card": {
+      "id": "7827741815d5",
+      "slug": "roblox-sued-by-ftc-for-putting-children-at-risk",
+      "headline": "Roblox Sued by FTC for Putting Children at Risk",
+      "summary": "Roblox sued by FTC for online sexual predation",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators"
+        }
+      ],
+      "published_at": "2026-12-23T12:21:00.000Z",
+      "hype_signal": null,
+      "game": "roblox-corporation",
+      "game_label": "Roblox Corporation",
+      "checked": false
+    },
+    "source_headlines": [
+      "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.013Z"
+  },
+  {
+    "card": {
+      "id": "e3a6409598bb",
+      "slug": "steam-fails-to-attract-new-users",
+      "headline": "Steam Fails to Attract New Users",
+      "summary": "PC gaming platform struggles to regain users",
+      "category": "industry",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/"
+        }
+      ],
+      "published_at": "2026-12-23T15:00:00.000Z",
+      "hype_signal": 30,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " Steam is a strip mall now "
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.013Z"
+  },
+  {
+    "card": {
+      "id": "8df9413bad0e",
+      "slug": "ace-combat-8-pilots-life-cravings-fulfilled",
+      "headline": "Ace Combat 8 Pilot's Life Cravings Fulfilled",
+      "summary": "PC Gamer writer shares their love for Ace Combat 8 after playing the game.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/"
+        }
+      ],
+      "published_at": "2026-12-23T11:00:00.000Z",
+      "hype_signal": 10,
+      "game": "ace-combat-8",
+      "game_label": "Ace Combat 8",
+      "checked": false
+    },
+    "source_headlines": [
+      " After Ace Combat 8, all I want is more time in the cockpit "
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.013Z"
+  },
+  {
+    "card": {
+      "id": "a4a73b00230b",
+      "slug": "russo-brothers-address-avengers-doomsday-return",
+      "headline": "Russo Brothers Address Avengers: Doomsday Return",
+      "summary": "Russo Brothers confirm Avengers: Doomsday return, no admission to MCU's reliance on Iron Man",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/robert-downey-jr-s-return-doesnt-mean-the-mcu-cant-work-without-iron-man-says-joe-russo-we-thought-it-was-compelling-that-there-would-be-a-stark-in-the-mix/"
+        }
+      ],
+      "published_at": "2026-12-23T15:02:26.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " Joe Russo says casting Robert Downey Jr. as Doctor Doom isn't an admission the MCU can't work without Iron Man "
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.013Z"
+  },
+  {
+    "card": {
+      "id": "7260d60673f8",
+      "slug": "saber-open-to-mass-effect-revival",
+      "headline": "Saber Open to Mass Effect Revival",
+      "summary": "Saber publisher discusses possible Mass Effect revival",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/"
+        }
+      ],
+      "published_at": "2026-12-23T11:05:24.000Z",
+      "hype_signal": 20,
+      "game": "mass-effect",
+      "game_label": "Mass Effect",
+      "checked": false
+    },
+    "source_headlines": [
+      "Star Wars: KoTOR remake publisher Saber open to Mass Effect revival"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.013Z"
+  },
+  {
+    "card": {
+      "id": "164b90685f0f",
+      "slug": "world-of-warcraft-cheaper-profession-maxing-now-possible",
+      "headline": "World of Warcraft: Cheaper Profession Maxing Now Possible",
+      "summary": "Forever players can now max out S-Tier professions with just a few gold",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/world-of-warcraft-wow-forever-alchemy-level-300-cheap-best-professions/"
+        }
+      ],
+      "published_at": "2026-12-23T14:55:14.000Z",
+      "hype_signal": null,
+      "game": "world-of-warcraft",
+      "game_label": "World of Warcraft",
+      "checked": false
+    },
+    "source_headlines": [
+      "World of Warcraft: Forever Players Can Now Max Out S-Tier Profession for Cheap"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-23T15:26:47.013Z"
+  },
+  {
+    "card": {
+      "id": "4f412a2ecb7a",
+      "slug": "tomodachi-life-beats-gta-6-in-japan",
+      "headline": "Tomodachi Life Beats GTA 6 in Japan",
+      "summary": "GTA 6 was outsold by Nintendo games in Japan this year.",
+      "category": "releases",
+      "platform_tags": [
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/tomodachi-life-rhythm-heaven-groove-best-selling-physical-games-japan-2026/"
+        }
+      ],
+      "published_at": "2026-12-23T13:07:19.000Z",
+      "hype_signal": 20,
+      "game": "tomodachi-life",
+      "game_label": "Tomodachi Life",
+      "checked": false
+    },
+    "source_headlines": [
+      "GTA 6 Outsold By Tomodachi Life And Rhythm Heaven In Japan"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.013Z"
+  },
+  {
+    "card": {
+      "id": "533bda295cb2",
+      "slug": "bungies-future-after-destiny-marathon",
+      "headline": "Bungie's Future After Destiny & Marathon",
+      "summary": "Insider Gaming speculates on Bungie's 2027 plans",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/year-in-review-where-does-bungie-go-in-2027-after-destiny-marathon/"
+        }
+      ],
+      "published_at": "2026-12-23T14:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Year In Review: Where Does Bungie Go In 2027 After Destiny & Marathon?"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.013Z"
+  },
+  {
+    "card": {
+      "id": "c910017761cb",
+      "slug": "shacknews-top-games-of-2026",
+      "headline": "Shacknews' Top Games of 2026",
+      "summary": "Shacknews lists top games of 2026",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Shacknews",
+          "url": "https://www.shacknews.com/article/151682/davids-top-10-games-of-2026"
+        }
+      ],
+      "published_at": "2026-12-23T05:30:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "David’s top 10 games of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.013Z"
+  },
+  {
+    "card": {
+      "id": "ef3a70844902",
+      "slug": "ps1-jrpgs-with-companion-characters",
+      "headline": "PS1 JRPGs with Companion Characters",
+      "summary": "8 PS1 JRPGs feature companion characters who can alter storylines",
+      "category": "leaks",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/ps1-jrpgs-where-companions-can-derail-the-entire-story/"
+        }
+      ],
+      "published_at": "2026-12-23T13:30:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "8 PS1 JRPGs Where Companions Can Derail the Entire Story"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.013Z"
+  },
+  {
+    "card": {
+      "id": "b8dc06ab4b9e",
+      "slug": "platinumgames-halts-project-gg-development",
+      "headline": "PlatinumGames Halts Project G.G. Development",
+      "summary": "PlatinumGames has halted development on Project G.G. according to key executives.",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g"
+        }
+      ],
+      "published_at": "2026-12-23T10:30:00.000Z",
+      "hype_signal": null,
+      "game": "project-gg",
+      "game_label": "Project G.G.",
+      "checked": false
+    },
+    "source_headlines": [
+      "Unsurprisingly, PlatinumGames Halts Development On Project G.G."
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.013Z"
+  },
+  {
+    "card": {
+      "id": "fbbfdda85ec0",
+      "slug": "xgb-remake-boss-downplays-xbox-game-pass-leak",
+      "headline": "XGB Remake Boss Downplays Xbox Game Pass Leak",
+      "summary": "Knights of the Old Republic Remake director clarifies Game Pass leak, says no Day One XGP release",
+      "category": "leaks",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/kotor-remake-boss-not-thrilled-about-xbox-game-pass-leak-shuts-down-day-one-rumours"
+        }
+      ],
+      "published_at": "2026-12-23T12:30:00.000Z",
+      "hype_signal": 40,
+      "game": "knights-of-the-old-republic-remake",
+      "game_label": "Knights of the Old Republic Remake",
+      "checked": false
+    },
+    "source_headlines": [
+      "KOTOR Remake Boss Not 'Thrilled' About Xbox Game Pass Leak, Shuts Down 'Day One' Rumours"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.013Z"
+  },
+  {
+    "card": {
+      "id": "ff0101aee019",
+      "slug": "gaiapolis-joins-arcade-archives",
+      "headline": "Gaiapolis Joins Arcade Archives",
+      "summary": "Gaiapolis, a 1993 action game by Konami, is coming to Nintendo Switch 2 and Switch",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/gaiapolis-is-this-weeks-arcade-archives-game-for-nintendo-switch-2-and-switch/"
+        }
+      ],
+      "published_at": "2026-12-23T09:17:27.000Z",
+      "hype_signal": 0,
+      "game": "gaiapolis",
+      "game_label": "Gaiapolis",
+      "checked": false
+    },
+    "source_headlines": [
+      "Gaiapolis is this week’s Arcade Archives game for Nintendo Switch 2 and Switch"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "73a37dee2eb5",
+      "slug": "hamster-announces-raiden-dx-for-console-archives",
+      "headline": "Hamster Announces Raiden DX for Console Archives",
+      "summary": "Raiden DX launches digitally on Nintendo Switch 2, December 24, 2026, with Japanese text in-game, English on external menus",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/raiden-dx-is-this-weeks-console-archives-game-on-nintendo-switch-2/"
+        }
+      ],
+      "published_at": "2026-12-23T10:18:20.000Z",
+      "hype_signal": null,
+      "game": "raiden-dx",
+      "game_label": "Raiden DX",
+      "checked": false
+    },
+    "source_headlines": [
+      "Raiden DX is this week’s Console Archives game on Nintendo Switch 2"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "2134c5bccb09",
+      "slug": "gamingonlinux-holiday-break",
+      "headline": "GamingOnLinux Holiday Break",
+      "summary": "GamingOnLinux wraps up the year with holiday break",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/merry-christmas-happy-holidays-and-happy-new-year-from-gamingonlinux/"
+        }
+      ],
+      "published_at": "2026-12-22T12:53:23.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Merry Christmas, Happy Holidays and Happy New Year from GamingOnLinux"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "f78009cd73eb",
+      "slug": "oblique-games-premium-tower-defense-game",
+      "headline": "Oblique Games' Premium Tower Defense Game",
+      "summary": "Demon Queen Defense, a premium tower defense game, launches on January 13th with dark fantasy elements and 12 demon queens",
+      "category": "upcoming",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Pocket Gamer",
+          "url": "https://www.pocketgamer.com/demon-queen-defense/coming-to-ios-and-android/"
+        }
+      ],
+      "published_at": "2026-12-23T13:25:00.000Z",
+      "hype_signal": 20,
+      "game": "demon-queen-defense",
+      "game_label": "Demon Queen Defense",
+      "checked": false
+    },
+    "source_headlines": [
+      "Demon Queen Defense sees Oblique Games offer a premium tower defence for iOS and Android"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "03636edefdb8",
+      "slug": "kemco-and-e-x-e-creates-sci-fi-jrpg-ark-liberation-launches-on-mobile",
+      "headline": "Kemco and E-X-E Create's Sci-Fi JRPG Ark Liberation Launches on Mobile",
+      "summary": "Mobile publisher Kemco teams up with E-X-E Create for Ark Liberation, a sci-fi JRPG, to stage a rebellion against the Overseers on the prison planet Ark.",
+      "category": "upcoming",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Pocket Gamer",
+          "url": "https://www.pocketgamer.com/ark-liberation/now-in-pre-registration/"
+        }
+      ],
+      "published_at": "2026-12-22T14:00:00.000Z",
+      "hype_signal": 10,
+      "game": "ark-liberation",
+      "game_label": "Ark Liberation",
+      "checked": false
+    },
+    "source_headlines": [
+      "Ark Liberation sees Kemco and E-X-E Create bring a sci-fi JRPG to mobile as pre-registration opens"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "607cd286265a",
+      "slug": "real-vr-fishing-holiday-event-now-live",
+      "headline": "Real VR Fishing Holiday Event Now Live",
+      "summary": "Real VR Fishing's holiday event is live on Quest and Steam with an advent calendar offering exclusive rewards.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/real-vr-fishing-kicks-off-holiday-event-this-week-on-quest-pc-vr/"
+        }
+      ],
+      "published_at": "2026-12-18T17:53:57.000Z",
+      "hype_signal": null,
+      "game": "real-vr-fishing",
+      "game_label": "Real VR Fishing",
+      "checked": false
+    },
+    "source_headlines": [
+      " Real VR Fishing Kicks Off Holiday Event This Week On Quest &amp; PC VR "
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "634a8f91e4fd",
+      "slug": "gta-vi-vr-mod-tested",
+      "headline": "GTA VI VR Mod Tested",
+      "summary": "Unofficial PC VR support for GTA VI has been tested, showing a promising stereo first-person view, despite imperfect results.",
+      "category": "leaks",
+      "platform_tags": [
+        "vr",
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Road to VR",
+          "url": "https://roadtovr.com/gta-vi-pc-vr-mod-quest-3/"
+        }
+      ],
+      "published_at": "2026-12-21T09:12:34.000Z",
+      "hype_signal": 70,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "‘GTA VI’ Comes to VR in Unofficial Mod (and why you might want to wait)"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "38aaa3d470e7",
+      "slug": "danganronpa-2x2-character-trailer-released",
+      "headline": "Danganronpa 2x2 Character Trailer Released",
+      "summary": "Spike Chunsoft has released a new trailer for Danganronpa 2x2, introducing the game's characters.",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21997-danganronpa-2x2-new-character-trailer"
+        }
+      ],
+      "published_at": "2026-12-23T08:03:00.000Z",
+      "hype_signal": 30,
+      "game": "danganronpa-2x2",
+      "game_label": "Danganronpa 2x2",
+      "checked": false
+    },
+    "source_headlines": [
+      "Danganronpa 2x2 gets a new trailer introducing the characters"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "325351429e7c",
+      "slug": "roblox-sued-by-ftc-utah-and-pennsylvania",
+      "headline": "Roblox Sued by FTC, Utah, and Pennsylvania",
+      "summary": "FTC, Utah, and Pennsylvania sue Roblox for failing to protect minors",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/23/roblox-gets-sued-by-the-ftc-utah-and-pennsylvania-calling-its-safety-guarantees-empty-promises/"
+        }
+      ],
+      "published_at": "2026-12-23T15:00:07.000Z",
+      "hype_signal": null,
+      "game": "roblox",
+      "game_label": "Roblox",
+      "checked": false
+    },
+    "source_headlines": [
+      "Roblox gets sued by the FTC, Utah, and Pennsylvania calling its safety guarantees ’empty promises’"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "d19f8cd2d964",
+      "slug": "guild-wars-2-celebrates-wintersday",
+      "headline": "Guild Wars 2 Celebrates Wintersday",
+      "summary": "Guild Wars 2 team celebrates Wintersday, a time for revelry and silliness.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/22/the-stream-team-yay-its-wintersday-in-guild-wars-2/"
+        }
+      ],
+      "published_at": "2026-12-23T00:55:42.000Z",
+      "hype_signal": null,
+      "game": "guild-wars-2",
+      "game_label": "Guild Wars 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "The Stream team: Hooray, hooray, it’s Wintersday in Guild Wars 2!"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "36965ea2b502",
+      "slug": "counter-strike-team-owners-company-files-for-bankruptcy",
+      "headline": "Counter-Strike Team Owner's Company Files for Bankruptcy",
+      "summary": "OG CS ApS declares bankruptcy after €704,379 loss, leaving players and staff unpaid",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Esports Insider",
+          "url": "https://esportsinsider.com/2026/12/ogs-counter-strike-company-declared-bankrupt-months-after-e704379-loss"
+        }
+      ],
+      "published_at": "2026-12-20T07:18:19.000Z",
+      "hype_signal": null,
+      "game": "counter-strike",
+      "game_label": "Counter-Strike",
+      "checked": false
+    },
+    "source_headlines": [
+      "OG’s Counter-Strike company declared bankrupt months after €704,379 loss"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "c1368ffef6fc",
+      "slug": "team-fortress-2-updates-released",
+      "headline": "Team Fortress 2 Updates Released",
+      "summary": "Team Fortress 2 update released by Valve Corporation.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Steam",
+          "url": "https://store.steampowered.com/news/276074/"
+        }
+      ],
+      "published_at": "2026-07-14T20:25:00.000Z",
+      "hype_signal": null,
+      "game": "team-fortress-2",
+      "game_label": "Team Fortress 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "Team Fortress 2 Update Released"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "6de4be9fcd94",
+      "slug": "bungies-destiny-2-season-of-power-revealed",
+      "headline": "Bungie's Destiny 2 Season of Power Revealed",
+      "summary": "Bungie has announced Destiny 2 Season of Power, the latest season of the popular MMO, with a new season of power level progression and various activities",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Bungie",
+          "url": "https://www.bungie.net/7/en/News/Article/symbiosis_to_evolved"
+        }
+      ],
+      "published_at": "2026-12-11T16:00:00.000Z",
+      "hype_signal": 80,
+      "game": "destiny-2",
+      "game_label": "Destiny 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "From Symbiosis to Evolved"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "a1adad49ebe8",
+      "slug": "game-subscription-services-do-they-owe-developers",
+      "headline": "Game Subscription Services: Do They Owe Developers?",
+      "summary": "Industry debate over developer payouts from subscription platforms",
+      "category": "industry",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion"
+        }
+      ],
+      "published_at": "2026-12-23T09:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Do game subscription platforms owe developers more? | Opinion"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "9847a3cdef62",
+      "slug": "sony-ceo-slows-down-next-gen-console-transition",
+      "headline": "Sony CEO Slows Down Next-Gen Console Transition",
+      "summary": "Sony's CEO says the company is taking a more gradual approach to the next-generation console transition, contradicting rumors of an imminent PlayStation 6 release.",
+      "category": "upcoming",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation"
+        }
+      ],
+      "published_at": "2026-12-18T18:42:07.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Sony CEO says the company is not rushing its next-generation consoles"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "22d190209d24",
+      "slug": "pg-connects-london-2027-set-for-january-18-19",
+      "headline": "PG Connects London 2027 Set for January 18-19",
+      "summary": "PG Connects London returns with 290 industry voices",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/pgc-london-2027-opportunities-beyond-mobile/"
+        }
+      ],
+      "published_at": "2026-12-23T13:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "PGC London 2027: Opportunities beyond mobile"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "33cc31d2195a",
+      "slug": "microsoft-wants-minecraft-to-be-creator-platform",
+      "headline": "Microsoft Wants Minecraft to Be Creator Platform",
+      "summary": "Microsoft aims to secure creator IP, test creators' ownership",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "mobile",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "GamesBeat",
+          "url": "https://gamesbeat.com/microsoft-wants-minecraft-to-be-the-worlds-creator-platform-but-it-also-wants-creators-ip/"
+        }
+      ],
+      "published_at": "2026-12-23T13:00:00.000Z",
+      "hype_signal": null,
+      "game": "minecraft",
+      "game_label": "Minecraft",
+      "checked": false
+    },
+    "source_headlines": [
+      "Microsoft wants Minecraft to be the world’s creator platform — but it also wants creators’ IP"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "9e9bfb999e59",
+      "slug": "aonuma-credits-majoras-mask-for-zelda-success",
+      "headline": "Aonuma Credits Majora's Mask for Zelda Success",
+      "summary": "Eiji Aonuma credits Majora's Mask's development constraints with influencing his later work",
+      "category": "reviews",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Automaton",
+          "url": "https://automaton-media.com/en/news/zelda-series-producer-eiji-aonuma-says-the-tight-constraints-of-majoras-masks-development-had-a-profoundly-positive-influence-on-his-later-work/"
+        }
+      ],
+      "published_at": "2026-12-23T09:08:06.000Z",
+      "hype_signal": 40,
+      "game": "the-legend-of-zelda-majoras-mask",
+      "game_label": "The Legend of Zelda: Majora's Mask",
+      "checked": false
+    },
+    "source_headlines": [
+      "Zelda series producer Eiji Aonuma says the tight constraints of Majora’s Mask’s development “had a profoundly positive influence” on his later work"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.061Z"
+  },
+  {
+    "card": {
+      "id": "07683d5857c5",
+      "slug": "alundra-devs-threaten-action-over-pc-port",
+      "headline": "Alundra Devs Threaten Action Over PC Port",
+      "summary": "Original Alundra devs respond to Steam Store page concerns",
+      "category": "leaks",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Automaton",
+          "url": "https://automaton-media.com/en/news/original-alundra-devs-threaten-to-take-action-over-illegitimate-pc-port-store-page-publishers-say-they-will-cancel-the-release-if-sony-requests-it/"
+        }
+      ],
+      "published_at": "2026-12-23T06:21:58.000Z",
+      "hype_signal": null,
+      "game": "alundra",
+      "game_label": "Alundra",
+      "checked": false
+    },
+    "source_headlines": [
+      "Original Alundra devs threaten to take action over illegitimate PC port; Store page publishers say they will cancel the release if Sony requests it"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "be63bbbfbd8b",
+      "slug": "kotaku-readers-game-of-the-year",
+      "headline": "Kotaku Readers' Game of the Year",
+      "summary": "Kotaku readers share their favorite games of 2026",
+      "category": "reviews",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/hey-kotaku-readers-tell-us-your-game-of-the-year-2001012359"
+        }
+      ],
+      "published_at": "2026-12-23T13:30:51.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Hey Kotaku Readers, Tell Us Your Game Of The Year!"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "1ab7e0b76a8d",
+      "slug": "free-game-of-the-week",
+      "headline": "Free Game of the Week",
+      "summary": "Epic Games Store offers a free PC game every week, now with a free Android game as well, available to claim with a free Epic account and 2FA.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "GameSpot",
+          "url": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/"
+        }
+      ],
+      "published_at": "2026-06-18T15:01:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "31857d55600e",
+      "slug": "village-in-the-shade-transformed-into-nighttime-horror",
+      "headline": "Village in the Shade Transformed into Nighttime Horror",
+      "summary": "Eurogamer shares favorite 2026 gaming moments",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/village-in-the-shade-best-of-2026"
+        }
+      ],
+      "published_at": "2026-12-23T10:00:00.000Z",
+      "hype_signal": null,
+      "game": "village-in-the-shade",
+      "game_label": "Village in the Shade",
+      "checked": false
+    },
+    "source_headlines": [
+      "A midnight knock at the door turned Village in the Shade's idyllic farming into an unexpectedly thrilling nighttime horror adventure"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "5343372b676d",
+      "slug": "hollow-knight-silksongs-next-expansion-teased",
+      "headline": "Hollow Knight: Silksong's Next Expansion Teased",
+      "summary": "Team Cherry reveals Steelslayer, next expansion for Hollow Knight: Silksong, promising lethal boss fights and new music.",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins"
+        }
+      ],
+      "published_at": "2026-12-23T11:17:20.000Z",
+      "hype_signal": 60,
+      "game": "hollow-knight-silksong",
+      "game_label": "Hollow Knight: Silksong",
+      "checked": false
+    },
+    "source_headlines": [
+      "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "eb3977e27013",
+      "slug": "curry-barker-unveils-anything-but-ghosts-trailer",
+      "headline": "Curry Barker Unveils Anything But Ghosts Trailer",
+      "summary": "First trailer for horror comedy game released",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/entertainment/horror-movies/anything-but-ghosts-trailer/"
+        }
+      ],
+      "published_at": "2026-12-23T14:12:06.000Z",
+      "hype_signal": 60,
+      "game": "anything-but-ghosts",
+      "game_label": "Anything But Ghosts",
+      "checked": false
+    },
+    "source_headlines": [
+      " First trailer for Obsession director Curry Barker's new horror comedy is big on scares, light on laughs "
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "5a32711869ee",
+      "slug": "gta-6-easter-egg-revealed",
+      "headline": "GTA 6 Easter Egg Revealed",
+      "summary": "Rockstar added a Dunder Mifflin location in GTA 6",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-the-office-easter-egg-location-dunder-mifflin-gunther-griffin/"
+        }
+      ],
+      "published_at": "2026-12-23T15:08:05.000Z",
+      "hype_signal": null,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "Dunder Mifflin Paper Company Parody Location in GTA 6"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "e6300e3da490",
+      "slug": "insider-gaming-chooses-top-rpg-of-2026",
+      "headline": "Insider Gaming Chooses Top RPG of 2026",
+      "summary": "Insider Gaming names best RPG of 2026",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/best-rpg-2026/"
+        }
+      ],
+      "published_at": "2026-12-23T12:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Insider Gaming’s Best RPG Game of the Year 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "268bda478e0f",
+      "slug": "first-zelda-movie-trailer-released",
+      "headline": "First Zelda Movie Trailer Released",
+      "summary": "Nintendo Direct reveals first trailer for live-action The Legend of Zelda film, showcasing main characters and familiar elements from Breath of the Wild and Tears of the Kingdom.",
+      "category": "upcoming",
+      "platform_tags": [
+        "switch",
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Game Informer",
+          "url": "https://gameinformer.com/nintendo-direct/2026/12/22/check-out-the-first-trailer-for-the-legend-of-zelda-movie"
+        }
+      ],
+      "published_at": "2026-12-22T14:30:00.000Z",
+      "hype_signal": 30,
+      "game": "the-legend-of-zelda-movie",
+      "game_label": "The Legend of Zelda Movie",
+      "checked": false
+    },
+    "source_headlines": [
+      "Check Out The First Trailer For The Legend Of Zelda Movie\n"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "8c702b654788",
+      "slug": "meccha-chameleon-wins-best-multiplayer-game",
+      "headline": "Meccha Chameleon Wins Best Multiplayer Game",
+      "summary": "Hide-and-seek game takes home award",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Shacknews",
+          "url": "https://www.shacknews.com/article/151589/best-multiplayer-game-2026-meccha-chameleon"
+        }
+      ],
+      "published_at": "2026-12-23T02:00:00.000Z",
+      "hype_signal": null,
+      "game": "meccha-chameleon",
+      "game_label": "Meccha Chameleon",
+      "checked": false
+    },
+    "source_headlines": [
+      "Shacknews Best Multiplayer Games of 2026 - Meccha Chameleon"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "7fd05436fbbb",
+      "slug": "hollow-knight-silksong-steelslayer-unveiled",
+      "headline": "Hollow Knight Silksong Steelslayer Unveiled",
+      "summary": "New game in Hollow Knight series revealed weeks after Season of Sorrows",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/hollow-knight-silksong-steelslayer-suddenly-revealed-only-weeks-after-season-of-sorrows/"
+        }
+      ],
+      "published_at": "2026-12-23T07:40:00.000Z",
+      "hype_signal": 60,
+      "game": "hollow-knight-silksong",
+      "game_label": "Hollow Knight Silksong",
+      "checked": false
+    },
+    "source_headlines": [
+      "Hollow Knight Silksong Steelslayer Suddenly Revealed Only Weeks After Season of Sorrows"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "8dd8abf60c33",
+      "slug": "20-years-on-zelda-twilight-princess-on-wii",
+      "headline": "20 Years On: Zelda: Twilight Princess on Wii",
+      "summary": "Nintendo's 20th anniversary sparks nostalgia for Wii's Zelda launch",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/opinion-20-years-after-the-best-christmas-ever-i-need-a-different-zelda-remake"
+        }
+      ],
+      "published_at": "2026-12-23T13:00:00.000Z",
+      "hype_signal": null,
+      "game": "the-legend-of-zelda-twilight-princess",
+      "game_label": "The Legend of Zelda: Twilight Princess",
+      "checked": false
+    },
+    "source_headlines": [
+      "Opinion: 20 Years After The Best Christmas Ever, I Need A Different Zelda Remake"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "d60af9b83e13",
+      "slug": "babymetals-grace-joins-resident-evil-requiem",
+      "headline": "Babymetal's Grace Joins Resident Evil Requiem",
+      "summary": "Capcom pre-orders Resident Evil Requiem's Echoes of Spencer expansion",
+      "category": "releases",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc"
+        }
+      ],
+      "published_at": "2026-12-23T15:00:00.000Z",
+      "hype_signal": 20,
+      "game": "resident-evil-requiem",
+      "game_label": "Resident Evil Requiem",
+      "checked": false
+    },
+    "source_headlines": [
+      "Resident Evil Requiem's Grace Becomes the Fourth Member of Babymetal in PS5 DLC"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "152e83e6d116",
+      "slug": "sandustrys-lighting-engine-boosts-visuals",
+      "headline": "Sandustry's Lighting Engine Boosts Visuals",
+      "summary": "Sandustry adds experimental lighting engine, improving visuals",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/impressive-automation-game-sandustry-adds-an-experimental-lighting-engine/"
+        }
+      ],
+      "published_at": "2026-12-22T11:13:36.000Z",
+      "hype_signal": 50,
+      "game": "sandustry",
+      "game_label": "Sandustry",
+      "checked": false
+    },
+    "source_headlines": [
+      "Impressive automation game Sandustry adds an experimental lighting engine"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "de5de95cc6cb",
+      "slug": "monster-hunter-rise-leaves-netflix-games",
+      "headline": "Monster Hunter Rise Leaves Netflix Games",
+      "summary": "Monster Hunter Rise will no longer be available on Netflix Games after December 29th",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Pocket Gamer",
+          "url": "https://www.pocketgamer.com/monster-hunter-rise-netflix/leaving-netflix-games/"
+        }
+      ],
+      "published_at": "2026-12-23T11:44:00.000Z",
+      "hype_signal": null,
+      "game": "monster-hunter-rise",
+      "game_label": "Monster Hunter Rise",
+      "checked": false
+    },
+    "source_headlines": [
+      "Monster Hunter Rise set to leave Netflix Games after only a brief period on the service"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "adbb2100836c",
+      "slug": "explore-arctic-in-new-apple-immersive-video",
+      "headline": "Explore Arctic in New Apple Immersive Video",
+      "summary": "CNN's Bill Weir leads expedition in free Apple Immersive Video",
+      "category": "releases",
+      "platform_tags": [
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/cnns-the-vanishing-edge-takes-you-to-the-top-of-the-world-in-apple-immersive-video/"
+        }
+      ],
+      "published_at": "2026-12-19T17:11:09.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " CNN’s The Vanishing Edge Takes You To The Top Of The World In Apple Immersive Video "
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "66c62663ef45",
+      "slug": "meta-brings-realistic-avatars-to-ray-ban-glasses",
+      "headline": "Meta Brings Realistic Avatars to Ray-Ban Glasses",
+      "summary": "Meta launches hologram avatars for video calls on Ray-Ban Display glasses",
+      "category": "releases",
+      "platform_tags": [
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Road to VR",
+          "url": "https://roadtovr.com/meta-photorealistic-avatars-ray-ban-display-vr-glasses/"
+        }
+      ],
+      "published_at": "2026-12-22T10:45:35.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Meta Brings Photorealistic ‘Hologram’ Avatars to Ray-Ban Display Video Calls"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "fe4001abda0c",
+      "slug": "apple-axes-vision-pro-sales-amid-store-drought",
+      "headline": "Apple Axes Vision Pro Sales Amid Store Drought",
+      "summary": "Apple's Vision Pro headset sales slowed as store stock dwindled",
+      "category": "releases",
+      "platform_tags": [
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Road to VR",
+          "url": "https://roadtovr.com/apple-vision-pro-scaled-back-store-availablity-discontinued/"
+        }
+      ],
+      "published_at": "2026-12-17T10:42:27.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Apple Reportedly Scales Back Vision Pro Sales as Store Availability Vanishes"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "d8f036e65738",
+      "slug": "persona-5-the-phantom-x-dares-to-be-different",
+      "headline": "Persona 5: The Phantom X Dares to Be Different",
+      "summary": "Atlus confirms crossover content with Persona 4 Revival for 2027",
+      "category": "releases",
+      "platform_tags": [
+        "playstation",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21995-persona-5-the-phantom-x-adds-p3rs-elizabeth-as-new-playable-character-on-december-24-worldwide"
+        }
+      ],
+      "published_at": "2026-12-22T17:41:00.000Z",
+      "hype_signal": 0,
+      "game": "persona-5-the-phantom-x",
+      "game_label": "Persona 5: The Phantom X",
+      "checked": false
+    },
+    "source_headlines": [
+      "Persona 5: The Phantom X adds P3R's Elizabeth as a new playable character on December 24 worldwide"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "dd82104452e9",
+      "slug": "star-citizen-alpha-50-now-live",
+      "headline": "Star Citizen Alpha 5.0 Now Live",
+      "summary": "Star Citizen's alpha 5.0 is live with new trailer and vehicle details",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/23/star-citizens-alpha-5-0-is-formally-released-with-microsite-vehicle-details-and-new-trailer/"
+        }
+      ],
+      "published_at": "2026-12-23T14:00:29.000Z",
+      "hype_signal": 50,
+      "game": "star-citizen",
+      "game_label": "Star Citizen",
+      "checked": false
+    },
+    "source_headlines": [
+      "Star Citizen’s alpha 5.0 is formally released with microsite, vehicle details, and new trailer"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "7632af975d3b",
+      "slug": "father-pays-for-daughters-gaming-rehab",
+      "headline": "Father pays for daughter's gaming rehab",
+      "summary": "Father sells pigs to pay for daughter's internet addiction camp, she claims she was beaten there",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/dad-sells-familys-pigs-to-send-31-year-old-daughter-to-internet-addiction-camp-over-her-gaming-job-3439002/"
+        }
+      ],
+      "published_at": "2026-12-23T14:26:51.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Dad sells family’s pigs to send 31-year-old daughter to internet addiction camp over her gaming job"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "10aaeab9ca9d",
+      "slug": "bungie-unveils-marathon-evolved",
+      "headline": "Bungie Unveils Marathon Evolved",
+      "summary": "Bungie announces Marathon Evolved's release in March.",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Bungie",
+          "url": "https://www.bungie.net/7/en/News/Article/marathon_free_starter_edition_announcement"
+        }
+      ],
+      "published_at": "2026-12-16T18:00:00.000Z",
+      "hype_signal": 70,
+      "game": "marathon-evolved",
+      "game_label": "Marathon Evolved",
+      "checked": false
+    },
+    "source_headlines": [
+      "Marathon Free Starter Edition Announcement"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "ed1077e4d633",
+      "slug": "judge-dismisses-sony-refund-lawsuit",
+      "headline": "Judge Dismisses Sony Refund Lawsuit",
+      "summary": "A US judge has dismissed a lawsuit requiring Sony to refund tariff prices for PlayStation 5 consoles paid by customers.",
+      "category": "releases",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers"
+        }
+      ],
+      "published_at": "2026-12-22T17:35:50.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Judge rules Sony has no obligation to pay tariff refunds back to customers"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "a3c35f00d414",
+      "slug": "tencent-to-shut-down-league-esports-manager",
+      "headline": "Tencent to Shut Down League Esports Manager",
+      "summary": "League of Legends Esports Manager mobile game will shut down on January 26, 2027, due to strategy adjustments",
+      "category": "releases",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/tencent-to-shut-down-league-of-legends-esports-manager/"
+        }
+      ],
+      "published_at": "2026-12-23T14:15:00.000Z",
+      "hype_signal": null,
+      "game": "league-of-legends-esports-manager",
+      "game_label": "League of Legends Esports Manager",
+      "checked": false
+    },
+    "source_headlines": [
+      "Tencent to shut down League of Legends Esports Manager"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "e7d46cd051e9",
+      "slug": "baszucki-defends-roblox-amid-ftc-lawsuit",
+      "headline": "Baszucki Defends Roblox Amid FTC Lawsuit",
+      "summary": "Roblox CEO David Baszucki rejects FTC allegations, advocates for industry-wide child safety standards.",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "mobile",
+        "xbox",
+        "playstation",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/roblox-ceo-david-baszucki-hits-back-at-ftc-lawsuit/"
+        }
+      ],
+      "published_at": "2026-12-23T12:28:00.000Z",
+      "hype_signal": 0,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Roblox CEO David Baszucki hits back at FTC lawsuit"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "afdbdc978edf",
+      "slug": "roblox-ceo-denies-ftc-child-safety-allegations",
+      "headline": "Roblox CEO Denies FTC Child Safety Allegations",
+      "summary": "Roblox CEO Dave Baszucki responds to FTC lawsuit, calling child safety concerns unfounded",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "GamesBeat",
+          "url": "https://gamesbeat.com/roblox-ceos-reply-to-ftc-child-safety-lawsuit-dont-push-kids-off-the-safest-platforms/"
+        }
+      ],
+      "published_at": "2026-12-23T04:37:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Roblox CEO’s reply to FTC child safety lawsuit: Don’t push kids off the safest platforms"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "9dfb046e576e",
+      "slug": "sony-files-patent-for-advanced-controller-system",
+      "headline": "Sony Files Patent for Advanced Controller System",
+      "summary": "Sony has patented a controller system that anticipates user input",
+      "category": "industry",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Automaton",
+          "url": "https://automaton-media.com/en/news/sony-files-patent-for-a-controller-system-that-predicts-your-input-before-a-button-is-fully-pressed/"
+        }
+      ],
+      "published_at": "2026-12-23T08:11:57.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Sony files patent for a controller system that “predicts” your input before a button is fully pressed"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "33321132add7",
+      "slug": "haruka-beyond-the-stars-delayed-to-2027",
+      "headline": "HARUKA: Beyond the Stars Delayed to 2027",
+      "summary": "PLAYISM and Atelier Mimina delay HARUKA: Beyond the Stars to 2027, and announce a crowdfunding campaign.",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced"
+        }
+      ],
+      "published_at": "2026-12-23T11:00:14.000Z",
+      "hype_signal": 0,
+      "game": "haruka-beyond-the-stars",
+      "game_label": "HARUKA: Beyond the Stars",
+      "checked": false
+    },
+    "source_headlines": [
+      "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "acf92df673ae",
+      "slug": "drunken-goddess-announces-mocktail-drinkware",
+      "headline": "Drunken Goddess Announces Mocktail Drinkware",
+      "summary": "Drunken Goddess announces new mocktail drinkware products including cola and shot glasses.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/drunken-goddess-reflux-craft-cola-and-shot-glasses-announced/"
+        }
+      ],
+      "published_at": "2026-12-23T15:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Drunken Goddess Reflux Craft Cola and Shot Glasses Announced"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  },
+  {
+    "card": {
+      "id": "4cff3e292140",
+      "slug": "teddie-vinyl-figure-coming-to-fnex",
+      "headline": "Teddie Vinyl Figure Coming to F:NEX",
+      "summary": "FuRyu is releasing a Teddie figure based on Persona 4 Revival",
+      "category": "releases",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/fnex-persona-4-revival-teddie-figure-costs-over-120/"
+        }
+      ],
+      "published_at": "2026-12-22T21:00:00.000Z",
+      "hype_signal": null,
+      "game": "persona-4-revival",
+      "game_label": "Persona 4 Revival",
+      "checked": false
+    },
+    "source_headlines": [
+      "F:NEX Persona 4 Revival Teddie Figure Costs Over $120"
+    ],
+    "flags": [],
+    "created_at": "2026-12-23T15:26:47.062Z"
+  }
+]
