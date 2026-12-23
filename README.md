@@ -6,7 +6,7 @@ Video game news in 60 words or fewer, each story linked to the outlet that repor
 
 1. **Collect.** `.github/workflows/ingest.yml` reads RSS feeds from gaming outlets about every two hours, drafts summaries with AI, groups coverage of the same news, and adds the drafts to `data/pending.json`.
 2. **Review.** Nothing is published until it is approved with `pnpm review`. A draft that copies the source's wording is flagged and has to be rewritten first.
-3. **Publish.** Approved stories go to `data/cards.json` and stay there. The site is exported as plain files (`out/`), so any static host can serve it. `wrangler.jsonc` is set up for Cloudflare.
+3. **Publish.** Approved stories go to `data/cards.json` and stay there. The site is exported as plain files (`out/`), so any static host can serve it. Every push to `main` is built and deployed to gamershud.com by Cloudflare (Workers & Pages > gamershud > Settings > Build), database changes included.
 
 ## Commands
 
@@ -45,7 +45,7 @@ Comments, profiles, followed games, top commenters and tips run on one Cloudflar
 - **Notifications** for replies show in the header, and as browser notifications for members who turn them on (`worker/push.ts`).
 - **Points** are worked out from comments, upvotes and tips by the `point_events` view, so nothing can drift out of step.
 
-To set it up once:
+How it was set up:
 
 1. `wrangler d1 create gamershud-community`, put its id in `wrangler.jsonc`, then `wrangler d1 migrations apply gamershud-community --remote`.
 2. In Google Cloud, create an OAuth client for a web application, add the site's address as an authorized JavaScript origin, and put the client ID in `GOOGLE_CLIENT_ID` in `wrangler.jsonc`.
