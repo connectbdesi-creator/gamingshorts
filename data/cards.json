@@ -85,9 +85,14 @@
     ],
     "published_at": "2026-12-23T10:49:28.906Z",
     "hype_signal": null,
-    "game": "mass-effect",
-    "game_label": "Mass Effect",
-    "checked": true
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://media.rawg.io/media/resize/1280/-/games/a6c/a6ccd34125c594abf1a9c9821b9a715d.jpg",
+      "credit": "Mass Effect (2007), via RAWG",
+      "credit_url": "https://rawg.io/"
+    }
   },
   {
     "id": "643985dff3b3",
@@ -910,10 +915,15 @@
     ],
     "published_at": "2026-12-23T06:24:12.748Z",
     "hype_signal": 20,
-    "game": "perfect-dark",
-    "game_label": "Perfect Dark",
+    "game": null,
+    "game_label": null,
     "checked": true,
-    "updated_at": "2026-12-23T09:24:57.461Z"
+    "updated_at": "2026-12-23T09:24:57.461Z",
+    "image": {
+      "url": "https://media.rawg.io/media/resize/1280/-/games/f62/f62d090119e5ff05c59036480123fd83.jpg",
+      "credit": "Perfect Dark (2000), via RAWG",
+      "credit_url": "https://rawg.io/"
+    }
   },
   {
     "id": "5d9bfdfeff05",
