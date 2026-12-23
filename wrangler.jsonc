@@ -1,10 +1,24 @@
 {
-  // Cloudflare: serves the exported site as static files. Not deployed yet.
+  // Cloudflare: the exported site as static files, plus the community API (worker/). Not deployed yet.
   "name": "gamingshorts",
+  "main": "worker/index.ts",
   "compatibility_date": "2026-12-17",
   "assets": {
     "directory": "./out",
+    "binding": "ASSETS",
     "html_handling": "drop-trailing-slash",
-    "not_found_handling": "404-page"
-  }
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "gamingshorts-community",
+      // Placeholder until the database is created at the first deploy.
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  // From Google Cloud > Credentials > OAuth client. Public, not a secret. Empty: signing in is off.
+  "vars": { "GOOGLE_CLIENT_ID": "" }
 }

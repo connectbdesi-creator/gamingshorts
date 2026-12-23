@@ -4,23 +4,27 @@
 //   pnpm review decisions.json   apply decisions, all or none
 //
 // decisions.json: [{ "id": "...", "action": "approve" | "reject", ...edits }]
-// where edits are any of headline, summary, category, platform_tags, game_label.
+// where edits are any of headline, summary, category, platform_tags, game_label,
+// sources. A story of our own, such as one from a member's tip, has no id:
+// { "action": "add", "headline", "summary", "category", "sources": [{ "name", "url" }], ... }
 // Also works on published stories that were never checked.
 import fs from "node:fs";
 import { isValidCategory, sanitizePlatformTags } from "./ingest/card-schema";
 import { isSameHeadline } from "./ingest/lib/copy-check";
 import { CARDS_PATH, PENDING_PATH, readJson, writeJson } from "./ingest/lib/io";
+import { hashId, slugify } from "./ingest/slugify";
 import { gameLabel, gameSlug } from "@/lib/game-names";
-import { MAX_SUMMARY_WORDS, countWords, type Card, type PendingStory } from "@/types/card";
+import { MAX_SUMMARY_WORDS, countWords, type Card, type CardSource, type PendingStory } from "@/types/card";
 
 interface Decision {
-  id: string;
-  action: "approve" | "reject";
+  id?: string;
+  action: "approve" | "reject" | "add";
   headline?: string;
   summary?: string;
   category?: string;
   platform_tags?: string[];
   game_label?: string | null;
+  sources?: CardSource[];
 }
 
 const cards = readJson<Card[]>(CARDS_PATH, []);
@@ -47,13 +51,36 @@ function applyEdits(card: Card, d: Decision): Card {
     platform_tags: d.platform_tags ? sanitizePlatformTags(d.platform_tags) : card.platform_tags,
     game: label ? gameSlug(label) : null,
     game_label: label ? gameLabel(label) : null,
+    sources: d.sources ?? card.sources,
     checked: true,
   };
   if (!edited.headline || !edited.summary) throw new Error(`${d.id}: headline and summary are required`);
   if (countWords(edited.summary) > MAX_SUMMARY_WORDS) {
     throw new Error(`${d.id}: summary is over ${MAX_SUMMARY_WORDS} words`);
   }
+  if (edited.sources.length === 0 || edited.sources.some((s) => !s.name || !/^https:\/\//.test(s.url))) {
+    throw new Error(`${d.id}: every story needs a named source with an https address`);
+  }
   return edited;
+}
+
+/** What a story starts from when it didn't come through the pipeline. */
+function blankCard(d: Decision): Card {
+  if (!d.category) throw new Error("add: category is required");
+  return {
+    id: hashId(d.sources?.[0]?.url ?? ""),
+    slug: "",
+    headline: "",
+    summary: "",
+    category: "industry",
+    platform_tags: [],
+    sources: [],
+    published_at: "",
+    hype_signal: null,
+    game: null,
+    game_label: null,
+    checked: true,
+  };
 }
 
 function apply(decisions: Decision[]) {
@@ -62,7 +89,20 @@ function apply(decisions: Decision[]) {
   const waiting = new Map(pending.map((s) => [s.card.id, s]));
 
   decisions.forEach((d, i) => {
+    // Published now, not when the outlet ran it. Keeps the order of the decisions.
+    const publish = (card: Card) => {
+      const slug = slugify(card.headline, new Set(Array.from(published.values(), (c) => c.slug)));
+      published.set(card.id, { ...card, slug, published_at: new Date(now - i * 1000).toISOString() });
+    };
+
+    if (d.action === "add") {
+      const card = applyEdits(blankCard(d), d);
+      if (published.has(card.id)) throw new Error(`${card.sources[0].url}: already published`);
+      publish(card);
+      return;
+    }
     if (d.action !== "approve" && d.action !== "reject") throw new Error(`${d.id}: unknown action`);
+    if (!d.id) throw new Error(`${d.action}: id is required`);
     const story = waiting.get(d.id);
     const old = published.get(d.id);
 
@@ -75,8 +115,7 @@ function apply(decisions: Decision[]) {
         if (story.source_headlines.some((h) => isSameHeadline(h, card.headline))) {
           throw new Error(`${d.id}: headline repeats the source's`);
         }
-        // Published now, not when the outlet ran it. Keeps the order of the decisions.
-        published.set(d.id, { ...card, published_at: new Date(now - i * 1000).toISOString() });
+        publish(card);
       }
       waiting.delete(d.id);
     } else if (old && !old.checked) {
@@ -92,8 +131,8 @@ function apply(decisions: Decision[]) {
     Array.from(published.values()).sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at))
   );
   writeJson(PENDING_PATH, Array.from(waiting.values()));
-  const approved = decisions.filter((d) => d.action === "approve").length;
-  console.log(`${approved} approved, ${decisions.length - approved} rejected, ${waiting.size} still waiting.`);
+  const approved = decisions.filter((d) => d.action !== "reject").length;
+  console.log(`${approved} published, ${decisions.length - approved} rejected, ${waiting.size} still waiting.`);
 }
 
 const file = process.argv[2];

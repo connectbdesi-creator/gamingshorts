@@ -1,13 +1,10 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { api, setMe, useSession } from "@/lib/community";
+import type { FollowedGame, Me } from "@/types/community";
 
-export interface FollowedGame {
-  slug: string;
-  label: string;
-}
-
-// Kept in this browser only: no account, nothing sent anywhere.
+// Members' followed games live in their account; everyone else's stay in this browser.
 const KEY = "followed-games";
 const NONE: FollowedGame[] = [];
 const listeners = new Set<() => void>();
@@ -31,6 +28,15 @@ function read(): FollowedGame[] {
   return lastValue;
 }
 
+function write(games: FollowedGame[]) {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(games));
+  } catch {
+    return;
+  }
+  listeners.forEach((listener) => listener());
+}
+
 function subscribe(listener: () => void) {
   listeners.add(listener);
   window.addEventListener("storage", listener);
@@ -40,19 +46,43 @@ function subscribe(listener: () => void) {
   };
 }
 
+function toggled(games: FollowedGame[], game: FollowedGame): FollowedGame[] {
+  return games.some((g) => g.slug === game.slug)
+    ? games.filter((g) => g.slug !== game.slug)
+    : [...games, { slug: game.slug, label: game.label }];
+}
+
+function saveToAccount(slug: string, on: boolean) {
+  return api<{ games: FollowedGame[] }>("/me/games", { slug, on });
+}
+
+/** On signing in: moves the games followed in this browser to the account. */
+export async function moveGamesToAccount(me: Me) {
+  const known = new Set(me.games.map((g) => g.slug));
+  const failed: FollowedGame[] = [];
+  let games = me.games;
+  for (const game of read().filter((g) => !known.has(g.slug))) {
+    try {
+      games = (await saveToAccount(game.slug, true)).games;
+    } catch {
+      failed.push(game);
+    }
+  }
+  write(failed);
+  setMe({ ...me, games });
+}
+
 export function useFollowedGames() {
-  const games = useSyncExternalStore(subscribe, read, () => NONE);
+  const { me } = useSession({ onlyIfReturning: true });
+  const local = useSyncExternalStore(subscribe, read, () => NONE);
+  const games = me ? me.games : local;
 
   function toggle(game: FollowedGame) {
-    const next = games.some((g) => g.slug === game.slug)
-      ? games.filter((g) => g.slug !== game.slug)
-      : [...games, { slug: game.slug, label: game.label }];
-    try {
-      localStorage.setItem(KEY, JSON.stringify(next));
-    } catch {
-      return;
-    }
-    listeners.forEach((listener) => listener());
+    const next = toggled(games, game);
+    if (!me) return write(next);
+    // Shown at once, and put back if saving fails.
+    setMe({ ...me, games: next });
+    saveToAccount(game.slug, next.length > games.length).catch(() => setMe(me));
   }
 
   return { games, toggle };

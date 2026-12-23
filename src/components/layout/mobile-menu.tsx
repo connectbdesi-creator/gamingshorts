@@ -4,12 +4,12 @@ import { Menu, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { PRIMARY_NAV } from "@/lib/nav";
+import { PLATFORM_NAV, PRIMARY_NAV } from "@/lib/nav";
 import { cn } from "@/lib/utils";
 
 /**
  * The primary nav is
- * hidden below the sm breakpoint in PrimaryNav — this is the only way to
+ * hidden below the md breakpoint in PrimaryNav — this is the only way to
  * reach those pages on mobile.
  */
 export function MobileMenu() {
@@ -35,7 +35,7 @@ export function MobileMenu() {
   }, [open]);
 
   return (
-    <div className="relative sm:hidden">
+    <div className="relative md:hidden">
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
@@ -47,16 +47,14 @@ export function MobileMenu() {
       </button>
 
       {open && (
-        <div className="absolute right-0 top-[calc(100%+8px)] z-30 w-64 rounded-card border border-border bg-surface p-2 shadow-lg">
+        <div className="absolute right-0 top-[calc(100%+8px)] z-30 max-h-[70vh] w-64 overflow-y-auto rounded-card border border-border bg-surface p-2 shadow-lg">
           <nav className="flex flex-col gap-1">
-            {PRIMARY_NAV.map((item) => {
+            {[...PRIMARY_NAV, ...PLATFORM_NAV].map((item) => {
               const active = pathname === item.href;
               return (
                 <Link
                   key={item.href}
                   href={item.href}
-                  // The export leaves out prefetch files for game pages (scripts/prune-export.mjs).
-                  prefetch={item.href.startsWith("/game/") ? false : undefined}
                   aria-current={active ? "page" : undefined}
                   className={cn(
                     "rounded-chip px-3 py-2.5 text-sm font-medium transition-colors",

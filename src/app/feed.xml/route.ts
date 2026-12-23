@@ -1,15 +1,7 @@
 import { getCheckedCards } from "@/lib/cards";
 import { formatSourceNames } from "@/lib/format";
 import { getSiteUrl, SITE_NAME } from "@/lib/site";
-
-function escapeXml(text: string): string {
-  return text
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&apos;");
-}
+import { escapeXml } from "@/lib/xml";
 
 export const dynamic = "force-static";
 
@@ -39,7 +31,7 @@ export function GET() {
     <title>${SITE_NAME}</title>
     <link>${base}</link>
     <description>Video game news, releases, reviews and updates in 60 words or fewer.</description>
-    <language>en</language>
+    <language>en-us</language>
     <atom:link href="${base}/feed.xml" rel="self" type="application/rss+xml" />${items}
   </channel>
 </rss>`;

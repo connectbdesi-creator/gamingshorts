@@ -22,11 +22,13 @@ export type SummarizeOutcome =
   | { status: "failed" };
 
 const SYSTEM_PREAMBLE = `Classify the article below for a video game news site, status:
-- "publish": news about video games: something that happened or was announced (release, review, patch, esports, industry/business).
+- "publish": news about video games: something that happened or was announced (upcoming game, leak or rumor, release, review, patch, esports, industry/business).
 - "skip": not gaming news (movies, TV, comics, celebrity), even from a gaming outlet, even if a game is mentioned in passing. Also skip guides and how-tos (walkthroughs, builds, locations, codes, tips), sales, discounts and price offers, "best of" lists and rankings, and opinion pieces with no news in them.
-- "needs_review": gaming-adjacent but sensitive (arrests, harassment, protests, NSFW/leaked content, real-world violence), or genuinely ambiguous.
+- "needs_review": gaming-adjacent but sensitive (arrests, harassment, protests, NSFW content, stolen files or leaked footage, real-world violence), or genuinely ambiguous.
 
 If "publish": fill in headline, summary, category, platform_tags, hype_signal, game_label. Else: set reason, leave those null/empty.
+
+category: "upcoming" for announcements, trailers and dates of games not out yet; "leaks" for anything from leakers, insiders, datamines or anonymous sources, even if an outlet repeats it; "releases" only for games, expansions or demos that are out or launching within days.
 
 game_label: the one specific game this is about (null if not game-specific). Keep the full distinguishing title — never drop a number/prefix ("1666: Amsterdam" not "Amsterdam"; "The Witcher 4" not "The Witcher" — a shortened name can mean a different game). Same full title for the same game across articles, including remasters ("The Witcher 3: Wild Hunt" always, never "Witcher 3 Remastered") — but a real sequel/spin-off ("Elden Ring Nightreign" vs "Elden Ring") keeps its own label.`;
 

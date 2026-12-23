@@ -5,14 +5,14 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build && node scripts/prune-export.mjs",
-    "start": "next start",
+    "preview": "wrangler d1 migrations apply gamingshorts-community --local && wrangler dev",
     "lint": "eslint",
-    "test": "tsx --test scripts/**/*.test.ts",
+    "typecheck": "tsc && tsc -p worker",
+    "test": "tsx --test scripts/ingest/ingest.test.ts worker/community.test.ts",
     "ingest": "tsx scripts/ingest/run.ts",
     "review": "tsx scripts/review.ts"
   },
   "dependencies": {
-    "@giscus/react": "^3.1.0",
     "clsx": "^2.1.1",
     "lucide-react": "^1.33.0",
     "next": "16.3.1",
@@ -22,8 +22,9 @@
     "react-icons": "^5.7.0"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
+    "@types/node": "^22.20.8",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
@@ -31,7 +32,8 @@
     "rss-parser": "^3.13.0",
     "tailwindcss": "^4",
     "tsx": "^4.23.12",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.176.2"
   },
   "packageManager": "pnpm@11.22.0"
 }

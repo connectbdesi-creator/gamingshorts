@@ -14,6 +14,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticPages: MetadataRoute.Sitemap = [
     { url: base, changeFrequency: "hourly", priority: 1 },
+    { url: `${base}/news`, changeFrequency: "hourly", priority: 0.9 },
+    { url: `${base}/community`, changeFrequency: "daily", priority: 0.5 },
+    { url: `${base}/tip`, changeFrequency: "monthly", priority: 0.3 },
     { url: `${base}/trending`, changeFrequency: "hourly", priority: 0.9 },
     { url: `${base}/release-calendar`, changeFrequency: "daily", priority: 0.8 },
     { url: `${base}/archive`, changeFrequency: "daily", priority: 0.4 },
@@ -24,13 +27,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/terms`, changeFrequency: "yearly", priority: 0.2 },
   ];
 
-  const categoryPages: MetadataRoute.Sitemap = CATEGORIES.map((c) => ({
+  const categoryPages: MetadataRoute.Sitemap = CATEGORIES.filter((category) =>
+    cards.some((c) => c.category === category.slug)
+  ).map((c) => ({
     url: `${base}/category/${c.slug}`,
     changeFrequency: "hourly",
     priority: 0.7,
   }));
 
-  const platformPages: MetadataRoute.Sitemap = PLATFORMS.map((p) => ({
+  const platformPages: MetadataRoute.Sitemap = PLATFORMS.filter((platform) =>
+    cards.some((c) => c.platform_tags.includes(platform.slug))
+  ).map((p) => ({
     url: `${base}/platform/${p.slug}`,
     changeFrequency: "hourly",
     priority: 0.6,

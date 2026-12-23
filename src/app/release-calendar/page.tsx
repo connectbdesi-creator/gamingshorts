@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "Release Calendar",
     description: "Upcoming video game releases across every platform.",
+    images: ["/opengraph-image.png"],
   },
 };
 

@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { FilterableCardGrid } from "@/components/cards/filterable-card-grid";
 import { Brief } from "@/components/home/brief";
+import { ComingUp } from "@/components/home/coming-up";
 import { YourGames } from "@/components/home/your-games";
 import { getAllCards, getBrief, LIST_LIMIT } from "@/lib/cards";
 import { formatDate } from "@/lib/format";
-import { getUpcomingGames, hasPlaceholderDate } from "@/lib/game-info";
 import { getTopGames } from "@/lib/games";
 import { pageAlternates } from "@/lib/site";
 
@@ -17,15 +17,10 @@ const FOLLOWABLE_STORIES = 100;
 const SUGGESTED_GAMES = 8;
 const UPCOMING_SHOWN = 6;
 
-function formatDay(date: string): string {
-  return new Date(date).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
-}
-
 export default function HomePage() {
   const cards = getAllCards();
   const brief = getBrief();
   const inBrief = new Set(brief.map((c) => c.id));
-  const upcoming = getUpcomingGames().filter((g) => !hasPlaceholderDate(g.released!)).slice(0, UPCOMING_SHOWN);
 
   return (
     <div className="mx-auto flex w-full max-w-6xl flex-col gap-14 px-4 py-8">
@@ -48,28 +43,7 @@ export default function HomePage() {
           suggestions={getTopGames(cards, SUGGESTED_GAMES).map(({ slug, label }) => ({ slug, label }))}
         />
 
-        {upcoming.length > 0 && (
-          <section aria-labelledby="coming-up">
-            <div className="flex items-baseline justify-between gap-3">
-              <h2 id="coming-up" className="headline text-2xl text-foreground">Coming up</h2>
-              <Link href="/release-calendar" className="text-sm font-semibold text-accent hover:text-accent-hover">
-                All release dates
-              </Link>
-            </div>
-            <ul className="mt-4 divide-y divide-border border-y border-border">
-              {upcoming.map((game) => (
-                <li key={game.slug}>
-                  <Link href={`/game/${game.slug}`} prefetch={false} className="group flex items-center gap-4 py-2.5">
-                    <span className="headline w-16 shrink-0 text-lg tabular-nums text-accent">
-                      {formatDay(game.released!)}
-                    </span>
-                    <span className="min-w-0 flex-1 font-semibold text-foreground group-hover:text-accent">{game.name}</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
+        <ComingUp limit={UPCOMING_SHOWN} />
       </div>
     </div>
   );

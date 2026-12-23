@@ -3,7 +3,7 @@ import { SiteLogo } from "@/components/layout/site-logo";
 import { getAllCards } from "@/lib/cards";
 import { getTopGames } from "@/lib/games";
 import { SITE_OPERATOR } from "@/lib/legal";
-import { FOOTER_LEGAL_NAV, FOOTER_PLATFORM_NAV, PRIMARY_NAV } from "@/lib/nav";
+import { FOOTER_EXPLORE_NAV, FOOTER_LEGAL_NAV, PLATFORM_NAV, PRIMARY_NAV } from "@/lib/nav";
 
 export async function SiteFooter() {
   const topGames = getTopGames(getAllCards().slice(0, 200), 5);
@@ -24,7 +24,7 @@ export async function SiteFooter() {
             Platforms
           </h2>
           <nav className="flex flex-col gap-2 text-sm text-foreground-muted">
-            {FOOTER_PLATFORM_NAV.map((item) => (
+            {PLATFORM_NAV.map((item) => (
               <Link key={item.href} href={item.href} className="w-fit hover:text-foreground">
                 {item.label}
               </Link>
@@ -40,14 +40,11 @@ export async function SiteFooter() {
             <Link href="/" className="w-fit hover:text-foreground">
               Home
             </Link>
-            {PRIMARY_NAV.map((item) => (
-              <Link key={item.href} href={item.href} prefetch={false} className="w-fit hover:text-foreground">
+            {[...PRIMARY_NAV, ...FOOTER_EXPLORE_NAV].map((item) => (
+              <Link key={item.href} href={item.href} className="w-fit hover:text-foreground">
                 {item.label}
               </Link>
             ))}
-            <Link href="/archive" className="w-fit hover:text-foreground">
-              All stories
-            </Link>
           </nav>
         </div>
 

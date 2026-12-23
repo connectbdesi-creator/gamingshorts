@@ -7,6 +7,7 @@ import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { JsonLd } from "@/components/seo/json-ld";
 import { ThemeProvider } from "@/components/theme/theme-provider";
+import { PUBLISHER } from "@/lib/schema";
 import { getSiteUrl, SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 
 const archivo = Archivo({
@@ -16,7 +17,7 @@ const archivo = Archivo({
 });
 
 const SITE_DESCRIPTION =
-  "Video game news, releases, reviews and updates in 60 words or fewer, each linked to the original report.";
+  "Video game news, upcoming games, leaks, releases and reviews for every platform, in 60 words or fewer, each linked to the original report.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
@@ -28,6 +29,7 @@ export const metadata: Metadata = {
   alternates: {
     types: { "application/rss+xml": [{ url: "/feed.xml", title: `${SITE_NAME} RSS Feed` }] },
   },
+  robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
@@ -58,12 +60,7 @@ const jsonLd = {
       description: SITE_DESCRIPTION,
       inLanguage: "en",
     },
-    {
-      "@type": "Organization",
-      name: SITE_NAME,
-      url: getSiteUrl(),
-      logo: `${getSiteUrl()}/icon-512.png`,
-    },
+    { ...PUBLISHER, description: SITE_DESCRIPTION },
   ],
 };
 

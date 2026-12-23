@@ -3,8 +3,9 @@
 import Link from "next/link";
 import { RelativeTime } from "@/components/format/relative-time";
 import { FollowButton } from "@/components/games/follow-button";
-import { useFollowedGames, type FollowedGame } from "@/lib/followed-games";
+import { useFollowedGames } from "@/lib/followed-games";
 import type { Card } from "@/types/card";
+import type { FollowedGame } from "@/types/community";
 
 export type GameStory = Pick<Card, "slug" | "headline" | "published_at" | "game">;
 
@@ -22,7 +23,7 @@ export function YourGames({ stories, suggestions }: { stories: GameStory[]; sugg
       <h2 id="your-games" className="headline text-2xl text-foreground">Your games</h2>
       <p className="mt-1 text-sm text-foreground-muted">
         {games.length === 0
-          ? "Follow a game and its stories show up here. No account needed; your list stays in this browser."
+          ? "Follow a game and its stories show up here. No account needed."
           : mine.length === 0
             ? "No stories about your games yet. We'll list them here when there are."
             : "The latest on the games you follow."}

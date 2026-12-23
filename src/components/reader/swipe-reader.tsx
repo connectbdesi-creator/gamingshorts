@@ -13,6 +13,17 @@ import { getSiteUrl } from "@/lib/site";
 import type { Card } from "@/types/card";
 
 /**
+ * The address bar already shows the story's address while the reader is open,
+ * so the browser would only jump within this page. Load the story itself.
+ */
+function openComments(event: React.MouseEvent<HTMLAnchorElement>) {
+  if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+  event.preventDefault();
+  window.history.replaceState(null, "", event.currentTarget.href);
+  window.location.reload();
+}
+
+/**
  * Boxed (not edge-to-edge) Inshorts-style reader, rendered below the sticky
  * header (via the --header-h var, see header-height-observer.tsx) rather
  * than covering it, so the header/nav stays visible and usable on both
@@ -188,7 +199,10 @@ export function SwipeReader({
                       Full report
                     </a>
                   </div>
-                  <div className="flex justify-center">
+                  <div className="flex items-center justify-between gap-3">
+                    <a href={`/news/${card.slug}#comments`} onClick={openComments} className="font-semibold text-foreground hover:text-accent">
+                      Comments
+                    </a>
                     <ShareButtons
                       url={`${getSiteUrl()}/news/${card.slug}`}
                       title={card.headline}

@@ -1,10 +1,12 @@
-import { BriefcaseBusiness, Rocket, Star, Trophy, Wrench, type LucideIcon } from "lucide-react";
+import { BriefcaseBusiness, CalendarClock, Megaphone, Rocket, Star, Trophy, Wrench, type LucideIcon } from "lucide-react";
 import { RemoteImage } from "@/components/media/remote-image";
 import { getCategory, type CategorySlug } from "@/lib/categories";
 import { cn } from "@/lib/utils";
 import type { Card } from "@/types/card";
 
 const ICONS: Record<CategorySlug, LucideIcon> = {
+  upcoming: CalendarClock,
+  leaks: Megaphone,
   releases: Rocket,
   reviews: Star,
   patches: Wrench,

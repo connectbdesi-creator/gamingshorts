@@ -23,6 +23,8 @@
   --accent-hover: #870f3e;
 
   /* Category colours */
+  --cat-upcoming: #5b3cc4;
+  --cat-leaks: #b03a06;
   --cat-releases: #0c6b3a;
   --cat-reviews: #7a5200;
   --cat-patches: #075e8c;
@@ -30,6 +32,8 @@
   --cat-esports: #a02a80;
 
   /* Story artwork: the same in both themes, always under white text. */
+  --art-upcoming: #6a4bd0;
+  --art-leaks: #c2480f;
   --art-releases: #17824c;
   --art-reviews: #a8700c;
   --art-patches: #0f78ad;
@@ -64,6 +68,8 @@
   --accent-foreground: #12152b;
   --accent-hover: #ff9dbd;
 
+  --cat-upcoming: #b3a1ff;
+  --cat-leaks: #ff9d6b;
   --cat-releases: #5fd694;
   --cat-reviews: #f0bd4f;
   --cat-patches: #6cc4f2;
@@ -86,6 +92,8 @@
   --color-accent-foreground: var(--accent-foreground);
   --color-accent-hover: var(--accent-hover);
 
+  --color-cat-upcoming: var(--cat-upcoming);
+  --color-cat-leaks: var(--cat-leaks);
   --color-cat-releases: var(--cat-releases);
   --color-cat-reviews: var(--cat-reviews);
   --color-cat-patches: var(--cat-patches);

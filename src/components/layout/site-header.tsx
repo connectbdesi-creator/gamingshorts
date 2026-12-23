@@ -1,15 +1,13 @@
-import { Clock } from "lucide-react";
+import Link from "next/link";
+import { AccountLink } from "@/components/community/account-link";
 import { SiteLogo } from "@/components/layout/site-logo";
-import { RelativeTime } from "@/components/format/relative-time";
 import { HeaderHeightObserver } from "@/components/layout/header-height-observer";
 import { MobileMenu } from "@/components/layout/mobile-menu";
 import { PrimaryNav } from "@/components/layout/primary-nav";
 import { ThemeToggle } from "@/components/theme/theme-toggle";
-import { getAllCards } from "@/lib/cards";
+import { PLATFORM_NAV } from "@/lib/nav";
 
 export function SiteHeader() {
-  const latestStoryAt = getAllCards()[0]?.published_at;
-
   return (
     <HeaderHeightObserver>
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
@@ -18,17 +16,20 @@ export function SiteHeader() {
         <PrimaryNav />
 
         <div className="flex items-center gap-3">
-          {latestStoryAt && (
-            <span className="hidden items-center gap-1.5 text-xs text-foreground-subtle sm:flex"
-            >
-              <Clock className="size-3.5" />
-              Latest story <RelativeTime dateStr={latestStoryAt} />
-            </span>
-          )}
+          <AccountLink />
           <ThemeToggle />
           <MobileMenu />
         </div>
       </div>
+      <nav aria-label="Platforms" className="hidden border-t border-border md:block">
+        <div className="mx-auto flex max-w-6xl gap-6 px-4 text-xs font-semibold text-foreground-muted">
+          {PLATFORM_NAV.map((item) => (
+            <Link key={item.href} href={item.href} className="py-2 hover:text-accent">
+              {item.label}
+            </Link>
+          ))}
+        </div>
+      </nav>
     </HeaderHeightObserver>
   );
 }

@@ -1,8 +1,9 @@
 "use client";
 
 import { Check, Plus } from "lucide-react";
-import { useFollowedGames, type FollowedGame } from "@/lib/followed-games";
+import { useFollowedGames } from "@/lib/followed-games";
 import { cn } from "@/lib/utils";
+import type { FollowedGame } from "@/types/community";
 
 export function FollowButton({ game, showName = false }: { game: FollowedGame; showName?: boolean }) {
   const { games, toggle } = useFollowedGames();

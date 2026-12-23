@@ -14,18 +14,36 @@ Video game news in 60 words or fewer, each story linked to the outlet that repor
 |---|---|
 | `pnpm dev` | Local dev server |
 | `pnpm build` | Export the site to `out/` |
-| `pnpm lint`, `pnpm test` | Checks |
+| `pnpm preview` | Run the built site with the community API and a local database |
+| `pnpm lint`, `pnpm typecheck`, `pnpm test` | Checks |
 | `pnpm ingest` | Collect and draft once |
 | `pnpm review` | List drafts waiting for review |
-| `pnpm review decisions.json` | Approve or reject them (format in `scripts/review.ts`) |
+| `pnpm review decisions.json` | Approve, reject or add stories (format in `scripts/review.ts`) |
 
 Settings are described in `.env.example`; all are optional except `NEXT_PUBLIC_SITE_URL` in production. The site's name is set in `src/lib/site.ts`.
+
+## Community
+
+Comments, profiles, followed games, top commenters and tips run on one Cloudflare Worker (`worker/`) with a D1 database (`migrations/`). The pages stay static and call `/api/*`.
+
+- **Sign-in** is Google only. We store Google's account number, never the name, email or photo. No password or client secret is involved.
+- **Moderation:** a first comment, and any comment with a link, waits for approval. Three reports hide a comment. Staff decide at `/moderation`.
+- **Tips** are private until a staff member links one to the story it led to. The story and the member's profile then show the credit.
+- **Points** are worked out from comments, upvotes and tips by the `point_events` view, so nothing can drift out of step.
+
+To set it up once:
+
+1. `wrangler d1 create gamingshorts-community`, put its id in `wrangler.jsonc`, then `wrangler d1 migrations apply gamingshorts-community --remote`.
+2. In Google Cloud, create an OAuth client for a web application, add the site's address as an authorized JavaScript origin, and put the client ID in `GOOGLE_CLIENT_ID` in `wrangler.jsonc`.
+3. Sign in on the site, then make that account staff: `UPDATE users SET staff = 1 WHERE name = '...'`.
 
 ## Rules worth keeping
 
 - Never delete a published story: its address is permanent.
 - Never show a news outlet's photo. Stories use the game's picture from RAWG, or our own artwork when there is none (`src/components/media/story-art.tsx`). The footer must keep its RAWG credit link.
 - News only, for gamers in Western countries: no guides, how-tos, deals, prices or rankings. Dates and spelling follow US style.
+- Every game and platform gets equal room: no single game in the menu.
+- Leaks go in the `leaks` category, which marks them unconfirmed. Never publish stolen files or leaked footage.
 - Colours and type are set once, in `src/app/globals.css`. Use its tokens rather than one-off colours.
 - Use `gameSlug()` for every game name, so "GTA 6" and "Grand Theft Auto VI" share one page.
 - Put structured data on a page only through `JsonLd`, which escapes text from outside feeds.

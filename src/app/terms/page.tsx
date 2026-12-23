@@ -67,15 +67,22 @@ export default function TermsPage() {
           <p>
             The {SITE_OPERATOR} name, design, and summary text are our own
             work. Reporting linked from this
-            site remain the property of their respective publishers.
+            site remains the property of their respective publishers.
           </p>
         </Section>
 
         <Section title="User conduct">
           <p>
-            If the site allows comments, you agree not to post
-            unlawful, abusive, or infringing content. We reserve the right to
-            remove content or restrict access at our discretion.
+            You must be at least 13, or older where your country requires it, to have an account.
+            Don&apos;t post anything unlawful, abusive, hateful, sexual or infringing, and
+            don&apos;t spam, impersonate others or share private details about anyone. Tips must be
+            words and links only: no stolen files, leaked footage, or information you are legally
+            bound to keep secret.
+          </p>
+          <p>
+            You own what you post and allow us to show it on the site. A first comment, and any
+            comment with a link, is checked before it appears. We may remove content or close
+            accounts that break these rules. Use the Report button to flag a comment.
           </p>
         </Section>
 

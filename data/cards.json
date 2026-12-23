@@ -1,50 +1,154 @@
 [
   {
-    "id": "e5b69b5f897a",
-    "slug": "gta-6-is-a-once-in-a-generation-title-says-fable-creator-peter-molyneu",
-    "headline": "GTA 6 is a 'once in a generation title,' says Fable creator Peter Molyneux",
-    "summary": "GamesRadar+ quotes Peter Molyneux as saying Grand Theft Auto 6 is a groundbreaking title, praising its systems and world-building",
-    "category": "industry",
-    "platform_tags": [],
+    "id": "13e63a162f24",
+    "slug": "silksong-is-getting-a-second-free-expansion-steelslayer-in-2027",
+    "headline": "Silksong is getting a second free expansion, Steelslayer, in 2027",
+    "summary": "Team Cherry has announced Steelslayer, a free expansion for Hollow Knight: Silksong due in 2027. It adds boss fights, tools and music, and features the Steel Assassin Sharpe, a character first dreamed up by a Kickstarter backer. No exact date yet. Silksong’s first free expansion, Sea of Sorrow, arrived on December 11.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
     "sources": [
       {
-        "name": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-once-in-a-generation-title-says-fable-creator-peter-molyneux-i-am-blown-away/"
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced"
       }
     ],
-    "published_at": "2026-12-23T00:49:47.000Z",
+    "published_at": "2026-12-23T06:24:19.748Z",
     "hype_signal": null,
-    "game": "grand-theft-auto-6",
-    "game_label": "Grand Theft Auto VI",
-    "checked": false
+    "game": "hollow-knight-silksong",
+    "game_label": "Hollow Knight: Silksong",
+    "checked": true
   },
   {
-    "id": "f6f369623f81",
-    "slug": "standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls",
-    "headline": "Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
-    "summary": "A new, casual FPS game that focuses on hostage negotiation rather than traditional FPS gameplay",
-    "category": "releases",
+    "id": "53a53eceab71",
+    "slug": "us-regulator-sues-roblox-and-its-ceo-over-child-safety",
+    "headline": "US regulator sues Roblox and its CEO over child safety",
+    "summary": "The FTC, Pennsylvania and Utah have sued Roblox and CEO David Baszucki. They allege the company failed to protect children from predators, misled parents about its safety controls and broke children’s privacy law. Roblox disputes the claims, pointing to age checks for chat and a certified privacy program.",
+    "category": "industry",
     "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "FTC",
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+      }
+    ],
+    "published_at": "2026-12-23T06:24:18.748Z",
+    "hype_signal": null,
+    "game": "roblox",
+    "game_label": "Roblox",
+    "checked": true
+  },
+  {
+    "id": "ead5c2f27b18",
+    "slug": "xbox-explains-the-outage-that-locked-players-out-on-december-22",
+    "headline": "Xbox explains the outage that locked players out on December 22",
+    "summary": "Xbox services are back after an hours-long outage on December 22 that kept many people from signing in or playing online. Chief technology officer Scott Van Vliet says cloud servers fell out of sync, and the fix had to reach each service separately. Xbox is reviewing how to recover faster next time.",
+    "category": "industry",
+    "platform_tags": [
+      "xbox",
       "pc"
     ],
     "sources": [
       {
-        "name": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/"
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage"
       }
     ],
-    "published_at": "2026-12-23T00:27:32.000Z",
-    "hype_signal": 50,
-    "game": "standard-procedures",
-    "game_label": "Standard Procedures",
-    "checked": false
+    "published_at": "2026-12-23T06:24:17.748Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true
+  },
+  {
+    "id": "4591b17ab0a2",
+    "slug": "leak-scrapped-kotor-remake-let-you-romance-any-companion",
+    "headline": "Leak: scrapped KOTOR remake let you romance any companion",
+    "summary": "YouTube channel 100% Star Wars claims Aspyr’s version of the Knights of the Old Republic remake let players romance every companion, whatever their gender, much like Baldur’s Gate 3. Neither Aspyr nor Saber Interactive, which took over the project, has confirmed it. It’s unclear whether any of that work survives.",
+    "category": "leaks",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/star-wars-kotor-remake-romance-options/"
+      }
+    ],
+    "published_at": "2026-12-23T06:24:16.748Z",
+    "hype_signal": null,
+    "game": "star-wars-knights-of-the-old-republic-remake",
+    "game_label": "Star Wars: Knights of the Old Republic Remake",
+    "checked": true
+  },
+  {
+    "id": "23b5b8d4e6e2",
+    "slug": "rumor-datamine-points-to-crossplay-in-the-next-gta-online",
+    "headline": "Rumor: datamine points to crossplay in the next GTA Online",
+    "summary": "A dataminer known as Roro says files in the Xbox version of GTA 6 mention crossplay, 12 co-op missions and the return of Shark Cards. Some players think the crossplay lines are just standard Xbox tools, and insider Tez2 calls recent GTA Online rumors false. Rockstar hasn’t commented.",
+    "category": "leaks",
+    "platform_tags": [
+      "playstation",
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "GAMINGbible",
+        "url": "https://www.gamingbible.com/news/gta-6-online-crossplay-playstation-xbox-leak-938751-20261221"
+      }
+    ],
+    "published_at": "2026-12-23T06:24:15.748Z",
+    "hype_signal": null,
+    "game": "grand-theft-auto-6",
+    "game_label": "Grand Theft Auto VI",
+    "checked": true
+  },
+  {
+    "id": "403e93c2de4f",
+    "slug": "kotor-remake-wont-be-on-game-pass-at-launch-saber-says",
+    "headline": "KOTOR remake won’t be on Game Pass at launch, Saber says",
+    "summary": "Saber Interactive boss Matt Karch says the Knights of the Old Republic remake won’t join Game Pass on day one. A trailer that slipped onto the Microsoft Store before The Game Awards said it would, which Saber’s Tim Willits calls an honest mistake. The game is coming to PC, PS5, Xbox Series X|S and Switch 2.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/kotor-wont-be-on-game-pass-day-one-2001012366"
+      }
+    ],
+    "published_at": "2026-12-23T06:24:14.748Z",
+    "hype_signal": null,
+    "game": "star-wars-knights-of-the-old-republic-remake",
+    "game_label": "Star Wars: Knights of the Old Republic Remake",
+    "checked": true
   },
   {
     "id": "e9348c7354e8",
-    "slug": "inside-echoes-of-spencer-with-resident-evil-requiems-producer",
-    "headline": "Inside Echoes of Spencer with Resident Evil Requiem's Producer",
-    "summary": "Capcom's Karim Chaoui discusses the upcoming Resident Evil Requiem story DLC, new protagonist Canine, and Raccoon City's return with producer Masato Kumazawa.",
-    "category": "releases",
+    "slug": "resident-evil-requiems-story-expansion-arrives-march-19",
+    "headline": "Resident Evil Requiem’s story expansion arrives March 19",
+    "summary": "Capcom’s Echoes of Spencer expansion for Resident Evil Requiem launches March 19, 2027, alongside an Anniversary Edition of the game. You play as Canine, a member of the Hound Wolf Squad, in a story set between Village and Requiem. Preorders are open. Capcom says Requiem has sold more than 8 million copies.",
+    "category": "upcoming",
     "platform_tags": [
       "playstation"
     ],
@@ -54,337 +158,130 @@
         "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/"
       }
     ],
-    "published_at": "2026-12-23T00:00:00.000Z",
-    "hype_signal": 80,
+    "published_at": "2026-12-23T06:24:13.748Z",
+    "hype_signal": null,
     "game": "resident-evil-requiem",
     "game_label": "Resident Evil Requiem",
-    "checked": false
+    "checked": true
   },
   {
-    "id": "026bcd44efea",
-    "slug": "palworld-update-11-is-just-the-beginning-says-lead-developer",
-    "headline": "Palworld Update 1.1 Is Just the Beginning, Says Lead Developer",
-    "summary": "Palworld developer Pocketpair has released update 1.1, with communications lead John Buckley hinting at future plans for the game. The update marks the start of a new chapter for Palworld, according to Buckley.",
-    "category": "patches",
-    "platform_tags": [
-      "pc",
-      "switch",
-      "mobile"
-    ],
-    "sources": [
-      {
-        "name": "Game Rant",
-        "url": "https://gamerant.com/palworld-update-1-1-only-beginning-pocketpair-john-buckley/"
-      }
-    ],
-    "published_at": "2026-12-22T23:08:32.000Z",
-    "hype_signal": 75,
-    "game": "palworld",
-    "game_label": "Palworld",
-    "checked": false
-  },
-  {
-    "id": "daa5bb2dd4c5",
-    "slug": "capcom-to-shut-down-online-game-in-february-2027",
-    "headline": "Capcom to Shut Down Online Game in February 2027",
-    "summary": "Capcom is closing its online game's services in February 2027, but users can request refunds until May 2027.",
+    "id": "99cde3dd634b",
+    "slug": "doom-studio-looked-at-making-a-perfect-dark-game",
+    "headline": "Doom studio looked at making a Perfect Dark game",
+    "summary": "id Software studio head Marty Stratton says the team briefly explored a Perfect Dark idea led by Doom: The Dark Ages director Hugo Martin. It never went beyond concepts, and id isn’t making it or a Fallout shooter. Xbox canceled its own Perfect Dark reboot in 2025. id’s next game is still unannounced.",
     "category": "industry",
     "platform_tags": [
       "pc",
-      "playstation",
-      "xbox",
-      "switch",
-      "mobile"
+      "xbox"
     ],
     "sources": [
       {
-        "name": "Game Rant",
-        "url": "https://gamerant.com/capcom-game-shutting-down-february/"
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/"
       }
     ],
-    "published_at": "2026-12-22T22:47:41.000Z",
-    "hype_signal": 0,
-    "game": null,
-    "game_label": null,
-    "checked": false
+    "published_at": "2026-12-23T06:24:12.748Z",
+    "hype_signal": 20,
+    "game": "perfect-dark",
+    "game_label": "Perfect Dark",
+    "checked": true
   },
   {
-    "id": "ac1a8a7fd450",
-    "slug": "turok-origins-is-it-going-to-set-the-world-on-fire",
-    "headline": "Turok Origins: Is It Going To Set The World On Fire?",
-    "summary": "Saber Interactive's CEO discusses the potential of their upcoming Turok reboot, downplaying hype expectations but emphasizing the game's quality.",
-    "category": "releases",
+    "id": "5d9bfdfeff05",
+    "slug": "judge-throws-out-ps5-tariff-refund-lawsuit-against-sony",
+    "headline": "Judge throws out PS5 tariff refund lawsuit against Sony",
+    "summary": "A US federal judge has dismissed a class action that said Sony should pass its tariff refunds on to people who bought a PS5. Judge Charles Breyer ruled that buyers have no claim to money owed to importers, and that the sale terms never covered refunds. A similar case against Nintendo continues.",
+    "category": "industry",
     "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox"
+      "playstation"
     ],
     "sources": [
       {
         "name": "Kotaku",
-        "url": "https://kotaku.com/turok-origins-is-it-going-to-set-the-world-on-fire-i-dont-think-we-have-that-expectation-but-we-think-its-really-good-2001012356"
+        "url": "https://kotaku.com/judge-lets-sony-off-the-hook-in-ps5-tariff-refund-lawsuit-2001012253"
       }
     ],
-    "published_at": "2026-12-22T22:00:02.000Z",
-    "hype_signal": 50,
-    "game": "turok-origins",
-    "game_label": "Turok Origins",
-    "checked": false
+    "published_at": "2026-12-23T06:24:11.748Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true
   },
   {
-    "id": "93785c3100e6",
-    "slug": "rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
-    "headline": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
-    "summary": "Rockstar Games has revealed the reasoning behind bringing back a key character in GTA 6's story",
+    "id": "5d635d2b288d",
+    "slug": "sony-asks-every-ps5-owner-to-check-their-account-security",
+    "headline": "Sony asks every PS5 owner to check their account security",
+    "summary": "Sony has emailed PS5 account holders and sent a PS App alert asking them to review their security settings and turn on a passkey. It follows a run of scams in which attackers use scraps of player data to get into accounts. Push Square argues passkeys alone won’t stop that.",
     "category": "industry",
     "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox",
-      "switch",
-      "mobile"
+      "playstation"
     ],
     "sources": [
       {
-        "name": "IGN",
-        "url": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story"
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/sony-sends-security-tips-to-all-ps5-players-amid-ongoing-social-engineering-scandal"
       }
     ],
-    "published_at": "2026-12-22T21:04:15.000Z",
-    "hype_signal": 20,
-    "game": "grand-theft-auto-6",
-    "game_label": "Grand Theft Auto VI",
-    "checked": false
+    "published_at": "2026-12-23T06:24:10.748Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true
   },
   {
-    "id": "684f80584e1a",
-    "slug": "rockstar-reveals-gta-6s-original-endgame-concept",
-    "headline": "Rockstar Reveals GTA 6's Original Endgame Concept",
-    "summary": "Rockstar Games attempted to extend GTA 6's endgame beyond the final mission, but ultimately scrapped the idea, according to the developer.",
-    "category": "industry",
+    "id": "626025e26349",
+    "slug": "crusader-kings-3-expansion-to-be-rewritten-after-ai-backlash",
+    "headline": "Crusader Kings 3 expansion to be rewritten after AI backlash",
+    "summary": "Crusader Kings 3 director Alexander Oltner says he used generative AI to brainstorm and reword events in the Silk & Silver expansion, and that the text shipped without proofreading. Players had spotted the writing and pushed its Steam rating to Mostly Negative. Paradox plans to replace much of it with human-written events before Christmas.",
+    "category": "patches",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "TechSpot",
+        "url": "https://techspot.com/news/114875-crusader-kings-iii-director-apologizes-below-standard-ai.html"
+      }
+    ],
+    "published_at": "2026-12-23T06:24:09.748Z",
+    "hype_signal": 60,
+    "game": "crusader-kings-3",
+    "game_label": "Crusader Kings III",
+    "checked": true
+  },
+  {
+    "id": "adf8e0648595",
+    "slug": "marathon-players-are-happier-than-ever-since-pve-arrived-bungie-says",
+    "headline": "Marathon players are happier than ever since PvE arrived, Bungie says",
+    "summary": "Bungie’s Josh Deane says Marathon has its best player satisfaction scores yet after December’s Symbiosis update added Expedition, a mode against computer enemies. A free-to-play period pushed Steam to about 50,500 players at once, though the daily peak has since dropped below 15,000. A bigger update, Marathon Evolved, is due in March.",
+    "category": "patches",
     "platform_tags": [
       "pc",
       "playstation",
       "xbox"
-    ],
-    "sources": [
-      {
-        "name": "IGN",
-        "url": "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working"
-      },
-      {
-        "name": "Game Rant",
-        "url": "https://gamerant.com/gta-6-penthouse-rob-nelson-comment/"
-      }
-    ],
-    "published_at": "2026-12-22T21:01:23.000Z",
-    "hype_signal": 80,
-    "game": "grand-theft-auto-6",
-    "game_label": "Grand Theft Auto VI",
-    "checked": false
-  },
-  {
-    "id": "a26059c7e099",
-    "slug": "scopely-brings-entertainment-franchises-into-monopoly-go",
-    "headline": "Scopely Brings Entertainment Franchises into Monopoly Go!",
-    "summary": "Scopely is integrating entertainment IPs into Monopoly Go! to create authentic experiences for both original property fans and mobile gamers.",
-    "category": "industry",
-    "platform_tags": [
-      "mobile"
-    ],
-    "sources": [
-      {
-        "name": "VentureBeat",
-        "url": "https://gamesbeat.com/how-scopely-is-bringing-the-worlds-biggest-entertainment-franchises-into-monopoly-go-gamesbeat-hollywood-games/"
-      }
-    ],
-    "published_at": "2026-12-22T20:40:12.000Z",
-    "hype_signal": null,
-    "game": "monopoly-go",
-    "game_label": "Monopoly Go!",
-    "checked": false
-  },
-  {
-    "id": "b95be4336e73",
-    "slug": "dev-creates-ai-clone-of-xqcs-steam-demo-after-watching-streamer-play-l",
-    "headline": "Dev Creates AI Clone of xQc's Steam Demo After Watching Streamer Play Live",
-    "summary": "A developer was inspired by watching streamer xQc play a Steam demo live and created an AI clone of it",
-    "category": "industry",
-    "platform_tags": [
-      "pc"
     ],
     "sources": [
       {
         "name": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/what-if-i-stole-this-guys-game-i-would-feel-terrible-dev-watches-as-streamer-xqc-plays-their-steam-demo-live-and-immediately-makes-an-ai-clone-of-it/"
-      }
-    ],
-    "published_at": "2026-12-22T17:25:23.000Z",
-    "hype_signal": null,
-    "game": null,
-    "game_label": null,
-    "checked": false
-  },
-  {
-    "id": "dd92f7187311",
-    "slug": "aion-mmorpg-to-shut-down-in-north-america-next-year",
-    "headline": "Aion MMORPG to Shut Down in North America Next Year",
-    "summary": "PC-based MMORPG Aion, first released in 2009, will cease operations in North America by the end of next year.",
-    "category": "industry",
-    "platform_tags": [
-      "pc"
-    ],
-    "sources": [
-      {
-        "name": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/"
-      }
-    ],
-    "published_at": "2026-12-22T16:04:34.000Z",
-    "hype_signal": null,
-    "game": "aion",
-    "game_label": "Aion",
-    "checked": false
-  },
-  {
-    "id": "1868bcbea947",
-    "slug": "triple-a-veterans-build-game-studio-in-roblox",
-    "headline": "Triple-A Veterans Build Game Studio in Roblox",
-    "summary": "A new game studio led by triple-A developers is building its game on Roblox to reduce financial risk.",
-    "category": "industry",
-    "platform_tags": [
-      "pc"
-    ],
-    "sources": [
-      {
-        "name": "VentureBeat",
-        "url": "https://gamesbeat.com/why-a-new-studio-of-triple-a-veterans-is-building-its-business-on-roblox/"
-      }
-    ],
-    "published_at": "2026-12-22T13:00:00.000Z",
-    "hype_signal": null,
-    "game": null,
-    "game_label": null,
-    "checked": false
-  },
-  {
-    "id": "fd8e6957be05",
-    "slug": "navinosuke-the-yo-kai-buster-demo-released",
-    "headline": "Navinosuke: The Yo-kai Buster Demo Released",
-    "summary": "Metal Slug developers are releasing a demo for Navinosuke: The Yo-kai Buster on January 7, 20 years after the game's initial release. The team is seeking feedback to polish the game.",
-    "category": "releases",
-    "platform_tags": [
-      "pc"
-    ],
-    "sources": [
-      {
-        "name": "Automaton",
-        "url": "https://automaton-media.com/en/news/metal-slug-developers-are-releasing-a-demo-for-navinosuke-the-yo-kai-buster-on-january-7-20-years-after-the-game-nearly-vanished/"
-      }
-    ],
-    "published_at": "2026-12-22T04:03:14.000Z",
-    "hype_signal": 20,
-    "game": "navinosuke-the-yo-kai-buster",
-    "game_label": "Navinosuke: The Yo-kai Buster",
-    "checked": false
-  },
-  {
-    "id": "074eef51663d",
-    "slug": "divinity-original-sin-2-adds-cross-gen-multiplayer",
-    "headline": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer",
-    "summary": "Larian Studios has released a surprise update for Divinity: Original Sin 2, allowing 1-2 players on Switch to play together and connecting Switch and PS4/PS5 players via cross-generation multiplayer.",
-    "category": "patches",
-    "platform_tags": [
-      "switch"
-    ],
-    "sources": [
-      {
-        "name": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update"
-      }
-    ],
-    "published_at": "2026-12-22T00:55:00.000Z",
-    "hype_signal": 80,
-    "game": "divinity-original-sin-2",
-    "game_label": "Divinity: Original Sin 2",
-    "checked": false
-  },
-  {
-    "id": "e344a4360962",
-    "slug": "review-silver-palace-ps5-sherlock-holmes-goes-gacha-in-this-surprising",
-    "headline": "Review: Silver Palace (PS5) - Sherlock Holmes Goes Gacha in This Surprisingly Good RPG",
-    "summary": "Silver Palace, a free-to-play RPG on PS5, stands out with its Sherlock Holmes-inspired detective storyline and Victorian aesthetic, setting it apart from other gacha games.",
-    "category": "reviews",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "Push Square",
-        "url": "https://www.pushsquare.com/reviews/ps5/silver-palace"
-      }
-    ],
-    "published_at": "2026-12-22T00:00:00.000Z",
-    "hype_signal": 80,
-    "game": "silver-palace",
-    "game_label": "Silver Palace",
-    "checked": false
-  },
-  {
-    "id": "6b9b0e21f7cd",
-    "slug": "final-fantasy-x-is-the-platonic-ideal-of-a-final-fantasy-game",
-    "headline": "Final Fantasy X Is The Platonic Ideal Of A Final Fantasy Game",
-    "summary": "Kotaku reflects on Final Fantasy X's enduring appeal and quality, 25 years after its release, considering it the best in the series",
-    "category": "reviews",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox",
-      "switch",
-      "mobile"
-    ],
-    "sources": [
+        "url": "https://www.gamesradar.com/games/destiny/bungie-chief-teases-forever-home-for-guardians-beyond-destiny-2-reports-highest-in-game-satisfaction-ever-for-marathon-after-pve-update/"
+      },
       {
         "name": "Kotaku",
-        "url": "https://kotaku.com/final-fantasy-x-is-the-platonic-ideal-of-a-final-fantasy-game-2001011743"
+        "url": "https://kotaku.com/marathon-boss-says-in-game-metrics-show-players-are-happier-than-ever-following-addition-of-pve-update-2001012190"
       }
     ],
-    "published_at": "2026-12-21T22:20:45.000Z",
-    "hype_signal": 90,
-    "game": "final-fantasy-x",
-    "game_label": "Final Fantasy X",
-    "checked": false
-  },
-  {
-    "id": "587208d531b6",
-    "slug": "bungie-head-is-positive-about-destinys-future",
-    "headline": "Bungie Head Is Positive About Destiny's Future",
-    "summary": "Bungie's head of product is optimistic about the future of Destiny, following a month of acknowledging fan frustration, and also mentioned Marathon",
-    "category": "industry",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox",
-      "switch",
-      "mobile",
-      "vr"
-    ],
-    "sources": [
-      {
-        "name": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/"
-      }
-    ],
-    "published_at": "2026-12-21T22:16:23.000Z",
-    "hype_signal": null,
-    "game": null,
-    "game_label": null,
-    "checked": false
+    "published_at": "2026-12-23T06:24:08.748Z",
+    "hype_signal": 40,
+    "game": "marathon",
+    "game_label": "Marathon",
+    "checked": true
   },
   {
     "id": "385f2e4693e2",
-    "slug": "bungie-chief-teases-permanently-dedicated-space-for-destiny-2-guardian",
-    "headline": "Bungie Chief Teases Permanently Dedicated Space for Destiny 2 Guardians",
-    "summary": "Bungie's chief executive has hinted at a long-term space for Guardians beyond Destiny 2, citing an unexpectedly high player engagement spike.",
-    "category": "industry",
+    "slug": "bungie-hints-at-a-future-for-destiny-after-destiny-2",
+    "headline": "Bungie hints at a future for Destiny after Destiny 2",
+    "summary": "Bungie’s Josh Deane says the studio is working toward a “forever home” for Guardians beyond Destiny 2, which has no new content planned. He gave no name, date or format, and GamesRadar+ describes the idea as more of a dream than a project for now.",
+    "category": "upcoming",
     "platform_tags": [
       "pc",
       "playstation",
@@ -396,61 +293,107 @@
         "url": "https://www.gamesradar.com/games/destiny/bungie-chief-teases-forever-home-for-guardians-beyond-destiny-2-reports-highest-in-game-satisfaction-ever-for-marathon-after-pve-update/"
       }
     ],
-    "published_at": "2026-12-21T21:44:47.000Z",
-    "hype_signal": 20,
+    "published_at": "2026-12-23T06:24:07.748Z",
+    "hype_signal": null,
     "game": "destiny-2",
     "game_label": "Destiny 2",
-    "checked": false
+    "checked": true
   },
   {
-    "id": "20c769f2c4cd",
-    "slug": "fire-emblem-fortunes-weave",
-    "headline": "Fire Emblem: Fortune's Weave",
-    "summary": "A massive JRPG that builds upon 11 years of Intelligent Systems' tactical RPGs, leaving the author in awe.",
-    "category": "releases",
+    "id": "b683950e4034",
+    "slug": "evangelion-pack-hits-sonic-racing-crossworlds-on-january-12",
+    "headline": "Evangelion pack hits Sonic Racing: CrossWorlds on January 12",
+    "summary": "Sega’s next paid pack for Sonic Racing: CrossWorlds launches January 12. It adds Rei Ayanami and Asuka Shikinami Langley as racers, a Tokyo-III track and EVA machines. The game’s second season will also bring Sanrio and Final Fantasy crossovers, plus more Persona content, with dates to come.",
+    "category": "upcoming",
     "platform_tags": [
       "pc",
+      "playstation",
+      "xbox",
       "switch"
     ],
     "sources": [
       {
-        "name": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/rpg/im-a-jrpg-sicko-and-fire-emblem-fortunes-weave-is-the-most-unfathomably-large-game-ive-ever-played/"
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month"
       }
     ],
-    "published_at": "2026-12-21T21:00:00.000Z",
-    "hype_signal": 80,
-    "game": "fire-emblem-fortunes-weave",
-    "game_label": "Fire Emblem: Fortune's Weave",
-    "checked": false
+    "published_at": "2026-12-23T06:24:06.748Z",
+    "hype_signal": null,
+    "game": "sonic-racing-crossworlds",
+    "game_label": "Sonic Racing: CrossWorlds",
+    "checked": true
   },
   {
-    "id": "a30d75463fb6",
-    "slug": "id-software-quashes-fallout-fps-talk-confirms-perfect-dark-concept",
-    "headline": "id Software Quashes Fallout FPS Talk, Confirms Perfect Dark Concept",
-    "summary": "id Software studio head Marty Stratton rules out a Fallout FPS, but confirms the team briefly explored a new Perfect Dark game",
-    "category": "industry",
+    "id": "a405572001ce",
+    "slug": "new-danganronpa-22-trailer-introduces-the-cast",
+    "headline": "New Danganronpa 2×2 trailer introduces the cast",
+    "summary": "Spike Chunsoft has shown a character trailer for Danganronpa 2×2, three weeks before release. The game, developed with Gemdrops, comes out January 14 on PS5, Xbox Series X|S, Switch, Switch 2 and PC. The trailer is available in English and Japanese.",
+    "category": "upcoming",
     "platform_tags": [
+      "pc",
+      "playstation",
       "xbox",
-      "pc"
+      "switch"
     ],
     "sources": [
       {
-        "name": "Eurogamer",
-        "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark"
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/danganronpa-2x2-characters-trailer"
       }
     ],
-    "published_at": "2026-12-21T20:04:30.000Z",
-    "hype_signal": 30,
-    "game": "id-software",
-    "game_label": "id Software",
-    "checked": false
+    "published_at": "2026-12-23T06:24:05.748Z",
+    "hype_signal": null,
+    "game": "danganronpa-22",
+    "game_label": "Danganronpa 2×2",
+    "checked": true
   },
   {
-    "id": "ae002b11ce8f",
-    "slug": "bioshock-creator-not-involved-in-remake",
-    "headline": "BioShock Creator Not Involved in Remake",
-    "summary": "Ken Levine was asked about his involvement in a BioShock remake, but he claims only a brief consultation with 2K",
+    "id": "44481142771e",
+    "slug": "switch-sports-resort-patch-fixes-how-tennis-reads-your-swings",
+    "headline": "Switch Sports Resort patch fixes how tennis reads your swings",
+    "summary": "Version 1.1.1 of Nintendo Switch Sports Resort is out on Switch 2. It corrects how tennis judges swings, so some shots may now feel different. It also fixes a freeze when the connection dropped during online matchmaking, and a missing rank-up gauge after Pro League wins.",
+    "category": "patches",
+    "platform_tags": [
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1"
+      }
+    ],
+    "published_at": "2026-12-23T06:24:04.748Z",
+    "hype_signal": 0,
+    "game": "nintendo-switch-sports-resort",
+    "game_label": "Nintendo Switch Sports Resort",
+    "checked": true
+  },
+  {
+    "id": "ec30f88d8e8e",
+    "slug": "xbox-console-updates-will-keep-coming-in-january-and-february",
+    "headline": "Xbox console updates will keep coming in January and February",
+    "summary": "Xbox’s Jason Beaumont says regular console updates will continue into at least January and February 2027, with more ways to customize your system. He didn’t name any features. Xbox says it shipped more than 50 console improvements in 2026, including Mythic achievements.",
+    "category": "patches",
+    "platform_tags": [
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/xbox-console-update-plans-january-february/"
+      }
+    ],
+    "published_at": "2026-12-23T06:24:03.748Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true
+  },
+  {
+    "id": "cc33baef1c8f",
+    "slug": "story-of-seasons-grand-bazaar-passes-one-million-copies",
+    "headline": "Story of Seasons: Grand Bazaar passes one million copies",
+    "summary": "Marvelous says Story of Seasons: Grand Bazaar has topped one million copies worldwide, counting shipments and digital sales. The farming game launched on Switch, Switch 2 and PC in August 2025, then reached PS5 and Xbox Series X|S in May 2026.",
     "category": "industry",
     "platform_tags": [
       "pc",
@@ -460,46 +403,68 @@
     ],
     "sources": [
       {
-        "name": "GameSpot",
-        "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/"
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/story-of-seasons-grand-bazaar-shipments-and-digital-sales-top-one-million"
       }
     ],
-    "published_at": "2026-12-21T19:52:50.000Z",
-    "hype_signal": 40,
-    "game": "bioshock",
-    "game_label": "BioShock",
-    "checked": false
+    "published_at": "2026-12-23T06:24:02.748Z",
+    "hype_signal": null,
+    "game": "story-of-seasons-grand-bazaar",
+    "game_label": "Story of Seasons: Grand Bazaar",
+    "checked": true
   },
   {
-    "id": "d995d28bdd4d",
-    "slug": "the-sound-design-that-makes-onimusha-way-of-the-sword-so-good",
-    "headline": "The Sound Design That Makes Onimusha: Way of the Sword So Good",
-    "summary": "Onimusha: Way of the Sword's sound design is a key aspect of its success, according to GameSpot. A new video explores the game's use of sound to bring its vision to life.",
-    "category": "reviews",
-    "platform_tags": [
-      "pc",
-      "playstation"
-    ],
-    "sources": [
-      {
-        "name": "GameSpot",
-        "url": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/"
-      }
-    ],
-    "published_at": "2026-12-21T19:18:01.000Z",
-    "hype_signal": 20,
-    "game": "onimusha-way-of-the-sword",
-    "game_label": "Onimusha: Way of the Sword",
-    "checked": false
-  },
-  {
-    "id": "240fca191e8c",
-    "slug": "strider-mechsuit-statue-unveiled-ahead-of-wuthering-waves-40-update",
-    "headline": "Strider Mechsuit Statue Unveiled Ahead of Wuthering Waves 4.0 Update",
-    "summary": "Kuro Games has unveiled a real-life Strider Mechsuit statue to promote the upcoming update for Wuthering Waves, a popular online multiplayer game",
+    "id": "9f1890dd49a4",
+    "slug": "lost-ark-moves-from-amazon-to-smilegate-in-january",
+    "headline": "Lost Ark moves from Amazon to Smilegate in January",
+    "summary": "Smilegate, the studio behind Lost Ark, takes over publishing the game in the West from Amazon Games. Servers go down January 17 Pacific time and should return around January 20. Characters and progress carry over on Steam, but you must accept Smilegate’s terms when you next log in.",
     "category": "industry",
     "platform_tags": [
       "pc"
+    ],
+    "sources": [
+      {
+        "name": "Lost Ark",
+        "url": "https://www.playlostark.com/en-us/news/articles/transition-key-dates"
+      }
+    ],
+    "published_at": "2026-12-23T06:24:01.748Z",
+    "hype_signal": null,
+    "game": "lost-ark",
+    "game_label": "Lost Ark",
+    "checked": true
+  },
+  {
+    "id": "851a89661e9b",
+    "slug": "drunken-goddess-reflux-sells-3-million-copies-in-two-weeks",
+    "headline": "Drunken Goddess Reflux sells 3 million copies in two weeks",
+    "summary": "Alliance Arts’ Russian roulette drinking game Drunken Goddess Reflux has sold more than 3 million copies since launching on Steam two weeks ago. The team scrapped a public demo in October because it feared the game would be cloned with AI. It has peaked at over 128,000 players at once.",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/"
+      }
+    ],
+    "published_at": "2026-12-23T06:24:00.748Z",
+    "hype_signal": null,
+    "game": "drunken-goddess-reflux",
+    "game_label": "Drunken Goddess Reflux",
+    "checked": true
+  },
+  {
+    "id": "240fca191e8c",
+    "slug": "wuthering-waves-40-opens-a-new-region",
+    "headline": "Wuthering Waves 4.0 opens a new region",
+    "summary": "Kuro Games has launched version 4.0 of Wuthering Waves, called Embers of the Everbright. It opens the New Federation, starting with an area named Sierra Buffalo, and later unlocks a Strider Mechsuit that can fly, dive and fight.",
+    "category": "releases",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "mobile"
     ],
     "sources": [
       {
@@ -507,17 +472,165 @@
         "url": "https://www.thegamer.com/rovers-strider-mechsuit-debut-in-nevada-desert-ahead-of-wuthering-waves-4-0-launch/"
       }
     ],
-    "published_at": "2026-12-21T19:15:26.000Z",
-    "hype_signal": 60,
+    "published_at": "2026-12-23T06:23:59.748Z",
+    "hype_signal": null,
     "game": "wuthering-waves",
     "game_label": "Wuthering Waves",
-    "checked": false
+    "checked": true
+  },
+  {
+    "id": "f6f369623f81",
+    "slug": "standard-procedures-brings-hostage-standoffs-and-ragdolls-to-steam",
+    "headline": "Standard Procedures brings hostage standoffs and ragdolls to Steam",
+    "summary": "Standard Procedures, a team shooter from Hipton, came out on Steam about a week ago and already has more than 4,000 reviews, rated Very Positive. Police and hostage takers face off, and officers can negotiate instead of shooting. Characters flop around as ragdolls when hit.",
+    "category": "releases",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/"
+      }
+    ],
+    "published_at": "2026-12-23T06:23:58.748Z",
+    "hype_signal": null,
+    "game": "standard-procedures",
+    "game_label": "Standard Procedures",
+    "checked": true
+  },
+  {
+    "id": "074eef51663d",
+    "slug": "divinity-original-sin-2-now-lets-old-and-new-consoles-play-together",
+    "headline": "Divinity: Original Sin 2 now lets old and new consoles play together",
+    "summary": "Larian has added cross-generation multiplayer to Divinity: Original Sin 2. Switch and Switch 2 owners can now play together, and so can PS4 and PS5 owners. It arrived in a small update this week, a year after the Switch 2 version came out.",
+    "category": "patches",
+    "platform_tags": [
+      "playstation",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update"
+      }
+    ],
+    "published_at": "2026-12-23T06:23:57.748Z",
+    "hype_signal": null,
+    "game": "divinity-original-sin-2",
+    "game_label": "Divinity: Original Sin 2",
+    "checked": true
+  },
+  {
+    "id": "e344a4360962",
+    "slug": "silver-palace-review-a-good-detective-story-in-a-thin-open-world",
+    "headline": "Silver Palace review: a good detective story in a thin open world",
+    "summary": "Push Square gives the PS5 version of free-to-play RPG Silver Palace 7 out of 10. It praises the Sherlock Holmes-style mystery, Victorian steampunk look and approachable combat. It’s less keen on the slippery movement, frequent pop-in and an open world without much in it, but expects updates to help.",
+    "category": "reviews",
+    "platform_tags": [
+      "playstation"
+    ],
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/reviews/ps5/silver-palace"
+      }
+    ],
+    "published_at": "2026-12-23T06:23:56.748Z",
+    "hype_signal": null,
+    "game": "silver-palace",
+    "game_label": "Silver Palace",
+    "checked": true
+  },
+  {
+    "id": "fd8e6957be05",
+    "slug": "metal-slug-veterans-will-release-a-navinosuke-demo-on-january-7",
+    "headline": "Metal Slug veterans will release a Navinosuke demo on January 7",
+    "summary": "Kohachi Studio, founded by former Metal Slug developers, is putting out a free Steam demo of Navinosuke: The Yo-kai Buster on January 7. It covers the whole first chapter of the creature-catching RPG, which began as a Game Boy Advance game canceled 20 years ago. The full game is due in 2027 on Switch and PC.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Automaton",
+        "url": "https://automaton-media.com/en/news/metal-slug-developers-are-releasing-a-demo-for-navinosuke-the-yo-kai-buster-on-january-7-20-years-after-the-game-nearly-vanished/"
+      }
+    ],
+    "published_at": "2026-12-23T06:23:55.748Z",
+    "hype_signal": null,
+    "game": "navinosuke-the-yo-kai-buster",
+    "game_label": "Navinosuke: The Yo-kai Buster",
+    "checked": true
+  },
+  {
+    "id": "fc5dfef99210",
+    "slug": "vindictus-defying-fate-open-beta-starts-january-6",
+    "headline": "Vindictus: Defying Fate open beta starts January 6",
+    "summary": "Vindictus: Defying Fate holds an open beta on PC and PS5 from January 6 to 11, with crossplay. It includes Fellowship, a system where you bond with the game’s heroes by fighting beside them, giving gifts and talking daily. Director Oh Dong-seok says it’s also a free way to unlock characters.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc",
+      "playstation"
+    ],
+    "sources": [
+      {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/vindictus-defying-fate-open-beta-fellowship-system-baldurs-gate-3/"
+      }
+    ],
+    "published_at": "2026-12-23T06:23:54.748Z",
+    "hype_signal": null,
+    "game": "vindictus-defying-fate",
+    "game_label": "Vindictus: Defying Fate",
+    "checked": true
+  },
+  {
+    "id": "ac1a8a7fd450",
+    "slug": "turok-origins-boss-sets-modest-hopes-for-the-2027-shooter",
+    "headline": "Turok: Origins boss sets modest hopes for the 2027 shooter",
+    "summary": "Saber Interactive chief Matt Karch says he doesn’t expect Turok: Origins to be a huge hit, but thinks it’s really good. He also highlighted its Friend’s Pass, which lets people you invite play without buying the game. Turok: Origins is due in 2027.",
+    "category": "upcoming",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/turok-origins-is-it-going-to-set-the-world-on-fire-i-dont-think-we-have-that-expectation-but-we-think-its-really-good-2001012356"
+      }
+    ],
+    "published_at": "2026-12-23T06:23:53.748Z",
+    "hype_signal": null,
+    "game": "turok-origins",
+    "game_label": "Turok: Origins",
+    "checked": true
+  },
+  {
+    "id": "dd92f7187311",
+    "slug": "aions-north-american-servers-close-on-january-4",
+    "headline": "Aion’s North American servers close on January 4",
+    "summary": "NC is shutting down every North American Aion server on January 4, including Classic and Reforged. The in-game shop is closed, and purchases made since October 20 will be refunded. NC gave no reason. PC Gamer has asked what happens to the European and Korean servers.",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/"
+      }
+    ],
+    "published_at": "2026-12-23T06:23:52.748Z",
+    "hype_signal": null,
+    "game": "aion",
+    "game_label": "Aion",
+    "checked": true
   },
   {
     "id": "b3e1a325494b",
-    "slug": "netease-cancels-destiny-rising-mobile-game",
-    "headline": "NetEase Cancels Destiny: Rising Mobile Game",
-    "summary": "NetEase has announced that it will shut down Destiny: Rising, the mobile game nominated for The Game Awards last year, despite its initial success.",
+    "slug": "destiny-rising-shuts-down-on-february-21",
+    "headline": "Destiny: Rising shuts down on February 21",
+    "summary": "NetEase is ending mobile spin-off Destiny: Rising on February 21, about 18 months after launch. New sign-ups and purchases stopped on December 20, and the game is gone from the App Store and Google Play. It was nominated for Best Mobile Game at The Game Awards in 2025.",
     "category": "industry",
     "platform_tags": [
       "mobile"
@@ -528,134 +641,17 @@
         "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/"
       }
     ],
-    "published_at": "2026-12-21T18:59:40.000Z",
+    "published_at": "2026-12-23T06:23:51.748Z",
     "hype_signal": null,
     "game": "destiny-rising",
     "game_label": "Destiny: Rising",
-    "checked": false
+    "checked": true
   },
   {
-    "id": "917dd34129f0",
-    "slug": "nitrate-games-indie-showcase-to-debut-at-gdc-2027",
-    "headline": "Nitrate Games Indie Showcase to Debut at GDC 2027",
-    "summary": "Nitrate Games is hosting its first-ever indie showcase at the 2027 GDC Festival of Gaming, with IGN as the presenting sponsor.",
-    "category": "releases",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox",
-      "switch",
-      "mobile"
-    ],
-    "sources": [
-      {
-        "name": "IGN",
-        "url": "https://www.ign.com/articles/the-first-ever-nitrate-games-indie-showcase-to-debut-in-march-2027"
-      }
-    ],
-    "published_at": "2026-12-21T18:58:51.000Z",
-    "hype_signal": null,
-    "game": null,
-    "game_label": null,
-    "checked": false
-  },
-  {
-    "id": "1d4b3b4ec0d5",
-    "slug": "palworld-fans-are-done-waiting-lead-says",
-    "headline": "Palworld Fans Are Done Waiting, Lead Says",
-    "summary": "Palworld developers are being urged to announce a new game or significant content update due to fan fatigue.",
-    "category": "industry",
-    "platform_tags": [
-      "pc",
-      "switch",
-      "mobile"
-    ],
-    "sources": [
-      {
-        "name": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/survival/palworld-fans-want-so-much-more-content-that-they-just-want-a-new-game-at-this-point-lead-says-and-pocketpair-is-thinking-about-our-next-big-thing/"
-      }
-    ],
-    "published_at": "2026-12-21T18:45:20.000Z",
-    "hype_signal": 80,
-    "game": "palworld",
-    "game_label": "Palworld",
-    "checked": false
-  },
-  {
-    "id": "fc5dfef99210",
-    "slug": "vindictus-defying-fates-beta-advice-relates-to-baldurs-gate-3",
-    "headline": "Vindictus Defying Fate's Beta Advice Relates to Baldur's Gate 3",
-    "summary": "Vindictus Defying Fate, a new free action RPG, may benefit from advice given to Baldur's Gate 3 players regarding companion relationships.",
-    "category": "releases",
-    "platform_tags": [
-      "pc",
-      "switch",
-      "mobile",
-      "vr"
-    ],
-    "sources": [
-      {
-        "name": "Game Rant",
-        "url": "https://gamerant.com/vindictus-defying-fate-open-beta-fellowship-system-baldurs-gate-3/"
-      }
-    ],
-    "published_at": "2026-12-21T18:11:15.000Z",
-    "hype_signal": 20,
-    "game": "vindictus-defying-fate",
-    "game_label": "Vindictus Defying Fate",
-    "checked": false
-  },
-  {
-    "id": "a8a86d43379f",
-    "slug": "xbox-console-experience-2026-recap",
-    "headline": "Xbox Console Experience 2026 Recap",
-    "summary": "Xbox podcast episode discusses major updates to the console experience from the past year, covering various game genres and updates, with a focus on the upcoming Xbox console release.",
-    "category": "industry",
-    "platform_tags": [
-      "xbox"
-    ],
-    "sources": [
-      {
-        "name": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/"
-      }
-    ],
-    "published_at": "2026-12-21T18:05:00.000Z",
-    "hype_signal": null,
-    "game": null,
-    "game_label": null,
-    "checked": false
-  },
-  {
-    "id": "4e2ed3474cbf",
-    "slug": "mortal-shell-ii-surpasses-one-million-sales",
-    "headline": "Mortal Shell II Surpasses One Million Sales",
-    "summary": "Mortal Shell II, a Soulslike action RPG sequel, has sold over one million copies, according to the latest figures.",
-    "category": "releases",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox",
-      "switch"
-    ],
-    "sources": [
-      {
-        "name": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million"
-      }
-    ],
-    "published_at": "2026-12-21T18:01:31.000Z",
-    "hype_signal": 20,
-    "game": "mortal-shell-2",
-    "game_label": "Mortal Shell II",
-    "checked": false
-  },
-  {
-    "id": "a244931114e3",
-    "slug": "kotor-director-quits-game-dev-blames-development-time",
-    "headline": "KOTOR Director Quits Game Dev, Blames Development Time",
-    "summary": "A Star Wars: Knights of the Old Republic director has spoken out about the long development time of games, stating it can feel like 'eternity', while quitting their role as a game developer",
+    "id": "b95be4336e73",
+    "slug": "xqc-clones-an-indie-game-with-ai-after-playing-its-demo-live",
+    "headline": "xQc clones an indie game with AI after playing its demo live",
+    "summary": "Streamer xQc played the Steam demo of Basement to the Sky, an aircraft sim by solo developer Orange3000K, then used AI to build a near copy live on Kick. The developer wrote on Reddit that game ideas can’t be copyrighted and that they have no legal way to respond.",
     "category": "industry",
     "platform_tags": [
       "pc"
@@ -663,69 +659,117 @@
     "sources": [
       {
         "name": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/rpg/quote-of-the-day-from-star-wars-kotor-director-game-dev-takes-forever-it-feels-like-eternity/"
+        "url": "https://www.gamesradar.com/games/what-if-i-stole-this-guys-game-i-would-feel-terrible-dev-watches-as-streamer-xqc-plays-their-steam-demo-live-and-immediately-makes-an-ai-clone-of-it/"
       }
     ],
-    "published_at": "2026-12-21T18:00:00.000Z",
+    "published_at": "2026-12-23T06:23:50.748Z",
     "hype_signal": null,
-    "game": null,
-    "game_label": null,
-    "checked": false
+    "game": "basement-to-the-sky",
+    "game_label": "Basement to the Sky",
+    "checked": true
   },
   {
-    "id": "a46e2ce6734c",
-    "slug": "palworld-will-continue-but-pocketpair-must-rebuild",
-    "headline": "Palworld Will Continue, But Pocketpair Must Rebuild",
-    "summary": "GamesRadar+ looks back on 2026 and notes that Palworld's developer, Pocketpair, has its work cut out with the future of the game, while the company's other projects hang in the balance.",
-    "category": "industry",
+    "id": "026bcd44efea",
+    "slug": "palworlds-11-update-is-only-the-first-step-pocketpair-says",
+    "headline": "Palworld’s 1.1 update is only the first step, Pocketpair says",
+    "summary": "Pocketpair’s John Buckley says Palworld’s Side by Side update is just the start of what’s planned. Future updates will add new things to do rather than raise the level cap. The studio is also weighing whether its next big project will be another Palworld game or something new.",
+    "category": "patches",
     "platform_tags": [
       "pc",
-      "switch",
-      "mobile"
+      "playstation",
+      "xbox"
     ],
     "sources": [
       {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/palworld-update-1-1-only-beginning-pocketpair-john-buckley/"
+      },
+      {
         "name": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/survival/after-palworld-1-0-pocketpair-faces-another-gigantic-challenge-we-do-not-want-to-be-a-company-thats-only-doing-palworld-forever/"
+        "url": "https://www.gamesradar.com/games/survival/palworld-fans-want-so-much-more-content-that-they-just-want-a-new-game-at-this-point-lead-says-and-pocketpair-is-thinking-about-our-next-big-thing/"
       }
     ],
-    "published_at": "2026-12-21T18:00:00.000Z",
-    "hype_signal": 10,
+    "published_at": "2026-12-23T06:23:49.748Z",
+    "hype_signal": null,
     "game": "palworld",
     "game_label": "Palworld",
-    "checked": false
+    "checked": true
   },
   {
-    "id": "afbfed92ebca",
-    "slug": "exclusion-and-discrimination-plague-women-in-european-gaming",
-    "headline": "Exclusion and Discrimination Plague Women in European Gaming",
-    "summary": "A recent survey found that over a third of women in European games industries have faced gender-based discrimination, a staggering issue that persists despite efforts to improve diversity and inclusion.",
+    "id": "ae002b11ce8f",
+    "slug": "bioshocks-creator-isnt-working-on-the-remake",
+    "headline": "BioShock’s creator isn’t working on the remake",
+    "summary": "Ken Levine says he had a single 30-minute talk with 2K about the BioShock remake and isn’t meaningfully involved. He told IGN he’s excited to try it. Levine is busy with Judas, his next game, which is planned for 2027.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/"
+      }
+    ],
+    "published_at": "2026-12-23T06:23:48.748Z",
+    "hype_signal": null,
+    "game": "bioshock-remake",
+    "game_label": "BioShock Remake",
+    "checked": true
+  },
+  {
+    "id": "4e2ed3474cbf",
+    "slug": "mortal-shell-ii-sells-one-million-copies",
+    "headline": "Mortal Shell II sells one million copies",
+    "summary": "Playstack and developer Cold Symmetry say Mortal Shell II has passed one million copies sold. The Soulslike sequel came out in August on PS5, Xbox Series X|S and PC, with an open world and more than 60 dungeons.",
     "category": "industry",
     "platform_tags": [
       "pc",
       "playstation",
-      "xbox",
-      "mobile",
-      "vr"
+      "xbox"
     ],
     "sources": [
       {
-        "name": "VentureBeat",
-        "url": "https://gamesbeat.com/survey-36-5-of-women-in-european-games-have-faced-gender-discrimination-unchanged-from-last-year-exclusive/"
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million"
       }
     ],
-    "published_at": "2026-12-21T17:40:58.000Z",
+    "published_at": "2026-12-23T06:23:47.748Z",
     "hype_signal": null,
-    "game": null,
-    "game_label": null,
-    "checked": false
+    "game": "mortal-shell-2",
+    "game_label": "Mortal Shell II",
+    "checked": true
+  },
+  {
+    "id": "50a3fec5c450",
+    "slug": "lady-gaga-wont-sing-in-the-witcher-4",
+    "headline": "Lady Gaga won’t sing in The Witcher 4",
+    "summary": "Lady Gaga plays a character named Aurelia in The Witcher 4, but she won’t sing, game director Sebastian Kalemba told Bloomberg. He says she’ll still be a major presence. CD Projekt’s RPG, which puts Ciri in the lead, is planned for 2028.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/"
+      }
+    ],
+    "published_at": "2026-12-23T06:23:46.748Z",
+    "hype_signal": null,
+    "game": "the-witcher-4",
+    "game_label": "The Witcher 4",
+    "checked": true
   },
   {
     "id": "46b11f9f68ee",
-    "slug": "wolverine-ps5-gets-a-shirtless-logan-update",
-    "headline": "Wolverine PS5 Gets a Shirtless Logan Update",
-    "summary": "Insomniac Games has released a new update for Marvel's Wolverine on PS5, adding two new variants of Logan's iconic Yellow Suit",
-    "category": "releases",
+    "slug": "marvels-wolverine-adds-free-sleeveless-and-shirtless-suits",
+    "headline": "Marvel’s Wolverine adds free sleeveless and shirtless suits",
+    "summary": "Insomniac has added two free versions of Logan’s yellow suit to Marvel’s Wolverine on PS5: one without sleeves and one without a shirt. They follow a December update that brought combat trials, gauntlets, balance changes and a permadeath mode.",
+    "category": "patches",
     "platform_tags": [
       "playstation"
     ],
@@ -735,58 +779,17 @@
         "url": "https://www.pushsquare.com/news/2026/12/wolverine-ps5-adds-a-shirtless-logan-for-thirsty-players"
       }
     ],
-    "published_at": "2026-12-21T17:30:00.000Z",
-    "hype_signal": 20,
-    "game": "wolverine",
-    "game_label": "Wolverine",
-    "checked": false
-  },
-  {
-    "id": "857e1eafd052",
-    "slug": "bioshock-creator-says-gta-6-is-first-truly-next-gen-game-for-ps5-and-x",
-    "headline": "BioShock Creator Says GTA 6 is First 'Truly Next-Gen' Game for PS5 and Xbox Series X",
-    "summary": "BioShock creator Ken Levine says Grand Theft Auto 6 is the first game to truly showcase the PS5 and Xbox Series X's capabilities, due to its high-risk development process.",
-    "category": "industry",
-    "platform_tags": [],
-    "sources": [
-      {
-        "name": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-the-first-truly-next-gen-game-says-bioshock-creator-as-ps5-and-xbox-series-x-struggled-to-find-that-feeling/"
-      }
-    ],
-    "published_at": "2026-12-21T17:28:08.000Z",
-    "hype_signal": 80,
-    "game": "grand-theft-auto-6",
-    "game_label": "Grand Theft Auto VI",
-    "checked": false
-  },
-  {
-    "id": "b041d5079a4d",
-    "slug": "retro-rail-japan-review",
-    "headline": "Retro Rail: Japan! Review",
-    "summary": "A lo-fi train simulator with simple controls appears charming at first but reveals a challenging and realistic experience, requiring players to master timing and strategy to achieve high scores.",
-    "category": "reviews",
-    "platform_tags": [
-      "pc",
-      "switch"
-    ],
-    "sources": [
-      {
-        "name": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/lo-fi-train-simulator-retro-rail-japan-looks-cosy-but-really-its-like-playing-curling-with-100-tonne-rock"
-      }
-    ],
-    "published_at": "2026-12-21T17:20:50.000Z",
-    "hype_signal": 60,
-    "game": "retro-rail-japan",
-    "game_label": "Retro Rail: Japan!",
-    "checked": false
+    "published_at": "2026-12-23T06:23:45.748Z",
+    "hype_signal": null,
+    "game": "marvels-wolverine",
+    "game_label": "Marvel’s Wolverine",
+    "checked": true
   },
   {
     "id": "25906a74c0ee",
-    "slug": "tagah-joins-avatar-legends-the-fighting-game-on-ps5",
-    "headline": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
-    "summary": "Avatar Legends: The Fighting Game has received a new patch with the addition of Tagah, a character from the popular TV show Avatar: The Last Airbender, to the game's roster.",
+    "slug": "tagah-joins-avatar-legends-the-fighting-game",
+    "headline": "Tagah joins Avatar Legends: The Fighting Game",
+    "summary": "Patch 5.0 for Avatar Legends: The Fighting Game adds Tagah, from the film Avatar Aang: The Last Airbender, as a playable fighter on PS5. He’s free to claim until December 27. The update also brings a Jharana Temple stage and new support characters.",
     "category": "patches",
     "platform_tags": [
       "playstation"
@@ -797,57 +800,29 @@
         "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/"
       }
     ],
-    "published_at": "2026-12-21T17:00:40.000Z",
-    "hype_signal": 50,
+    "published_at": "2026-12-23T06:23:44.748Z",
+    "hype_signal": null,
     "game": "avatar-legends-the-fighting-game",
     "game_label": "Avatar Legends: The Fighting Game",
-    "checked": false
+    "checked": true
   },
   {
-    "id": "50a3fec5c450",
-    "slug": "lady-gagas-role-in-the-witcher-4-revealed",
-    "headline": "Lady Gaga's Role in The Witcher 4 Revealed",
-    "summary": "Game director Sebastian Kalemba discusses Lady Gaga's involvement in The Witcher 4, confirming she won't sing but promises her talents will be showcased.",
-    "category": "releases",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "xbox",
-      "switch"
-    ],
+    "id": "afbfed92ebca",
+    "slug": "over-a-third-of-women-in-european-games-report-discrimination",
+    "headline": "Over a third of women in European games report discrimination",
+    "summary": "In the 2026 Big Games Industry Employment Survey, 36.5% of women said they’d faced gender discrimination at work, against 4% of men. Last year’s figure was almost the same. Women’s median pay was 17% lower than men’s. The findings cover 1,330 people in 39 European countries.",
+    "category": "industry",
+    "platform_tags": [],
     "sources": [
       {
-        "name": "GameSpot",
-        "url": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/"
+        "name": "VentureBeat",
+        "url": "https://gamesbeat.com/survey-36-5-of-women-in-european-games-have-faced-gender-discrimination-unchanged-from-last-year-exclusive/"
       }
     ],
-    "published_at": "2026-12-21T16:32:17.000Z",
-    "hype_signal": 70,
-    "game": "the-witcher-4",
-    "game_label": "The Witcher 4",
-    "checked": false
-  },
-  {
-    "id": "56db2fee2878",
-    "slug": "persona-4-revival-devs-have-gone-to-great-lengths-to-preserve-the-jrpg",
-    "headline": "Persona 4 Revival devs have 'gone to great lengths' to preserve the JRPG's vibes",
-    "summary": "GamesRadar+ reports on the development team's efforts to maintain Persona 4's atmosphere in the upcoming revival, citing extensive research and collaboration with fans.",
-    "category": "reviews",
-    "platform_tags": [
-      "pc",
-      "playstation",
-      "switch"
-    ],
-    "sources": [
-      {
-        "name": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/persona/persona-4-revival-devs-have-gone-to-great-lengths-to-preserve-the-jrpgs-vibes-while-updating-the-visuals-we-have-the-utmost-respect-and-love-for-that-game/"
-      }
-    ],
-    "published_at": "2026-12-21T16:30:13.000Z",
-    "hype_signal": 60,
-    "game": "persona-4-revival",
-    "game_label": "Persona 4 Revival",
-    "checked": false
+    "published_at": "2026-12-23T06:23:43.748Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true
   }
 ]

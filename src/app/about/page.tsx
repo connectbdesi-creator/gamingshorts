@@ -16,8 +16,8 @@ export default function AboutPage() {
 
       <div className="flex flex-col gap-5 text-sm leading-relaxed text-foreground-muted">
         <p>
-          {SITE_OPERATOR} covers video game news in 60 words or fewer: releases, reviews,
-          patches, esports and industry news. News only: no guides, no deals.
+          {SITE_OPERATOR} covers video game news in 60 words or fewer: upcoming games, leaks, releases,
+          reviews, patches, esports and industry news. News only: no guides, no deals.
         </p>
 
         <p>
@@ -29,8 +29,8 @@ export default function AboutPage() {
           What we cover
         </h2>
         <p>
-          Releases &amp; launches, reviews, patches &amp; updates, industry
-          &amp; business news, and esports, tagged by
+          Upcoming games, leaks and rumors, releases, reviews, patches, industry
+          news and esports, tagged by
           platform (PC, PlayStation, Xbox, Nintendo, Mobile, VR) so you can
           filter down to what you actually play.
         </p>
@@ -44,6 +44,18 @@ export default function AboutPage() {
           and decides whether to publish it. People run the site and handle corrections, but they
           do not read every story first. A few older summaries were never reviewed. They carry a
           note saying so.
+        </p>
+
+        <h2 className="mt-2 text-lg font-semibold text-foreground">
+          Leaks and rumors
+        </h2>
+        <p>
+          Leaks have their own section and are always marked unconfirmed. We say who made the
+          claim, and we never publish stolen files or leaked footage. Readers can{" "}
+          <Link href="/tip" className="font-medium text-accent hover:text-accent-hover">
+            send a tip
+          </Link>
+          , which is checked before anything is published.
         </p>
 
         <h2 className="mt-2 text-lg font-semibold text-foreground">

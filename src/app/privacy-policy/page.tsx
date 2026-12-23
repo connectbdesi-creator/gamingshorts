@@ -53,13 +53,19 @@ export default function PrivacyPolicyPage() {
           <p>
             <strong className="text-foreground">Local storage &amp; cookies.</strong>{" "}
             We use your browser&apos;s local storage to remember preferences
-            such as light/dark theme and the games you follow. That list is never sent to us.
+            such as light/dark theme and, if you are not signed in, the games you follow. If you
+            sign in, we set one cookie that keeps you signed in for 30 days.
           </p>
           <p>
-            <strong className="text-foreground">Comments.</strong> If the site
-            has commenting enabled, comments are handled by a third-party
-            embed and governed by that provider&apos;s own privacy policy in
-            addition to this one.
+            <strong className="text-foreground">Accounts.</strong> Signing in is optional and uses
+            Google. We store only the account number Google gives us, so we can recognize you next
+            time. We do not store your Google name, email address or photo.
+          </p>
+          <p>
+            <strong className="text-foreground">What you post.</strong> Your public name, bio,
+            platforms, followed games, points and comments are visible to everyone. Votes, reports
+            and the members you follow are stored with your account. Tips are seen only by our
+            team, unless we publish a story from one, which then credits your public name.
           </p>
         </Section>
 
@@ -84,8 +90,8 @@ export default function PrivacyPolicyPage() {
 
         <Section title="Third-party services">
           <p>
-            We use third-party services to run the site, including hosting
-            and edge infrastructure, a game database (RAWG) whose pictures
+            We use third-party services to run the site, including Cloudflare for hosting
+            and storing accounts and comments, Google for signing in, a game database (RAWG) whose pictures
             your browser loads directly, and (optionally)
             analytics and advertising providers. These services may process
             data on our behalf under their own privacy policies.
@@ -102,6 +108,8 @@ export default function PrivacyPolicyPage() {
         <Section title="Your choices">
           <ul className="list-disc space-y-1 pl-5">
             <li>Clear local storage/cookies via your browser settings to reset preferences.</li>
+            <li>Edit your profile or delete any comment at any time.</li>
+            <li>Delete your account on the account page. That removes your profile, comments, votes and tips from our database at once.</li>
             <li>Opt out of personalized ads via Google Ads Settings (linked above).</li>
           </ul>
         </Section>

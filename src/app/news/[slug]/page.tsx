@@ -5,6 +5,7 @@ import { CardGrid } from "@/components/cards/card-grid";
 import { PlatformChip } from "@/components/cards/platform-chip";
 import { StoryMeta } from "@/components/cards/story-meta";
 import { UncheckedNote } from "@/components/cards/unchecked-note";
+import { UnconfirmedNote } from "@/components/cards/unconfirmed-note";
 import { Comments } from "@/components/comments/comments";
 import { FollowButton } from "@/components/games/follow-button";
 import { GameBadge } from "@/components/games/game-badge";
@@ -14,7 +15,9 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { ShareButtons } from "@/components/share/share-buttons";
 import { getCategory } from "@/lib/categories";
 import { getAllCards, getCard, getRelatedCards } from "@/lib/cards";
-import { getSiteUrl, pageAlternates, SITE_NAME } from "@/lib/site";
+import { formatDate } from "@/lib/format";
+import { breadcrumbs, PUBLISHER } from "@/lib/schema";
+import { getSiteUrl, pageAlternates } from "@/lib/site";
 
 const READER_LENGTH = 12;
 const RELATED_SHOWN = 3;
@@ -34,7 +37,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const image = `/og/${card.category}.png`;
 
   return {
-    title: card.headline,
+    // Search results cut titles at about 60 characters, so the site's name goes only where it fits.
+    title: card.headline.length > 45 ? { absolute: card.headline } : card.headline,
     ...(card.checked ? {} : { robots: { index: false } }),
     description: card.summary,
     alternates: pageAlternates(`/news/${card.slug}`),
@@ -80,27 +84,17 @@ export default async function NewsCardPage({ params }: Props) {
           .join(", "),
         isBasedOn: card.sources.map((s) => s.url),
         citation: card.sources.map((s) => s.url),
-        author: { "@type": "Organization", name: SITE_NAME },
-        publisher: {
-          "@type": "Organization",
-          name: SITE_NAME,
-          logo: { "@type": "ImageObject", url: `${getSiteUrl()}/icon-512.png` },
-        },
+        ...(card.game_label ? { about: { "@type": "VideoGame", name: card.game_label } } : {}),
+        inLanguage: "en-US",
+        isAccessibleForFree: true,
+        author: PUBLISHER,
+        publisher: PUBLISHER,
         mainEntityOfPage: { "@type": "WebPage", "@id": url },
       },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: getSiteUrl() },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: categoryInfo?.label ?? card.category,
-            item: `${getSiteUrl()}/category/${card.category}`,
-          },
-          { "@type": "ListItem", position: 3, name: card.headline, item: url },
-        ],
-      },
+      breadcrumbs([
+        { name: categoryInfo?.label ?? card.category, pathname: `/category/${card.category}` },
+        { name: card.headline, pathname: `/news/${card.slug}` },
+      ]),
     ],
   };
 
@@ -116,6 +110,11 @@ export default async function NewsCardPage({ params }: Props) {
           <h1 className="headline mt-2 text-3xl text-foreground sm:text-4xl">{card.headline}</h1>
           <p className="mt-4 text-lg leading-relaxed text-foreground">{card.summary}</p>
 
+          <p className="mt-3 text-sm text-foreground-subtle">
+            Published <time dateTime={card.published_at}>{formatDate(card.published_at)}</time>
+          </p>
+
+          {card.category === "leaks" && <UnconfirmedNote />}
           {!card.checked && <UncheckedNote />}
 
           <div className="mt-6 flex flex-wrap items-center gap-2">
@@ -164,7 +163,7 @@ export default async function NewsCardPage({ params }: Props) {
         <CardGrid cards={related.slice(0, RELATED_SHOWN)} />
       </section>
 
-      <Comments term={card.slug} />
+      <Comments story={card.slug} />
     </div>
   );
 }

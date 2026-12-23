@@ -4,11 +4,16 @@ import { FilterableCardGrid } from "@/components/cards/filterable-card-grid";
 import { StoryList } from "@/components/cards/story-list";
 import { FollowButton } from "@/components/games/follow-button";
 import { GameInfoPanel } from "@/components/games/game-info-panel";
+import { GameQuestions } from "@/components/games/game-questions";
 import { JsonLd } from "@/components/seo/json-ld";
 import { getAllCards, LIST_LIMIT } from "@/lib/cards";
-import { getGameInfo, getUpcomingGames } from "@/lib/game-info";
+import { getGameInfo, getUpcomingGames, hasPlaceholderDate } from "@/lib/game-info";
 import { getGameIndex } from "@/lib/games";
+import { breadcrumbs } from "@/lib/schema";
 import { getSiteUrl, pageAlternates } from "@/lib/site";
+
+/** Longer names leave no room for more in a search result's title. */
+const MAX_NAME_WITH_DATE = 28;
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -36,12 +41,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const description = `${game.label} news in 60 words or fewer, plus release date and platforms.`;
 
   return {
-    title: game.label,
+    title: game.info?.released && game.label.length <= MAX_NAME_WITH_DATE ? `${game.label} News and Release Date` : `${game.label} News`,
     description,
     // Nothing for a searcher until a reviewed story exists.
     ...(game.cards.some((c) => c.checked) ? {} : { robots: { index: false } }),
     alternates: pageAlternates(`/game/${slug}`),
-    openGraph: { type: "website", title: game.label, description },
+    openGraph: { type: "website", title: game.label, description, images: ["/opengraph-image.png"] },
   };
 }
 
@@ -63,13 +68,7 @@ export default async function GamePage({ params }: Props) {
         url,
         ...(info?.background_image ? { image: info.background_image } : {}),
       },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: getSiteUrl() },
-          { "@type": "ListItem", position: 2, name: game.label, item: url },
-        ],
-      },
+      breadcrumbs([{ name: game.label, pathname: `/game/${slug}` }]),
       ...(info
         ? [
             {
@@ -77,7 +76,7 @@ export default async function GamePage({ params }: Props) {
               name: info.name,
               description: info.description ?? undefined,
               image: info.background_image ?? undefined,
-              datePublished: info.released ?? undefined,
+              datePublished: info.released && !hasPlaceholderDate(info.released) ? info.released : undefined,
               genre: info.genres.length > 0 ? info.genres : undefined,
               publisher: info.publishers.map((name) => ({
                 "@type": "Organization",
@@ -112,6 +111,7 @@ export default async function GamePage({ params }: Props) {
 
       <FilterableCardGrid cards={cards.slice(0, LIST_LIMIT)} showPlatformFilter={false} />
       <StoryList cards={cards.slice(LIST_LIMIT)} />
+      {info && <GameQuestions name={game.label} info={info} />}
     </div>
   );
 }
