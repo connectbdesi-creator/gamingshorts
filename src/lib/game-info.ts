@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { gameSlug } from "@/lib/game-names";
 import type { Card } from "@/types/card";
 import type { GameInfo } from "@/types/game-info";
 
@@ -11,6 +12,13 @@ let cache: GameInfo[] | null = null;
 function getAllGameInfo(): GameInfo[] {
   cache ??= JSON.parse(fs.readFileSync(GAMES_JSON_PATH, "utf8")) as GameInfo[];
   return cache;
+}
+
+/** Only names that give the same slug: for the rest, RAWG found a different game with a similar name. */
+export function getGameNames(): { slug: string; label: string }[] {
+  return getAllGameInfo()
+    .filter((g) => gameSlug(g.name) === g.slug)
+    .map((g) => ({ slug: g.slug, label: g.name }));
 }
 
 export function getGameInfo(slug: string): GameInfo | undefined {

@@ -1,11 +1,12 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { useMemo, useSyncExternalStore } from "react";
 import { api, setMe, useSession } from "@/lib/community";
 import { createStoredValue } from "@/lib/stored-value";
 import type { FollowedGame, Me } from "@/types/community";
 
-// Members' followed games live in their account; everyone else's stay in this browser.
+// Members' followed games live in their account, except games without a page on the site: their account can't
+// hold those, since profiles are public and the title is whatever was typed. Those, and everyone else's, stay in this browser.
 const NONE: FollowedGame[] = [];
 const { read, write, subscribe, readEmpty } = createStoredValue("followed-games", NONE);
 
@@ -38,14 +39,27 @@ export async function moveGamesToAccount(me: Me) {
 export function useFollowedGames() {
   const { me } = useSession({ onlyIfReturning: true });
   const local = useSyncExternalStore(subscribe, read, readEmpty);
-  const games = me ? me.games : local;
+  const saved = me?.games;
+  const games = useMemo(
+    () => (saved ? [...saved, ...local.filter((g) => !saved.some((other) => other.slug === g.slug))] : local),
+    [saved, local]
+  );
 
   function toggle(game: FollowedGame) {
-    const next = toggled(games, game);
-    if (!me) return write(next);
+    const inBrowser = local.some((g) => g.slug === game.slug);
+    if (inBrowser) write(toggled(local, game));
+    if (!me) {
+      if (!inBrowser) write(toggled(local, game));
+      return;
+    }
+    const inAccount = me.games.some((g) => g.slug === game.slug);
+    if (inBrowser && !inAccount) return;
     // Shown at once, and put back if saving fails.
-    setMe({ ...me, games: next });
-    saveToAccount(game.slug, next.length > games.length).catch(() => setMe(me));
+    setMe({ ...me, games: toggled(me.games, game) });
+    saveToAccount(game.slug, !inAccount).catch(() => {
+      setMe(me);
+      if (!inAccount) write([...read(), { slug: game.slug, label: game.label }]);
+    });
   }
 
   return { games, toggle };
