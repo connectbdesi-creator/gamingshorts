@@ -8,10 +8,10 @@ import { CANDIDATES_PATH, SEEN_PATH, readJson, writeJson } from "./lib/io";
 async function main() {
   const forceRefresh = process.env.FORCE_REFRESH === "true";
   const maxPerSource = forceRefresh ? FORCE_REFRESH_MAX_NEW_PER_SOURCE : DEFAULT_MAX_NEW_PER_SOURCE;
-  const baseSeen = forceRefresh ? [] : readJson<string[]>(SEEN_PATH, []);
+  const baseSeen = readJson<string[]>(SEEN_PATH, []);
 
   console.log(`Fetching RSS feeds (max ${maxPerSource} new item(s) per source)...`);
-  const { candidates, timingMs, sourceErrors } = await gatherCandidates(new Set(baseSeen), maxPerSource);
+  const { candidates, timingMs, sourceErrors } = await gatherCandidates(new Set(forceRefresh ? [] : baseSeen), maxPerSource);
 
   writeJson(CANDIDATES_PATH, {
     generatedAt: new Date().toISOString(),

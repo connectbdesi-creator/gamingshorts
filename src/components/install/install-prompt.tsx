@@ -1,9 +1,10 @@
 "use client";
 
 import { Download, X } from "lucide-react";
+import { SITE_NAME } from "@/lib/site";
 import { useEffect, useState } from "react";
 
-const DISMISSED_KEY = "gameshorts-install-dismissed-until";
+const DISMISSED_KEY = "install-dismissed-until";
 const DISMISS_DAYS = 14;
 
 // Not part of the DOM lib's type set yet (still a Chromium-only draft
@@ -34,7 +35,7 @@ function writeDismissedUntil(days: number) {
 }
 
 /**
- * Custom "Install GameShorts" banner on top of the browser's own install
+ * Custom install banner on top of the browser's own install
  * affordance (CLAUDE.md's "Direct" traffic strategy) — visible once the
  * browser judges the site installable (manifest.ts + HTTPS + service
  * worker requirements met) and not already installed or recently
@@ -93,7 +94,7 @@ export function InstallPrompt() {
           <Download className="size-5" />
         </div>
         <div className="min-w-0 flex-1">
-          <p className="text-sm font-semibold text-foreground">Install GameShorts</p>
+          <p className="text-sm font-semibold text-foreground">Install {SITE_NAME}</p>
           <p className="truncate text-xs text-foreground-subtle">Get news faster, right from your home screen.</p>
         </div>
         <button

@@ -6,23 +6,9 @@ const GAMES_JSON_PATH = path.join(process.cwd(), "data", "games.json");
 
 let cache: GameInfo[] | null = null;
 
-/**
- * RAWG-sourced game metadata (see scripts/ingest/game-info.ts), read the
- * same way as getAllCards() — from data/games.json if the ingestion
- * pipeline has ever populated it, falling back to an empty list otherwise
- * so /game/[slug] pages just skip the info panel instead of breaking.
- */
+/** RAWG game details written by scripts/ingest/game-info.ts. One entry per slug. */
 function getAllGameInfo(): GameInfo[] {
-  if (cache) return cache;
-
-  try {
-    const raw = fs.readFileSync(GAMES_JSON_PATH, "utf8");
-    const parsed = JSON.parse(raw) as GameInfo[];
-    cache = Array.isArray(parsed) ? parsed : [];
-  } catch {
-    cache = [];
-  }
-
+  cache ??= JSON.parse(fs.readFileSync(GAMES_JSON_PATH, "utf8")) as GameInfo[];
   return cache;
 }
 
@@ -30,6 +16,15 @@ export function getGameInfo(slug: string): GameInfo | undefined {
   return getAllGameInfo().find((g) => g.slug === slug);
 }
 
-export function getAllGames(): GameInfo[] {
-  return getAllGameInfo();
+/** RAWG uses 31 December as a stand-in for "sometime this year". */
+export function hasPlaceholderDate(released: string): boolean {
+  return released.endsWith("-12-31");
+}
+
+/** Games not out yet, soonest first. */
+export function getUpcomingGames(now = new Date()): GameInfo[] {
+  const today = now.toISOString().slice(0, 10);
+  return getAllGameInfo()
+    .filter((g) => g.released && g.released >= today)
+    .sort((a, b) => a.released!.localeCompare(b.released!));
 }

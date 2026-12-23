@@ -1,22 +1,21 @@
 import Link from "next/link";
+import { SiteLogo } from "@/components/layout/site-logo";
 import { getAllCards } from "@/lib/cards";
-import { getTrendingGames } from "@/lib/games";
+import { getTopGames } from "@/lib/games";
 import { SITE_OPERATOR } from "@/lib/legal";
 import { FOOTER_LEGAL_NAV, FOOTER_PLATFORM_NAV, PRIMARY_NAV } from "@/lib/nav";
 
 export async function SiteFooter() {
-  const trendingGames = getTrendingGames(getAllCards(), 5);
+  const topGames = getTopGames(getAllCards().slice(0, 200), 5);
 
   return (
     <footer className="border-t border-border bg-background-elevated">
       <div className="mx-auto grid w-full max-w-6xl grid-cols-2 gap-8 px-4 py-10 sm:grid-cols-4">
         <div className="col-span-2 flex flex-col gap-3 sm:col-span-1">
-          <Link href="/" className="text-lg font-bold tracking-tight text-foreground">
-            Game<span className="text-accent">Shorts</span>
-          </Link>
+          <SiteLogo />
           <p className="text-sm leading-relaxed text-foreground-muted">
-            Video game industry news — releases, reviews, patches, and deals
-            — summarized into 60-word cards, refreshed around the clock.
+            The gaming news that matters, in 60 words or fewer, with a link to the
+            original report.
           </p>
         </div>
 
@@ -46,19 +45,23 @@ export async function SiteFooter() {
                 {item.label}
               </Link>
             ))}
+            <Link href="/archive" className="w-fit hover:text-foreground">
+              All stories
+            </Link>
           </nav>
         </div>
 
         <div className="flex flex-col gap-3">
           <h2 className="text-xs font-semibold uppercase tracking-wide text-foreground-subtle">
-            Trending Games
+            Top Games
           </h2>
-          {trendingGames.length > 0 ? (
+          {topGames.length > 0 ? (
             <nav className="flex flex-col gap-2 text-sm text-foreground-muted">
-              {trendingGames.map((game) => (
+              {topGames.map((game) => (
                 <Link
                   key={game.slug}
                   href={`/game/${game.slug}`}
+                  prefetch={false}
                   className="w-fit hover:text-foreground"
                 >
                   {game.label}

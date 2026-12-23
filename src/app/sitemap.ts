@@ -1,22 +1,24 @@
 import type { MetadataRoute } from "next";
 import { CATEGORIES } from "@/lib/categories";
-import { getAllCards } from "@/lib/cards";
+import { getArchiveMonths, getCheckedCards } from "@/lib/cards";
 import { getGameIndex } from "@/lib/games";
 import { PLATFORMS } from "@/lib/platforms";
 import { getSiteUrl } from "@/lib/site";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = getSiteUrl();
-  const cards = getAllCards();
+  const cards = getCheckedCards();
   const games = getGameIndex(cards);
 
   const staticPages: MetadataRoute.Sitemap = [
     { url: base, changeFrequency: "hourly", priority: 1 },
     { url: `${base}/trending`, changeFrequency: "hourly", priority: 0.9 },
-    { url: `${base}/hot-topics`, changeFrequency: "hourly", priority: 0.8 },
     { url: `${base}/deals`, changeFrequency: "hourly", priority: 0.8 },
-    // /release-calendar is intentionally omitted — noindexed until it has
-    // real content (see its page.tsx).
+    { url: `${base}/release-calendar`, changeFrequency: "daily", priority: 0.8 },
+    { url: `${base}/archive`, changeFrequency: "daily", priority: 0.4 },
+    ...getArchiveMonths().map(({ month }) => ({ url: `${base}/archive/${month}`, priority: 0.3 })),
     { url: `${base}/about`, changeFrequency: "monthly", priority: 0.3 },
     { url: `${base}/contact`, changeFrequency: "monthly", priority: 0.3 },
     { url: `${base}/privacy-policy`, changeFrequency: "yearly", priority: 0.2 },

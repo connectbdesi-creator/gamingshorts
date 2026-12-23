@@ -25,11 +25,7 @@ export function CardGrid({
   const elements: React.ReactNode[] = [];
   let sponsorIndex = 0;
   cards.forEach((card, index) => {
-    // Only the first row-ish of cards should eagerly load/preload —
-    // marking every card priority (as the reader used to) forces the
-    // browser to fetch dozens of images up front instead of lazily as
-    // the user scrolls, which hurts load time without helping LCP.
-    elements.push(<NewsCard key={card.id} card={card} onOpen={onOpen} priority={index < 4} />);
+    elements.push(<NewsCard key={card.id} card={card} onOpen={onOpen} />);
 
     const isIntervalPoint = (index + 1) % SPONSORED_CARD_INTERVAL === 0;
     if (isIntervalPoint && ACTIVE_SPONSORED_CARDS.length > 0) {

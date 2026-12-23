@@ -1,16 +1,13 @@
 import Parser from "rss-parser";
 import { RSS_SOURCES } from "../sources";
 import { hashId } from "../slugify";
-import type { Candidate, FeedItem, MediaItem } from "./types";
+import type { Candidate, FeedItem } from "./types";
 
-const parser = new Parser<object, { enclosure?: { url?: string }; mediaContent?: MediaItem[] }>({
+const parser = new Parser({
   headers: {
     // Several outlets (e.g. Xbox Wire) block the default Node UA.
     "User-Agent":
-      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36 GameShortsBot/1.0",
-  },
-  customFields: {
-    item: [["media:content", "mediaContent", { keepArray: true }]],
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36 GamingShortsBot/1.0",
   },
 });
 
@@ -45,7 +42,8 @@ export async function gatherCandidates(
     for (const item of feed.items as FeedItem[]) {
       if (fromThisSource >= maxPerSource) break;
       const link = item.link;
-      if (!link) continue;
+      // Links end up on the page, so anything but a web address is refused.
+      if (!link || !/^https?:\/\//i.test(link)) continue;
       const itemId = hashId(link);
       if (seen.has(itemId)) continue;
 

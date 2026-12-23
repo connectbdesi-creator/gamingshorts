@@ -2,23 +2,18 @@ import { ExternalLink } from "lucide-react";
 import type { Metadata } from "next";
 import { FilterableCardGrid } from "@/components/cards/filterable-card-grid";
 import { getAffiliateStoreLinks } from "@/lib/affiliate";
-import { getAllCards } from "@/lib/cards";
+import { getAllCards, LIST_LIMIT } from "@/lib/cards";
 import { pageAlternates } from "@/lib/site";
-
-// Phase 6 adds the Steam price-data ingestion (a real per-game deal feed)
-// and the "Sponsored" native ad card variant now lives in
-// src/components/cards/sponsored-card.tsx / src/lib/sponsors.ts.
-export const revalidate = 7200;
 
 export const metadata: Metadata = {
   title: "Deals & Sales",
   description:
-    "The best current video game deals and sales across Steam, Epic, PSN, and Xbox, updated automatically.",
+    "Current video game deals and sales across Steam, Epic, PSN, and Xbox.",
   alternates: pageAlternates("/deals"),
 };
 
 export default function DealsPage() {
-  const cards = getAllCards().filter((c) => c.category === "deals");
+  const cards = getAllCards().filter((c) => c.category === "deals").slice(0, LIST_LIMIT);
   const storeLinks = getAffiliateStoreLinks();
 
   return (

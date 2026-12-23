@@ -2,6 +2,12 @@
 
 This file provides project context for Claude (or any developer/agent) working on this codebase.
 
+
+> **Partly out of date.** This is the original plan. The December 2026 rebuild changed the name
+> (GamingShorts), hosting (static files, Cloudflare), publishing (reviewed, not automatic), pictures
+> (our own artwork) and removed Supabase, likes, follows, push and the embed widget.
+> README.md describes how the project works now and wins wherever the two differ.
+
 ---
 
 ## Project Name

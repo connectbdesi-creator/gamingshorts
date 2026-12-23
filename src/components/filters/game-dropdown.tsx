@@ -23,8 +23,8 @@ export function GameDropdown({
 
   const selectedLabel =
     value === "all"
-      ? "Trending Games"
-      : (games.find((g) => g.slug === value)?.label ?? "Trending Games");
+      ? "All games"
+      : (games.find((g) => g.slug === value)?.label ?? "All games");
 
   return (
     <div ref={ref} className="relative">

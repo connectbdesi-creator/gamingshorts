@@ -1,10 +1,9 @@
-import { Flame, MessageCircle } from "lucide-react";
+import { Flame } from "lucide-react";
 import Link from "next/link";
 import { CategoryBadge } from "@/components/cards/category-badge";
-import { LikeButton } from "@/components/engagement/like-button";
 import { GameBadge } from "@/components/games/game-badge";
 import { RelativeTime } from "@/components/format/relative-time";
-import { FallbackImage } from "@/components/media/fallback-image";
+import { StoryArt } from "@/components/media/story-art";
 import { ShareMenu } from "@/components/share/share-menu";
 import { formatSourceNames } from "@/lib/format";
 import { getSiteUrl } from "@/lib/site";
@@ -15,15 +14,11 @@ export function NewsCard({
   card,
   className,
   onOpen,
-  priority = false,
 }: {
   card: Card;
   className?: string;
   /** When provided, opens the full-screen swipe reader instead of navigating. */
   onOpen?: (card: Card) => void;
-  /** Eagerly loads this card's image instead of lazy-loading it — only the
-   * first few above-the-fold cards should set this. */
-  priority?: boolean;
 }) {
   return (
     <article
@@ -34,6 +29,7 @@ export function NewsCard({
     >
       <Link
         href={`/news/${card.slug}`}
+        prefetch={false}
         onClick={
           onOpen
             ? (e) => {
@@ -44,15 +40,8 @@ export function NewsCard({
         }
         className="block"
       >
-        <div className="relative aspect-[4/3] w-full overflow-hidden bg-background-elevated">
-          <FallbackImage
-            src={card.image_url}
-            alt={card.headline}
-            fill
-            sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-            className="object-cover transition-transform duration-300 group-hover:scale-105"
-            priority={priority}
-          />
+        <div className="relative">
+          <StoryArt card={card} className="aspect-[16/9] w-full" />
           <div className="absolute left-3 top-3 flex items-center gap-2">
             <CategoryBadge category={card.category} />
           </div>
@@ -84,25 +73,15 @@ export function NewsCard({
       )}
 
       <div className="flex items-center justify-between gap-2 px-4 py-3 text-foreground-subtle">
-        <div className="flex items-center gap-3">
-          <LikeButton cardId={card.id} initialCount={card.like_count} size="sm" />
-          <span className="flex items-center gap-1 text-xs">
-            <MessageCircle className="size-3.5" />
-            {card.comment_count}
-          </span>
-        </div>
-        <div className="flex items-center gap-3">
-          <a
-            href={card.sources[0].url}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={(e) => e.stopPropagation()}
-            className="text-xs font-medium text-accent hover:text-accent-hover"
-          >
-            Read full story →
-          </a>
-          <ShareMenu url={`${getSiteUrl()}/news/${card.slug}`} title={card.headline} />
-        </div>
+        <a
+          href={card.sources[0].url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-xs font-medium text-accent hover:text-accent-hover"
+        >
+          Read full story →
+        </a>
+        <ShareMenu url={`${getSiteUrl()}/news/${card.slug}`} title={card.headline} />
       </div>
     </article>
   );

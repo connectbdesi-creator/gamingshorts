@@ -23,8 +23,6 @@
   --accent-foreground: #ffffff;
   --accent-hover: #8f73ff;
 
-  --like: #ff4d6d;
-
   /* Category colors */
   --cat-releases: #22c55e;
   --cat-reviews: #f5b301;
@@ -60,8 +58,6 @@
   --accent: #6d28d9;
   --accent-foreground: #ffffff;
   --accent-hover: #5b21b6;
-
-  --like: #e11d48;
 }
 
 @theme inline {
@@ -78,8 +74,6 @@
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-accent-hover: var(--accent-hover);
-
-  --color-like: var(--like);
 
   --color-cat-releases: var(--cat-releases);
   --color-cat-reviews: var(--cat-reviews);
@@ -108,23 +102,4 @@ body {
 }
 .no-scrollbar::-webkit-scrollbar {
   display: none;
-}
-
-/* Draws attention to the Hot Topics nav link with a pulsing warm-colored
-   border, independent of its active/selected state. */
-@keyframes hot-glow {
-  0%,
-  100% {
-    box-shadow:
-      0 0 0 1px rgba(251, 146, 60, 0.6),
-      0 0 6px 1px rgba(251, 146, 60, 0.45);
-  }
-  50% {
-    box-shadow:
-      0 0 0 1px rgba(251, 146, 60, 0.9),
-      0 0 14px 4px rgba(251, 146, 60, 0.7);
-  }
-}
-.hot-topics-glow {
-  animation: hot-glow 2.2s ease-in-out infinite;
 }

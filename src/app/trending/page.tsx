@@ -1,10 +1,7 @@
 import type { Metadata } from "next";
 import { FilterableCardGrid } from "@/components/cards/filterable-card-grid";
-import { getAllCards } from "@/lib/cards";
+import { getTrendingCards } from "@/lib/cards";
 import { pageAlternates } from "@/lib/site";
-import { getTrendingCards } from "@/lib/trending";
-
-export const revalidate = 7200;
 
 export const metadata: Metadata = {
   title: "Trending",
@@ -13,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 export default function TrendingPage() {
-  const cards = getTrendingCards(getAllCards());
+  const cards = getTrendingCards();
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 py-6">

@@ -1,8 +1,6 @@
 import type { SummarizedArticle } from "../card-schema";
 import type { RssSource } from "../sources";
 
-export type MediaItem = { $?: { url?: string } };
-
 export type FeedItem = {
   link?: string;
   title?: string;
@@ -11,8 +9,6 @@ export type FeedItem = {
   summary?: string;
   isoDate?: string;
   pubDate?: string;
-  enclosure?: { url?: string };
-  mediaContent?: MediaItem[];
 };
 
 export interface Candidate {
@@ -28,6 +24,8 @@ export interface Candidate {
 export interface Draft {
   candidate: Candidate;
   summary: SummarizedArticle;
+  /** Problems a reviewer has to fix before this can be published. */
+  flags: string[];
   content: string;
   publishedAt: string;
 }
@@ -43,5 +41,3 @@ export interface MergedClusterLogEntry {
   sources: string[];
   mode: "new-cluster" | "matched-existing";
 }
-
-export type ProviderBreakdown = { ollama: number; "rule-based": number };

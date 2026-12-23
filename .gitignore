@@ -57,3 +57,6 @@ next-env.d.ts
 # scripts/ingest/lib/io.ts, .github/workflows/ingest.yml) — passed between
 # jobs as GitHub Actions artifacts, never committed
 /data-tmp/
+
+# wrangler
+.wrangler/

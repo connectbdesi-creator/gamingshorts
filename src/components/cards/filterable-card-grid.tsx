@@ -11,17 +11,11 @@ import { GameDropdown, type GameFilterValue } from "@/components/filters/game-dr
 import { PlatformDropdown } from "@/components/filters/platform-dropdown";
 import { SearchInput } from "@/components/filters/search-input";
 import { formatSourceNames } from "@/lib/format";
-import { getTrendingGames } from "@/lib/games";
+import { getTopGames } from "@/lib/games";
 import type { PlatformSlug } from "@/lib/platforms";
 import type { Card } from "@/types/card";
 
-// Not needed until a card is actually opened, so it shouldn't be part of
-// the JS the browser must parse before the grid itself becomes tappable —
-// every extra byte on that critical path widens the window where a tap
-// can land before hydration finishes and fall through to the underlying
-// <Link>'s href (a real bug this caused: see the comment on
-// getSupabaseBrowserClient in src/lib/supabase/client.ts for how it was
-// confirmed and the bigger half of this same fix).
+// Loaded only when a card is opened, to keep the first page load small.
 const SwipeReader = dynamic(
   () => import("@/components/reader/swipe-reader").then((mod) => mod.SwipeReader),
   { ssr: false }
@@ -37,23 +31,11 @@ const SwipeReader = dynamic(
  */
 export function FilterableCardGrid({
   cards,
-  extendedCards,
   showCategoryTabs = false,
   showPlatformFilter = true,
   showGameFilter = showPlatformFilter,
 }: {
   cards: Card[];
-  /**
-   * Wider pool used only once a specific game is selected. Exists for the
-   * homepage: its `cards` prop is already restricted to the last 24h (the
-   * "front page" editorial window), which meant picking a specific game
-   * from the filter showed only whatever happened to publish in that
-   * window — often just a handful of cards, or none, even for a game
-   * with plenty of recent coverage days 2-30 ago. Pages that already pass
-   * their full, unrestricted card set (category/platform/trending/
-   * hot-topics/deals) don't need this — `cards` already covers everything.
-   */
-  extendedCards?: Card[];
   showCategoryTabs?: boolean;
   showPlatformFilter?: boolean;
   showGameFilter?: boolean;
@@ -64,16 +46,11 @@ export function FilterableCardGrid({
   const [search, setSearch] = useState("");
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
-  // The game dropdown itself still lists what's trending within the
-  // default (e.g. last-24h) pool, not diluted by the wider one — "trending
-  // games" should mean trending right now, same as everywhere else it's
-  // shown (header, footer).
-  const trendingGames = useMemo(() => getTrendingGames(cards, 10), [cards]);
-  const baseCards = game !== "all" && extendedCards ? extendedCards : cards;
+  const games = useMemo(() => getTopGames(cards, 10), [cards]);
 
   const filteredCards = useMemo(() => {
     const query = search.trim().toLowerCase();
-    return baseCards.filter((card) => {
+    return cards.filter((card) => {
       if (category !== "all" && card.category !== category) return false;
       if (platforms.size > 0 && !card.platform_tags.some((p) => platforms.has(p))) return false;
       if (game !== "all" && card.game !== game) return false;
@@ -83,7 +60,7 @@ export function FilterableCardGrid({
       }
       return true;
     });
-  }, [baseCards, category, platforms, game, search]);
+  }, [cards, category, platforms, game, search]);
 
   function togglePlatform(platform: PlatformSlug) {
     setPlatforms((prev) => {
@@ -135,8 +112,8 @@ export function FilterableCardGrid({
               onClear={clearPlatforms}
             />
           )}
-          {showGameFilter && trendingGames.length > 0 && (
-            <GameDropdown games={trendingGames} value={game} onChange={setGame} />
+          {showGameFilter && games.length > 0 && (
+            <GameDropdown games={games} value={game} onChange={setGame} />
           )}
           {showGameFilter && <SearchInput value={search} onChange={setSearch} />}
         </div>
