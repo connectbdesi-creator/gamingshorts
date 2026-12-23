@@ -2,13 +2,19 @@
 
 import { useEffect, useState } from "react";
 import { CommentList } from "@/components/community/comment-list";
+import { SegmentedControl } from "@/components/filters/segmented-control";
 import { api, errorMessage, useSession } from "@/lib/community";
-import { cn } from "@/lib/utils";
 import type { CommentPreview } from "@/types/community";
+
+const SOURCES = [
+  { value: "everyone", label: "Everyone" },
+  { value: "following", label: "Following" },
+] as const;
 
 export function Activity() {
   const { me } = useSession();
-  const [following, setFollowing] = useState(false);
+  const [source, setSource] = useState<(typeof SOURCES)[number]["value"]>("everyone");
+  const following = source === "following";
   const [result, setResult] = useState<{ following: boolean; comments: CommentPreview[]; error?: string } | null>(null);
 
   useEffect(() => {
@@ -28,22 +34,7 @@ export function Activity() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2 id="latest-comments" className="headline text-2xl text-foreground">Latest comments</h2>
         {me && (
-          <div className="flex gap-1">
-            {[false, true].map((value) => (
-              <button
-                key={String(value)}
-                type="button"
-                aria-pressed={following === value}
-                onClick={() => setFollowing(value)}
-                className={cn(
-                  "min-h-9 rounded-chip px-3 text-sm font-semibold transition-colors",
-                  following === value ? "bg-accent text-accent-foreground" : "text-foreground-muted hover:bg-surface-hover"
-                )}
-              >
-                {value ? "Following" : "Everyone"}
-              </button>
-            ))}
-          </div>
+          <SegmentedControl label="Comments from" options={SOURCES} value={source} onChange={setSource} />
         )}
       </div>
       <div className="mt-4">

@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import type { Card } from "@/types/card";
 import type { GameInfo } from "@/types/game-info";
 
 const GAMES_JSON_PATH = path.join(process.cwd(), "data", "games.json");
@@ -36,6 +37,14 @@ export function getGameImages(slug: string): string[] {
 /** RAWG uses 31 December as a stand-in for "sometime this year". */
 export function hasPlaceholderDate(released: string): boolean {
   return released.endsWith("-12-31");
+}
+
+/** Whether people can have played it. Without a known date, our own stories decide. */
+export function isRatable(slug: string, cards: Pick<Card, "category">[]): boolean {
+  const released = getGameInfo(slug)?.released;
+  const today = new Date().toISOString().slice(0, 10);
+  if (released) return hasPlaceholderDate(released) ? released.slice(0, 4) < today.slice(0, 4) : released <= today;
+  return cards.some((c) => c.category === "reviews" || c.category === "releases" || c.category === "patches");
 }
 
 /** Games not out yet, soonest first. */

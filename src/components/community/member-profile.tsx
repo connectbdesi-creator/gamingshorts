@@ -80,7 +80,7 @@ function ProfileView({ profile: p, onChange }: { profile: Profile; onChange: (pr
         <div className="min-w-0 flex-1 basis-64">
           <h1 className="headline break-words text-4xl text-foreground">{p.name}</h1>
           <p className="mt-1 text-sm text-foreground-subtle">
-            {p.staff && `${SITE_NAME} team. `}
+            {p.staff && (p.ai ? "AI moderator. " : `${SITE_NAME} team. `)}
             {p.rank && `#${p.rank} of all time. `}
             Joined {formatDate(p.joinedAt)}. {p.followers} {p.followers === 1 ? "follower" : "followers"}, {p.following} following.
           </p>

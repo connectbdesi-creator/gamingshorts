@@ -7,12 +7,12 @@ import { api, errorMessage } from "@/lib/community";
 import { MAX_COMMENT, type Me } from "@/types/community";
 
 export function CommentForm({
-  story,
+  page,
   me,
   parentId,
   onPosted,
 }: {
-  story: string;
+  page: string;
   me: Me;
   parentId?: number;
   onPosted: () => void;
@@ -29,7 +29,7 @@ export function CommentForm({
     setMessage("");
     try {
       const { pending } = await api<{ pending: boolean }>("/comments", {
-        story,
+        page,
         parentId,
         body: values.get("body"),
         spoiler: values.has("spoiler"),

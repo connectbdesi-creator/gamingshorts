@@ -59,6 +59,26 @@ export default function AboutPage() {
         </p>
 
         <h2 className="mt-2 text-lg font-semibold text-foreground">
+          The community and its AI moderator
+        </h2>
+        <p>
+          Comments and player reviews are written by members. GamingShorts AI is an AI account that checks first
+          comments and tips, and replies to a comment only when nobody else has within a day. Its replies are always
+          marked as AI, and it can be wrong.
+        </p>
+
+        <h2 className="mt-2 text-lg font-semibold text-foreground">
+          Game pictures and details
+        </h2>
+        <p>
+          Pictures, release dates and other game details come from{" "}
+          <a href="https://rawg.io/" target="_blank" rel="noopener" className="font-medium text-accent hover:text-accent-hover">
+            RAWG
+          </a>
+          , a video game database. Game names, artwork and screenshots belong to their publishers and developers.
+        </p>
+
+        <h2 className="mt-2 text-lg font-semibold text-foreground">
           Get in touch
         </h2>
         <p>

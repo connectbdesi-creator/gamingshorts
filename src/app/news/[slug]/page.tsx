@@ -6,7 +6,10 @@ import { PlatformChip } from "@/components/cards/platform-chip";
 import { StoryMeta } from "@/components/cards/story-meta";
 import { UncheckedNote } from "@/components/cards/unchecked-note";
 import { UnconfirmedNote } from "@/components/cards/unconfirmed-note";
-import { Comments } from "@/components/comments/comments";
+import { CommentThread } from "@/components/comments/comment-thread";
+import { LazySection } from "@/components/comments/lazy-section";
+import { PlayerReviews } from "@/components/comments/player-reviews";
+import { PageActions } from "@/components/community/page-actions";
 import { FollowButton } from "@/components/games/follow-button";
 import { GameBadge } from "@/components/games/game-badge";
 import { StoryArt } from "@/components/media/story-art";
@@ -152,7 +155,8 @@ export default async function NewsCardPage({ params }: Props) {
             </div>
           )}
 
-          <div className="mt-4 flex items-center gap-2">
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+            <PageActions page={`/news/${card.slug}`} />
             <ShareButtons url={url} title={card.headline} />
           </div>
         </div>
@@ -163,7 +167,14 @@ export default async function NewsCardPage({ params }: Props) {
         <CardGrid cards={related.slice(0, RELATED_SHOWN)} />
       </section>
 
-      <Comments story={card.slug} />
+      {card.category === "reviews" && card.game && card.game_label && (
+        <LazySection id="reviews" title={`Player reviews of ${card.game_label}`}>
+          <PlayerReviews slug={card.game} label={card.game_label} />
+        </LazySection>
+      )}
+      <LazySection id="comments" title="Comments">
+        <CommentThread page={`/news/${card.slug}`} />
+      </LazySection>
     </div>
   );
 }

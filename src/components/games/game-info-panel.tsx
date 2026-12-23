@@ -22,15 +22,14 @@ function InfoRow({ label, value }: { label: string; value: string }) {
  */
 export function GameInfoPanel({ info }: { info: GameInfo }) {
   return (
-    <div className="mb-6 overflow-hidden rounded-card border border-border bg-surface">
+    <div className="mb-10 grid overflow-hidden rounded-card border border-border bg-surface md:grid-cols-[1.4fr_1fr]">
       {info.background_image && (
-        <div className="relative aspect-[21/9] w-full overflow-hidden bg-background-elevated">
+        <div className="relative aspect-video w-full overflow-hidden md:aspect-auto md:min-h-72 bg-background-elevated">
           <RemoteImage src={info.background_image} alt={`${info.name} artwork`} />
-          <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-surface to-transparent" />
         </div>
       )}
 
-      <div className="flex flex-col gap-4 p-5">
+      <div className="flex min-w-0 flex-col justify-center gap-4 p-5">
         {info.description && (
           <p className="line-clamp-3 text-sm leading-relaxed text-foreground-muted">
             {info.description}

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { StoryMeta } from "@/components/cards/story-meta";
+import { PageActions } from "@/components/community/page-actions";
 import { StoryArt } from "@/components/media/story-art";
 import type { Card } from "@/types/card";
 
@@ -35,6 +36,7 @@ export function NewsCard({
           <StoryMeta card={card} className="mt-2" />
         </div>
       </Link>
+      <PageActions page={`/news/${card.slug}`} className="mt-1" />
     </article>
   );
 }

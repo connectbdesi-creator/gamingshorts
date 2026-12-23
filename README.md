@@ -29,6 +29,10 @@ Comments, profiles, followed games, top commenters and tips run on one Cloudflar
 - **Sign-in** is Google only. We store Google's account number, never the name, email or photo. No password or client secret is involved.
 - **Moderation:** a first comment, and any comment with a link, waits for approval. Three reports hide a comment. Staff decide at `/moderation`.
 - **Tips** are private until a staff member links one to the story it led to. The story and the member's profile then show the credit.
+- **Votes and counts:** stories and games can be voted on. Triggers keep the totals in `pages`, so lists read one small table.
+- **Player reviews** are comments with stars, one per member and game, open once a game is out (`isRatable`).
+- **AI moderator:** the "GamingShorts AI" account, always marked as AI. What it may answer, and how: `docs/moderator.md`.
+- **Notifications** for replies show in the header, and as browser notifications for members who turn them on (`worker/push.ts`).
 - **Points** are worked out from comments, upvotes and tips by the `point_events` view, so nothing can drift out of step.
 
 To set it up once:

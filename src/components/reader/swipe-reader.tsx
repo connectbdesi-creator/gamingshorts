@@ -4,24 +4,15 @@ import { X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { CategoryBadge } from "@/components/cards/category-badge";
 import { PlatformChip } from "@/components/cards/platform-chip";
+import { PageActions } from "@/components/community/page-actions";
 import { RelativeTime } from "@/components/format/relative-time";
 import { GameBadge } from "@/components/games/game-badge";
 import { StoryArt } from "@/components/media/story-art";
+import { ReaderComments } from "@/components/reader/reader-comments";
 import { ShareButtons } from "@/components/share/share-buttons";
 import { formatSourceNames } from "@/lib/format";
 import { getSiteUrl } from "@/lib/site";
 import type { Card } from "@/types/card";
-
-/**
- * The address bar already shows the story's address while the reader is open,
- * so the browser would only jump within this page. Load the story itself.
- */
-function openComments(event: React.MouseEvent<HTMLAnchorElement>) {
-  if (event.metaKey || event.ctrlKey || event.shiftKey) return;
-  event.preventDefault();
-  window.history.replaceState(null, "", event.currentTarget.href);
-  window.location.reload();
-}
 
 /**
  * Boxed (not edge-to-edge) Inshorts-style reader, rendered below the sticky
@@ -45,6 +36,7 @@ export function SwipeReader({
 }) {
   const trackRef = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState(initialIndex);
+  const [commentsOpen, setCommentsOpen] = useState(false);
   const lastReportedIndexRef = useRef(initialIndex);
 
   useEffect(() => {
@@ -87,6 +79,7 @@ export function SwipeReader({
             if (index !== -1 && index !== lastReportedIndexRef.current) {
               lastReportedIndexRef.current = index;
               setActiveIndex(index);
+              setCommentsOpen(false);
               onIndexChange?.(index);
             }
           }
@@ -107,6 +100,8 @@ export function SwipeReader({
 
   useEffect(() => {
     function onKeyDown(e: KeyboardEvent) {
+      // The arrow keys belong to a comment being typed.
+      if ((e.target as HTMLElement).closest("input, textarea")) return;
       if (e.key === "Escape") onClose();
       if (e.key === "ArrowDown") goTo(activeIndex + 1);
       if (e.key === "ArrowUp") goTo(activeIndex - 1);
@@ -121,19 +116,19 @@ export function SwipeReader({
       className="fixed inset-x-0 bottom-0 z-30 flex justify-center bg-black/70 p-3 backdrop-blur-sm sm:p-6"
       style={{ top: "var(--header-h)" }}
     >
-      <div className="relative flex h-full w-full max-w-6xl flex-col overflow-hidden rounded-card border border-border bg-background shadow-2xl">
+      <div className="relative flex h-full w-full max-w-6xl overflow-hidden rounded-card border border-border bg-background shadow-2xl">
         <button
           type="button"
           onClick={onClose}
           aria-label="Close reader"
-          className="absolute right-4 top-4 z-10 flex size-9 items-center justify-center rounded-full bg-black/50 text-white backdrop-blur transition-colors hover:bg-black/70"
+          className="absolute right-3 top-2.5 z-10 flex size-9 items-center justify-center rounded-full bg-black/50 text-white backdrop-blur transition-colors hover:bg-black/70"
         >
           <X className="size-5" />
         </button>
 
         <div
           ref={trackRef}
-          className="no-scrollbar h-full snap-y snap-mandatory overflow-y-scroll scroll-smooth"
+          className="no-scrollbar h-full min-w-0 flex-1 snap-y snap-mandatory overflow-y-scroll scroll-smooth"
         >
           {cards.map((card, i) => (
             <section
@@ -200,9 +195,7 @@ export function SwipeReader({
                     </a>
                   </div>
                   <div className="flex items-center justify-between gap-3">
-                    <a href={`/news/${card.slug}#comments`} onClick={openComments} className="font-semibold text-foreground hover:text-accent">
-                      Comments
-                    </a>
+                    <PageActions page={`/news/${card.slug}`} onOpenComments={() => setCommentsOpen(true)} />
                     <ShareButtons
                       url={`${getSiteUrl()}/news/${card.slug}`}
                       title={card.headline}
@@ -213,6 +206,12 @@ export function SwipeReader({
             </section>
           ))}
         </div>
+
+        <ReaderComments
+          card={cards[activeIndex]}
+          open={commentsOpen}
+          onClose={() => setCommentsOpen(false)}
+        />
       </div>
     </div>
   );
