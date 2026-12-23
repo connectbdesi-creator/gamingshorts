@@ -32,8 +32,8 @@ function hash(text: string): number {
 }
 
 /**
- * A story's picture: the game's picture from RAWG when there is one, over our
- * own artwork, which shows if there is none or it fails to load. Publishers'
+ * A story's picture: its own credited picture, or the game's from RAWG, over
+ * artwork of ours that shows only if the picture fails to load. News outlets'
  * photos are never used. Decorative: the headline sits beside it.
  */
 export function StoryArt({
@@ -41,7 +41,7 @@ export function StoryArt({
   size = "md",
   className,
 }: {
-  card: Pick<Card, "id" | "category" | "game" | "game_label" | "game_image">;
+  card: Pick<Card, "id" | "category" | "game" | "game_label" | "game_image" | "image">;
   size?: "md" | "lg";
   className?: string;
 }) {
@@ -49,6 +49,7 @@ export function StoryArt({
   const Icon = ICONS[card.category];
   const title = card.game_label ?? category?.shortLabel ?? card.category;
   const large = size === "lg";
+  const picture = card.image?.url ?? (large ? card.game_image?.replace("/resize/640/", "/resize/1280/") : card.game_image);
   // Sized by the artwork's own width, so narrow cards don't overflow.
   const titleSize =
     title.length > 24
@@ -69,7 +70,7 @@ export function StoryArt({
       <div className="absolute inset-0" style={PATTERNS[hash(card.game ?? card.id) % PATTERNS.length]} />
       <Icon
         className={cn("absolute -bottom-4 -right-3 text-white opacity-20", large ? "size-44" : "size-28")}
-                strokeWidth={1.25}
+        strokeWidth={1.25}
       />
       <span
         className={cn(
@@ -80,7 +81,7 @@ export function StoryArt({
       >
         {title}
       </span>
-      {card.game_image && <RemoteImage src={large ? card.game_image.replace("/resize/640/", "/resize/1280/") : card.game_image} alt="" />}
+      {picture && <RemoteImage src={picture} alt="" />}
     </div>
   );
 }

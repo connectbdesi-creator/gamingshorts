@@ -5,11 +5,15 @@ export const MAX_COMMENT = 1000;
 export const MAX_BIO = 200;
 export const MAX_NAME = 24;
 export const MAX_TIP = 1500;
+/** Name of the meta tag on the page of a game that is out, so it can be rated. */
+export const RATABLE_META = "game-ratable";
 
 export interface Member {
   id: number;
   name: string;
+  /** On the site's team, the AI moderator included. */
   staff: boolean;
+  ai: boolean;
 }
 
 export interface FollowedGame {
@@ -21,12 +25,16 @@ export interface Me extends Member {
   bio: string;
   platforms: PlatformSlug[];
   games: FollowedGame[];
+  /** Replies not seen yet. */
+  unread: number;
 }
 
 export interface Comment {
   id: number;
   /** Set only when the parent is in the same list. */
   parentId: number | null;
+  /** 1 to 5 on a player's review of a game, whose body may be empty. */
+  stars: number | null;
   body: string;
   spoiler: boolean;
   createdAt: string;
@@ -37,16 +45,40 @@ export interface Comment {
   author: Member & { points: number };
 }
 
-/** A comment outside its story: the activity feed and profiles. */
+/** A comment away from its page: the activity feed and profiles. */
 export interface CommentPreview {
   id: number;
-  story: string;
-  storyTitle: string;
+  /** The story or game: "/news/…" or "/game/…". */
+  page: string;
+  pageTitle: string;
+  stars: number | null;
   /** Empty when the comment is marked as a spoiler. */
   body: string;
   spoiler: boolean;
   createdAt: string;
   author: Member;
+}
+
+export interface PageStats {
+  score: number;
+  /** Player reviews are counted apart, as ratings. */
+  comments: number;
+  ratings: number;
+  /** All ratings added up. */
+  stars: number;
+}
+
+export interface Notification extends CommentPreview {
+  read: boolean;
+}
+
+export interface PageVote extends PageStats {
+  myVote: -1 | 0 | 1;
+}
+
+export interface DiscussedPage extends PageStats {
+  page: string;
+  title: string;
 }
 
 export type LeaderboardRange = "week" | "month" | "all";

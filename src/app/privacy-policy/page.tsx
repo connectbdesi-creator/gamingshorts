@@ -63,9 +63,18 @@ export default function PrivacyPolicyPage() {
           </p>
           <p>
             <strong className="text-foreground">What you post.</strong> Your public name, bio,
-            platforms, followed games, points and comments are visible to everyone. Votes, reports
+            platforms, followed games, points, comments and game reviews are visible to everyone. Votes, reports
             and the members you follow are stored with your account. Tips are seen only by our
             team, unless we publish a story from one, which then credits your public name.
+          </p>
+          <p>
+            <strong className="text-foreground">Notifications.</strong> If you turn on notifications for a device, we
+            store the address your browser gives us for sending them. It goes when you turn them off or delete your
+            account.
+          </p>
+          <p>
+            <strong className="text-foreground">AI moderation.</strong> An AI reads new comments, reviews and tips to
+            check them, and may reply to comments in public.
           </p>
         </Section>
 
@@ -109,7 +118,7 @@ export default function PrivacyPolicyPage() {
           <ul className="list-disc space-y-1 pl-5">
             <li>Clear local storage/cookies via your browser settings to reset preferences.</li>
             <li>Edit your profile or delete any comment at any time.</li>
-            <li>Delete your account on the account page. That removes your profile, comments, votes and tips from our database at once.</li>
+            <li>Delete your account on the account page. That removes your profile, comments, reviews, votes and tips from our database at once.</li>
             <li>Opt out of personalized ads via Google Ads Settings (linked above).</li>
           </ul>
         </Section>

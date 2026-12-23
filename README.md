@@ -29,6 +29,10 @@ Comments, profiles, followed games, top commenters and tips run on one Cloudflar
 - **Sign-in** is Google only. We store Google's account number, never the name, email or photo. No password or client secret is involved.
 - **Moderation:** a first comment, and any comment with a link, waits for approval. Three reports hide a comment. Staff decide at `/moderation`.
 - **Tips** are private until a staff member links one to the story it led to. The story and the member's profile then show the credit.
+- **Votes and counts:** stories and games can be voted on. Triggers keep the totals in `pages`, so lists read one small table.
+- **Player reviews** are comments with stars, one per member and game, open once a game is out (`isRatable`).
+- **AI moderator:** the "GamingShorts AI" account, always marked as AI. What it may answer, and how: `docs/moderator.md`.
+- **Notifications** for replies show in the header, and as browser notifications for members who turn them on (`worker/push.ts`).
 - **Points** are worked out from comments, upvotes and tips by the `point_events` view, so nothing can drift out of step.
 
 To set it up once:
@@ -40,7 +44,7 @@ To set it up once:
 ## Rules worth keeping
 
 - Never delete a published story: its address is permanent.
-- Never show a news outlet's photo. Stories use the game's picture from RAWG, or our own artwork when there is none (`src/components/media/story-art.tsx`). The footer must keep its RAWG credit link.
+- **Pictures:** every story has a real one, with a credit. Stories use the game's picture from RAWG; when there is none, or the story isn't about a game, give it an `image` from an official source (a store page, a press site, the platform holder's blog) or a freely licensed photo, and two stories side by side never share one. Never use a news outlet's or photo agency's picture: a credit is not permission.
 - News only, for gamers in Western countries: no guides, how-tos, deals, prices or rankings. Dates and spelling follow US style.
 - Every game and platform gets equal room: no single game in the menu.
 - Leaks go in the `leaks` category, which marks them unconfirmed. Never publish stolen files or leaked footage.

@@ -10,7 +10,7 @@ export function MemberLink({ member }: { member: Member }) {
       </Link>
       {member.staff && (
         <span className="ml-1.5 rounded-chip bg-accent px-1.5 py-0.5 text-xs font-bold text-accent-foreground">
-          {SITE_NAME} team
+          {member.ai ? "AI moderator" : `${SITE_NAME} team`}
         </span>
       )}
     </>

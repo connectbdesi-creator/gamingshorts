@@ -16,16 +16,38 @@ export const PLATFORM_NAV = [
   { href: "/platform/vr", label: "VR" },
 ] as const;
 
-export const FOOTER_EXPLORE_NAV = [
-  { href: "/trending", label: "Trending" },
-  { href: "/release-calendar", label: "Release dates" },
-  { href: "/archive", label: "All stories" },
-  { href: "/tip", label: "Send news or a leak" },
-] as const;
-
-export const FOOTER_LEGAL_NAV = [
-  { href: "/about", label: "About Us" },
-  { href: "/privacy-policy", label: "Privacy Policy" },
-  { href: "/terms", label: "Terms & Conditions" },
-  { href: "/contact", label: "Contact Us" },
+/** Six links a column, so the footer stays even. */
+export const FOOTER_NAV = [
+  {
+    title: "News",
+    links: [
+      { href: "/news", label: "Latest" },
+      { href: "/trending", label: "Trending" },
+      { href: "/category/upcoming", label: "Upcoming" },
+      { href: "/category/leaks", label: "Leaks" },
+      { href: "/category/releases", label: "Out now" },
+      { href: "/category/reviews", label: "Reviews" },
+    ],
+  },
+  { title: "Platforms", links: PLATFORM_NAV },
+  {
+    title: "Community",
+    links: [
+      { href: "/community", label: "Top commenters" },
+      { href: "/tip", label: "Send news or a leak" },
+      { href: "/notifications", label: "Notifications" },
+      { href: "/account", label: "Your account" },
+      { href: "/release-calendar", label: "Release calendar" },
+      { href: "/archive", label: "All stories" },
+    ],
+  },
+  {
+    title: "About",
+    links: [
+      { href: "/about", label: "About us" },
+      { href: "/contact", label: "Contact us" },
+      { href: "/privacy-policy", label: "Privacy policy" },
+      { href: "/terms", label: "Terms" },
+    ],
+  },
 ] as const;

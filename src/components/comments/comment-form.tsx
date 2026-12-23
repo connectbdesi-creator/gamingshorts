@@ -7,15 +7,16 @@ import { api, errorMessage } from "@/lib/community";
 import { MAX_COMMENT, type Me } from "@/types/community";
 
 export function CommentForm({
-  story,
+  page,
   me,
   parentId,
   onPosted,
 }: {
-  story: string;
+  page: string;
   me: Me;
   parentId?: number;
-  onPosted: () => void;
+  /** `pending`: it waits for a check, and the form says so. */
+  onPosted: (pending: boolean) => void;
 }) {
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
@@ -29,14 +30,14 @@ export function CommentForm({
     setMessage("");
     try {
       const { pending } = await api<{ pending: boolean }>("/comments", {
-        story,
+        page,
         parentId,
         body: values.get("body"),
         spoiler: values.has("spoiler"),
       });
       form.reset();
       setMessage(pending ? "Sent. It shows up for everyone once we've checked it." : "");
-      onPosted();
+      onPosted(pending);
     } catch (e) {
       setMessage(errorMessage(e));
     } finally {

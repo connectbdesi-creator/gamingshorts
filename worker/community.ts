@@ -11,19 +11,25 @@ import {
   MAX_COMMENT,
   MAX_NAME,
   MAX_TIP,
+  RATABLE_META,
   type Comment,
   type CommentPreview,
   type Contribution,
+  type DiscussedPage,
   type FollowedGame,
   type LeaderboardRange,
   type LeaderboardRow,
   type Me,
   type ModerationQueue,
   type MyTip,
+  type Notification,
+  type PageStats,
+  type PageVote,
   type Profile,
 } from "@/types/community";
 import type { Env } from "./env";
 import { verifyGoogleToken } from "./google";
+import { getPushKey, isPushEndpoint } from "./push";
 
 const COOKIE = "__Host-session";
 const SESSION_DAYS = 30;
@@ -32,10 +38,14 @@ const TIPS_PER_DAY = 5;
 const REPORTS_TO_HIDE = 3;
 const MAX_FOLLOWED_GAMES = 200;
 const MAX_FOLLOWED_USERS = 500;
+const MAX_PAGE_STATS = 1000;
+const MAX_PAGE_VOTES = 1000;
+const GAME_PATH = /^\/game\/[a-z0-9-]{1,120}$/;
+const AI_STAFF = 2; // users.staff
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 const LINK = /https?:|www\.|\b[a-z0-9-]+\.(?:com|net|org|io|gg|ru|xyz|co|me|tv|info|shop|site|online|link|ly)\b/i;
-const RESERVED_NAME = new RegExp(`^(?:${SITE_NAME}(?:team|staff)?|admin|administrator|moderator|mod|staff|editor|official|support)$`, "i");
+const RESERVED_NAME = new RegExp(`^(?:${SITE_NAME}(?:team|staff|ai|bot)?|ai|bot|aimoderator|admin|administrator|moderator|mod|staff|editor|official|support)$`, "i");
 
 interface UserRow {
   id: number;
@@ -60,11 +70,14 @@ class ApiError extends Error {
 
 const now = () => new Date().toISOString();
 const ago = (ms: number) => new Date(Date.now() - ms).toISOString();
-const asMember = (u: { id: number; name: string; staff: number }) => ({ id: u.id, name: u.name, staff: u.staff === 1 });
+const asMember = (u: { id: number; name: string; staff: number }) => ({ id: u.id, name: u.name, staff: u.staff > 0, ai: u.staff === AI_STAFF });
 
 function json(data: unknown, status = 200, headers: Record<string, string> = {}): Response {
   return Response.json(data, { status, headers: { "Cache-Control": "no-store", ...headers } });
 }
+
+/** For answers that are the same for everyone: worker/index.ts keeps them for a few seconds. */
+const SHARED = { "Cache-Control": "public, max-age=0, s-maxage=20" };
 
 function toHex(bytes: Uint8Array): string {
   return Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
@@ -192,6 +205,7 @@ async function describeMe(env: Env, user: UserRow): Promise<Me> {
     bio: user.bio,
     platforms: JSON.parse(user.platforms) as PlatformSlug[],
     games: await getFollowedGames(env, user.id),
+    unread: (await env.DB.prepare("SELECT COUNT(*) AS n FROM notifications WHERE user_id = ? AND read_at IS NULL").bind(user.id).first<number>("n"))!,
   };
 }
 
@@ -308,17 +322,18 @@ async function getLeaderboard(env: Env, range: LeaderboardRange): Promise<Respon
      GROUP BY u.id ORDER BY points DESC, u.id LIMIT 50`
   )
     .bind(since)
-    .all<Omit<LeaderboardRow, "staff"> & { staff: number }>();
-  const rows: LeaderboardRow[] = results.map((r) => ({ ...r, staff: false }));
-  return json({ rows }, 200, { "Cache-Control": "public, max-age=60" });
+    .all<Omit<LeaderboardRow, "staff" | "ai"> & { staff: number }>();
+  const rows: LeaderboardRow[] = results.map((r) => ({ ...r, staff: false, ai: false }));
+  return json({ rows }, 200, SHARED);
 }
 
 // ── Comments ────────────────────────────────────────────────────────────────
 
 interface PreviewRow {
   id: number;
-  story: string;
+  page: string;
   title: string;
+  stars: number | null;
   body: string;
   spoiler: number;
   status: string;
@@ -328,60 +343,64 @@ interface PreviewRow {
   staff: number;
 }
 
-const PREVIEW_SELECT = `SELECT c.id, c.story, p.title, c.body, c.spoiler, c.status, c.created_at, c.user_id, u.name, u.staff
-  FROM comments c JOIN users u ON u.id = c.user_id JOIN pages p ON p.path = '/news/' || c.story`;
+const PREVIEW_SELECT = `SELECT c.id, c.page, p.title, c.stars, c.body, c.spoiler, c.status, c.created_at, c.user_id, u.name, u.staff
+  FROM comments c JOIN users u ON u.id = c.user_id JOIN pages p ON p.path = c.page`;
 
 function toPreview(row: PreviewRow): CommentPreview {
   return {
     id: row.id,
-    story: row.story,
-    storyTitle: row.title,
+    page: row.page,
+    pageTitle: row.title,
+    stars: row.stars,
     body: row.body,
     spoiler: row.spoiler === 1,
     createdAt: row.created_at,
-    author: { id: row.user_id, name: row.name, staff: row.staff === 1 },
+    author: asMember({ ...row, id: row.user_id }),
   };
 }
+
+const shorten = (row: PreviewRow): CommentPreview => ({ ...toPreview(row), body: row.spoiler ? "" : row.body.slice(0, 240) });
 
 async function getPreviews(env: Env, where: string, params: unknown[], limit: number): Promise<CommentPreview[]> {
   const { results } = await env.DB.prepare(`${PREVIEW_SELECT} WHERE ${where} AND u.banned = 0 ORDER BY c.id DESC LIMIT ?`)
     .bind(...params, limit)
     .all<PreviewRow>();
-  return results.map((row) => ({ ...toPreview(row), body: row.spoiler ? "" : row.body.slice(0, 240) }));
+  return results.map(shorten);
 }
 
-async function listComments(env: Env, story: string, viewer: UserRow | null): Promise<Response> {
+async function listComments(env: Env, page: string, viewer: UserRow | null): Promise<Response> {
   const viewerId = viewer?.id ?? 0;
   const { results } = await env.DB.prepare(
     `SELECT c.*, u.name, u.staff,
        (SELECT COALESCE(SUM(value), 0) FROM votes WHERE comment_id = c.id) AS score,
        (SELECT value FROM votes WHERE comment_id = c.id AND user_id = ?2) AS my_vote
      FROM comments c JOIN users u ON u.id = c.user_id
-     WHERE c.story = ?1 AND u.banned = 0 AND (c.status = 'live' OR (c.status = 'pending' AND c.user_id = ?2))
+     WHERE c.page = ?1 AND u.banned = 0 AND (c.status = 'live' OR (c.status = 'pending' AND c.user_id = ?2))
      ORDER BY c.id DESC LIMIT 300`
   )
-    .bind(story, viewerId)
+    .bind(page, viewerId)
     .all<PreviewRow & { parent_id: number | null; score: number; my_vote: -1 | 1 | null }>();
 
   const points = await env.DB.prepare(
     `SELECT user_id, SUM(points) AS points FROM point_events
-     WHERE user_id IN (SELECT user_id FROM comments WHERE story = ? AND status = 'live') GROUP BY user_id`
+     WHERE user_id IN (SELECT user_id FROM comments WHERE page = ? AND status = 'live') GROUP BY user_id`
   )
-    .bind(story)
+    .bind(page)
     .all<{ user_id: number; points: number }>();
   const pointsByUser = new Map(points.results.map((r) => [r.user_id, r.points]));
 
   const tippedBy = await env.DB.prepare(
     `SELECT u.id, u.name, u.staff FROM tips t JOIN users u ON u.id = t.user_id
-     WHERE t.story = ? AND t.status = 'accepted' AND u.banned = 0 ORDER BY t.id LIMIT 1`
+     WHERE '/news/' || t.story = ? AND t.status = 'accepted' AND u.banned = 0 ORDER BY t.id LIMIT 1`
   )
-    .bind(story)
+    .bind(page)
     .first<{ id: number; name: string; staff: number }>();
 
   const ids = new Set(results.map((r) => r.id));
   const comments: Comment[] = results.map((r) => ({
     id: r.id,
     parentId: r.parent_id !== null && ids.has(r.parent_id) ? r.parent_id : null,
+    stars: r.stars,
     body: r.body,
     spoiler: r.spoiler === 1,
     createdAt: r.created_at,
@@ -389,23 +408,36 @@ async function listComments(env: Env, story: string, viewer: UserRow | null): Pr
     score: r.score,
     myVote: r.my_vote ?? 0,
     mine: r.user_id === viewerId,
-    author: { id: r.user_id, name: r.name, staff: r.staff === 1, points: pointsByUser.get(r.user_id) ?? 0 },
+    author: { ...asMember({ ...r, id: r.user_id }), points: pointsByUser.get(r.user_id) ?? 0 },
   }));
   return json({ comments, tippedBy: tippedBy && asMember(tippedBy) });
 }
 
+/** The stars of a player's review: only for a game that is out, which its page says. */
+async function requireStars(env: Env, request: Request, page: string, body: Record<string, unknown>): Promise<number> {
+  const stars = Number(body.stars);
+  if (!Number.isInteger(stars) || stars < 1 || stars > 5) throw new ApiError(400, "Choose 1 to 5 stars.");
+  if (!GAME_PATH.test(page) || body.parentId != null) throw new ApiError(400, "Only games can be rated.");
+  const html = await (await env.ASSETS.fetch(new URL(page, request.url).toString())).text();
+  if (!html.includes(`<meta name="${RATABLE_META}"`)) throw new ApiError(400, "Ratings aren't open for this game yet.");
+  return stars;
+}
+
 async function postComment(env: Env, request: Request, user: UserRow, body: Record<string, unknown>): Promise<Response> {
-  const story = String(body.story ?? "");
-  const text = requireText(body.body, "Your comment", 2, MAX_COMMENT);
-  if (!(await getPageTitle(env, request, `/news/${story}`))) throw new ApiError(404, "That story doesn't exist.");
+  const page = String(body.page ?? "");
+  const stars = body.stars == null ? null : await requireStars(env, request, page, body);
+  const text = requireText(body.body, stars ? "Your review" : "Your comment", stars ? 0 : 2, MAX_COMMENT);
+  if (!(await getPageTitle(env, request, page))) throw new ApiError(404, "That page doesn't exist.");
 
   let parentId: number | null = null;
+  let replyTo: number | null = null;
   if (body.parentId != null) {
-    const parent = await env.DB.prepare("SELECT id, parent_id FROM comments WHERE id = ? AND story = ? AND status = 'live'")
-      .bind(Number(body.parentId) || 0, story)
-      .first<{ id: number; parent_id: number | null }>();
+    const parent = await env.DB.prepare("SELECT id, parent_id, user_id FROM comments WHERE id = ? AND page = ? AND status = 'live'")
+      .bind(Number(body.parentId) || 0, page)
+      .first<{ id: number; parent_id: number | null; user_id: number }>();
     if (!parent) throw new ApiError(404, "That comment has been removed.");
     parentId = parent.parent_id ?? parent.id; // One level of replies.
+    replyTo = parent.user_id;
   }
 
   const today = await env.DB.prepare("SELECT COUNT(*) AS n FROM comments WHERE user_id = ? AND created_at > ?")
@@ -413,14 +445,29 @@ async function postComment(env: Env, request: Request, user: UserRow, body: Reco
     .first<number>("n");
   if (today! >= COMMENTS_PER_DAY) throw new ApiError(429, "You've reached today's comment limit. Come back tomorrow.");
 
-  const live = user.staff === 1 || (user.trusted === 1 && !LINK.test(text));
+  const live = user.staff > 0 || !text || (user.trusted === 1 && !LINK.test(text));
+  if (stars) {
+    const mine = await env.DB.prepare("SELECT id, status FROM comments WHERE page = ? AND user_id = ? AND stars IS NOT NULL AND status != 'removed'")
+      .bind(page, user.id)
+      .first<{ id: number; status: string }>();
+    if (mine) {
+      // Rewriting a review that readers reported must not bring it back.
+      const status = mine.status === "hidden" ? "hidden" : live ? "live" : "pending";
+      await env.DB.prepare("UPDATE comments SET stars = ?, body = ?, spoiler = ?, status = ? WHERE id = ?")
+        .bind(stars, text, body.spoiler === true ? 1 : 0, status, mine.id)
+        .run();
+      return json({ pending: status !== "live" });
+    }
+  }
   await env.DB.prepare(
-    "INSERT INTO comments (story, user_id, parent_id, body, spoiler, status, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)"
+    "INSERT INTO comments (page, user_id, parent_id, reply_to, stars, body, spoiler, status, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)"
   )
-    .bind(story, user.id, parentId, text, body.spoiler === true ? 1 : 0, live ? "live" : "pending", now())
+    .bind(page, user.id, parentId, replyTo, stars, text, body.spoiler === true ? 1 : 0, live ? "live" : "pending", now())
     .run();
   return json({ pending: !live }, 201);
 }
+
+const toVote = (value: unknown) => (value === 1 || value === -1 ? value : 0);
 
 async function actOnComment(
   env: Env,
@@ -453,7 +500,7 @@ async function actOnComment(
     return json({});
   }
 
-  const value = body.value === 1 || body.value === -1 ? body.value : 0;
+  const value = toVote(body.value);
   await env.DB.batch([
     env.DB.prepare("DELETE FROM votes WHERE comment_id = ? AND user_id = ?").bind(id, user.id),
     ...(value
@@ -462,6 +509,78 @@ async function actOnComment(
   ]);
   const score = await env.DB.prepare("SELECT COALESCE(SUM(value), 0) AS n FROM votes WHERE comment_id = ?").bind(id).first<number>("n");
   return json({ score, myVote: value });
+}
+
+// ── Votes and counts for stories and games ─────────────────────────────────
+
+/** Score and comment count of every page people have reacted to, newest pages first. */
+async function getPageStats(env: Env): Promise<Response> {
+  const { results } = await env.DB.prepare(
+    "SELECT path, score, comments, ratings, stars FROM pages WHERE score != 0 OR comments > 0 OR ratings > 0 ORDER BY rowid DESC LIMIT ?"
+  )
+    .bind(MAX_PAGE_STATS)
+    .all<PageStats & { path: string }>();
+  const stats = Object.fromEntries(results.map(({ path, ...counts }) => [path, counts]));
+  return json({ stats }, 200, SHARED);
+}
+
+/** The pages with the most comments this week. The counts shown are for all time. */
+async function getMostDiscussed(env: Env): Promise<Response> {
+  const { results } = await env.DB.prepare(
+    `SELECT p.path AS page, p.title, p.score, p.comments, p.ratings, p.stars FROM comments c JOIN pages p ON p.path = c.page
+     WHERE c.created_at > ? AND c.status = 'live' AND c.stars IS NULL GROUP BY p.path ORDER BY COUNT(*) DESC, p.score DESC LIMIT 6`
+  )
+    .bind(ago(7 * DAY_MS))
+    .all<DiscussedPage>();
+  return json({ pages: results }, 200, SHARED);
+}
+
+async function getMyPageVotes(env: Env, user: UserRow): Promise<Response> {
+  const { results } = await env.DB.prepare("SELECT page, value FROM page_votes WHERE user_id = ? ORDER BY created_at DESC LIMIT ?")
+    .bind(user.id, MAX_PAGE_VOTES)
+    .all<{ page: string; value: -1 | 1 }>();
+  return json({ votes: Object.fromEntries(results.map((v) => [v.page, v.value])) });
+}
+
+async function votePage(env: Env, request: Request, user: UserRow, body: Record<string, unknown>): Promise<Response> {
+  const page = String(body.page ?? "");
+  if (!(await getPageTitle(env, request, page))) throw new ApiError(404, "That page doesn't exist.");
+  const value = toVote(body.value);
+  await env.DB.batch([
+    env.DB.prepare("DELETE FROM page_votes WHERE page = ? AND user_id = ?").bind(page, user.id),
+    ...(value
+      ? [env.DB.prepare("INSERT INTO page_votes (page, user_id, value, created_at) VALUES (?, ?, ?, ?)").bind(page, user.id, value, now())]
+      : []),
+  ]);
+  const stats = await env.DB.prepare("SELECT score, comments, ratings, stars FROM pages WHERE path = ?").bind(page).first<PageStats>();
+  const vote: PageVote = { ...stats!, myVote: value };
+  return json(vote);
+}
+
+// ── Notifications ───────────────────────────────────────────────────────────
+
+async function getNotifications(env: Env, user: UserRow): Promise<Response> {
+  const { results } = await env.DB.prepare(
+    `SELECT q.*, n.read_at FROM notifications n JOIN (${PREVIEW_SELECT} WHERE c.status = 'live' AND u.banned = 0) q ON q.id = n.comment_id
+     WHERE n.user_id = ? ORDER BY n.created_at DESC LIMIT 30`
+  )
+    .bind(user.id)
+    .all<PreviewRow & { read_at: string | null }>();
+  const notifications: Notification[] = results.map((row) => ({ ...shorten(row), read: row.read_at !== null }));
+  return json({ notifications });
+}
+
+async function savePushSubscription(env: Env, user: UserRow, body: Record<string, unknown>): Promise<Response> {
+  const endpoint = String(body.endpoint ?? "");
+  if (body.on === false) {
+    await env.DB.prepare("DELETE FROM push_subscriptions WHERE endpoint = ? AND user_id = ?").bind(endpoint, user.id).run();
+    return json({});
+  }
+  if (!isPushEndpoint(endpoint)) throw new ApiError(400, "This browser's notifications aren't supported.");
+  await env.DB.prepare("INSERT OR REPLACE INTO push_subscriptions (endpoint, user_id, created_at) VALUES (?, ?, ?)")
+    .bind(endpoint, user.id, now())
+    .run();
+  return json({});
 }
 
 // ── Tips ────────────────────────────────────────────────────────────────────
@@ -525,7 +644,7 @@ async function getQueue(env: Env): Promise<Response> {
     tips: tips.results.map((t) => ({
       ...toTip(t),
       sourceUrl: t.source_url,
-      author: { id: t.user_id, name: t.name, staff: t.staff === 1 },
+      author: asMember({ ...t, id: t.user_id }),
     })),
   };
   return json(queue);
@@ -552,6 +671,7 @@ async function moderateComment(env: Env, id: number, action: unknown): Promise<R
       env.DB.prepare("UPDATE users SET banned = 1 WHERE id = ?").bind(author.id),
       env.DB.prepare("UPDATE comments SET status = 'removed' WHERE user_id = ?").bind(author.id),
       env.DB.prepare("DELETE FROM votes WHERE user_id = ?").bind(author.id),
+      env.DB.prepare("DELETE FROM page_votes WHERE user_id = ?").bind(author.id),
       env.DB.prepare("DELETE FROM sessions WHERE user_id = ?").bind(author.id),
     ]);
   } else {
@@ -602,12 +722,15 @@ async function route(request: Request, env: Env): Promise<Response> {
     return getLeaderboard(env, range === "week" || range === "all" ? range : "month");
   }
 
+  if (endpoint === "GET /stats") return getPageStats(env);
+  if (endpoint === "GET /discussed") return getMostDiscussed(env);
+
   const user = await getUser(env, request);
   switch (endpoint) {
     case "GET /me":
       return json({ me: user && (await describeMe(env, user)), googleClientId: env.GOOGLE_CLIENT_ID });
     case "GET /comments":
-      return listComments(env, url.searchParams.get("story") ?? "", user);
+      return listComments(env, url.searchParams.get("page") ?? "", user);
     case "GET /activity":
       return json({ comments: await getPreviews(env, "c.status = 'live'", [], 20) });
     case "GET /members/:id":
@@ -625,6 +748,19 @@ async function route(request: Request, env: Env): Promise<Response> {
       // Everything they wrote goes too (ON DELETE CASCADE).
       await env.DB.prepare("DELETE FROM users WHERE id = ?").bind(user.id).run();
       return json({}, 200, { "Set-Cookie": sessionCookie("", 0) });
+    case "GET /notifications":
+      return getNotifications(env, user);
+    case "POST /notifications/read":
+      await env.DB.prepare("UPDATE notifications SET read_at = ? WHERE user_id = ? AND read_at IS NULL").bind(now(), user.id).run();
+      return json({});
+    case "GET /push":
+      return json({ key: (await getPushKey(env.DB)).publicKey });
+    case "POST /push":
+      return savePushSubscription(env, user, body);
+    case "GET /me/votes":
+      return getMyPageVotes(env, user);
+    case "POST /vote":
+      return votePage(env, request, user, body);
     case "POST /me/games":
       return followGame(env, request, user, body);
     case "GET /activity/following":

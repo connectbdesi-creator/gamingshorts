@@ -1,94 +1,38 @@
 import Link from "next/link";
 import { SiteLogo } from "@/components/layout/site-logo";
-import { getAllCards } from "@/lib/cards";
-import { getTopGames } from "@/lib/games";
 import { SITE_OPERATOR } from "@/lib/legal";
-import { FOOTER_EXPLORE_NAV, FOOTER_LEGAL_NAV, PLATFORM_NAV, PRIMARY_NAV } from "@/lib/nav";
+import { FOOTER_NAV } from "@/lib/nav";
 
-export async function SiteFooter() {
-  const topGames = getTopGames(getAllCards().slice(0, 200), 5);
-
+export function SiteFooter() {
   return (
     <footer className="border-t border-border bg-background-elevated">
-      <div className="mx-auto grid w-full max-w-6xl grid-cols-2 gap-8 px-4 py-10 sm:grid-cols-4">
-        <div className="col-span-2 flex flex-col gap-3 sm:col-span-1">
+      <div className="mx-auto grid w-full max-w-6xl gap-x-8 gap-y-10 px-4 py-12 lg:grid-cols-[1.3fr_3fr]">
+        <div className="flex max-w-xs flex-col gap-3">
           <SiteLogo />
           <p className="text-sm leading-relaxed text-foreground-muted">
-            The gaming news that matters, in 60 words or fewer, with a link to the
-            original report.
+            The gaming news that matters, in 60 words or fewer, with a link to the original report.
           </p>
         </div>
 
-        <div className="flex flex-col gap-3">
-          <h2 className="text-sm font-bold text-foreground">
-            Platforms
-          </h2>
-          <nav className="flex flex-col gap-2 text-sm text-foreground-muted">
-            {PLATFORM_NAV.map((item) => (
-              <Link key={item.href} href={item.href} className="w-fit hover:text-foreground">
-                {item.label}
-              </Link>
-            ))}
-          </nav>
-        </div>
-
-        <div className="flex flex-col gap-3">
-          <h2 className="text-sm font-bold text-foreground">
-            Explore
-          </h2>
-          <nav className="flex flex-col gap-2 text-sm text-foreground-muted">
-            <Link href="/" className="w-fit hover:text-foreground">
-              Home
-            </Link>
-            {[...PRIMARY_NAV, ...FOOTER_EXPLORE_NAV].map((item) => (
-              <Link key={item.href} href={item.href} className="w-fit hover:text-foreground">
-                {item.label}
-              </Link>
-            ))}
-          </nav>
-        </div>
-
-        <div className="flex flex-col gap-3">
-          <h2 className="text-sm font-bold text-foreground">
-            Top games
-          </h2>
-          {topGames.length > 0 ? (
-            <nav className="flex flex-col gap-2 text-sm text-foreground-muted">
-              {topGames.map((game) => (
-                <Link
-                  key={game.slug}
-                  href={`/game/${game.slug}`}
-                  prefetch={false}
-                  className="w-fit hover:text-foreground"
-                >
-                  {game.label}
-                </Link>
-              ))}
+        <div className="grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-4">
+          {FOOTER_NAV.map(({ title, links }) => (
+            <nav key={title} aria-label={title}>
+              <h2 className="text-sm font-bold text-foreground">{title}</h2>
+              <ul className="mt-2 text-sm text-foreground-muted">
+                {links.map((link) => (
+                  <li key={link.href}>
+                    <Link href={link.href} prefetch={false} className="inline-block py-1.5 hover:text-accent">{link.label}</Link>
+                  </li>
+                ))}
+              </ul>
             </nav>
-          ) : (
-            <p className="text-sm text-foreground-subtle">Check back soon.</p>
-          )}
+          ))}
         </div>
       </div>
 
-      <div className="border-t border-border">
-        <div className="mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-3 px-4 py-5 text-xs text-foreground-subtle sm:flex-row">
-          <p>
-            Game pictures and data from{" "}
-            <a href="https://rawg.io/" target="_blank" rel="noopener" className="underline hover:text-foreground">
-              RAWG
-            </a>
-            . © {new Date().getFullYear()} {SITE_OPERATOR}. All rights reserved.
-          </p>
-          <nav className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
-            {FOOTER_LEGAL_NAV.map((item) => (
-              <Link key={item.href} href={item.href} className="hover:text-foreground">
-                {item.label}
-              </Link>
-            ))}
-          </nav>
-        </div>
-      </div>
+      <p className="mx-auto w-full max-w-6xl border-t border-border px-4 py-5 text-xs text-foreground-subtle">
+        © {new Date().getFullYear()} {SITE_OPERATOR}. All rights reserved. Game names and pictures belong to their owners.
+      </p>
     </footer>
   );
 }

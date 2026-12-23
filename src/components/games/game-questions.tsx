@@ -36,7 +36,7 @@ export function GameQuestions({ name, info }: { name: string; info: GameInfo }) 
   if (questions.length === 0) return null;
 
   return (
-    <section aria-labelledby="questions" className="mt-12 max-w-3xl">
+    <section aria-labelledby="questions" className="max-w-3xl">
       <h2 id="questions" className="headline text-2xl text-foreground">{name}: quick answers</h2>
       <dl className="mt-4 divide-y divide-border border-y border-border">
         {questions.map((q) => (

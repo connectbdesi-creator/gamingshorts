@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { FilterableCardGrid } from "@/components/cards/filterable-card-grid";
+import { NoStories } from "@/components/cards/no-stories";
 import { JsonLd } from "@/components/seo/json-ld";
 import { getAllCards, LIST_LIMIT } from "@/lib/cards";
 import { getPlatform, PLATFORMS } from "@/lib/platforms";
@@ -42,7 +43,11 @@ export default async function PlatformPage({ params }: Props) {
       <JsonLd data={listPageSchema(`${info.label} News`, describe(info.label), `/platform/${platform}`, cards)} />
       <h1 className="headline text-4xl text-foreground">{info.label} News</h1>
       <p className="mb-5 mt-2 max-w-2xl text-foreground-muted">{describe(info.label)}</p>
-      <FilterableCardGrid cards={cards} showCategoryTabs showPlatformFilter={false} />
+      {cards.length > 0 ? (
+        <FilterableCardGrid cards={cards} showCategoryTabs showPlatformFilter={false} />
+      ) : (
+        <NoStories label={info.label} />
+      )}
     </div>
   );
 }
