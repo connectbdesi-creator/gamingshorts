@@ -25,6 +25,8 @@ async function main() {
   console.log(
     `Found ${candidates.length} not-yet-seen candidate(s) in ${(timingMs / 1000).toFixed(1)}s (${sourceErrors} source fetch error(s)).`
   );
+  // Some feeds keep their connection open, which would hold the process.
+  process.exit(0);
 }
 
 main().catch((err) => {

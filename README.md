@@ -17,6 +17,7 @@ Video game news in 60 words or fewer, each story linked to the outlet that repor
 | `pnpm preview` | Run the built site with the community API and a local database |
 | `pnpm lint`, `pnpm typecheck`, `pnpm test` | Checks |
 | `pnpm feeds` | Check that every news feed still works |
+| `pnpm pictures` | Check that every story picture still loads |
 | `pnpm indexnow` | After a deploy: tell Bing and others about new stories |
 | `pnpm ingest` | Collect and draft once |
 | `pnpm review` | List drafts waiting for review |
