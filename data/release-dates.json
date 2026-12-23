@@ -231,5 +231,31 @@
       "name": "Nintendo Life",
       "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit"
     }
+  },
+  {
+    "game": "Resident Evil Requiem",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "source": {
+      "name": "Nintendo Life",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/resident-evil-requiem"
+    }
+  },
+  {
+    "game": "Resident Evil Requiem: Echoes of Spencer",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "source": {
+      "name": "Nintendo Life",
+      "url": "https://www.nintendolife.com/games/nintendo-switch-2/resident-evil-requiem-echoes-of-spencer"
+    }
   }
 ]
