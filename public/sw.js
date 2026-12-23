@@ -13,7 +13,7 @@ async function post(path, extra = {}) {
 async function getMessage() {
   try {
     const { alert } = await post("/alerts/next");
-    if (alert) return { ...alert, tag: "stories" };
+    if (alert) return { ...alert, tag: alert.url, isStory: true };
   } catch {
     // Offline: try the replies, then the general text.
   }
@@ -31,19 +31,20 @@ async function getMessage() {
 
 self.addEventListener("push", (event) => {
   event.waitUntil(
-    getMessage().then(({ title, body, url, tag }) =>
-      self.registration.showNotification(title, { body, tag, icon: "/icon-192.png", badge: "/badge-96.png", data: { url } })
+    // One notification for each story. New replies take the place of the last one, and still make a sound.
+    getMessage().then(({ title, body, url, tag, isStory = false }) =>
+      self.registration.showNotification(title, { body, tag, renotify: true, icon: "/icon-192.png", badge: "/badge-96.png", data: { url, isStory } })
     )
   );
 });
 
 self.addEventListener("notificationclick", (event) => {
   event.notification.close();
-  const { tag, data } = event.notification;
+  const { data } = event.notification;
   event.waitUntil(
     Promise.all([
       self.clients.openWindow(data?.url ?? "/notifications"),
-      tag === "stories" ? post("/alerts/opened").catch(() => {}) : null,
+      data?.isStory ? post("/alerts/opened").catch(() => {}) : null,
     ])
   );
 });
