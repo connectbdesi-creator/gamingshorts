@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CookieSettingsButton } from "@/components/analytics/cookie-settings-button";
 import { SiteLogo } from "@/components/layout/site-logo";
 import { SITE_OPERATOR } from "@/lib/legal";
 import { FOOTER_NAV } from "@/lib/nav";
@@ -30,9 +31,12 @@ export function SiteFooter() {
         </div>
       </div>
 
-      <p className="mx-auto w-full max-w-6xl border-t border-border px-4 py-5 text-xs text-foreground-subtle">
-        © {new Date().getFullYear()} {SITE_OPERATOR}. All rights reserved. Game names and pictures belong to their owners.
-      </p>
+      <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-1 border-t border-border px-4 py-5 text-xs text-foreground-subtle">
+        <p>
+          © {new Date().getFullYear()} {SITE_OPERATOR}. All rights reserved. Game names and pictures belong to their owners.
+        </p>
+        <CookieSettingsButton />
+      </div>
     </footer>
   );
 }

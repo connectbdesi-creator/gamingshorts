@@ -58,7 +58,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       {/* Most story pictures come from here. */}
       <link rel="preconnect" href="https://media.rawg.io" />
       <body className="min-h-full flex flex-col bg-background text-foreground">
-        <GoogleAnalytics />
         <JsonLd data={siteSchema(SITE_DESCRIPTION)} />
         <ThemeProvider
           attribute="class"
@@ -70,6 +69,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <SiteFooter />
           <InstallPrompt />
           <AlertSync />
+          <GoogleAnalytics />
         </ThemeProvider>
       </body>
     </html>
