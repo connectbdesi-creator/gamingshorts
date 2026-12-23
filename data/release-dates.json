@@ -1249,7 +1249,7 @@
   },
   {
     "game": "The Simpsons: Hit & Run",
-    "window": "2027",
+    "window": "summer 2027",
     "platforms": [
       "PC",
       "PlayStation 5",
@@ -1262,8 +1262,8 @@
       "credit_url": "https://store.steampowered.com/app/4231510/"
     },
     "source": {
-      "name": "Nintendo Life",
-      "url": "https://www.nintendolife.com/guides/nintendo-switch-2-all-confirmed-games-and-release-dates"
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4231510/"
     }
   },
   {
@@ -1533,6 +1533,99 @@
     "source": {
       "name": "Game Informer",
       "url": "https://gameinformer.com/2027"
+    }
+  },
+  {
+    "game": "Silver Palace",
+    "released": "2026-12-14",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "iOS",
+      "Android"
+    ],
+    "source": {
+      "name": "RPG Site",
+      "url": "https://www.rpgsite.net/news/21683-fantasy-adventure-action-rpg-silver-palace-launches-on-december-14"
+    }
+  },
+  {
+    "game": "Hollow Knight: Silksong",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch",
+      "macOS",
+      "Linux"
+    ],
+    "source": {
+      "name": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced"
+    }
+  },
+  {
+    "game": "Sonic Racing: CrossWorlds",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch"
+    ],
+    "source": {
+      "name": "Gematsu",
+      "url": "https://www.gematsu.com/2025/06/sonic-racing-crossworlds-adds-switch-2-version-launches-september-25"
+    }
+  },
+  {
+    "game": "Divinity: Original Sin 2",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch",
+      "iOS"
+    ],
+    "source": {
+      "name": "Game Informer",
+      "url": "https://gameinformer.com/2025/12/15/divinity-original-sin-2-surprise-launches-on-ps5-xbox-series-xs-and-switch-2-today"
+    }
+  },
+  {
+    "game": "Story of Seasons: Grand Bazaar",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2",
+      "Nintendo Switch"
+    ],
+    "source": {
+      "name": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/story-of-seasons-grand-bazaar-shipments-and-digital-sales-top-one-million"
+    }
+  },
+  {
+    "game": "Wuthering Waves",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "iOS",
+      "Android"
+    ],
+    "source": {
+      "name": "Gematsu",
+      "url": "https://gematsu.com/2026/12/wuthering-waves-version-4-0-update-embers-of-the-everbright-launches-december-22"
     }
   }
 ]

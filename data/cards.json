@@ -862,7 +862,10 @@
     "summary": "Capcom’s Echoes of Spencer expansion for Resident Evil Requiem launches March 19, 2027, alongside an Anniversary Edition of the game. You play as Canine, a member of the Hound Wolf Squad, in a story set between Village and Requiem. Preorders are open. Capcom says Requiem has sold more than 8 million copies.",
     "category": "upcoming",
     "platform_tags": [
-      "playstation"
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
     ],
     "sources": [
       {
@@ -881,7 +884,7 @@
     "game": "resident-evil-requiem",
     "game_label": "Resident Evil Requiem",
     "checked": true,
-    "updated_at": "2026-12-23T09:24:57.461Z"
+    "updated_at": "2026-12-23T11:26:52.088Z"
   },
   {
     "id": "99cde3dd634b",
@@ -1320,6 +1323,7 @@
     "platform_tags": [
       "pc",
       "playstation",
+      "xbox",
       "mobile"
     ],
     "sources": [
@@ -1339,7 +1343,7 @@
     "game": "wuthering-waves",
     "game_label": "Wuthering Waves",
     "checked": true,
-    "updated_at": "2026-12-23T09:24:57.461Z"
+    "updated_at": "2026-12-23T11:26:52.088Z"
   },
   {
     "id": "f6f369623f81",
@@ -1505,7 +1509,12 @@
     "headline": "Turok: Origins boss sets modest hopes for the 2027 shooter",
     "summary": "Saber Interactive chief Matt Karch says he doesn’t expect Turok: Origins to be a huge hit, but thinks it’s really good. He also highlighted its Friend’s Pass, which lets people you invite play without buying the game. The co-op dinosaur shooter is due in spring 2027 on PC, PS5, Xbox Series X|S and Switch 2.",
     "category": "upcoming",
-    "platform_tags": [],
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
     "sources": [
       {
         "name": "Kotaku",
@@ -1528,7 +1537,7 @@
       "credit": "Saber Interactive, via Steam",
       "credit_url": "https://store.steampowered.com/app/1967610/"
     },
-    "updated_at": "2026-12-23T09:24:57.461Z"
+    "updated_at": "2026-12-23T11:26:52.088Z"
   },
   {
     "id": "dd92f7187311",
@@ -1781,10 +1790,13 @@
     "id": "25906a74c0ee",
     "slug": "tagah-joins-avatar-legends-the-fighting-game",
     "headline": "Tagah joins Avatar Legends: The Fighting Game",
-    "summary": "Patch 5.0 for Avatar Legends: The Fighting Game adds Tagah, from the film Avatar Aang: The Last Airbender, as a playable fighter on PS5. He’s free to claim until December 27. The update also brings a Jharana Temple stage and new support characters.",
+    "summary": "Patch 5.0 for Avatar Legends: The Fighting Game adds Tagah, from the film Avatar Aang: The Last Airbender, as a playable fighter. He’s free to claim until December 27. The update also brings a Jharana Temple stage and new support characters.",
     "category": "patches",
     "platform_tags": [
-      "playstation"
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
     ],
     "sources": [
       {
@@ -1808,7 +1820,7 @@
       "credit": "Paramount Games, via Steam",
       "credit_url": "https://store.steampowered.com/app/2424420/"
     },
-    "updated_at": "2026-12-23T09:24:57.461Z"
+    "updated_at": "2026-12-23T11:27:33.672Z"
   },
   {
     "id": "afbfed92ebca",
