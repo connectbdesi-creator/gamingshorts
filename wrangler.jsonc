@@ -25,5 +25,5 @@
     }
   ],
   // From Google Cloud > Credentials > OAuth client. Public, not a secret. Empty: signing in is off.
-  "vars": { "GOOGLE_CLIENT_ID": "" }
+  "vars": { "GOOGLE_CLIENT_ID": "429024260614-q5eftsesdojrees9kqii8naq8lirdla3.apps.googleusercontent.com" }
 }
