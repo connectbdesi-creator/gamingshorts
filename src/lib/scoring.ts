@@ -1,8 +1,10 @@
 import type { Card } from "@/types/card";
 
 /**
- * Importance score behind /trending: how established the reporting outlet is,
- * how recent the story is, and how much hype the ingestion model gave it.
+ * Importance score behind /trending and the brief: how established the
+ * reporting outlets are, how many there are, and how recent the story is.
+ * hype_signal is left out: only a few early stories have one, so it kept them
+ * above newer news.
  */
 
 // Established outlets with dedicated editorial desks and/or official
@@ -58,17 +60,12 @@ function recencyScore(card: Card, now: number): number {
   return Math.pow(0.5, ageHours / RECENCY_HALF_LIFE_HOURS);
 }
 
-function hypeScore(card: Card): number {
-  return (card.hype_signal ?? 0) / 100;
-}
-
-const WEIGHTS = { sourceQuality: 0.2, recency: 0.45, hype: 0.35 };
+const WEIGHTS = { sourceQuality: 0.3, recency: 0.7 };
 
 function importance(card: Card, now: number): number {
   return (
     sourceQualityScore(card) * WEIGHTS.sourceQuality +
-    recencyScore(card, now) * WEIGHTS.recency +
-    hypeScore(card) * WEIGHTS.hype
+    recencyScore(card, now) * WEIGHTS.recency
   );
 }
 
