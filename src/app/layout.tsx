@@ -79,9 +79,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           defaultTheme="system"
           enableSystem
         >
-          <p className="bg-foreground px-4 py-2 text-center text-xs text-background">
-            Private preview. Members and comments are samples, and what you change stays in this tab.
-          </p>
           <SiteHeader />
           <main className="flex flex-1 flex-col">{children}</main>
           <SiteFooter />

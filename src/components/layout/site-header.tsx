@@ -10,6 +10,9 @@ import { PLATFORM_NAV } from "@/lib/nav";
 export function SiteHeader() {
   return (
     <HeaderHeightObserver>
+          <p className="bg-foreground px-4 py-2 text-center text-xs text-background">
+            Private preview. Members and comments are samples, and what you change stays in this tab.
+          </p>
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
         <SiteLogo />
 

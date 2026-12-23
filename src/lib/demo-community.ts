@@ -12,7 +12,7 @@ const ME = 1;
 const AI = 6;
 const KEY = "demo-community-2";
 const titles = new Map(cards.map((c) => [c.slug, c.headline]));
-const pageTitle = (page: string) => (page.startsWith("/game/") ? games.get(page.slice(6)) : titles.get(page.slice(6))) ?? "";
+const pageTitle = (page: string) => (page === "/game/stranger-than-heaven" ? "Stranger Than Heaven" : page.startsWith("/game/") ? games.get(page.slice(6)) : titles.get(page.slice(6))) ?? "";
 const games = new Map(cards.filter((c) => c.game).map((c) => [c.game!, c.game_label!]));
 const hoursAgo = (h: number) => new Date(Date.now() - h * 3_600_000).toISOString();
 const follow = (...slugs: string[]): FollowedGame[] => slugs.filter((s) => games.has(s)).map((slug) => ({ slug, label: games.get(slug)! }));
