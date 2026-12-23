@@ -22,7 +22,8 @@ async function main() {
   for (const { name, ok, note } of results) console.log(`${ok ? "ok    " : "FAILED"} ${name}: ${note}`);
   const failed = results.filter((r) => !r.ok).length;
   console.log(`${results.length - failed} of ${results.length} feeds work.`);
-  if (failed > 0) process.exit(1);
+  // Some feeds keep their connection open, which would hold the process.
+  process.exit(failed > 0 ? 1 : 0);
 }
 
 main();
