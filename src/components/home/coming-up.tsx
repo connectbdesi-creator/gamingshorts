@@ -14,7 +14,7 @@ export function ComingUp({ limit }: { limit: number }) {
     <section aria-labelledby="coming-up">
       <div className="flex items-baseline justify-between gap-3">
         <h2 id="coming-up" className="headline text-2xl text-foreground">Coming up</h2>
-        <Link href="/release-calendar" className="text-sm font-semibold text-accent hover:text-accent-hover">
+        <Link href="/release-calendar" className="py-1 text-sm font-semibold text-accent hover:text-accent-hover">
           All release dates
         </Link>
       </div>

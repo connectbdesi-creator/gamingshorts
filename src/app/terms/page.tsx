@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { CONTACT_EMAIL, LEGAL_LAST_UPDATED, SITE_OPERATOR } from "@/lib/legal";
-import { pageAlternates } from "@/lib/site";
+import { JsonLd } from "@/components/seo/json-ld";
+import { pageSchema } from "@/lib/schema";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Terms & Conditions",
-  description: `The terms that govern use of ${SITE_OPERATOR}.`,
-  alternates: pageAlternates("/terms"),
-};
+const TITLE = "Terms & Conditions";
+const DESCRIPTION = `The terms for reading ${SITE_OPERATOR}, joining its community and using its summaries.`;
+
+export const metadata: Metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, pathname: "/terms" });
 
 function Section({
   title,
@@ -28,6 +29,7 @@ function Section({
 export default function TermsPage() {
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-10">
+      <JsonLd data={pageSchema({ name: TITLE, description: DESCRIPTION, pathname: "/terms" })} />
       <h1 className="mb-2 text-2xl font-bold text-foreground">
         Terms &amp; Conditions
       </h1>

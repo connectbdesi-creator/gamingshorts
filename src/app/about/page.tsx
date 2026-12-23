@@ -1,17 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { RSS_SOURCES } from "../../../scripts/ingest/sources";
 import { CONTACT_EMAIL, SITE_OPERATOR } from "@/lib/legal";
-import { pageAlternates } from "@/lib/site";
+import { JsonLd } from "@/components/seo/json-ld";
+import { pageSchema } from "@/lib/schema";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "About Us",
-  description: `What ${SITE_OPERATOR} covers, how stories are written and checked, and how to reach us.`,
-  alternates: pageAlternates("/about"),
-};
+const TITLE = "About Us";
+const DESCRIPTION = `What ${SITE_OPERATOR} covers, which outlets our news comes from, how stories are written and checked, and how to reach us.`;
+
+export const metadata: Metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, pathname: "/about" });
 
 export default function AboutPage() {
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-10">
+      <JsonLd data={pageSchema({ type: "AboutPage", name: TITLE, description: DESCRIPTION, pathname: "/about" })} />
       <h1 className="mb-6 text-2xl font-bold text-foreground">About {SITE_OPERATOR}</h1>
 
       <div className="flex flex-col gap-5 text-sm leading-relaxed text-foreground-muted">
@@ -35,7 +38,7 @@ export default function AboutPage() {
           filter down to what you actually play.
         </p>
 
-        <h2 className="mt-2 text-lg font-semibold text-foreground">
+        <h2 id="how-it-works" className="mt-2 scroll-mt-28 text-lg font-semibold text-foreground">
           How it works
         </h2>
         <p>
@@ -44,6 +47,25 @@ export default function AboutPage() {
           and decides whether to publish it. People run the site and handle corrections, but they
           do not read every story first. A few older summaries were never reviewed. They carry a
           note saying so.
+        </p>
+
+        <h2 className="mt-2 text-lg font-semibold text-foreground">
+          Where the news comes from
+        </h2>
+        <p>
+          We follow {RSS_SOURCES.length} outlets and official channels:{" "}
+          {new Intl.ListFormat("en-US").format(RSS_SOURCES.map((s) => s.name))}. Every story names the ones it is based on.
+        </p>
+
+        <h2 id="corrections" className="mt-2 scroll-mt-28 text-lg font-semibold text-foreground">
+          Corrections
+        </h2>
+        <p>
+          When a story turns out to be wrong, we fix it on the same page. If you spot a mistake, tell us through{" "}
+          <Link href="/contact" className="font-medium text-accent hover:text-accent-hover">
+            Contact Us
+          </Link>{" "}
+          with a link to the story.
         </p>
 
         <h2 className="mt-2 text-lg font-semibold text-foreground">
@@ -83,7 +105,7 @@ export default function AboutPage() {
           Get in touch
         </h2>
         <p>
-          Questions, corrections, or takedown requests — see{" "}
+          Questions, corrections, or takedown requests: see{" "}
           <Link href="/contact" className="font-medium text-accent hover:text-accent-hover">
             Contact Us
           </Link>{" "}

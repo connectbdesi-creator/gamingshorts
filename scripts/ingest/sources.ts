@@ -27,7 +27,6 @@ export const RSS_SOURCES: RssSource[] = [
   { name: "Eurogamer", url: "https://www.eurogamer.net/feed" },
   { name: "PC Gamer", url: "https://www.pcgamer.com/rss/" },
   { name: "Rock Paper Shotgun", url: "https://www.rockpapershotgun.com/feed" },
-  { name: "VG247", url: "https://www.vg247.com/feed" },
   { name: "GamesRadar+", url: "https://www.gamesradar.com/feeds.xml" },
   { name: "VGC", url: "https://www.videogameschronicle.com/feed/" },
   { name: "Game Rant", url: "https://gamerant.com/feed/" },
@@ -36,7 +35,6 @@ export const RSS_SOURCES: RssSource[] = [
   { name: "Game Informer", url: "https://gameinformer.com/news.xml" },
   { name: "Destructoid", url: "https://www.destructoid.com/feed/" },
   { name: "Shacknews", url: "https://www.shacknews.com/feed/rss" },
-  { name: "TechRaptor", url: "https://techraptor.net/rss.xml" },
   { name: "DualShockers", url: "https://www.dualshockers.com/feed/" },
 
   // Platform-specific
@@ -55,9 +53,7 @@ export const RSS_SOURCES: RssSource[] = [
 
   // Esports
   { name: "Esports Insider", url: "https://esportsinsider.com/feed", defaultCategory: "esports" },
-  { name: "Dot Esports", url: "https://dotesports.com/feed", defaultCategory: "esports" },
   { name: "Dexerto", url: "https://www.dexerto.com/feed/" },
-  { name: "HLTV", url: "https://www.hltv.org/rss/news", defaultCategory: "esports" },
 
   // Official sources
   { name: "PlayStation Blog", url: "https://blog.playstation.com/feed/" },

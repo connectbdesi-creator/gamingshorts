@@ -7,7 +7,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { CATEGORIES, getCategory } from "@/lib/categories";
 import { getAllCards, LIST_LIMIT } from "@/lib/cards";
 import { indexWhenReviewed, listPageSchema } from "@/lib/schema";
-import { pageAlternates } from "@/lib/site";
+import { pageMetadata } from "@/lib/site";
 
 type Props = { params: Promise<{ category: string }> };
 
@@ -21,10 +21,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!info) return {};
 
   return {
-    title: info.label,
-    description: info.description,
+    ...pageMetadata({ title: info.title, description: info.description, pathname: `/category/${category}` }),
     ...indexWhenReviewed(getAllCards().filter((c) => c.category === category)),
-    alternates: pageAlternates(`/category/${category}`),
   };
 }
 
@@ -37,8 +35,8 @@ export default async function CategoryPage({ params }: Props) {
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 py-6">
-      <JsonLd data={listPageSchema(info.label, info.description, `/category/${category}`, cards)} />
-      <h1 className="headline text-4xl text-foreground">{info.label}</h1>
+      <JsonLd data={listPageSchema(info.title, info.description, `/category/${category}`, cards)} />
+      <h1 className="headline text-4xl text-foreground">{info.title}</h1>
       <p className="mb-5 mt-2 max-w-2xl text-foreground-muted">{info.description}</p>
       {cards.length > 0 ? <FilterableCardGrid cards={cards} /> : <NoStories label={info.shortLabel.toLowerCase()} />}
       {category === "upcoming" && (

@@ -193,7 +193,7 @@ test("followed games show on the profile, real ones only", async () => {
 test("names are unique and staff names are reserved", async () => {
   const ann = await addMember("Ann");
   await addMember("Bob");
-  for (const name of ["bob", "Admin", "G a m i n g Shorts", "x", "<b>hi</b>", "free.com"]) {
+  for (const name of ["bob", "Admin", "G a m e r s HUD", "x", "<b>hi</b>", "free.com"]) {
     assert.notEqual((await call("/me", ann, { name, bio: "", platforms: [] })).status, 200, name);
   }
   assert.equal((await call("/me", ann, { name: "Ann", bio: "see my.shop", platforms: [] })).status, 400);
@@ -361,7 +361,7 @@ test("the AI moderator may answer only day-old comments without a reply, and is 
   const replies = (await comments()).filter((c) => c.parentId === lonely.id);
   assert.deepEqual(replies.map((c) => [c.author.name, c.author.ai]), [["GamersHUD AI", true]]);
   assert.equal((await call<{ me: Me }>("/me", ann)).data.me.unread, 2);
-  assert.equal((await call("/me", bob, { name: "Gaming Shorts A.I", bio: "", platforms: [] })).status, 400);
+  assert.equal((await call("/me", bob, { name: "Gamers HUD A.I", bio: "", platforms: [] })).status, 400);
 });
 
 test("only a valid Google token for this site is accepted", async () => {

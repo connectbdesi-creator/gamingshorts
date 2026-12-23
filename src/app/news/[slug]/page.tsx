@@ -1,5 +1,6 @@
 import { ExternalLink } from "lucide-react";
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CardGrid } from "@/components/cards/card-grid";
 import { PlatformChip } from "@/components/cards/platform-chip";
@@ -18,10 +19,11 @@ import { ArticleReaderLauncher } from "@/components/reader/article-reader-launch
 import { JsonLd } from "@/components/seo/json-ld";
 import { ShareButtons } from "@/components/share/share-buttons";
 import { getCategory } from "@/lib/categories";
-import { getAllCards, getCard, getRelatedCards } from "@/lib/cards";
+import { getAllCards, getCard, getRelatedCards, getStoryPicture } from "@/lib/cards";
 import { formatDate } from "@/lib/format";
-import { breadcrumbs, PUBLISHER } from "@/lib/schema";
-import { getSiteUrl, pageAlternates } from "@/lib/site";
+import { breadcrumbs, gameId, PUBLISHER } from "@/lib/schema";
+import { DEFAULT_SHARE_IMAGE, getSiteUrl, pageAlternates, SITE_NAME } from "@/lib/site";
+import { countWords } from "@/types/card";
 
 const READER_LENGTH = 12;
 const RELATED_SHOWN = 3;
@@ -38,7 +40,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!card) return {};
 
   const url = `${getSiteUrl()}/news/${card.slug}`;
-  const image = `/og/${card.category}.png`;
+  // The branded card follows in case an app cannot load the picture.
+  const images = [getStoryPicture(card)?.url, DEFAULT_SHARE_IMAGE].filter((image) => image !== undefined);
 
   return {
     // Search results cut titles at about 60 characters, so the site's name goes only where it fits.
@@ -51,14 +54,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: card.headline,
       description: card.summary,
       url,
-      images: [{ url: image, width: 1200, height: 630 }],
+      siteName: SITE_NAME,
+      section: getCategory(card.category)?.label,
+      images,
       publishedTime: card.published_at,
     },
     twitter: {
       card: "summary_large_image",
       title: card.headline,
       description: card.summary,
-      images: [image],
+      images: images.slice(0, 1),
     },
   };
 }
@@ -72,14 +77,22 @@ export default async function NewsCardPage({ params }: Props) {
   const related = getRelatedCards(card, READER_LENGTH);
   const url = `${getSiteUrl()}/news/${card.slug}`;
 
+  const picture = getStoryPicture(card);
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "NewsArticle",
+        "@id": `${url}#article`,
+        url,
         headline: card.headline,
         description: card.summary,
-        image: [`${getSiteUrl()}/og/${card.category}.png`],
+        articleBody: card.summary,
+        wordCount: countWords(card.summary),
+        image: picture
+          ? { "@type": "ImageObject", url: picture.url, creditText: picture.credit }
+          : `${getSiteUrl()}${DEFAULT_SHARE_IMAGE}`,
         datePublished: card.published_at,
         dateModified: card.published_at,
         articleSection: categoryInfo?.label ?? card.category,
@@ -87,8 +100,19 @@ export default async function NewsCardPage({ params }: Props) {
           .filter(Boolean)
           .join(", "),
         isBasedOn: card.sources.map((s) => s.url),
-        citation: card.sources.map((s) => s.url),
-        ...(card.game_label ? { about: { "@type": "VideoGame", name: card.game_label } } : {}),
+        citation: card.sources.map((s) => ({ "@type": "NewsArticle", url: s.url, publisher: { "@type": "Organization", name: s.name } })),
+        ...(card.game && card.game_label
+          ? {
+              about: {
+                "@type": "VideoGame",
+                "@id": gameId(card.game),
+                name: card.game_label,
+                url: `${getSiteUrl()}/game/${card.game}`,
+              },
+            }
+          : {}),
+        // What a voice assistant should read out.
+        speakable: { "@type": "SpeakableSpecification", cssSelector: ["#headline", "#summary"] },
         inLanguage: "en-US",
         isAccessibleForFree: true,
         author: PUBLISHER,
@@ -106,16 +130,24 @@ export default async function NewsCardPage({ params }: Props) {
     <div className="mx-auto w-full max-w-6xl px-4 py-8">
       <JsonLd data={jsonLd} />
 
+      <nav aria-label="Breadcrumb" className="mb-3 flex gap-2 text-sm text-foreground-subtle">
+        <Link href="/" className="py-1 hover:text-accent">Home</Link>
+        <span aria-hidden className="py-1">/</span>
+        <Link href={`/category/${card.category}`} className="py-1 hover:text-accent">
+          {categoryInfo?.label ?? card.category}
+        </Link>
+      </nav>
+
       <article className="grid items-start gap-6 lg:grid-cols-[1fr_1.1fr] lg:gap-10">
         <div>
-          <StoryArt card={card} size="lg" className="aspect-[16/9] w-full rounded-card lg:aspect-[4/3]" />
+          <StoryArt card={card} size="lg" alt={card.game_label ?? card.headline} priority className="aspect-[16/9] w-full rounded-card lg:aspect-[4/3]" />
           <PictureCredit card={card} className="mt-2" />
         </div>
 
         <div>
           <StoryMeta card={card} />
-          <h1 className="headline mt-2 text-3xl text-foreground sm:text-4xl">{card.headline}</h1>
-          <p className="mt-4 text-lg leading-relaxed text-foreground">{card.summary}</p>
+          <h1 id="headline" className="headline mt-2 text-3xl text-foreground sm:text-4xl">{card.headline}</h1>
+          <p id="summary" className="mt-4 text-lg leading-relaxed text-foreground">{card.summary}</p>
 
           <p className="mt-3 text-sm text-foreground-subtle">
             Published <time dateTime={card.published_at}>{formatDate(card.published_at)}</time>

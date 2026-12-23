@@ -34,15 +34,19 @@ function hash(text: string): number {
 /**
  * A story's picture: its own credited picture, or the game's from RAWG, over
  * artwork of ours that shows only if the picture fails to load. News outlets'
- * photos are never used. Decorative: the headline sits beside it.
+ * photos are never used. Decorative beside a headline; `alt` describes it where it is the page's main picture.
  */
 export function StoryArt({
   card,
   size = "md",
+  alt = "",
+  priority,
   className,
 }: {
   card: Pick<Card, "id" | "category" | "game" | "game_label" | "game_image" | "image">;
   size?: "md" | "lg";
+  alt?: string;
+  priority?: boolean;
   className?: string;
 }) {
   const category = getCategory(card.category);
@@ -58,7 +62,7 @@ export function StoryArt({
 
   return (
     <div
-      aria-hidden
+      aria-hidden={alt === "" || undefined}
       className={cn("@container relative overflow-hidden", className)}
       style={
         {
@@ -81,7 +85,7 @@ export function StoryArt({
       >
         {title}
       </span>
-      {picture && <RemoteImage src={picture} alt="" />}
+      {picture && <RemoteImage src={picture} alt={alt} priority={priority} />}
     </div>
   );
 }

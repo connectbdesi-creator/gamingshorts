@@ -30,15 +30,14 @@ ${PLATFORM_NAV.map((p) => `- [${p.label} news](${base}${p.href})`).join("\n")}
 
 ${getCheckedCards()
   .slice(0, LATEST)
-  .map(
-    (c) =>
-      `- [${c.headline}](${base}/news/${c.slug}): ${c.category === "leaks" ? "Unconfirmed. " : ""}${c.summary} (${formatSourceNames(c.sources)}, ${formatDate(c.published_at)})`
-  )
+  .map((c) => `- [${c.headline}](${base}/news/${c.slug}): ${c.category === "leaks" ? "Unconfirmed. " : ""}${c.summary} (${formatSourceNames(c.sources)}, ${formatDate(c.published_at)})`)
   .join("\n")}
 
 ## Optional
 
 - [About](${base}/about): how stories are written and checked
+- [Every story and release date in one file](${base}/llms-full.txt)
+- [Community](${base}/community): readers' comments and reviews
 - [RSS feed](${base}/feed.xml)
 - [Sitemap](${base}/sitemap.xml)
 `;

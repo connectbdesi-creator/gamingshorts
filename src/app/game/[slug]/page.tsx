@@ -13,9 +13,10 @@ import { ComingUp } from "@/components/home/coming-up";
 import { JsonLd } from "@/components/seo/json-ld";
 import { getAllCards, LIST_LIMIT } from "@/lib/cards";
 import { getGameInfo, getUpcomingGames, hasPlaceholderDate, isRatable } from "@/lib/game-info";
+import { getGameQuestions, type GameQuestion } from "@/lib/game-questions";
 import { getGameIndex } from "@/lib/games";
-import { breadcrumbs } from "@/lib/schema";
-import { getSiteUrl, pageAlternates } from "@/lib/site";
+import { gameId, listPageSchema } from "@/lib/schema";
+import { getSiteUrl, pageMetadata } from "@/lib/site";
 import { RATABLE_META } from "@/types/community";
 
 /** Longer names leave no room for more in a search result's title. */
@@ -36,7 +37,16 @@ function getGamePage(slug: string) {
   const cards = getAllCards().filter((c) => c.game === slug);
   const info = getGameInfo(slug);
   const label = cards[0]?.game_label ?? info?.name;
-  return label ? { label, cards, info, ratable: isRatable(slug, cards) } : null;
+  return label ? { label, cards, info, ratable: isRatable(slug, cards), questions: info ? getGameQuestions(label, info) : [] } : null;
+}
+
+/** Opens with the release date, the thing most people search for. */
+function describe(label: string, questions: GameQuestion[]): string {
+  return [...questions.slice(0, 2).map((q) => q.answer), `The latest ${label} news, leaks and updates in 60 words or fewer, each linked to the original report.`].join(" ");
+}
+
+function organizations(names: string[]) {
+  return names.length > 0 ? names.map((name) => ({ "@type": "Organization", name })) : undefined;
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -44,16 +54,20 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const game = getGamePage(slug);
   if (!game) return {};
 
-  const description = `${game.label} news in 60 words or fewer, plus release date and platforms.`;
+  const description = describe(game.label, game.questions);
 
   return {
-    title: game.info?.released && game.label.length <= MAX_NAME_WITH_DATE ? `${game.label} News and Release Date` : `${game.label} News`,
-    description,
+    ...pageMetadata({
+      title:
+        game.info?.released && game.label.length <= MAX_NAME_WITH_DATE
+          ? `${game.label} Release Date and News`
+          : `${game.label} News`,
+      description,
+      pathname: `/game/${slug}`,
+    }),
     // Nothing for a searcher until a reviewed story exists.
     ...(game.cards.some((c) => c.checked) ? {} : { robots: { index: false } }),
-    alternates: pageAlternates(`/game/${slug}`),
     ...(game.ratable ? { other: { [RATABLE_META]: "yes" } } : {}),
-    openGraph: { type: "website", title: game.label, description, images: ["/opengraph-image.png"] },
   };
 }
 
@@ -62,39 +76,41 @@ export default async function GamePage({ params }: Props) {
   const game = getGamePage(slug);
   if (!game) notFound();
 
-  const { cards, info, ratable } = game;
+  const { cards, info, ratable, questions } = game;
   const page = `/game/${slug}`;
   const url = `${getSiteUrl()}${page}`;
 
+  const listing = listPageSchema(`${game.label} news`, describe(game.label, questions), page, cards);
   const jsonLd = {
-    "@context": "https://schema.org",
+    ...listing,
     "@graph": [
-      {
-        "@type": "CollectionPage",
-        name: `${game.label} news`,
-        description: `${game.label} news in 60 words or fewer.`,
-        url,
-        ...(info?.background_image ? { image: info.background_image } : {}),
-      },
-      breadcrumbs([{ name: game.label, pathname: `/game/${slug}` }]),
+      ...listing["@graph"],
       ...(info
         ? [
             {
               "@type": "VideoGame",
+              "@id": gameId(slug),
+              url,
               name: info.name,
               description: info.description ?? undefined,
               image: info.background_image ?? undefined,
               datePublished: info.released && !hasPlaceholderDate(info.released) ? info.released : undefined,
               genre: info.genres.length > 0 ? info.genres : undefined,
-              publisher: info.publishers.map((name) => ({
-                "@type": "Organization",
-                name,
-              })),
-              author: info.developers.map((name) => ({
-                "@type": "Organization",
-                name,
-              })),
+              publisher: organizations(info.publishers),
+              author: organizations(info.developers),
               gamePlatform: info.platforms.length > 0 ? info.platforms : undefined,
+            },
+          ]
+        : []),
+      ...(questions.length > 0
+        ? [
+            {
+              "@type": "FAQPage",
+              mainEntity: questions.map((q) => ({
+                "@type": "Question",
+                name: q.question,
+                acceptedAnswer: { "@type": "Answer", text: q.answer },
+              })),
             },
           ]
         : []),
@@ -108,6 +124,7 @@ export default async function GamePage({ params }: Props) {
       <div className="mb-5 flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="headline text-4xl text-foreground">{game.label}</h1>
+          {questions.length > 0 && <p className="mt-2 max-w-2xl text-lg text-foreground-muted">{questions[0].answer}</p>}
           <PageActions page={page} className="mt-1" />
         </div>
         <FollowButton game={{ slug, label: game.label }} />
@@ -145,7 +162,7 @@ export default async function GamePage({ params }: Props) {
         </div>
 
         <aside className="mt-14 flex flex-col gap-12 lg:mt-0">
-          {info && <GameQuestions name={game.label} info={info} />}
+          <GameQuestions name={game.label} questions={questions} />
           <ComingUp limit={6} />
         </aside>
       </div>

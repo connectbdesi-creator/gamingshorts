@@ -8,7 +8,7 @@ export function StoryList({ cards }: { cards: Card[] }) {
   return (
     <ul className="flex flex-col divide-y divide-border">
       {cards.map((card) => (
-        <li key={card.id} className="flex items-baseline gap-4 py-2.5 text-sm">
+        <li key={card.id} className="flex items-baseline gap-4 py-1.5 text-sm">
           <time dateTime={card.published_at} className="w-14 shrink-0 text-foreground-subtle">
             {new Date(card.published_at).toLocaleDateString("en-US", {
               day: "numeric",
@@ -16,7 +16,7 @@ export function StoryList({ cards }: { cards: Card[] }) {
               timeZone: "UTC",
             })}
           </time>
-          <Link href={`/news/${card.slug}`} prefetch={false} className="text-foreground hover:text-accent">
+          <Link href={`/news/${card.slug}`} prefetch={false} className="py-1 text-foreground hover:text-accent">
             {card.headline}
           </Link>
         </li>

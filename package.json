@@ -10,6 +10,7 @@
     "typecheck": "tsc && tsc -p worker",
     "test": "tsx --test scripts/ingest/ingest.test.ts worker/community.test.ts",
     "ingest": "tsx scripts/ingest/run.ts",
+    "indexnow": "tsx scripts/indexnow.ts",
     "feeds": "tsx scripts/ingest/check-feeds.ts",
     "review": "tsx scripts/review.ts"
   },

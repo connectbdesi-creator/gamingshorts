@@ -7,17 +7,14 @@ import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { JsonLd } from "@/components/seo/json-ld";
 import { ThemeProvider } from "@/components/theme/theme-provider";
-import { PUBLISHER } from "@/lib/schema";
-import { getSiteUrl, SITE_NAME, SITE_TAGLINE } from "@/lib/site";
+import { siteSchema } from "@/lib/schema";
+import { getSiteUrl, SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 
 const archivo = Archivo({
   variable: "--font-archivo",
   subsets: ["latin"],
   axes: ["wdth"],
 });
-
-const SITE_DESCRIPTION =
-  "Video game news, upcoming games, leaks, releases and reviews for every platform, in 60 words or fewer, each linked to the original report.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
@@ -50,20 +47,6 @@ export const viewport: Viewport = {
   ],
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      name: SITE_NAME,
-      url: getSiteUrl(),
-      description: SITE_DESCRIPTION,
-      inLanguage: "en",
-    },
-    { ...PUBLISHER, description: SITE_DESCRIPTION },
-  ],
-};
-
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -71,9 +54,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
       className={`${archivo.variable} h-full antialiased`}
     >
+      {/* Most story pictures come from here. */}
+      <link rel="preconnect" href="https://media.rawg.io" />
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <GoogleAnalytics />
-        <JsonLd data={jsonLd} />
+        <JsonLd data={siteSchema(SITE_DESCRIPTION)} />
         <ThemeProvider
           attribute="class"
           defaultTheme="system"

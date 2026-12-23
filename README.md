@@ -16,11 +16,20 @@ Video game news in 60 words or fewer, each story linked to the outlet that repor
 | `pnpm build` | Export the site to `out/` |
 | `pnpm preview` | Run the built site with the community API and a local database |
 | `pnpm lint`, `pnpm typecheck`, `pnpm test` | Checks |
+| `pnpm feeds` | Check that every news feed still works |
+| `pnpm indexnow` | After a deploy: tell Bing and others about new stories |
 | `pnpm ingest` | Collect and draft once |
 | `pnpm review` | List drafts waiting for review |
 | `pnpm review decisions.json` | Approve, reject or add stories (format in `scripts/review.ts`) |
 
-Settings are described in `.env.example`; all are optional except `NEXT_PUBLIC_SITE_URL` in production. The site's name is set in `src/lib/site.ts`.
+Settings are described in `.env.example`; all are optional. The site's name and address are set in `src/lib/site.ts`.
+
+## Search and AI assistants
+
+- `pageMetadata()` gives a page its title, description, address and share card. `src/lib/schema.ts` holds the structured data, and `/about` lists the news sources from `scripts/ingest/sources.ts`.
+- `/sitemap.xml`, `/news-sitemap.xml` (last 48 hours), `/feed.xml`, `/llms.txt` and `/llms-full.txt` are built from the reviewed stories.
+- Cloudflare can add its own robots.txt rules and block AI crawlers. Both must be off for gamershud.com, or assistants cannot quote the site.
+- Visits are counted by Cloudflare Web Analytics, which needs no cookies and no code here.
 
 ## Community
 

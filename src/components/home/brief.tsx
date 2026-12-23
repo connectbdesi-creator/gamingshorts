@@ -42,7 +42,7 @@ export function Brief({ cards, dateLabel }: { cards: Card[]; dateLabel: string }
       <div className="grid gap-6 lg:grid-cols-[1.6fr_1fr]">
         <article>
           <Link href={`/news/${lead.slug}`} prefetch={false} className="group block">
-            <StoryArt card={lead} size="lg" className="aspect-[16/9] w-full rounded-card" />
+            <StoryArt card={lead} size="lg" priority className="aspect-[16/9] w-full rounded-card" />
             <h2 className="headline mt-4 text-3xl text-foreground group-hover:text-accent sm:text-[2.75rem]">
               {lead.headline}
             </h2>
