@@ -55,7 +55,7 @@ export default function TermsPage() {
 
         <Section title="Content & attribution">
           <p>
-            Summaries are written in-house based on publicly available
+            Summaries are drafted with AI from publicly available
             reporting and are provided for informational purposes only. We
             make no guarantee of completeness, accuracy, or timeliness, and
             summaries may not capture every nuance of the original story —
@@ -67,7 +67,9 @@ export default function TermsPage() {
           <p>
             The {SITE_OPERATOR} name, design, and summary text are our own
             work. Reporting linked from this
-            site remains the property of their respective publishers.
+            site remains the property of their respective publishers. Game names and
+            pictures belong to the owners credited beside them. To have one removed,
+            write to us through the contact page.
           </p>
         </Section>
 
@@ -78,6 +80,9 @@ export default function TermsPage() {
             don&apos;t spam, impersonate others or share private details about anyone. Tips must be
             words and links only: no stolen files, leaked footage, or information you are legally
             bound to keep secret.
+          </p>
+          <p>
+            Rate only games you have played, and never in exchange for anything.
           </p>
           <p>
             You own what you post and allow us to show it on the site. A first comment, and any
