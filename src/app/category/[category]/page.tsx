@@ -6,7 +6,8 @@ import { ComingUp } from "@/components/home/coming-up";
 import { JsonLd } from "@/components/seo/json-ld";
 import { CATEGORIES, getCategory } from "@/lib/categories";
 import { getAllCards, LIST_LIMIT } from "@/lib/cards";
-import { indexWhenReviewed, listPageSchema } from "@/lib/schema";
+import { isListIndexable, NOINDEX } from "@/lib/indexing";
+import { listPageSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/site";
 
 type Props = { params: Promise<{ category: string }> };
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     ...pageMetadata({ title: info.title, description: info.description, pathname: `/category/${category}` }),
-    ...indexWhenReviewed(getAllCards().filter((c) => c.category === category)),
+    ...(isListIndexable(getAllCards().filter((c) => c.category === category)) ? {} : NOINDEX),
   };
 }
 

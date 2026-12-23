@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { LogOutButton } from "@/components/community/log-out-button";
 import { SignIn } from "@/components/community/sign-in";
 import { FIELD, PRIMARY_BUTTON, SECONDARY_BUTTON, TEXT_BUTTON } from "@/components/community/styles";
 import { FollowButton } from "@/components/games/follow-button";
@@ -103,15 +104,8 @@ function EditProfile({ me }: { me: Me }) {
         )}
       </section>
 
-      <div className="flex flex-wrap gap-x-6 gap-y-2 border-t border-border pt-4">
-        <button
-          type="button"
-          disabled={busy}
-          className={TEXT_BUTTON}
-          onClick={() => run(async () => { await api("/sign-out", {}); setMe(null); })}
-        >
-          Sign out
-        </button>
+      <div className="flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-border pt-4">
+        <LogOutButton />
         <button
           type="button"
           disabled={busy}

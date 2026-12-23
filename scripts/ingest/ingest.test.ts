@@ -4,6 +4,8 @@ import { findCopiedRun, isSameHeadline } from "./lib/copy-check";
 import { isClearlyNotGaming, isNotNews } from "./relevance";
 import { slugify } from "./slugify";
 import { gameLabel, gameSlug } from "@/lib/game-names";
+import { isStoryIndexable } from "@/lib/indexing";
+import type { Card } from "@/types/card";
 
 test("every spelling of a game leads to one page", () => {
   for (const name of ["GTA 6", "GTA VI", "Grand Theft Auto 6", "Grand Theft Auto VI"]) {
@@ -53,4 +55,12 @@ test("guides, shopping posts and rankings are not news", () => {
     "Silksong expansion announced for 2027",
   ])
     assert.equal(isNotNews(headline), false, headline);
+});
+
+test("only stories covered by two outlets are offered to search engines", () => {
+  const story = (names: string[], checked = true) =>
+    ({ checked, sources: names.map((name) => ({ name, url: "https://example.com" })) }) as Card;
+  assert.equal(isStoryIndexable(story(["Kotaku", "Gematsu"])), true);
+  assert.equal(isStoryIndexable(story(["Kotaku", "Kotaku"])), false);
+  assert.equal(isStoryIndexable(story(["Kotaku", "Gematsu"], false)), false);
 });

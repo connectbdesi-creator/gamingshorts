@@ -28,7 +28,7 @@ export function GET() {
         ...(c.platform_tags.length > 0
           ? [`- Platforms: ${c.platform_tags.map((p) => getPlatform(p)?.label ?? p).join(", ")}`]
           : []),
-        `- Reported by: ${c.sources.map((s) => `${s.name} (${s.url})`).join("; ")}`,
+        `- Reported by: ${c.sources.map((s) => `${s.name} (${s.url})${s.note ? `: ${s.note}` : ""}`).join("; ")}`,
       ].join("\n")
     );
   const releases = getUpcomingGames()

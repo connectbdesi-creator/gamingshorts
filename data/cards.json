@@ -9,11 +9,13 @@
     "sources": [
       {
         "name": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg"
+        "url": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg",
+        "note": "Quotes both executives on the decision and lists what the studio is working on now."
       },
       {
         "name": "PlatinumGames",
-        "url": "https://www.platinumgames.com/official-blog/article/14112"
+        "url": "https://www.platinumgames.com/official-blog/article/14112",
+        "note": "The studio’s own post, where the pause was first made public."
       }
     ],
     "published_at": "2026-12-23T08:22:27.554Z",
@@ -25,7 +27,8 @@
       "url": "https://www.platinumgames.com/official-blog/wp-content/uploads/sites/2/2026/12/DSC6415_s-1024x541.jpg",
       "credit": "PlatinumGames",
       "credit_url": "https://www.platinumgames.com/official-blog/article/14112"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "16a90cc4cc9f",
@@ -39,11 +42,18 @@
     "sources": [
       {
         "name": "Inven Global",
-        "url": "https://www.invenglobal.com/articles/30233/valve-will-not-approve-third-party-steam-demo-events-to-replace-cancelled-next-fest"
+        "url": "https://www.invenglobal.com/articles/30233/valve-will-not-approve-third-party-steam-demo-events-to-replace-cancelled-next-fest",
+        "note": "Explains Valve’s new conditions for events run by other organizers."
       },
       {
         "name": "Game Developer",
-        "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements"
+        "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+        "note": "Suggests AI-made games and clones are part of the overload, though Valve hasn’t said so."
+      },
+      {
+        "name": "Shacknews",
+        "url": "https://shacknews.com/article/151510/steam-next-fest-feb-2027-canceled",
+        "note": "Reported the original cancellation on November 30 and Valve’s three reasons for it."
       }
     ],
     "published_at": "2026-12-23T08:22:26.554Z",
@@ -55,13 +65,14 @@
       "url": "https://cdn.fastly.steamstatic.com/steamdeck/images/social_media_image.jpg",
       "credit": "Valve, Steam Deck",
       "credit_url": "https://www.steamdeck.com/en/press"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "35565a82c35d",
     "slug": "100-thieves-sweep-fnatic-to-win-the-sen-city-classic",
     "headline": "100 Thieves sweep Fnatic to win the SEN City Classic",
-    "summary": "100 Thieves won the SEN City Classic, a Valorant off-season event at Sentinels’ headquarters in Los Angeles, beating Fnatic in the final without dropping a map. Cryocells led the way on Lotus with 17 kills. Fnatic, whose new lineup is led in game by valyn, had knocked out hosts Sentinels in the semifinal.",
+    "summary": "100 Thieves won the SEN City Classic, a Valorant off-season event at Sentinels’ headquarters in Los Angeles, beating Fnatic 2-0 in the final. They took Lotus 13-5 and Corrode 13-10, and didn’t drop a map all event. Fnatic, whose new lineup is led in game by valyn, had knocked out hosts Sentinels in the semifinal.",
     "category": "esports",
     "platform_tags": [
       "pc"
@@ -69,14 +80,26 @@
     "sources": [
       {
         "name": "Esports Insider",
-        "url": "https://esportsinsider.com/2026/12/100-thieves-sweep-fnatic-in-sen-city-classic-final-ending-rebuilt-rosters-title-run"
+        "url": "https://esportsinsider.com/2026/12/100-thieves-sweep-fnatic-in-sen-city-classic-final-ending-rebuilt-rosters-title-run",
+        "note": "Follows both rebuilt and unchanged rosters, with player numbers from each map."
+      },
+      {
+        "name": "THESPIKE.GG",
+        "url": "https://www.thespike.gg/valorant/news/100-thieves-cap-flawless-sen-city-classic-2026-run-with-fnatic-sweep/9453",
+        "note": "Map scores and full player stats for the final."
+      },
+      {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/100-thieves-win-the-sen-city-classic-2026",
+        "note": "Traces each team’s route to the final, including the group stage."
       }
     ],
     "published_at": "2026-12-23T08:22:25.554Z",
     "hype_signal": null,
     "game": "valorant",
     "game_label": "Valorant",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "13e63a162f24",
@@ -93,14 +116,21 @@
     "sources": [
       {
         "name": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced"
+        "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+        "note": "Collects the announcement, teaser trailer and platforms."
+      },
+      {
+        "name": "Team Cherry",
+        "url": "https://www.teamcherry.com.au/blog/holiday2026",
+        "note": "The studio’s own announcement, which also covers a new Sea of Sorrow patch and the backer behind Sharpe."
       }
     ],
     "published_at": "2026-12-23T06:24:19.748Z",
     "hype_signal": null,
     "game": "hollow-knight-silksong",
     "game_label": "Hollow Knight: Silksong",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "53a53eceab71",
@@ -117,18 +147,21 @@
     "sources": [
       {
         "name": "FTC",
-        "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety"
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+        "note": "The regulator’s own announcement, with the full list of allegations."
       },
       {
         "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+        "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+        "note": "Carries Roblox’s response and earlier lawsuits from Texas and Louisiana."
       }
     ],
     "published_at": "2026-12-23T06:24:18.748Z",
     "hype_signal": null,
     "game": "roblox",
     "game_label": "Roblox",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "ead5c2f27b18",
@@ -143,7 +176,18 @@
     "sources": [
       {
         "name": "Pure Xbox",
-        "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage"
+        "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage",
+        "note": "Goes through the technology chief’s explanation."
+      },
+      {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2353777/xbox-outage-december-2026/",
+        "note": "Covered it as it happened, from the first alert at 5:30 a.m. ET, and recalls a bigger outage in July."
+      },
+      {
+        "name": "Windows Report",
+        "url": "https://windowsreport.com/xbox-cto-apologizes-for-todays-outage-and-explains-what-caused-it/",
+        "note": "Focuses on the apology and what Xbox plans to review."
       }
     ],
     "published_at": "2026-12-23T06:24:17.748Z",
@@ -155,7 +199,8 @@
       "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/2f8837f9-009d-45e1-9cdf-32dcc12beda1-654feff3d524e39703e7-1600x900.jpg",
       "credit": "Xbox Wire",
       "credit_url": "https://news.xbox.com/en-us/2026/12/07/xbox-sign-in-faster-simpler-apple-google/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "4591b17ab0a2",
@@ -172,7 +217,8 @@
     "sources": [
       {
         "name": "Game Rant",
-        "url": "https://gamerant.com/star-wars-kotor-remake-romance-options/"
+        "url": "https://gamerant.com/star-wars-kotor-remake-romance-options/",
+        "note": "Describes the claims in detail and how fans have reacted."
       }
     ],
     "published_at": "2026-12-23T06:24:16.748Z",
@@ -184,7 +230,8 @@
       "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/5-65016f383f63839cccae.jpg",
       "credit": "Saber Interactive, via Xbox Wire",
       "credit_url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "23b5b8d4e6e2",
@@ -199,14 +246,26 @@
     "sources": [
       {
         "name": "GAMINGbible",
-        "url": "https://www.gamingbible.com/news/gta-6-online-crossplay-playstation-xbox-leak-938751-20261221"
+        "url": "https://www.gamingbible.com/news/gta-6-online-crossplay-playstation-xbox-leak-938751-20261221",
+        "note": "Lists what the dataminer says is in the files."
+      },
+      {
+        "name": "Beebom",
+        "url": "https://beebom.com/gta-6-online-leak-reveals-crossplay/",
+        "note": "Adds a rebuttal from Tez2, who says the references are part of Xbox’s standard developer kit."
+      },
+      {
+        "name": "Digital Trends",
+        "url": "https://www.digitaltrends.com/gaming/gta-6-online-leak-crossplay-gambling-subscription/",
+        "note": "Notes that some of the finds could be leftovers from older Rockstar games."
       }
     ],
     "published_at": "2026-12-23T06:24:15.748Z",
     "hype_signal": null,
     "game": "grand-theft-auto-6",
     "game_label": "Grand Theft Auto VI",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "403e93c2de4f",
@@ -223,7 +282,18 @@
     "sources": [
       {
         "name": "Kotaku",
-        "url": "https://kotaku.com/kotor-wont-be-on-game-pass-day-one-2001012366"
+        "url": "https://kotaku.com/kotor-wont-be-on-game-pass-day-one-2001012366",
+        "note": "Has Karch’s firm answer and the background to the trailer mix-up."
+      },
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-dev-explains-why-xbox-game-pass-mention-was-removed",
+        "note": "Points out that the wording leaves room for a later Game Pass release."
+      },
+      {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/knights-of-the-old-republic-not-getting-xbox-game-pass-day-one-yet/",
+        "note": "Adds that the remake’s lead character will be fully voiced for the first time."
       }
     ],
     "published_at": "2026-12-23T06:24:14.748Z",
@@ -235,7 +305,8 @@
       "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/2-9f53c15cdfa643e5e9a9-1600x900.jpg",
       "credit": "Saber Interactive, via Xbox Wire",
       "credit_url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "e9348c7354e8",
@@ -249,14 +320,21 @@
     "sources": [
       {
         "name": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/"
+        "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
+        "note": "An interview with the game’s producer about the story and the new lead."
+      },
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/resident-evil-requiem-dlc-echoes-of-spencer-announced",
+        "note": "Lists everything in the Anniversary Edition."
       }
     ],
     "published_at": "2026-12-23T06:24:13.748Z",
     "hype_signal": null,
     "game": "resident-evil-requiem",
     "game_label": "Resident Evil Requiem",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "99cde3dd634b",
@@ -271,20 +349,27 @@
     "sources": [
       {
         "name": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/"
+        "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
+        "note": "Sets the comments against earlier reports about id’s rejected ideas."
+      },
+      {
+        "name": "Player.One",
+        "url": "https://www.player.one/id-software-confirms-perfect-dark-game-pitch-xbox-was-explored-never-advanced-164905",
+        "note": "Mentions other reported pitches, including a John Wick-inspired shooter and a Western robot game."
       }
     ],
     "published_at": "2026-12-23T06:24:12.748Z",
     "hype_signal": 20,
     "game": "perfect-dark",
     "game_label": "Perfect Dark",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "5d9bfdfeff05",
     "slug": "judge-throws-out-ps5-tariff-refund-lawsuit-against-sony",
     "headline": "Judge throws out PS5 tariff refund lawsuit against Sony",
-    "summary": "A US federal judge has dismissed a class action that said Sony should pass its tariff refunds on to people who bought a PS5. Judge Charles Breyer ruled that buyers have no claim to money owed to importers, and that the sale terms never covered refunds. A similar case against Nintendo continues.",
+    "summary": "A US federal judge has dismissed a class action that said Sony should pass its tariff refunds on to people who bought a PS5. Judge Charles Breyer ruled that buyers got the consoles they paid for and have no claim to the money. They have 45 days to amend the case. A similar suit against Nintendo continues.",
     "category": "industry",
     "platform_tags": [
       "playstation"
@@ -292,7 +377,18 @@
     "sources": [
       {
         "name": "Kotaku",
-        "url": "https://kotaku.com/judge-lets-sony-off-the-hook-in-ps5-tariff-refund-lawsuit-2001012253"
+        "url": "https://kotaku.com/judge-lets-sony-off-the-hook-in-ps5-tariff-refund-lawsuit-2001012253",
+        "note": "Covers Sony’s argument that the sale terms never promised refunds."
+      },
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
+        "note": "Explains that Sony didn’t get the permanent dismissal it asked for."
+      },
+      {
+        "name": "TechSpot",
+        "url": "https://www.techspot.com/news/115055-judge-ps5-owners-voluntarily-paid-higher-prices-throws.html",
+        "note": "Gives the size of Sony’s expected refund and the judge’s wider warning about such cases."
       }
     ],
     "published_at": "2026-12-23T06:24:11.748Z",
@@ -304,7 +400,8 @@
       "url": "https://blog.playstation.com/tachyon/2023/10/cd56722db7b991b3d7a33f1bafd55f80d0ac553d.png?resize=1088%2C612&crop_strategy=smart",
       "credit": "PlayStation Blog",
       "credit_url": "https://blog.playstation.com/2023/10/10/new-look-for-ps5-console-this-holiday-season/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "5d635d2b288d",
@@ -318,7 +415,13 @@
     "sources": [
       {
         "name": "Push Square",
-        "url": "https://www.pushsquare.com/news/2026/12/sony-sends-security-tips-to-all-ps5-players-amid-ongoing-social-engineering-scandal"
+        "url": "https://www.pushsquare.com/news/2026/12/sony-sends-security-tips-to-all-ps5-players-amid-ongoing-social-engineering-scandal",
+        "note": "Reports the email and app alert, and questions whether passkeys solve the problem."
+      },
+      {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/spawnpoiint-latest-target-playstation-social-engineering-scandal/",
+        "note": "The background: how a YouTuber says his account was taken through customer support despite two-factor login."
       }
     ],
     "published_at": "2026-12-23T06:24:10.748Z",
@@ -330,13 +433,14 @@
       "url": "https://blog.playstation.com/tachyon/2024/09/16554ba2a0ada3fc7c2f05187300c4a3fb1966f1.jpg?resize=1088%2C612&crop_strategy=smart",
       "credit": "PlayStation Blog",
       "credit_url": "https://blog.playstation.com/2024/09/10/welcome-playstation-5-pro-the-most-visually-impressive-way-to-play-games-on-playstation/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "626025e26349",
     "slug": "crusader-kings-3-expansion-to-be-rewritten-after-ai-backlash",
-    "headline": "Crusader Kings 3 expansion to be rewritten after AI backlash",
-    "summary": "Crusader Kings 3 director Alexander Oltner says he used generative AI to brainstorm and reword events in the Silk & Silver expansion, and that the text shipped without proofreading. Players had spotted the writing and pushed its Steam rating to Mostly Negative. Paradox plans to replace much of it with human-written events before Christmas.",
+    "headline": "Crusader Kings 3 replaces AI-assisted expansion text after backlash",
+    "summary": "Paradox has rewritten the trade good events in Crusader Kings 3’s Silk & Silver expansion. Director Alexander Oltner had admitted using generative AI to brainstorm and reword text that shipped without proofreading, and players pushed its Steam rating to Mostly Negative. Update 1.21.2, out December 15, has the new English writing. Other languages follow in January.",
     "category": "patches",
     "platform_tags": [
       "pc"
@@ -344,14 +448,26 @@
     "sources": [
       {
         "name": "TechSpot",
-        "url": "https://techspot.com/news/114875-crusader-kings-iii-director-apologizes-below-standard-ai.html"
+        "url": "https://techspot.com/news/114875-crusader-kings-iii-director-apologizes-below-standard-ai.html",
+        "note": "The original story: what Oltner said about using AI and why the text fell short."
+      },
+      {
+        "name": "EGW.News",
+        "url": "https://egw.news/gaming/news/39219/paradox-replaces-silk-silver-ai-text-in-crusader-k-ZCWiiUTRc",
+        "note": "Covers the update that replaced the text, and Paradox’s promise of clearer AI labels."
+      },
+      {
+        "name": "PatchBot",
+        "url": "https://patchbot.io/games/crusader-kings-iii/articles/2697-update-1212",
+        "note": "Full patch notes for update 1.21.2."
       }
     ],
     "published_at": "2026-12-23T06:24:09.748Z",
     "hype_signal": 60,
     "game": "crusader-kings-3",
     "game_label": "Crusader Kings III",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "adf8e0648595",
@@ -367,24 +483,32 @@
     "sources": [
       {
         "name": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/destiny/bungie-chief-teases-forever-home-for-guardians-beyond-destiny-2-reports-highest-in-game-satisfaction-ever-for-marathon-after-pve-update/"
+        "url": "https://www.gamesradar.com/games/destiny/bungie-chief-teases-forever-home-for-guardians-beyond-destiny-2-reports-highest-in-game-satisfaction-ever-for-marathon-after-pve-update/",
+        "note": "Tracks the Steam player numbers before and after the update."
       },
       {
         "name": "Kotaku",
-        "url": "https://kotaku.com/marathon-boss-says-in-game-metrics-show-players-are-happier-than-ever-following-addition-of-pve-update-2001012190"
+        "url": "https://kotaku.com/marathon-boss-says-in-game-metrics-show-players-are-happier-than-ever-following-addition-of-pve-update-2001012190",
+        "note": "Looks at what the new mode changes for people put off by the original game."
+      },
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+        "note": "Notes that Bungie says Marathon still needs work to be balanced and sustainable."
       }
     ],
     "published_at": "2026-12-23T06:24:08.748Z",
     "hype_signal": 40,
     "game": "marathon",
     "game_label": "Marathon",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "385f2e4693e2",
     "slug": "bungie-hints-at-a-future-for-destiny-after-destiny-2",
     "headline": "Bungie hints at a future for Destiny after Destiny 2",
-    "summary": "Bungie’s Josh Deane says the studio is working toward a “forever home” for Guardians beyond Destiny 2, which has no new content planned. He gave no name, date or format, and GamesRadar+ describes the idea as more of a dream than a project for now.",
+    "summary": "Bungie’s Josh Deane says the studio will put most of its effort next year into Destiny’s future. That includes bringing back vaulted Destiny 2 content and building a “forever home” for Guardians beyond that game. He gave no name, date or format. Destiny 2 has no new content planned, but its February update will bring more news.",
     "category": "upcoming",
     "platform_tags": [
       "pc",
@@ -394,14 +518,21 @@
     "sources": [
       {
         "name": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/destiny/bungie-chief-teases-forever-home-for-guardians-beyond-destiny-2-reports-highest-in-game-satisfaction-ever-for-marathon-after-pve-update/"
+        "url": "https://www.gamesradar.com/games/destiny/bungie-chief-teases-forever-home-for-guardians-beyond-destiny-2-reports-highest-in-game-satisfaction-ever-for-marathon-after-pve-update/",
+        "note": "Treats the idea as more of a dream than a project for now."
+      },
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+        "note": "Has the detail on returning Destiny 2 content and the February update."
       }
     ],
     "published_at": "2026-12-23T06:24:07.748Z",
     "hype_signal": null,
     "game": "destiny-2",
     "game_label": "Destiny 2",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "b683950e4034",
@@ -418,20 +549,27 @@
     "sources": [
       {
         "name": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month"
+        "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month",
+        "note": "Shows the launch trailer and recaps earlier free characters."
+      },
+      {
+        "name": "GosuGamers",
+        "url": "https://www.gosugamers.net/entertainment/news/79634-sonic-racing-crossworlds-evangelion-dlc-pack-launches-in-january-2027",
+        "note": "Names all three EVA machines and the packs still to come. It lists January 13, the date in Asia."
       }
     ],
     "published_at": "2026-12-23T06:24:06.748Z",
     "hype_signal": null,
     "game": "sonic-racing-crossworlds",
     "game_label": "Sonic Racing: CrossWorlds",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "a405572001ce",
     "slug": "new-danganronpa-22-trailer-introduces-the-cast",
     "headline": "New Danganronpa 2×2 trailer introduces the cast",
-    "summary": "Spike Chunsoft has shown a character trailer for Danganronpa 2×2, three weeks before release. The game, developed with Gemdrops, comes out January 14 on PS5, Xbox Series X|S, Switch, Switch 2 and PC. The trailer is available in English and Japanese.",
+    "summary": "Spike Chunsoft has shown a character trailer for Danganronpa 2×2, three weeks before release. Made with Gemdrops, it remakes Danganronpa 2 and adds Slayhem, a second story with different victims and culprits. It comes out January 14 on PS5, Xbox Series X|S, Switch, Switch 2 and PC.",
     "category": "upcoming",
     "platform_tags": [
       "pc",
@@ -442,14 +580,26 @@
     "sources": [
       {
         "name": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/danganronpa-2x2-characters-trailer"
+        "url": "https://www.gematsu.com/2026/12/danganronpa-2x2-characters-trailer",
+        "note": "Has the new trailer in English and Japanese."
+      },
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/visual-novel/danganronpa-2x2-remaster-will-include-a-slayhem-alternate-story-mode-with-20-percent-more-content-and-a-3d-world-map-but-its-been-delayed-to-2027/",
+        "note": "Explains the Slayhem mode, which is open from the start."
+      },
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/danganronpa-2-x-2-gameplay-trailer-shows-investigations-and-trials/",
+        "note": "Breaks down November’s gameplay trailer, including the trials."
       }
     ],
     "published_at": "2026-12-23T06:24:05.748Z",
     "hype_signal": null,
     "game": "danganronpa-22",
     "game_label": "Danganronpa 2×2",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "44481142771e",
@@ -463,7 +613,8 @@
     "sources": [
       {
         "name": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1"
+        "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1",
+        "note": "Lists every fix in the update."
       }
     ],
     "published_at": "2026-12-23T06:24:04.748Z",
@@ -475,7 +626,8 @@
       "url": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/nintendoswitchsportsresort/16x9_NSwitch2_NintendoSwitchSportsResort_image1280w.jpg",
       "credit": "Nintendo",
       "credit_url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Nintendo-Switch-Sports-Resort-3115652.html"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "ec30f88d8e8e",
@@ -489,7 +641,13 @@
     "sources": [
       {
         "name": "Game Rant",
-        "url": "https://gamerant.com/xbox-console-update-plans-january-february/"
+        "url": "https://gamerant.com/xbox-console-update-plans-january-february/",
+        "note": "Reports what Beaumont said on the Official Xbox Podcast."
+      },
+      {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/asha-sharma-highlights-more-than-50-improvements-to-xbox-in-2026",
+        "note": "Looks back at the 50-plus updates of 2026, about four times as many as in 2025."
       }
     ],
     "published_at": "2026-12-23T06:24:03.748Z",
@@ -501,7 +659,8 @@
       "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Wire_EP292-5629a96b0958cfd06e0e-1600x900.jpg",
       "credit": "Xbox Wire",
       "credit_url": "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "cc33baef1c8f",
@@ -518,14 +677,21 @@
     "sources": [
       {
         "name": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/story-of-seasons-grand-bazaar-shipments-and-digital-sales-top-one-million"
+        "url": "https://www.gematsu.com/2026/12/story-of-seasons-grand-bazaar-shipments-and-digital-sales-top-one-million",
+        "note": "Has the milestone and each version’s release date."
+      },
+      {
+        "name": "Noisy Pixel",
+        "url": "https://noisypixel.net/story-of-seasons-grand-bazaar-one-million-units-sold-worldwide/",
+        "note": "Describes what’s in the game, from the weekly bazaar to its 12 marriage candidates."
       }
     ],
     "published_at": "2026-12-23T06:24:02.748Z",
     "hype_signal": null,
     "game": "story-of-seasons-grand-bazaar",
     "game_label": "Story of Seasons: Grand Bazaar",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "9f1890dd49a4",
@@ -539,7 +705,13 @@
     "sources": [
       {
         "name": "Lost Ark",
-        "url": "https://www.playlostark.com/en-us/news/articles/transition-key-dates"
+        "url": "https://www.playlostark.com/en-us/news/articles/transition-key-dates",
+        "note": "The official timetable, including what carries over and what doesn’t."
+      },
+      {
+        "name": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/amazon-game-studios-gives-lost-ark-and-throne-liberty-back-to-their-studios-to-run-ending-its-mmo-presence/",
+        "note": "The background from August, when Amazon decided to give up its remaining online games."
       }
     ],
     "published_at": "2026-12-23T06:24:01.748Z",
@@ -551,7 +723,8 @@
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599340/header.jpg?t=1763571534",
       "credit": "Smilegate, via Steam",
       "credit_url": "https://store.steampowered.com/app/1599340/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "851a89661e9b",
@@ -565,7 +738,13 @@
     "sources": [
       {
         "name": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/"
+        "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
+        "note": "Covers the canceled demo and the fear of AI copies."
+      },
+      {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30274/pukey-goddess-shot-trick-surpasses-3-million-copies-sold-12-days-after-steam-launch",
+        "note": "Puts the milestone at 12 days after launch, with about 95% of user reviews positive."
       }
     ],
     "published_at": "2026-12-23T06:24:00.748Z",
@@ -577,13 +756,14 @@
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/3ca56a2811ea278b3ffd429d8b45bc8ab3933e53/capsule_616x353.jpg?t=1797536596",
       "credit": "Alliance Arts, via Steam",
       "credit_url": "https://store.steampowered.com/app/4150720/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "240fca191e8c",
     "slug": "wuthering-waves-40-opens-a-new-region",
     "headline": "Wuthering Waves 4.0 opens a new region",
-    "summary": "Kuro Games has launched version 4.0 of Wuthering Waves, called Embers of the Everbright. It opens the New Federation, starting with an area named Sierra Buffalo, and later unlocks a Strider Mechsuit that can fly, dive and fight.",
+    "summary": "Kuro Games has launched version 4.0 of Wuthering Waves, called Embers of the Everbright. It opens the New Federation, starting with an area named Sierra Buffalo, and adds a Strider Mechsuit for land, sea and air. Anna and Lucielle join as new characters, and the Cyberpunk: Edgerunners crossover returns.",
     "category": "releases",
     "platform_tags": [
       "pc",
@@ -593,14 +773,21 @@
     "sources": [
       {
         "name": "TheGamer",
-        "url": "https://www.thegamer.com/rovers-strider-mechsuit-debut-in-nevada-desert-ahead-of-wuthering-waves-4-0-launch/"
+        "url": "https://www.thegamer.com/rovers-strider-mechsuit-debut-in-nevada-desert-ahead-of-wuthering-waves-4-0-launch/",
+        "note": "Shows the full-size mechsuit Kuro put on display in the Nevada desert."
+      },
+      {
+        "name": "Gematsu",
+        "url": "https://gematsu.com/2026/12/wuthering-waves-version-4-0-update-embers-of-the-everbright-launches-december-22",
+        "note": "The full list of what’s in the update, for every platform."
       }
     ],
     "published_at": "2026-12-23T06:23:59.748Z",
     "hype_signal": null,
     "game": "wuthering-waves",
     "game_label": "Wuthering Waves",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "f6f369623f81",
@@ -614,7 +801,13 @@
     "sources": [
       {
         "name": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/"
+        "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
+        "note": "Played it, and describes how negotiation and the ragdolls work."
+      },
+      {
+        "name": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/Steam-New-FPS-features-full-body-physics-and-unconventional-controls.1478346.0.html",
+        "note": "Explains the two four-player teams, the injuries and the other modes."
       }
     ],
     "published_at": "2026-12-23T06:23:58.748Z",
@@ -626,13 +819,14 @@
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3585490/815887f2931d3af1452abb9e7e4dab9c52284ebd/capsule_616x353.jpg?t=1797271228",
       "credit": "Hipton, via Steam",
       "credit_url": "https://store.steampowered.com/app/3585490/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "074eef51663d",
     "slug": "divinity-original-sin-2-now-lets-old-and-new-consoles-play-together",
     "headline": "Divinity: Original Sin 2 now lets old and new consoles play together",
-    "summary": "Larian has added cross-generation multiplayer to Divinity: Original Sin 2. Switch and Switch 2 owners can now play together, and so can PS4 and PS5 owners. It arrived in a small update this week, a year after the Switch 2 version came out.",
+    "summary": "Larian has added cross-generation multiplayer to Divinity: Original Sin 2. Switch and Switch 2 owners can now play together, and so can PS4 and PS5 owners. Xbox isn’t included, and you still can’t play across different console families. The update comes a year after the Switch 2 version.",
     "category": "patches",
     "platform_tags": [
       "playstation",
@@ -641,14 +835,21 @@
     "sources": [
       {
         "name": "Nintendo Life",
-        "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update"
+        "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
+        "note": "Notes that the update arrived without warning."
+      },
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/divinity-original-sin-2-gets-cross-generation-multiplayer/",
+        "note": "Explains how four-player parties work and which consoles are left out."
       }
     ],
     "published_at": "2026-12-23T06:23:57.748Z",
     "hype_signal": null,
     "game": "divinity-original-sin-2",
     "game_label": "Divinity: Original Sin 2",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "e344a4360962",
@@ -662,7 +863,8 @@
     "sources": [
       {
         "name": "Push Square",
-        "url": "https://www.pushsquare.com/reviews/ps5/silver-palace"
+        "url": "https://www.pushsquare.com/reviews/ps5/silver-palace",
+        "note": "The full 7/10 review of the PS5 version."
       }
     ],
     "published_at": "2026-12-23T06:23:56.748Z",
@@ -674,7 +876,8 @@
       "url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0304/f1f467d60f49826816aaca7d0f4bc50c226db50c8e71953b.png?w=1280",
       "credit": "Elementa, via PlayStation",
       "credit_url": "https://www.playstation.com/en-us/games/silver-palace/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "fd8e6957be05",
@@ -689,7 +892,13 @@
     "sources": [
       {
         "name": "Automaton",
-        "url": "https://automaton-media.com/en/news/metal-slug-developers-are-releasing-a-demo-for-navinosuke-the-yo-kai-buster-on-january-7-20-years-after-the-game-nearly-vanished/"
+        "url": "https://automaton-media.com/en/news/metal-slug-developers-are-releasing-a-demo-for-navinosuke-the-yo-kai-buster-on-january-7-20-years-after-the-game-nearly-vanished/",
+        "note": "Tells the story of the lost Game Boy Advance version."
+      },
+      {
+        "name": "Time Extension",
+        "url": "https://www.timeextension.com/news/2026/12/ex-metal-slug-devs-gba-revival-project-navinosuke-the-yo-kai-buster-is-getting-a-demo-in-january",
+        "note": "Explains why the game slipped from 2026, and mentions the studio’s Metal Slug-style shooter."
       }
     ],
     "published_at": "2026-12-23T06:23:55.748Z",
@@ -701,7 +910,8 @@
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4467420/2b9aec0ee748eab58ba61325dfc1b2d8a1c3efe5/ss_2b9aec0ee748eab58ba61325dfc1b2d8a1c3efe5.1920x1080.jpg?t=1794815737",
       "credit": "Happinet, via Steam",
       "credit_url": "https://store.steampowered.com/app/4467420/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "fc5dfef99210",
@@ -716,7 +926,13 @@
     "sources": [
       {
         "name": "Game Rant",
-        "url": "https://gamerant.com/vindictus-defying-fate-open-beta-fellowship-system-baldurs-gate-3/"
+        "url": "https://gamerant.com/vindictus-defying-fate-open-beta-fellowship-system-baldurs-gate-3/",
+        "note": "Focuses on the Fellowship system and who you can befriend."
+      },
+      {
+        "name": "Gematsu",
+        "url": "https://gematsu.com/2026/12/vindictus-defying-fate-beta-test-set-for-january-6-to-13-2027",
+        "note": "Has the exact start and end times and the six playable characters. No sign-up is needed."
       }
     ],
     "published_at": "2026-12-23T06:23:54.748Z",
@@ -728,19 +944,26 @@
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2814860/fe38ffeb59a5713b6cbaf72765346321bc6610b5/capsule_616x353.jpg?t=1796968452",
       "credit": "Nexon, via Steam",
       "credit_url": "https://store.steampowered.com/app/2814860/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "ac1a8a7fd450",
     "slug": "turok-origins-boss-sets-modest-hopes-for-the-2027-shooter",
     "headline": "Turok: Origins boss sets modest hopes for the 2027 shooter",
-    "summary": "Saber Interactive chief Matt Karch says he doesn’t expect Turok: Origins to be a huge hit, but thinks it’s really good. He also highlighted its Friend’s Pass, which lets people you invite play without buying the game. Turok: Origins is due in 2027.",
+    "summary": "Saber Interactive chief Matt Karch says he doesn’t expect Turok: Origins to be a huge hit, but thinks it’s really good. He also highlighted its Friend’s Pass, which lets people you invite play without buying the game. The co-op dinosaur shooter is due in spring 2027 on PC, PS5, Xbox Series X|S and Switch 2.",
     "category": "upcoming",
     "platform_tags": [],
     "sources": [
       {
         "name": "Kotaku",
-        "url": "https://kotaku.com/turok-origins-is-it-going-to-set-the-world-on-fire-i-dont-think-we-have-that-expectation-but-we-think-its-really-good-2001012356"
+        "url": "https://kotaku.com/turok-origins-is-it-going-to-set-the-world-on-fire-i-dont-think-we-have-that-expectation-but-we-think-its-really-good-2001012356",
+        "note": "Has Karch’s comments, plus impressions from playing it in June."
+      },
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/turok-origins-reveals-friends-pass-original-turok-tribute-levels",
+        "note": "Explains the Friend’s Pass and shows the levels that pay tribute to the first Turok."
       }
     ],
     "published_at": "2026-12-23T06:23:53.748Z",
@@ -752,28 +975,41 @@
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1967610/e001bf01d33366c8f93a2de6d67997fd3f8093d9/ss_e001bf01d33366c8f93a2de6d67997fd3f8093d9.1920x1080.jpg?t=1793024519",
       "credit": "Saber Interactive, via Steam",
       "credit_url": "https://store.steampowered.com/app/1967610/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "dd92f7187311",
-    "slug": "aions-north-american-servers-close-on-january-4",
-    "headline": "Aion’s North American servers close on January 4",
-    "summary": "NC is shutting down every North American Aion server on January 4, including Classic and Reforged. The in-game shop is closed, and purchases made since October 20 will be refunded. NC gave no reason. PC Gamer has asked what happens to the European and Korean servers.",
+    "slug": "aions-north-american-servers-close-on-january-19",
+    "headline": "Aion’s North American servers close on January 19",
+    "summary": "NC is shutting down every North American Aion server on January 19, 2027, including Classic and Reforged. The in-game shop is closed, and purchases made since October 20 will be refunded, with refunds due to finish by January 4. NC gave no reason. The European and Korean servers weren’t mentioned.",
     "category": "industry",
     "platform_tags": [
       "pc"
     ],
     "sources": [
       {
+        "name": "Massively OP",
+        "url": "https://massivelyop.com/2026/12/21/aion-na-will-officially-sunset-all-of-its-servers-on-january-19-2027/",
+        "note": "Reports the closing date and that customer support stays open until February 19."
+      },
+      {
+        "name": "MMOBomb",
+        "url": "https://www.mmobomb.com/news/after-17-years-nc-shuttering-aion-north-america-servers",
+        "note": "Sets out the refund window and when refunds should be complete."
+      },
+      {
         "name": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/"
+        "url": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/",
+        "note": "Has the history and current player numbers. It gives January 4 as the closing date, which others say is when refunds finish."
       }
     ],
     "published_at": "2026-12-23T06:23:52.748Z",
     "hype_signal": null,
     "game": "aion",
     "game_label": "Aion",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "b3e1a325494b",
@@ -787,7 +1023,13 @@
     "sources": [
       {
         "name": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/"
+        "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
+        "note": "Looks at how quickly it went from award nominee to shutdown."
+      },
+      {
+        "name": "PocketGamer.biz",
+        "url": "https://www.pocketgamer.biz/destiny-rising-to-shut-down-in-february-2027/",
+        "note": "Has the business side: an estimated $14 million in player spending and 4.9 million downloads."
       }
     ],
     "published_at": "2026-12-23T06:23:51.748Z",
@@ -799,7 +1041,8 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/a5/86/99a586c5-366b-aa6b-0a9c-463e86781316/Placeholder.mill/1200x630wa.jpg",
       "credit": "NetEase, via the App Store",
       "credit_url": "https://apps.apple.com/us/app/id1593326563"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "b95be4336e73",
@@ -813,7 +1056,8 @@
     "sources": [
       {
         "name": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/what-if-i-stole-this-guys-game-i-would-feel-terrible-dev-watches-as-streamer-xqc-plays-their-steam-demo-live-and-immediately-makes-an-ai-clone-of-it/"
+        "url": "https://www.gamesradar.com/games/what-if-i-stole-this-guys-game-i-would-feel-terrible-dev-watches-as-streamer-xqc-plays-their-steam-demo-live-and-immediately-makes-an-ai-clone-of-it/",
+        "note": "Has the developer’s response and a similar case from days earlier."
       }
     ],
     "published_at": "2026-12-23T06:23:50.748Z",
@@ -825,7 +1069,8 @@
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4258880/51941590392cac7bc7cca96eb101a685413e53a1/capsule_616x353.jpg?t=1794926007",
       "credit": "Pretty Soon, via Steam",
       "credit_url": "https://store.steampowered.com/app/4258880/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "026bcd44efea",
@@ -841,24 +1086,27 @@
     "sources": [
       {
         "name": "Game Rant",
-        "url": "https://gamerant.com/palworld-update-1-1-only-beginning-pocketpair-john-buckley/"
+        "url": "https://gamerant.com/palworld-update-1-1-only-beginning-pocketpair-john-buckley/",
+        "note": "Covers the plan for wider, not longer, progression."
       },
       {
         "name": "GamesRadar+",
-        "url": "https://www.gamesradar.com/games/survival/palworld-fans-want-so-much-more-content-that-they-just-want-a-new-game-at-this-point-lead-says-and-pocketpair-is-thinking-about-our-next-big-thing/"
+        "url": "https://www.gamesradar.com/games/survival/palworld-fans-want-so-much-more-content-that-they-just-want-a-new-game-at-this-point-lead-says-and-pocketpair-is-thinking-about-our-next-big-thing/",
+        "note": "Reports the debate inside the studio over what to make next."
       }
     ],
     "published_at": "2026-12-23T06:23:49.748Z",
     "hype_signal": null,
     "game": "palworld",
     "game_label": "Palworld",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "ae002b11ce8f",
     "slug": "bioshocks-creator-isnt-working-on-the-remake",
     "headline": "BioShock’s creator isn’t working on the remake",
-    "summary": "Ken Levine says he had a single 30-minute talk with 2K about the BioShock remake and isn’t meaningfully involved. He told IGN he’s excited to try it. Levine is busy with Judas, his next game, which is planned for 2027.",
+    "summary": "Ken Levine says he had a single 30-minute talk with 2K about the BioShock remake and isn’t meaningfully involved. He told IGN he’s excited to try it. The remake is planned for 2028. Levine is busy with Judas, his next game, which is due in 2027.",
     "category": "upcoming",
     "platform_tags": [
       "pc",
@@ -868,7 +1116,13 @@
     "sources": [
       {
         "name": "GameSpot",
-        "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/"
+        "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
+        "note": "Has Levine’s wider thoughts on remakes."
+      },
+      {
+        "name": "80 Level",
+        "url": "https://80.lv/articles/bioshock-creator-ken-levine-says-he-s-not-meaningfully-involved-in-remake",
+        "note": "Names the studios making the remake, and contrasts Levine’s account with that of series boss Rod Fergusson."
       }
     ],
     "published_at": "2026-12-23T06:23:48.748Z",
@@ -880,7 +1134,8 @@
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/409710/0a2d25ee8578429d03ac00aa1b87a3546b1614e6/header_alt_assets_0.jpg?t=1797542717",
       "credit": "2K, via Steam",
       "credit_url": "https://store.steampowered.com/app/409710/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "4e2ed3474cbf",
@@ -896,14 +1151,21 @@
     "sources": [
       {
         "name": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million"
+        "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million",
+        "note": "Has the announcement and a full description of the game."
+      },
+      {
+        "name": "Worthplaying",
+        "url": "https://worthplaying.com/article/2026/12/21/news/151699-mortal-shell-ii-surpasses-one-million-sales-worldwide/",
+        "note": "Says it got there about six times faster than the first game, with a big update due in early 2027."
       }
     ],
     "published_at": "2026-12-23T06:23:47.748Z",
     "hype_signal": null,
     "game": "mortal-shell-2",
     "game_label": "Mortal Shell II",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "50a3fec5c450",
@@ -919,14 +1181,21 @@
     "sources": [
       {
         "name": "GameSpot",
-        "url": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/"
+        "url": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/",
+        "note": "Includes Gaga’s own comments on the part."
+      },
+      {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/cd-projekt-red-lady-gaga-wont-sing-the-witcher-4/",
+        "note": "Covers her motion capture work and the plan for a new trilogy."
       }
     ],
     "published_at": "2026-12-23T06:23:46.748Z",
     "hype_signal": null,
     "game": "the-witcher-4",
     "game_label": "The Witcher 4",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "46b11f9f68ee",
@@ -940,14 +1209,21 @@
     "sources": [
       {
         "name": "Push Square",
-        "url": "https://www.pushsquare.com/news/2026/12/wolverine-ps5-adds-a-shirtless-logan-for-thirsty-players"
+        "url": "https://www.pushsquare.com/news/2026/12/wolverine-ps5-adds-a-shirtless-logan-for-thirsty-players",
+        "note": "Shows both suits."
+      },
+      {
+        "name": "Twisted Voxel",
+        "url": "https://twistedvoxel.com/marvels-wolverine-update-1-003-001-patch-notes/",
+        "note": "Has the update’s version number and a recap of December’s bigger patch."
       }
     ],
     "published_at": "2026-12-23T06:23:45.748Z",
     "hype_signal": null,
     "game": "marvels-wolverine",
     "game_label": "Marvel’s Wolverine",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "25906a74c0ee",
@@ -961,7 +1237,13 @@
     "sources": [
       {
         "name": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/"
+        "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
+        "note": "The developers explain how Tagah fights and how he was designed."
+      },
+      {
+        "name": "The Click",
+        "url": "https://www.theclick.gg/avatar-legends-patch-5-0/",
+        "note": "Lists the balance changes and new cross-platform play on Switch 2."
       }
     ],
     "published_at": "2026-12-23T06:23:44.748Z",
@@ -973,7 +1255,8 @@
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2424420/86390fb8c5f8e93686c26bc83e384aa2d02ba528/capsule_616x353.jpg?t=1795456834",
       "credit": "Paramount Games, via Steam",
       "credit_url": "https://store.steampowered.com/app/2424420/"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   },
   {
     "id": "afbfed92ebca",
@@ -984,8 +1267,9 @@
     "platform_tags": [],
     "sources": [
       {
-        "name": "VentureBeat",
-        "url": "https://gamesbeat.com/survey-36-5-of-women-in-european-games-have-faced-gender-discrimination-unchanged-from-last-year-exclusive/"
+        "name": "GamesBeat",
+        "url": "https://gamesbeat.com/survey-36-5-of-women-in-european-games-have-faced-gender-discrimination-unchanged-from-last-year-exclusive/",
+        "note": "Has the survey’s findings on pay, burnout, seniority and parental leave."
       }
     ],
     "published_at": "2026-12-23T06:23:43.748Z",
@@ -997,6 +1281,7 @@
       "url": "https://images.unsplash.com/photo-1667646639495-8865f3ea638b?fm=jpg&q=60&w=1280&auto=format&fit=crop",
       "credit": "Hemant Kanojiya, Unsplash",
       "credit_url": "https://unsplash.com/photos/an-empty-office-with-computers-Ww5jTiOCcug"
-    }
+    },
+    "updated_at": "2026-12-23T09:24:57.461Z"
   }
 ]

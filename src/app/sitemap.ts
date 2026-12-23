@@ -1,7 +1,10 @@
 import type { MetadataRoute } from "next";
 import { CATEGORIES } from "@/lib/categories";
 import { getArchiveMonths, getCheckedCards, getStoryPicture } from "@/lib/cards";
+import { getGameInfo } from "@/lib/game-info";
+import { getGameQuestions } from "@/lib/game-questions";
 import { getGameIndex } from "@/lib/games";
+import { isGameIndexable, isListIndexable, isStoryIndexable } from "@/lib/indexing";
 import { PLATFORMS } from "@/lib/platforms";
 import { getSiteUrl } from "@/lib/site";
 import { escapeXml } from "@/lib/xml";
@@ -12,7 +15,11 @@ export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = getSiteUrl();
   const cards = getCheckedCards();
-  const games = getGameIndex(cards);
+  // Only pages that search engines may index, so this must follow the same rules as the pages themselves.
+  const games = getGameIndex(cards).filter(({ slug, label }) => {
+    const info = getGameInfo(slug);
+    return isGameIndexable(cards.filter((c) => c.game === slug), info ? getGameQuestions(label, info).length : 0);
+  });
 
   /** When a page listing these stories last changed. */
   const newest = (match: (card: Card) => boolean = () => true) => cards.find(match)?.published_at;
@@ -37,7 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const categoryPages: MetadataRoute.Sitemap = CATEGORIES.filter((category) =>
-    cards.some((c) => c.category === category.slug)
+    isListIndexable(cards.filter((c) => c.category === category.slug))
   ).map((c) => ({
     url: `${base}/category/${c.slug}`,
     lastModified: newest((card) => card.category === c.slug),
@@ -46,7 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const platformPages: MetadataRoute.Sitemap = PLATFORMS.filter((platform) =>
-    cards.some((c) => c.platform_tags.includes(platform.slug))
+    isListIndexable(cards.filter((c) => c.platform_tags.includes(platform.slug)))
   ).map((p) => ({
     url: `${base}/platform/${p.slug}`,
     lastModified: newest((card) => card.platform_tags.includes(p.slug)),
@@ -61,9 +68,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  const articlePages: MetadataRoute.Sitemap = cards.map((c) => ({
+  const articlePages: MetadataRoute.Sitemap = cards.filter(isStoryIndexable).map((c) => ({
     url: `${base}/news/${c.slug}`,
-    lastModified: c.published_at,
+    lastModified: c.updated_at ?? c.published_at,
     changeFrequency: "monthly",
     priority: 0.5,
     images: [getStoryPicture(c)?.url].filter((url) => url !== undefined).map(escapeXml),

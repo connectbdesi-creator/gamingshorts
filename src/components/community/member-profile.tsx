@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Avatar } from "@/components/community/avatar";
 import { CommentList } from "@/components/community/comment-list";
+import { LogOutButton } from "@/components/community/log-out-button";
 import { PRIMARY_BUTTON, SECONDARY_BUTTON } from "@/components/community/styles";
 import { api, errorMessage } from "@/lib/community";
 import { formatDate } from "@/lib/format";
@@ -52,9 +53,10 @@ export function MemberProfile() {
 
 function ProfileView({ profile: p, onChange }: { profile: Profile; onChange: (profile: Profile) => void }) {
   const [error, setError] = useState("");
-  const badges = BADGES.filter((b) => b.earned(p));
+  // The team runs the site, so it doesn't compete for points or badges.
+  const badges = p.staff ? [] : BADGES.filter((b) => b.earned(p));
   const stats = [
-    { value: p.points, label: "Points" },
+    ...(p.staff ? [] : [{ value: p.points, label: "Points" }]),
     { value: p.commentCount, label: "Comments" },
     { value: p.upvotes, label: "Upvotes" },
     { value: p.tipCount, label: "Tips published" },
@@ -93,7 +95,10 @@ function ProfileView({ profile: p, onChange }: { profile: Profile; onChange: (pr
         </div>
         <div>
           {p.isMe ? (
-            <Link href="/account" className={SECONDARY_BUTTON}>Edit profile</Link>
+            <div className="flex flex-wrap items-center gap-3">
+              <Link href="/account" className={SECONDARY_BUTTON}>Edit profile</Link>
+              <LogOutButton />
+            </div>
           ) : (
             <button type="button" aria-pressed={p.followedByMe} onClick={toggleFollow} className={p.followedByMe ? SECONDARY_BUTTON : PRIMARY_BUTTON}>
               {p.followedByMe ? "Following" : "Follow"}
@@ -103,7 +108,7 @@ function ProfileView({ profile: p, onChange }: { profile: Profile; onChange: (pr
         </div>
       </header>
 
-      <dl className="grid grid-cols-2 gap-x-6 gap-y-4 border-y border-border py-5 sm:grid-cols-5">
+      <dl className="grid grid-cols-2 gap-x-6 gap-y-4 border-y border-border py-5 sm:flex sm:justify-between">
         {stats.map((s) => (
           <div key={s.label} className="flex flex-col-reverse">
             <dt className="text-sm text-foreground-muted">{s.label}</dt>

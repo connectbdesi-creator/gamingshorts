@@ -1,5 +1,6 @@
 import { getCheckedCards } from "@/lib/cards";
 import { isWithinHours } from "@/lib/format";
+import { isStoryIndexable } from "@/lib/indexing";
 import { getSiteUrl, SITE_NAME } from "@/lib/site";
 import { escapeXml } from "@/lib/xml";
 
@@ -8,7 +9,7 @@ export const dynamic = "force-static";
 /** Google News reads stories from the last two days here. */
 export function GET() {
   const urls = getCheckedCards()
-    .filter((c) => isWithinHours(c.published_at, 48))
+    .filter((c) => isStoryIndexable(c) && isWithinHours(c.published_at, 48))
     .map(
       (c) => `
   <url>

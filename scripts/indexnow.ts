@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { getSiteUrl } from "../src/lib/site";
+import { isStoryIndexable } from "../src/lib/indexing";
 import type { Card } from "../src/types/card";
 
 /** Public on purpose: the file of the same name in public/ proves the site is ours. */
@@ -11,7 +12,7 @@ const RECENT_MS = 24 * 60 * 60 * 1000;
 async function main() {
   const base = getSiteUrl();
   const cards = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "cards.json"), "utf8")) as Card[];
-  const fresh = cards.filter((c) => c.checked && Date.now() - Date.parse(c.published_at) < RECENT_MS);
+  const fresh = cards.filter((c) => isStoryIndexable(c) && Date.now() - Date.parse(c.updated_at ?? c.published_at) < RECENT_MS);
   if (fresh.length === 0) return console.log("No new stories to announce.");
 
   const urls = new Set([base, `${base}/news`]);

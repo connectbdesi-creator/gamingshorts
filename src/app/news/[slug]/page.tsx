@@ -1,8 +1,8 @@
-import { ExternalLink } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CardGrid } from "@/components/cards/card-grid";
+import { Coverage } from "@/components/cards/coverage";
 import { PlatformChip } from "@/components/cards/platform-chip";
 import { StoryMeta } from "@/components/cards/story-meta";
 import { UncheckedNote } from "@/components/cards/unchecked-note";
@@ -21,6 +21,7 @@ import { ShareButtons } from "@/components/share/share-buttons";
 import { getCategory } from "@/lib/categories";
 import { getAllCards, getCard, getRelatedCards, getStoryPicture } from "@/lib/cards";
 import { formatDate } from "@/lib/format";
+import { isStoryIndexable, NOINDEX } from "@/lib/indexing";
 import { breadcrumbs, gameId, PUBLISHER } from "@/lib/schema";
 import { DEFAULT_SHARE_IMAGE, getSiteUrl, pageAlternates, SITE_NAME } from "@/lib/site";
 import { countWords } from "@/types/card";
@@ -46,7 +47,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     // Search results cut titles at about 60 characters, so the site's name goes only where it fits.
     title: card.headline.length > 45 ? { absolute: card.headline } : card.headline,
-    ...(card.checked ? {} : { robots: { index: false } }),
+    ...(isStoryIndexable(card) ? {} : NOINDEX),
     description: card.summary,
     alternates: pageAlternates(`/news/${card.slug}`),
     openGraph: {
@@ -58,6 +59,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       section: getCategory(card.category)?.label,
       images,
       publishedTime: card.published_at,
+      modifiedTime: card.updated_at,
     },
     twitter: {
       card: "summary_large_image",
@@ -94,7 +96,7 @@ export default async function NewsCardPage({ params }: Props) {
           ? { "@type": "ImageObject", url: picture.url, creditText: picture.credit }
           : `${getSiteUrl()}${DEFAULT_SHARE_IMAGE}`,
         datePublished: card.published_at,
-        dateModified: card.published_at,
+        dateModified: card.updated_at ?? card.published_at,
         articleSection: categoryInfo?.label ?? card.category,
         keywords: [categoryInfo?.label, card.game_label, ...card.platform_tags]
           .filter(Boolean)
@@ -151,24 +153,18 @@ export default async function NewsCardPage({ params }: Props) {
 
           <p className="mt-3 text-sm text-foreground-subtle">
             Published <time dateTime={card.published_at}>{formatDate(card.published_at)}</time>
+            {card.updated_at && (
+              <>
+                . Updated <time dateTime={card.updated_at}>{formatDate(card.updated_at)}</time>
+              </>
+            )}
           </p>
 
           {card.category === "leaks" && <UnconfirmedNote />}
           {!card.checked && <UncheckedNote />}
 
-          <div className="mt-6 flex flex-wrap items-center gap-2">
-            {card.sources.map((source) => (
-              <a
-                key={source.url}
-                href={source.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-11 items-center gap-2 rounded-chip bg-accent px-4 text-sm font-bold text-accent-foreground transition-colors hover:bg-accent-hover"
-              >
-                Full report at {source.name}
-                <ExternalLink className="size-4" />
-              </a>
-            ))}
+          <Coverage sources={card.sources} />
+          <div className="mt-4">
             <ArticleReaderLauncher cards={[card, ...related]} startIndex={0} />
           </div>
 

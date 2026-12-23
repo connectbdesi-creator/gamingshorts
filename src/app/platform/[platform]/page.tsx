@@ -5,7 +5,8 @@ import { NoStories } from "@/components/cards/no-stories";
 import { JsonLd } from "@/components/seo/json-ld";
 import { getAllCards, LIST_LIMIT } from "@/lib/cards";
 import { getPlatform, PLATFORMS } from "@/lib/platforms";
-import { indexWhenReviewed, listPageSchema } from "@/lib/schema";
+import { isListIndexable, NOINDEX } from "@/lib/indexing";
+import { listPageSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/site";
 
 type Props = { params: Promise<{ platform: string }> };
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     ...pageMetadata({ title: info.title, description: describe(info.label), pathname: `/platform/${platform}` }),
-    ...indexWhenReviewed(getAllCards().filter((c) => c.platform_tags.includes(info.slug))),
+    ...(isListIndexable(getAllCards().filter((c) => c.platform_tags.includes(info.slug))) ? {} : NOINDEX),
   };
 }
 

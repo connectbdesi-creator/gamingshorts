@@ -6,6 +6,11 @@ export function formatSourceNames(sources: CardSource[]): string {
   return sources.map((s) => s.name).join(", ");
 }
 
+/** "IGN", or "IGN + 2 more" where space is short. */
+export function formatOutlets(sources: CardSource[]): string {
+  return sources.length > 1 ? `${sources[0].name} + ${sources.length - 1} more` : sources[0].name;
+}
+
 export function isWithinHours(isoDate: string, hours: number, now = Date.now()): boolean {
   return now - new Date(isoDate).getTime() <= hours * 60 * 60 * 1000;
 }

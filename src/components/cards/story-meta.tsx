@@ -1,6 +1,6 @@
 import { RelativeTime } from "@/components/format/relative-time";
 import { getCategory } from "@/lib/categories";
-import { formatSourceNames } from "@/lib/format";
+import { formatOutlets } from "@/lib/format";
 import { cn } from "@/lib/utils";
 import type { Card } from "@/types/card";
 
@@ -13,7 +13,7 @@ export function StoryMeta({ card, className }: { card: Card; className?: string 
         {category?.shortLabel ?? card.category}
         {card.category === "leaks" && " (unconfirmed)"}
       </span>
-      {formatSourceNames(card.sources)}, <RelativeTime dateStr={card.published_at} />
+      {formatOutlets(card.sources)}, <RelativeTime dateStr={card.published_at} />
     </span>
   );
 }

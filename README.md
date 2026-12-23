@@ -1,6 +1,6 @@
 # GamersHUD
 
-Video game news in 60 words or fewer, each story linked to the outlet that reported it.
+A video game news aggregator: each story is a summary of 60 words or fewer, with every outlet covering it, what each one adds, and links to their reports.
 
 ## How it works
 
@@ -29,6 +29,7 @@ Settings are described in `.env.example`; all are optional. The site's name and 
 
 - `pageMetadata()` gives a page its title, description, address and share card. `src/lib/schema.ts` holds the structured data, and `/about` lists the news sources from `scripts/ingest/sources.ts`.
 - `/sitemap.xml`, `/news-sitemap.xml` (last 48 hours), `/feed.xml`, `/llms.txt` and `/llms-full.txt` are built from the reviewed stories.
+- `src/lib/indexing.ts` decides which pages search engines may index. The sitemaps and IndexNow follow the same rules.
 - Cloudflare can add its own robots.txt rules and block AI crawlers. Both must be off for gamershud.com, or assistants cannot quote the site.
 - Visits are counted by Cloudflare Web Analytics, which needs no cookies and no code here.
 
@@ -53,6 +54,8 @@ How it was set up:
 
 ## Rules worth keeping
 
+- We are an aggregator, not a publisher: short summaries that send readers to the outlets. Don't expand stories into articles.
+- **Outlets:** look for at least two that cover the same news, read each one, and give each a `note` on what it adds. When they disagree on a fact, check the official source and use what it says. A story with one outlet can be published, but stays out of search until a second is added with the `update` action.
 - Never delete a published story: its address is permanent.
 - **Pictures:** every story has a real one, with a credit. Stories use the game's picture from RAWG; when there is none, or the story isn't about a game, give it an `image` from an official source (a store page, a press site, the platform holder's blog) or a freely licensed photo, and two stories side by side never share one. Never use a news outlet's or photo agency's picture: a credit is not permission.
 - News only, for gamers in Western countries: no guides, how-tos, deals, prices or rankings. Dates and spelling follow US style.

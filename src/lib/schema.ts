@@ -8,7 +8,7 @@ const ORGANIZATION_ID = `${getSiteUrl()}/#organization`;
 const WEBSITE_ID = `${getSiteUrl()}/#website`;
 
 export const PUBLISHER = {
-  "@type": "NewsMediaOrganization",
+  "@type": "Organization",
   "@id": ORGANIZATION_ID,
   name: SITE_NAME,
   url: getSiteUrl(),
@@ -34,7 +34,6 @@ export function siteSchema(description: string) {
         description,
         publishingPrinciples: `${base}/about#how-it-works`,
         correctionsPolicy: `${base}/about#corrections`,
-        verificationFactCheckingPolicy: `${base}/about#how-it-works`,
         contactPoint: { "@type": "ContactPoint", contactType: "editorial", url: `${base}/contact` },
       },
     ],
@@ -115,9 +114,4 @@ export function breadcrumbs(trail: { name: string; pathname: string }[]) {
 /** Names a game's entry on its own page, so stories and lists can point at it. */
 export function gameId(slug: string): string {
   return `${getSiteUrl()}/game/${slug}#game`;
-}
-
-/** Pages without a reviewed story have nothing for a searcher yet. */
-export function indexWhenReviewed(cards: Card[]) {
-  return cards.some((c) => c.checked) ? {} : { robots: { index: false } };
 }

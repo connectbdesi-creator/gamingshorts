@@ -4,6 +4,8 @@ import type { PlatformSlug } from "@/lib/platforms";
 export interface CardSource {
   name: string;
   url: string;
+  /** What this report adds, in our own words. At most MAX_NOTE_WORDS words. */
+  note?: string;
 }
 
 export interface CardImage {
@@ -31,6 +33,8 @@ export interface Card {
   sources: CardSource[];
   /** ISO 8601 */
   published_at: string;
+  /** ISO 8601. Set when a published story's facts or outlets change. */
+  updated_at?: string;
   /** 0-100, or null when there is no signal. */
   hype_signal: number | null;
   /** Canonical slug from src/lib/game-names.ts, or null if not about one game. */
@@ -61,6 +65,7 @@ export interface PendingStory {
 }
 
 export const MAX_SUMMARY_WORDS = 60;
+export const MAX_NOTE_WORDS = 30;
 
 export function countWords(text: string): number {
   return text.trim().split(/\s+/).filter(Boolean).length;

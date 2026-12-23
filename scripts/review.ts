@@ -8,7 +8,10 @@
 // sources, image. A story needs an image ({ url, credit, credit_url }) unless RAWG has
 // a picture of its game: see "Pictures" in README.md. A story of our own, such as one from a member's tip, has no id:
 // { "action": "add", "headline", "summary", "category", "sources": [{ "name", "url" }], ... }
-// Also works on published stories that were never checked.
+// Each source can carry a "note": what that report adds, in our own words. A story from one outlet is published but
+// kept out of search until a second outlet covers it (src/lib/indexing.ts).
+// { "action": "update", "id", ...edits } corrects a published story or adds outlets to it. Its address stays the same.
+// Approve and reject also work on published stories that were never checked.
 import fs from "node:fs";
 import { isValidCategory, sanitizePlatformTags } from "./ingest/card-schema";
 import { isSameHeadline } from "./ingest/lib/copy-check";
@@ -16,11 +19,11 @@ import { CARDS_PATH, PENDING_PATH, readJson, writeJson } from "./ingest/lib/io";
 import { hashId, slugify } from "./ingest/slugify";
 import { getGameImages } from "@/lib/game-info";
 import { gameLabel, gameSlug } from "@/lib/game-names";
-import { MAX_SUMMARY_WORDS, countWords, type Card, type CardImage, type CardSource, type PendingStory } from "@/types/card";
+import { MAX_NOTE_WORDS, MAX_SUMMARY_WORDS, countWords, type Card, type CardImage, type CardSource, type PendingStory } from "@/types/card";
 
 interface Decision {
   id?: string;
-  action: "approve" | "reject" | "add";
+  action: "approve" | "reject" | "add" | "update";
   headline?: string;
   summary?: string;
   category?: string;
@@ -64,6 +67,9 @@ function applyEdits(card: Card, d: Decision): Card {
   }
   if (edited.sources.length === 0 || edited.sources.some((s) => !s.name || !/^https:\/\//.test(s.url))) {
     throw new Error(`${d.id}: every story needs a named source with an https address`);
+  }
+  if (edited.sources.some((s) => s.note && countWords(s.note) > MAX_NOTE_WORDS)) {
+    throw new Error(`${d.id}: an outlet's note is over ${MAX_NOTE_WORDS} words`);
   }
   const { image } = edited;
   if (image && (!image.credit || ![image.url, image.credit_url].every((url) => /^https:\/\//.test(url)))) {
@@ -110,6 +116,12 @@ function apply(decisions: Decision[]) {
       const card = applyEdits(blankCard(d), d);
       if (published.has(card.id)) throw new Error(`${card.sources[0].url}: already published`);
       publish(card);
+      return;
+    }
+    if (d.action === "update") {
+      const old = d.id ? published.get(d.id) : undefined;
+      if (!old) throw new Error(`${d.id}: not published`);
+      published.set(old.id, { ...applyEdits(old, d), updated_at: new Date(now).toISOString() });
       return;
     }
     if (d.action !== "approve" && d.action !== "reject") throw new Error(`${d.id}: unknown action`);

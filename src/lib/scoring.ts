@@ -27,7 +27,7 @@ const SOURCE_QUALITY: Record<string, number> = {
   "Nintendo Life": 0.8,
   "Push Square": 0.8,
   "Pure Xbox": 0.8,
-  VentureBeat: 0.8,
+  GamesBeat: 0.8,
   VGC: 0.8,
   "Game Rant": 0.75,
   TheGamer: 0.75,

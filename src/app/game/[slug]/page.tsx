@@ -15,6 +15,7 @@ import { getAllCards, LIST_LIMIT } from "@/lib/cards";
 import { getGameInfo, getUpcomingGames, hasPlaceholderDate, isRatable } from "@/lib/game-info";
 import { getGameQuestions, type GameQuestion } from "@/lib/game-questions";
 import { getGameIndex } from "@/lib/games";
+import { isGameIndexable, NOINDEX } from "@/lib/indexing";
 import { gameId, listPageSchema } from "@/lib/schema";
 import { getSiteUrl, pageMetadata } from "@/lib/site";
 import { RATABLE_META } from "@/types/community";
@@ -65,8 +66,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description,
       pathname: `/game/${slug}`,
     }),
-    // Nothing for a searcher until a reviewed story exists.
-    ...(game.cards.some((c) => c.checked) ? {} : { robots: { index: false } }),
+    ...(isGameIndexable(game.cards, game.questions.length) ? {} : NOINDEX),
     ...(game.ratable ? { other: { [RATABLE_META]: "yes" } } : {}),
   };
 }

@@ -24,8 +24,9 @@ export default function AboutPage() {
         </p>
 
         <p>
-          We don&apos;t do original reporting. Each story sums up what other outlets have
-          reported, in our own words, and links to the original so you can read it in full.
+          We are a news aggregator, not a news publisher, and we don&apos;t do original reporting. Each story sums up
+          the news in our own words, lists the outlets covering it with a note on what each one adds, and links to
+          their reports so you can read them in full.
         </p>
 
         <h2 className="mt-2 text-lg font-semibold text-foreground">
