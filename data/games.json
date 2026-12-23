@@ -33633,5 +33633,116 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-23T01:14:08.499Z"
+  },
+  {
+    "slug": "my-favorite-game",
+    "name": "My Favorite Murder: The Game",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/d60/d60b406f41586f7216724f5b850d86aa.jpg",
+    "released": "2017-09-29",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Platformer"
+    ],
+    "platforms": [
+      "PC",
+      "macOS",
+      "Web"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/a68/a683f005ee5c65d57b762099ad3067d0.jpg",
+      "https://media.rawg.io/media/screenshots/072/072ea6e1ede2badea56780a80594c704.jpg",
+      "https://media.rawg.io/media/screenshots/d60/d60b406f41586f7216724f5b850d86aa.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T05:55:53.300Z"
+  },
+  {
+    "slug": "zelda-majoras-mask",
+    "name": "The Legend of Zelda: Majora's Mask",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/b3c/b3c209cd49aae8a469a59b79b54dc599.jpg",
+    "released": "2000-04-27",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "platforms": [
+      "Nintendo Switch",
+      "Nintendo 64"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/f3c/f3cddbb360b0aa0df1fae21241dacbd0.jpg",
+      "https://media.rawg.io/media/screenshots/071/0713404846d66edb8882271cbf6a9bf3.jpg",
+      "https://media.rawg.io/media/screenshots/ff4/ff4ed16a2f1994d730eefb3d764ef9ec.jpg",
+      "https://media.rawg.io/media/screenshots/3d5/3d535b458e5d67206e82e8a839b3bb0a.jpg",
+      "https://media.rawg.io/media/screenshots/33b/33bb575258791e2d129249813e78b85f.jpg",
+      "https://media.rawg.io/media/screenshots/fc6/fc68a972087f64db931de45259073cf4.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T05:55:54.190Z"
+  },
+  {
+    "slug": "undertale",
+    "name": "Undertale",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/ffe/ffed87105b14f5beff72ff44a7793fd5.jpg",
+    "released": "2015-09-14",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Indie",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation 4",
+      "Xbox One",
+      "Xbox Series S/X",
+      "Nintendo Switch",
+      "macOS",
+      "Linux",
+      "PS Vita"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/f06/f0657f2790937cf09c34f0aa65e81d7d.jpg",
+      "https://media.rawg.io/media/screenshots/1af/1af4cbbe6aaaad4661d627f545969a62.jpg",
+      "https://media.rawg.io/media/screenshots/030/0302c932c7ba686f2674bc48ad0e941c.jpg",
+      "https://media.rawg.io/media/screenshots/33d/33d07448d2df02e23bba54764ca09a18.jpg",
+      "https://media.rawg.io/media/screenshots/173/17361724f3e371c5ba14b1db9e166bd9.jpg",
+      "https://media.rawg.io/media/screenshots/e19/e19de998e419b52aea601dd83615d060.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T05:55:56.029Z"
+  },
+  {
+    "slug": "story-of-seasons-grand-bazaar",
+    "name": "STORY OF SEASONS: Grand Bazaar",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/a06/a065263e03ea443e08489cb2e16a4492.jpg",
+    "released": "2025-08-27",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Casual",
+      "Simulation"
+    ],
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/447/447ca42e8cbc926023f1772f7da32958.jpg",
+      "https://media.rawg.io/media/screenshots/4b4/4b485c43945effb6aa380f7106f17507.jpg",
+      "https://media.rawg.io/media/screenshots/42e/42eb00aefbe5ac80dde0336898850abe.jpg",
+      "https://media.rawg.io/media/screenshots/ba2/ba2b914f755ff511a3242fa064639b7e.jpg",
+      "https://media.rawg.io/media/screenshots/3a4/3a47c86c83c6c70ac9aed8e534a3b3f4.jpg",
+      "https://media.rawg.io/media/screenshots/cf5/cf5a0cbb5bb3f12bac1a174c5e4f0e2d.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-23T05:55:56.887Z"
   }
 ]
