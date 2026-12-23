@@ -247,7 +247,13 @@
     "hype_signal": null,
     "game": "halo",
     "game_label": "Halo",
-    "checked": true
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/976730/ss_62bbd86f4735893ef6cd53206cf8c93f87eb86ec.1920x1080.jpg",
+      "credit": "Xbox Game Studios, via Steam",
+      "credit_url": "https://store.steampowered.com/app/976730/"
+    },
+    "updated_at": "2026-12-23T11:14:56.220Z"
   },
   {
     "id": "5d2d9d5b51e9",
@@ -439,7 +445,13 @@
     "hype_signal": null,
     "game": "injustice-3",
     "game_label": "Injustice 3",
-    "checked": true
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4266320/2138eff81315e8c910d7fad10ece2d1b098ce7f4/ss_2138eff81315e8c910d7fad10ece2d1b098ce7f4.1920x1080.jpg",
+      "credit": "Warner Bros. Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4266320/"
+    },
+    "updated_at": "2026-12-23T11:14:56.220Z"
   },
   {
     "id": "274f07c0e19c",
@@ -1134,7 +1146,12 @@
     "game": "danganronpa-22",
     "game_label": "Danganronpa 2×2",
     "checked": true,
-    "updated_at": "2026-12-23T09:24:57.461Z"
+    "updated_at": "2026-12-23T11:14:56.220Z",
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3751230/0b7dfeece6790db81e4386b6a9fb64d95ca2bd86/ss_0b7dfeece6790db81e4386b6a9fb64d95ca2bd86.1920x1080.jpg",
+      "credit": "Spike Chunsoft, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3751230/"
+    }
   },
   {
     "id": "44481142771e",

@@ -16,5 +16,20 @@ export interface GameInfo {
   platforms: string[];
   screenshots: string[];
   stores: { name: string; url: string }[];
-  fetched_at: string;
+  /** When RAWG was last asked. Null when RAWG doesn't list the game and all we have is our own correction. */
+  fetched_at: string | null;
+  /** "2027" or "spring 2027", for a game with no exact date. Then `released` is null. */
+  release_window?: string;
+  /** The report behind a date we corrected. */
+  date_source?: { name: string; url: string };
+}
+
+/** A fact RAWG has wrong or late, checked by us: data/release-dates.json. Whatever is set wins over RAWG. */
+export interface GameCorrection {
+  game: string;
+  /** An exact date, or null with a `window` when only that is announced. */
+  released?: string | null;
+  window?: string;
+  platforms?: string[];
+  source: { name: string; url: string };
 }

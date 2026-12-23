@@ -1,5 +1,5 @@
 import { formatDate } from "@/lib/format";
-import { hasPlaceholderDate } from "@/lib/game-info";
+import { isOut } from "@/lib/game-info";
 import type { GameInfo } from "@/types/game-info";
 
 export interface GameQuestion {
@@ -7,18 +7,20 @@ export interface GameQuestion {
   answer: string;
 }
 
-/** Plain answers to what people ask about a game, from the same RAWG data as the info panel. The release date comes first. */
+/** Plain answers to what people ask about a game, from the same data as the info panel. The release date comes first. */
 export function getGameQuestions(name: string, info: GameInfo): GameQuestion[] {
-  const { released } = info;
+  const { released, release_window: window } = info;
   const questions: GameQuestion[] = [];
   const list = (items: string[]) => new Intl.ListFormat("en-US").format(items);
 
-  if (released) {
-    const out = released <= new Date().toISOString().slice(0, 10);
+  if (released || window) {
+    const out = isOut(info);
     questions.push({
       question: out ? `When did ${name} come out?` : `When does ${name} come out?`,
-      answer: hasPlaceholderDate(released)
-        ? `${name} is listed for ${released.slice(0, 4)}, with no exact date yet.`
+      answer: !released
+        ? out
+          ? `${name} came out in ${window}.`
+          : `${name} is planned for ${window}, with no exact date yet.`
         : out
           ? `${name} came out on ${formatDate(released)}.`
           : `${name} is due on ${formatDate(released)}. Dates can change.`,

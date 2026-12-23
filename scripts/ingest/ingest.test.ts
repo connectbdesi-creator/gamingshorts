@@ -1,11 +1,36 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { findCopiedRun, isSameHeadline } from "./lib/copy-check";
 import { isClearlyNotGaming, isNotNews } from "./relevance";
 import { slugify } from "./slugify";
+import { isOut, mergeCorrections } from "@/lib/game-info";
 import { gameLabel, gameSlug } from "@/lib/game-names";
 import { isStoryIndexable } from "@/lib/indexing";
 import type { Card } from "@/types/card";
+import type { GameInfo } from "@/types/game-info";
+
+test("every game's RAWG details are its own, not a similar game's", () => {
+  const games = JSON.parse(readFileSync("data/games.json", "utf8")) as GameInfo[];
+  assert.deepEqual(games.filter((g) => gameSlug(g.name) !== g.slug).map((g) => `${g.slug}: ${g.name}`), []);
+});
+
+test("our release dates win over RAWG's", () => {
+  const rawg = { slug: "some-game", name: "Some Game", released: "2027-12-31", platforms: ["PC"], fetched_at: "2026-12-01" } as GameInfo;
+  const source = { name: "Outlet", url: "https://example.com" };
+
+  const [placeholder] = mergeCorrections([rawg], []);
+  assert.equal(placeholder.released, null);
+  assert.equal(placeholder.release_window, "2027");
+  const [dated] = mergeCorrections([rawg], [{ game: "Some Game", released: "2027-05-20", source }]);
+  assert.equal(dated.released, "2027-05-20");
+  assert.equal(dated.release_window, undefined);
+  const [vague] = mergeCorrections([{ ...rawg, released: "2027-05-31" }], [{ game: "Some Game", window: "spring 2027", source }]);
+  assert.equal(vague.released, null);
+  assert.deepEqual(vague.platforms, ["PC"]);
+  assert.equal(isOut(vague, new Date("2026-12-23")), false);
+  assert.equal(mergeCorrections([], [{ game: "New Game", released: "2027-01-14", source }])[0].slug, "new-game");
+});
 
 test("every spelling of a game leads to one page", () => {
   for (const name of ["GTA 6", "GTA VI", "Grand Theft Auto 6", "Grand Theft Auto VI"]) {

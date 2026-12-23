@@ -2,23 +2,58 @@ import fs from "node:fs";
 import path from "node:path";
 import { gameSlug } from "@/lib/game-names";
 import type { Card } from "@/types/card";
-import type { GameInfo } from "@/types/game-info";
+import type { GameCorrection, GameInfo } from "@/types/game-info";
 
-const GAMES_JSON_PATH = path.join(process.cwd(), "data", "games.json");
+function readData<T>(file: string): T {
+  return JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", file), "utf8")) as T;
+}
+
+/** RAWG uses 31 December as a stand-in for "sometime this year". */
+function withoutPlaceholderDate(info: GameInfo): GameInfo {
+  return info.released?.endsWith("-12-31") ? { ...info, released: null, release_window: info.released.slice(0, 4) } : info;
+}
+
+function blankGame(name: string): GameInfo {
+  return {
+    slug: gameSlug(name),
+    name,
+    description: null,
+    background_image: null,
+    released: null,
+    developers: [],
+    publishers: [],
+    genres: [],
+    platforms: [],
+    screenshots: [],
+    stores: [],
+    fetched_at: null,
+  };
+}
+
+/** RAWG details with our own corrections on top. */
+export function mergeCorrections(games: GameInfo[], corrections: GameCorrection[]): GameInfo[] {
+  const merged = new Map(games.map((g) => [g.slug, withoutPlaceholderDate(g)]));
+  for (const { game, released, window, platforms, source } of corrections) {
+    const slug = gameSlug(game);
+    const info = merged.get(slug) ?? blankGame(game);
+    merged.set(slug, {
+      ...info,
+      ...(released !== undefined || window ? { released: released ?? null, release_window: window, date_source: source } : {}),
+      ...(platforms ? { platforms } : {}),
+    });
+  }
+  return [...merged.values()];
+}
 
 let cache: GameInfo[] | null = null;
 
-/** RAWG game details written by scripts/ingest/game-info.ts. One entry per slug. */
 function getAllGameInfo(): GameInfo[] {
-  cache ??= JSON.parse(fs.readFileSync(GAMES_JSON_PATH, "utf8")) as GameInfo[];
+  cache ??= mergeCorrections(readData<GameInfo[]>("games.json"), readData<GameCorrection[]>("release-dates.json"));
   return cache;
 }
 
-/** Only names that give the same slug: for the rest, RAWG found a different game with a similar name. */
 export function getGameNames(): { slug: string; label: string }[] {
-  return getAllGameInfo()
-    .filter((g) => gameSlug(g.name) === g.slug)
-    .map((g) => ({ slug: g.slug, label: g.name }));
+  return getAllGameInfo().map((g) => ({ slug: g.slug, label: g.name }));
 }
 
 export function getGameInfo(slug: string): GameInfo | undefined {
@@ -47,24 +82,33 @@ export function getGameImages(slug: string): string[] {
     .map(smallImage);
 }
 
-/** RAWG uses 31 December as a stand-in for "sometime this year". */
-export function hasPlaceholderDate(released: string): boolean {
-  return released.endsWith("-12-31");
+/** Whether a game is out, or null when we have no date for it. */
+export function isOut(info: GameInfo, now = new Date()): boolean | null {
+  const today = now.toISOString().slice(0, 10);
+  if (info.released) return info.released <= today;
+  if (info.release_window) return info.release_window.slice(-4) < today.slice(0, 4);
+  return null;
 }
 
 /** Whether people can have played it. Without a known date, our own stories decide. */
 export function isRatable(slug: string, cards: Pick<Card, "category">[]): boolean {
-  const released = getGameInfo(slug)?.released;
-  const today = new Date().toISOString().slice(0, 10);
-  if (released) return hasPlaceholderDate(released) ? released.slice(0, 4) < today.slice(0, 4) : released <= today;
+  const info = getGameInfo(slug);
+  const out = info ? isOut(info) : null;
+  if (out !== null) return out;
   return cards.some((c) => c.category === "reviews" || c.category === "releases" || c.category === "patches");
 }
 
-/** Games not out yet, soonest first. RAWG lists some games twice under different slugs: the first one counts. */
-export function getUpcomingGames(now = new Date()): GameInfo[] {
+export type DatedGame = GameInfo & { released: string };
+
+/** Games out today or later, soonest first. */
+export function getUpcomingGames(now = new Date()): DatedGame[] {
   const today = now.toISOString().slice(0, 10);
   return getAllGameInfo()
-    .filter((g) => g.released && g.released >= today)
-    .filter((g, i, all) => all.findIndex((other) => other.name === g.name) === i)
-    .sort((a, b) => a.released!.localeCompare(b.released!));
+    .filter((g): g is DatedGame => g.released !== null && g.released >= today)
+    .sort((a, b) => a.released.localeCompare(b.released));
+}
+
+/** Games announced for a year or season, with no exact date. */
+export function getUndatedGames(): GameInfo[] {
+  return getAllGameInfo().filter((g) => g.release_window && isOut(g) === false);
 }

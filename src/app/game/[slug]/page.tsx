@@ -13,7 +13,7 @@ import { GameQuestions } from "@/components/games/game-questions";
 import { ComingUp } from "@/components/home/coming-up";
 import { JsonLd } from "@/components/seo/json-ld";
 import { getAllCards, LIST_LIMIT } from "@/lib/cards";
-import { getGameInfo, getUpcomingGames, hasPlaceholderDate, isRatable } from "@/lib/game-info";
+import { getGameInfo, getUndatedGames, getUpcomingGames, isRatable } from "@/lib/game-info";
 import { getGameQuestions, type GameQuestion } from "@/lib/game-questions";
 import { getGameIndex } from "@/lib/games";
 import { isGameIndexable, NOINDEX } from "@/lib/indexing";
@@ -30,7 +30,7 @@ type Props = { params: Promise<{ slug: string }> };
 export function generateStaticParams() {
   const slugs = new Set([
     ...getGameIndex(getAllCards()).map((g) => g.slug),
-    ...getUpcomingGames().map((g) => g.slug),
+    ...[...getUpcomingGames(), ...getUndatedGames()].map((g) => g.slug),
   ]);
   return Array.from(slugs, (slug) => ({ slug }));
 }
@@ -61,7 +61,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     ...pageMetadata({
       title:
-        game.info?.released && game.label.length <= MAX_NAME_WITH_DATE
+        (game.info?.released || game.info?.release_window) && game.label.length <= MAX_NAME_WITH_DATE
           ? `${game.label} Release Date and News`
           : `${game.label} News`,
       description,
@@ -95,7 +95,7 @@ export default async function GamePage({ params }: Props) {
               name: info.name,
               description: info.description ?? undefined,
               image: info.background_image ?? undefined,
-              datePublished: info.released && !hasPlaceholderDate(info.released) ? info.released : undefined,
+              datePublished: info.released ?? undefined,
               genre: info.genres.length > 0 ? info.genres : undefined,
               publisher: organizations(info.publishers),
               author: organizations(info.developers),

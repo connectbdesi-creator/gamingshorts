@@ -2,7 +2,7 @@ import { ExternalLink } from "lucide-react";
 import { PictureCredit } from "@/components/media/picture-credit";
 import { RemoteImage } from "@/components/media/remote-image";
 import { formatDate } from "@/lib/format";
-import { hasPlaceholderDate, largeImage, smallImage } from "@/lib/game-info";
+import { largeImage, smallImage } from "@/lib/game-info";
 import { cn } from "@/lib/utils";
 import type { CardImage } from "@/types/card";
 import type { GameInfo } from "@/types/game-info";
@@ -41,7 +41,16 @@ export function GameInfoPanel({ name, info, image }: { name: string; info?: Game
   );
 }
 
+function SourceLink({ name, url }: { name: string; url: string }) {
+  return (
+    <a href={url} target="_blank" rel="noopener" className="font-medium text-accent hover:text-accent-hover">
+      {name}
+    </a>
+  );
+}
+
 function Details({ info }: { info: GameInfo }) {
+  const releaseDate = info.released ? formatDate(info.released) : info.release_window;
   return (
     <>
       {info.description && (
@@ -51,7 +60,7 @@ function Details({ info }: { info: GameInfo }) {
       )}
 
       <div className="flex flex-col gap-1.5">
-        {info.released && <InfoRow label="Release date" value={hasPlaceholderDate(info.released) ? info.released.slice(0, 4) : formatDate(info.released)} />}
+        {releaseDate && <InfoRow label="Release date" value={releaseDate} />}
         {info.developers.length > 0 && (
           <InfoRow label="Developer(s)" value={info.developers.join(", ")} />
         )}
@@ -98,15 +107,16 @@ function Details({ info }: { info: GameInfo }) {
       )}
 
       <p className="text-xs text-foreground-subtle">
-        {info.background_image ? "Game details and pictures" : "Game details"} from{" "}
-        <a
-          href="https://rawg.io/"
-          target="_blank"
-          rel="noopener"
-          className="font-medium text-accent hover:text-accent-hover"
-        >
-          RAWG
-        </a>
+        {info.date_source && (
+          <>
+            Release date from <SourceLink {...info.date_source} />.{" "}
+          </>
+        )}
+        {info.fetched_at && (
+          <>
+            {info.background_image ? "Game details and pictures" : "Game details"} from <SourceLink name="RAWG" url="https://rawg.io/" />.
+          </>
+        )}
       </p>
     </>
   );

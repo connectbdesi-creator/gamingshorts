@@ -67,4 +67,5 @@ How it was set up:
 - Colours and type are set once, in `src/app/globals.css`. Use its tokens rather than one-off colours.
 - Use `gameSlug()` for every game name, so "GTA 6" and "Grand Theft Auto VI" share one page.
 - Put structured data on a page only through `JsonLd`, which escapes text from outside feeds.
+- **Release dates:** RAWG is often late or wrong. When a story reports a date, a delay or a new platform, add or change the game in `data/release-dates.json`, which wins over RAWG. Never let a game page state a date its own stories contradict.
 - RAWG's free tier requires the credit link shown beside its data.

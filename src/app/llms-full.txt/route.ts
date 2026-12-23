@@ -1,7 +1,7 @@
 import { getCategory } from "@/lib/categories";
 import { getCheckedCards } from "@/lib/cards";
 import { formatDate } from "@/lib/format";
-import { getUpcomingGames, hasPlaceholderDate } from "@/lib/game-info";
+import { getUpcomingGames } from "@/lib/game-info";
 import { getPlatform } from "@/lib/platforms";
 import { getSiteUrl, SITE_NAME } from "@/lib/site";
 
@@ -31,9 +31,7 @@ export function GET() {
         `- Reported by: ${c.sources.map((s) => `${s.name} (${s.url})${s.note ? `: ${s.note}` : ""}`).join("; ")}`,
       ].join("\n")
     );
-  const releases = getUpcomingGames()
-    .filter((g) => !hasPlaceholderDate(g.released!))
-    .map((g) => `- ${formatDate(g.released!)}: ${g.name}${g.platforms.length > 0 ? ` (${g.platforms.join(", ")})` : ""}`);
+  const releases = getUpcomingGames().map((g) => `- ${formatDate(g.released)}: ${g.name}${g.platforms.length > 0 ? ` (${g.platforms.join(", ")})` : ""}`);
 
   const text = `# ${SITE_NAME}: full text
 
@@ -47,7 +45,7 @@ ${stories.join("\n\n")}
 
 ## Upcoming release dates
 
-From RAWG (https://rawg.io/). Dates can change.
+From RAWG (https://rawg.io/), corrected from outlets' reports when a date moves. Dates can change.
 
 ${releases.join("\n")}
 `;

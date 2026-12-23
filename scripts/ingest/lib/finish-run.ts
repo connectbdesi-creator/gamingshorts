@@ -17,8 +17,13 @@ import { isWithinHours } from "@/lib/format";
 import type { Card, PendingStory } from "@/types/card";
 import type { GameInfo } from "@/types/game-info";
 
-/** Looks up games we have no RAWG details for yet. */
-async function fetchNewGameInfo(cards: Card[]) {
+const REFRESH_HOURS = 7 * 24;
+/** Each game takes three requests to RAWG. */
+const MAX_REFRESHED = 25;
+
+/** Looks up games we have no RAWG details for yet, and refreshes games that aren't out. */
+async function updateGameInfo(cards: Card[]) {
+  if (!process.env.RAWG_API_KEY) return;
   const games = readJson<GameInfo[]>(GAMES_PATH, []);
   const known = new Set(games.map((g) => g.slug));
 
@@ -27,6 +32,20 @@ async function fetchNewGameInfo(cards: Card[]) {
     known.add(game);
     const info = await fetchGameInfo(game, game_label);
     if (info) games.push(info);
+  }
+
+  // Release dates move, so games that aren't out get asked about again, those waiting longest first.
+  const today = new Date().toISOString().slice(0, 10);
+  const stale = games
+    .filter((g) => (!g.released || g.released >= today) && !isWithinHours(g.fetched_at ?? "", REFRESH_HOURS))
+    .sort((a, b) => (a.fetched_at ?? "").localeCompare(b.fetched_at ?? ""))
+    .slice(0, MAX_REFRESHED);
+  for (const old of stale) {
+    const info = await fetchGameInfo(old.slug, old.name);
+    // An older game can share the name, as Fable does: this one wasn't out when we last looked.
+    const isSame = info && (!info.released || info.released >= (old.fetched_at ?? "").slice(0, 10));
+    // Without an answer, try again in a week instead of on every run.
+    games[games.indexOf(old)] = isSame ? info : { ...old, fetched_at: new Date().toISOString() };
   }
   writeJson(GAMES_PATH, games);
 }
@@ -68,7 +87,7 @@ export async function finishRun(run: {
     ...(denseModeUntil ? { denseModeUntil } : {}),
   });
 
-  await fetchNewGameInfo(added.map((s) => s.card));
+  await updateGameInfo(added.map((s) => s.card));
 
   writeJson(LOG_PATH, {
     generatedAt: new Date().toISOString(),
