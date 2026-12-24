@@ -1,6 +1,1560 @@
 [
   {
     "card": {
+      "id": "39fa4e1c1227",
+      "slug": "gta-6s-auto-feature-tops-forza-series",
+      "headline": "GTA 6's Auto Feature Tops Forza Series",
+      "summary": "IGN compares GTA 6's auto feature to Forza series, claims it surpasses it",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt"
+        }
+      ],
+      "published_at": "2026-12-23T22:49:53.000Z",
+      "hype_signal": 80,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.047Z"
+  },
+  {
+    "card": {
+      "id": "64358b968759",
+      "slug": "pazuzus-head-found-in-luggage-game-developer-claims",
+      "headline": "Pazuzu's Head Found in Luggage, Game Developer Claims",
+      "summary": "A developer claims that Pazuzu, King of the Wind Demons, has been found in a luggage, signaling the end times according to the game's developer.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/ancient-wind-demon-head-pazuzu-found-in-luggage-end-times-2001013091"
+        }
+      ],
+      "published_at": "2026-12-24T00:58:38.000Z",
+      "hype_signal": 50,
+      "game": "pazuzu-king-of-the-wind-demons",
+      "game_label": "Pazuzu, King Of The Wind Demons",
+      "checked": false
+    },
+    "source_headlines": [
+      "Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "1ad6813ef40f",
+      "slug": "infold-games-announces-new-aanews",
+      "headline": "Infold Games Announces New AANews",
+      "summary": "Infold Games shared new info ahead of game anniversary",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/love-and-deepspace-studio-bans-the-word-valko-fuels-dumpster-fire-2001013020"
+        }
+      ],
+      "published_at": "2026-12-23T21:45:54.000Z",
+      "hype_signal": 60,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Love And Deepspace Studio Bans The Word ‘Valko,’ Fuels Dumpster Fire"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "5c59a169730f",
+      "slug": "capcoms-secret-to-success-revealed",
+      "headline": "Capcom's Secret to Success Revealed",
+      "summary": "Capcom developer shares insight into the company's production process, citing a secret weapon behind the success of hit games",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/action/how-is-capcom-releasing-so-many-hit-games-pragmata-producer-says-one-secret-weapon-is-one-of-the-most-underrated-parts-of-game-dev/"
+        }
+      ],
+      "published_at": "2026-12-23T21:14:27.000Z",
+      "hype_signal": 30,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " How is Capcom releasing so many hit games? Pragmata producer shares one secret weapon "
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "113292b2005b",
+      "slug": "one-piece-straw-hats-unleash-new-powers",
+      "headline": "One Piece: Straw Hats Unleash New Powers",
+      "summary": "Straw Hats gain new abilities in Elbaf",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/one-piece-straw-hats-elbaf-new-powers/"
+        }
+      ],
+      "published_at": "2026-12-23T23:30:14.000Z",
+      "hype_signal": null,
+      "game": "one-piece",
+      "game_label": "One Piece",
+      "checked": false
+    },
+    "source_headlines": [
+      "One Piece: 6 New Powers The Straw Hats Gained In Elbaf"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "e3a0a4608036",
+      "slug": "playstation-predictive-controller-tech",
+      "headline": "PlayStation Predictive Controller Tech",
+      "summary": "PlayStation patents controller tech predicting button presses",
+      "category": "industry",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/playstation-patent-predicts-button-presses/"
+        }
+      ],
+      "published_at": "2026-12-23T10:40:03.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "PlayStation Patents Tech That Will Predict What Buttons You're Going To Press"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "80b7f6be70e9",
+      "slug": "electronic-arts-to-merge-with-savvy-games-group",
+      "headline": "Electronic Arts to Merge with Savvy Games Group",
+      "summary": "Electronic Arts will merge with Savvy Games Group to form Savvy Entertainment, led by Andrew Wilson, after being acquired by Saudi Arabia's Public Investment Fund.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Game Informer",
+          "url": "https://gameinformer.com/2026/12/16/electronic-arts-will-merge-with-saudi-owned-savvy-games-group-to-form-savvy"
+        }
+      ],
+      "published_at": "2026-12-16T15:42:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Electronic Arts Will Merge With Saudi-Owned Savvy Games Group To Form Savvy Entertainment\n"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "a147eb6b4e2f",
+      "slug": "indie-devs-slam-xqc-for-ai-powered-game-copy",
+      "headline": "Indie Devs Slam xQc for AI-Powered Game Copy",
+      "summary": "Indie developer and publisher accuse xQc of copying their game with AI",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/xqc-steals-indie-game-with-ai-response/"
+        }
+      ],
+      "published_at": "2026-12-23T18:35:49.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Indie developer and publisher bash xQc for copying their game with AI"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "7360d187bdca",
+      "slug": "rockstar-games-named-trendsetter-for-2026",
+      "headline": "Rockstar Games Named Trendsetter for 2026",
+      "summary": "Rockstar Games has been named trendsetter for 2026 by Shacknews, according to the outlet's 'Best Trendsetter' list.",
+      "category": "industry",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Shacknews",
+          "url": "https://www.shacknews.com/article/151665/shacknews-best-trendsetter-of-2026-rockstar-games"
+        }
+      ],
+      "published_at": "2026-12-23T01:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Shacknews Best Trendsetter of 2026 - Rockstar Games"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "4ae0f320bf45",
+      "slug": "clint-eastwood-was-once-offered-a-video-game-role",
+      "headline": "Clint Eastwood Was Once Offered a Video Game Role",
+      "summary": "DualShockers claims Clint Eastwood was offered a video game role",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/cinema-legend-clint-eastwood-almost-starred-in-his-own-video-game/"
+        }
+      ],
+      "published_at": "2026-12-23T11:21:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Cinema Legend Clint Eastwood Almost Starred in His Own Video Game"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "e545d8c6bf45",
+      "slug": "zelda-series-hits-163-million-copies-sold",
+      "headline": "Zelda Series Hits 163 Million Copies Sold",
+      "summary": "Nintendo's Zelda series has sold over 163 million copies globally since 1986.",
+      "category": "releases",
+      "platform_tags": [
+        "switch",
+        "pc",
+        "playstation",
+        "xbox",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally"
+        }
+      ],
+      "published_at": "2026-12-23T00:55:00.000Z",
+      "hype_signal": null,
+      "game": "the-legend-of-zelda-series",
+      "game_label": "The Legend of Zelda Series",
+      "checked": false
+    },
+    "source_headlines": [
+      "The Legend Of Zelda Series Has Now Sold Over 163 Million Copies Globally"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "6ad9ede326d6",
+      "slug": "john-cal-mccormicks-ps5-game-of-year",
+      "headline": "John Cal McCormick's PS5 Game of Year",
+      "summary": "John Cal McCormick shares his top 5 PS5 games of 2026",
+      "category": "reviews",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-johns-top-5-ps5-games-of-2026"
+        }
+      ],
+      "published_at": "2026-12-23T11:00:00.000Z",
+      "hype_signal": null,
+      "game": "game-of-the-year",
+      "game_label": "Game of the Year",
+      "checked": false
+    },
+    "source_headlines": [
+      "Game of the Year: John's Top 5 PS5 Games of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "cbf7fb69ad7e",
+      "slug": "mesa-2633-linux-drivers-released",
+      "headline": "Mesa 26.3.3 Linux Drivers Released",
+      "summary": "New Mesa stable release brings bug fixes before holidays",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/mesa-26-3-3-linux-graphics-drivers-out-now-as-possibly-the-largest-mesa-stable-release-ever/"
+        }
+      ],
+      "published_at": "2026-12-22T08:52:52.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Mesa 26.3.3 Linux graphics drivers out now as \"possibly the largest Mesa stable release ever\""
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "a128c858b2b1",
+      "slug": "wasteland-tycoon-new-hope-soft-launched",
+      "headline": "Wasteland Tycoon: New Hope Soft Launched",
+      "summary": "Pixel Federation launches post-apocalyptic tycoon game on Android in soft launch",
+      "category": "upcoming",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Pocket Gamer",
+          "url": "https://www.pocketgamer.com/wasteland-tycoon-new-hope/soft-launch/"
+        }
+      ],
+      "published_at": "2026-12-22T13:38:00.000Z",
+      "hype_signal": null,
+      "game": "wasteland-tycoon-new-hope",
+      "game_label": "Wasteland Tycoon: New Hope",
+      "checked": false
+    },
+    "source_headlines": [
+      "Rebuild civilisation in Wasteland Tycoon: New Hope, now in soft launch on Android"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "31f6299da1c9",
+      "slug": "flamecraft-board-game-hits-mobile",
+      "headline": "Flamecraft Board Game Hits Mobile",
+      "summary": "Flamecraft brings artisan dragons to iOS and Android, now available for 5-player multiplayer",
+      "category": "releases",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Pocket Gamer",
+          "url": "https://www.pocketgamer.com/flamecraft/official-launch-android-ios/"
+        }
+      ],
+      "published_at": "2026-12-21T13:21:00.000Z",
+      "hype_signal": null,
+      "game": "flamecraft-the-board-game",
+      "game_label": "Flamecraft: The Board Game",
+      "checked": false
+    },
+    "source_headlines": [
+      "Flamecraft: The Board Game brings its artisan dragons to iOS and Android"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "e4e5bacf99fe",
+      "slug": "uploadvr-showcase-winter-2026",
+      "headline": "UploadVR Showcase Winter 2026",
+      "summary": "Showcase revealed upcoming games, expansions, and demos",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/everything-announced-at-the-uploadvr-showcase-winter-2026/"
+        }
+      ],
+      "published_at": "2026-12-16T23:39:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " Everything Announced At The UploadVR Showcase - Winter 2026 "
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "ddadb2b1d049",
+      "slug": "tales-of-eternia-remastered-update-adds-audio-feature",
+      "headline": "Tales of Eternia Remastered Update Adds Audio Feature",
+      "summary": "Remastered game receives final update before 2027",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21992-tales-of-eternia-remastered-2-2-0-december-2026-update-patch-notes-audio-reverb"
+        }
+      ],
+      "published_at": "2026-12-22T13:32:00.000Z",
+      "hype_signal": null,
+      "game": "tales-of-eternia-remastered",
+      "game_label": "Tales of Eternia Remastered",
+      "checked": false
+    },
+    "source_headlines": [
+      "Tales of Eternia Remastered update adds new audio reverb feature and various fixes"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "c6883ab0373d",
+      "slug": "wright-flyer-studios-hired-for-dragon-quest-game",
+      "headline": "Wright Flyer Studios Hired for Dragon Quest Game",
+      "summary": "RPG developer Wright Flyer Studios to work on Dragon Quest game",
+      "category": "releases",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "RPG Site",
+          "url": "https://www.rpgsite.net/preview/21986-dq-rpg-closed-beta-impressions"
+        }
+      ],
+      "published_at": "2026-12-19T21:29:00.000Z",
+      "hype_signal": 40,
+      "game": "dragon-quest-rpg-the-cursed-tree-and-the-chosen-isle",
+      "game_label": "Dragon Quest RPG: The Cursed Tree and the Chosen Isle",
+      "checked": false
+    },
+    "source_headlines": [
+      "Dragon Quest RPG: The Cursed Tree and the Chosen Isle capitalizes on the narrative strength of the studio that developed Another Eden and Heaven Burns Red"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "f802a0bde744",
+      "slug": "arena-breakout-infinite-receives-season-8-updates",
+      "headline": "Arena Breakout: Infinite Receives Season 8 Updates",
+      "summary": "Arena Breakout: Infinite will receive two new maps and several feature updates in Season 8",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/23/extraction-shooter-arena-breakout-infinite-readies-two-maps-and-several-feature-updates-january-5/"
+        }
+      ],
+      "published_at": "2026-12-23T22:00:22.000Z",
+      "hype_signal": null,
+      "game": "arena-breakout-infinite",
+      "game_label": "Arena Breakout: Infinite",
+      "checked": false
+    },
+    "source_headlines": [
+      "Extraction shooter Arena Breakout: Infinite readies two maps and several feature updates January 5"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "42c5ff070e94",
+      "slug": "fnatic-to-face-bbl-esports-again",
+      "headline": "Fnatic to Face BBL Esports Again",
+      "summary": "Fnatic will play BBL Esports in 2027 VCT EMEA Kickoff, with Karmine Corp as the next opponent",
+      "category": "releases",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Esports Insider",
+          "url": "https://esportsinsider.com/2026/12/fnatic-face-bbl-esports-rematch-in-2027-vct-emea-kickoff-with-karmine-corp-next"
+        }
+      ],
+      "published_at": "2026-12-14T07:18:19.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Fnatic face BBL Esports rematch in 2027 VCT EMEA Kickoff, with Karmine Corp next"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "dc25bf504dcd",
+      "slug": "roblox-youtubers-clash-over-google-doc",
+      "headline": "Roblox YouTubers Clash Over Google Doc",
+      "summary": "Royale Dior denies copying AshleyBunni in 37-page document",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/youtube/roblox-youtubers-trade-accusations-over-37-page-doc-in-copycat-feud-3439062/"
+        }
+      ],
+      "published_at": "2026-12-23T16:25:30.000Z",
+      "hype_signal": 20,
+      "game": "roblox",
+      "game_label": "Roblox",
+      "checked": false
+    },
+    "source_headlines": [
+      "Roblox YouTubers trade accusations over 37-page doc in copycat feud"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "f100c33404b6",
+      "slug": "bungie-announces-ordnance-heist-return",
+      "headline": "Bungie Announces Ordnance Heist Return",
+      "summary": "Bungie has confirmed Ordnance Heist's return with update 1.1.9.7",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Bungie",
+          "url": "https://www.bungie.net/7/en/News/Article/marathon_update_1_1_9_7"
+        }
+      ],
+      "published_at": "2026-11-10T17:00:00.000Z",
+      "hype_signal": 20,
+      "game": "ordnance-heist",
+      "game_label": "Ordnance Heist",
+      "checked": false
+    },
+    "source_headlines": [
+      "Marathon Update 1.1.9.7"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "37dbb79e4781",
+      "slug": "gamemaker-restructures-amid-staff-layoffs",
+      "headline": "GameMaker Restructures Amid Staff Layoffs",
+      "summary": "GameMaker, engine developer, undergoes restructuring and layoffs",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff"
+        }
+      ],
+      "published_at": "2026-12-17T17:31:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "GameMaker restructures, lays off undisclosed number of staff"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "57415a3fa8a2",
+      "slug": "pg-connects-london-2027-announced",
+      "headline": "PG Connects London 2027 Announced",
+      "summary": "Event for games industry returns January 18th and 19th",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/pgc-london-2027-the-ai-gamechangers-summit-seminars/"
+        }
+      ],
+      "published_at": "2026-12-23T12:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "PGC London 2027: The AI Gamechangers Summit seminars"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "ed3d07bb8f41",
+      "slug": "industry-outlook-rapid-market-growth-ahead",
+      "headline": "Industry Outlook: Rapid Market Growth Ahead",
+      "summary": "Oxana Fomina predicts a rapidly growing gaming market, with changing competition rules",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/sort-games-in-20242026-rapid-market-growth-and-the-changing-rules-of-competition/"
+        }
+      ],
+      "published_at": "2026-12-22T15:50:00.000Z",
+      "hype_signal": 70,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Sort games in 2024 to 2026: Rapid market growth and the changing rules of competition"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "577faf19a045",
+      "slug": "persona-4-revivals-second-costume-set-trailer-released",
+      "headline": "Persona 4 Revival's Second Costume Set Trailer Released",
+      "summary": "ATLUS has released a new trailer for Persona 4 Revival featuring its second set of costumes",
+      "category": "releases",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/persona-4-revival-costume-change-vol-2-trailer"
+        }
+      ],
+      "published_at": "2026-12-24T00:14:33.000Z",
+      "hype_signal": 50,
+      "game": "persona-4-revival",
+      "game_label": "Persona 4 Revival",
+      "checked": false
+    },
+    "source_headlines": [
+      "Persona 4 Revival ‘Costume Change Vol. 2’ trailer"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "782986611c7f",
+      "slug": "coral-island-review-a-pleasant-switch-2-experience",
+      "headline": "Coral Island Review: A Pleasant Switch 2 Experience",
+      "summary": "Coral Island is a farming and life sim for Switch 2 that suits experienced players",
+      "category": "reviews",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/review-coral-island-makes-for-a-pleasant-switch-2-retreat/"
+        }
+      ],
+      "published_at": "2026-12-23T14:00:00.000Z",
+      "hype_signal": null,
+      "game": "coral-island",
+      "game_label": "Coral Island",
+      "checked": false
+    },
+    "source_headlines": [
+      "Review: Coral Island Makes for a Pleasant Switch 2 Retreat"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:24:56.048Z"
+  },
+  {
+    "card": {
+      "id": "6e2187eccc83",
+      "slug": "team-liquid-uses-ai-for-wow-raid-prep",
+      "headline": "Team Liquid Uses AI for WoW Raid Prep",
+      "summary": "Team Liquid's raid leader shares AI prep method for World of Warcraft's upcoming raid season.",
+      "category": "esports",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/five-time-race-to-world-first-champion-details-how-hes-using-ai-for-wow-raiding"
+        },
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/team-liquid-raid-leader-ai-wow-race-world-first/"
+        }
+      ],
+      "published_at": "2026-12-23T20:56:22.000Z",
+      "hype_signal": 80,
+      "game": "world-of-warcraft",
+      "game_label": "World of Warcraft",
+      "checked": false
+    },
+    "source_headlines": [
+      "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare for the Race to World First",
+      "Team Liquid Raid Leader Using AI to Prepare for World of Warcraft: Midnight Race to World First"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "5bdd4a7b3a6a",
+      "slug": "valve-drops-67-christmas-themed-items-in-deadlock",
+      "headline": "Valve Drops 67 Christmas-Themed Items in Deadlock",
+      "summary": "Valve added 67 holiday-themed items to Deadlock, ruining its ranked mode",
+      "category": "leaks",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066"
+        }
+      ],
+      "published_at": "2026-12-23T23:30:52.000Z",
+      "hype_signal": 40,
+      "game": "deadlock",
+      "game_label": "Deadlock",
+      "checked": false
+    },
+    "source_headlines": [
+      "Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "0077e4677069",
+      "slug": "volvys-adventure-reslimed-challenges-gta-6",
+      "headline": "Volvy's Adventure: Reslimed Challenges GTA 6",
+      "summary": "Reslimed started as a joke tweet, rivaling GTA 6's release date",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/"
+        }
+      ],
+      "published_at": "2026-12-24T01:00:17.000Z",
+      "hype_signal": 20,
+      "game": "reslimed",
+      "game_label": "Reslimed",
+      "checked": false
+    },
+    "source_headlines": [
+      "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "efc48b66e8ef",
+      "slug": "bleszinski-says-game-devs-using-ai",
+      "headline": "Bleszinski Says Game Devs Using AI",
+      "summary": "Game developer Cliff Bleszinski claims many devs are using AI in games, but none are admitting it.",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "xbox",
+        "playstation",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/"
+        }
+      ],
+      "published_at": "2026-12-23T15:57:53.000Z",
+      "hype_signal": 50,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it' "
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "ad7869877278",
+      "slug": "saber-ceo-says-jurassic-park-survival-will-blow-people-away",
+      "headline": "Saber CEO Says Jurassic Park: Survival Will 'Blow People Away'",
+      "summary": "Saber's CEO emphasizes the game's potential, but notes development took time",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/survival-horror/jurassic-park-survival-has-to-blow-people-away-says-saber-boss-and-although-its-taken-a-long-time-the-devs-now-feel-really-really-good-about-where-were-going/"
+        }
+      ],
+      "published_at": "2026-12-24T00:39:44.000Z",
+      "hype_signal": 60,
+      "game": "jurassic-park-survival",
+      "game_label": "Jurassic Park: Survival",
+      "checked": false
+    },
+    "source_headlines": [
+      " Jurassic Park: Survival \"has to blow people away,\" says Saber boss, but \"it's taken a long time\" "
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "d72c00ee68b7",
+      "slug": "subnautica-2s-unsettling-ambition",
+      "headline": "Subnautica 2's Unsettling Ambition",
+      "summary": "Creative director Anthony Gallegos discusses Subnautica 2's design and atmosphere",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/survival/subnautica-2-is-deeply-uncomfortable-on-purpose-even-if-the-horror-comes-naturally/"
+        }
+      ],
+      "published_at": "2026-12-23T21:00:00.000Z",
+      "hype_signal": 20,
+      "game": "subnautica-2",
+      "game_label": "Subnautica 2",
+      "checked": false
+    },
+    "source_headlines": [
+      " Subnautica 2 is \"deeply uncomfortable\" on purpose, even if the horror comes naturally "
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "f852f301868d",
+      "slug": "genshin-impact-story-teased-by-hoyoverse",
+      "headline": "Genshin Impact Story Teased by HoYoverse",
+      "summary": "HoYoverse addresses Teyvat Chapter and future",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/genshin-impact-story-end/"
+        }
+      ],
+      "published_at": "2026-12-23T15:47:39.000Z",
+      "hype_signal": 40,
+      "game": "genshin-impact",
+      "game_label": "Genshin Impact",
+      "checked": false
+    },
+    "source_headlines": [
+      "Did the Genshin Impact Story End? Teyvat Chapter & Future Speculations"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "a095c59756f9",
+      "slug": "zelda-movie-footage-to-debut-in-nintendo-direct",
+      "headline": "Zelda Movie Footage to Debut in Nintendo Direct",
+      "summary": "First footage of live-action Zelda film to be shown in Nintendo Direct on Dec 22",
+      "category": "upcoming",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Game Informer",
+          "url": "https://gameinformer.com/2026/12/18/the-first-footage-of-legend-of-zelda-movie-will-premiere-in-a-nintendo-direct-next-week"
+        }
+      ],
+      "published_at": "2026-12-18T15:45:00.000Z",
+      "hype_signal": 50,
+      "game": "the-legend-of-zelda",
+      "game_label": "The Legend of Zelda",
+      "checked": false
+    },
+    "source_headlines": [
+      "The First Footage Of Legend of Zelda Movie Will Premiere In A Nintendo Direct Next Week\n"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "689c436fded1",
+      "slug": "fifa-27-winter-wildcards-week-2-sbcs-revealed",
+      "headline": "FIFA 27 Winter Wildcards Week 2 SBCs Revealed",
+      "summary": "EA Sports outlines SBC objectives for Week 2 of FIFA 27 Winter Wildcards",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/all-fc-27-winter-wildcards-week-2-sbcs-and-objectives/"
+        }
+      ],
+      "published_at": "2026-12-23T22:01:46.000Z",
+      "hype_signal": 40,
+      "game": "fifa-27-winter-wildcards",
+      "game_label": "FIFA 27 Winter Wildcards",
+      "checked": false
+    },
+    "source_headlines": [
+      "All FC 27 Winter Wildcards Week 2 SBCs and objectives"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "33633caff164",
+      "slug": "fc-27-top-players-for-avalanche-evolution",
+      "headline": "FC 27: Top Players for Avalanche Evolution",
+      "summary": "Destructoid article lists top players for FC 27 Avalanche Evolution",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/best-players-for-fc-27-avalanche-evolution/"
+        }
+      ],
+      "published_at": "2026-12-23T18:30:11.000Z",
+      "hype_signal": null,
+      "game": "fc-27-avalanche-evolution",
+      "game_label": "FC 27: Avalanche Evolution",
+      "checked": false
+    },
+    "source_headlines": [
+      "Best players for FC 27 Avalanche Evolution"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "4554533ca55f",
+      "slug": "worker-owned-developers-assist-communist-politics-simulator",
+      "headline": "Worker-Owned Developers Assist Communist Politics Simulator",
+      "summary": "A worker-owned collective helped a communist politics simulator, and a new demo was released.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/communist-politics-simulator-gets-worker-owned-help-with-release/"
+        }
+      ],
+      "published_at": "2026-12-24T00:30:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Communist Politics Simulator Gets Worker-Owned Help and New Demo"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "cfea63ff986a",
+      "slug": "sihoo-doro-c300-pro-v2-review",
+      "headline": "SIHOO Doro C300 Pro V2 Review",
+      "summary": "DualShockers reviewed the SIHOO Doro C300 Pro V2",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/sihoo-doro-c300-pro-v2-review/"
+        }
+      ],
+      "published_at": "2026-12-23T03:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "SIHOO Doro C300 Pro V2 Review"
+    ],
+    "flags": [
+      "Headline repeats the source's headline"
+    ],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "67b8c151b3a1",
+      "slug": "lego-the-incredibles-removed-from-nintendo-switch",
+      "headline": "LEGO The Incredibles Removed from Nintendo Switch",
+      "summary": "LEGO The Incredibles game has been delisted from Nintendo Switch and other platforms",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/lego-the-incredibles-has-been-delisted-including-on-nintendo-switch/"
+        }
+      ],
+      "published_at": "2026-12-23T21:37:58.000Z",
+      "hype_signal": null,
+      "game": "lego-the-incredibles",
+      "game_label": "LEGO The Incredibles",
+      "checked": false
+    },
+    "source_headlines": [
+      "LEGO The Incredibles has been delisted, including on Nintendo Switch"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "a82bd0d2bd4b",
+      "slug": "steamos-3910-3103-beta-released",
+      "headline": "SteamOS 3.9.10 & 3.10.3 Beta Released",
+      "summary": "Valve releases stable updates with upgrades",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/steamos-3-9-10-and-steamos-3-10-3-beta-released-with-major-upgrades/"
+        }
+      ],
+      "published_at": "2026-12-22T08:42:15.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "SteamOS 3.9.10 and SteamOS 3.10.3 Beta released with major upgrades"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "5835ad88f721",
+      "slug": "delta-forces-cozy-winter-update-adds-new-events",
+      "headline": "Delta Force's Cozy Winter Update Adds New Events",
+      "summary": "Delta Force's multiplayer tactical shooter gets new events and rewards",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Pocket Gamer",
+          "url": "https://www.pocketgamer.com/delta-force-2025/cozy-winter-updates/"
+        }
+      ],
+      "published_at": "2026-12-22T13:27:00.000Z",
+      "hype_signal": 20,
+      "game": "delta-force",
+      "game_label": "Delta Force",
+      "checked": false
+    },
+    "source_headlines": [
+      "Delta Force's Cozy Winter update is no Christmas truce, but comes packed with rewards"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "913b87ec5ee1",
+      "slug": "flight-sim-game-formation-released",
+      "headline": "Flight Sim Game Formation Released",
+      "summary": "New flight sim game Formation tests player skills",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/formation-impressions-a-fun-but-difficult-flight/"
+        }
+      ],
+      "published_at": "2026-12-17T20:15:42.000Z",
+      "hype_signal": null,
+      "game": "formation",
+      "game_label": "Formation",
+      "checked": false
+    },
+    "source_headlines": [
+      " Formation Impressions: A Fun But Difficult Flight "
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "6b811109064f",
+      "slug": "steam-deck-rpg-recommendations",
+      "headline": "Steam Deck RPG Recommendations",
+      "summary": "Valve's Steam Deck offers a large variety of Steam RPGs.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "RPG Site",
+          "url": "https://www.rpgsite.net/feature/12808-the-best-rpgs-playable-on-steam-deck"
+        }
+      ],
+      "published_at": "2026-12-21T15:44:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "The Best RPGs Playable on Steam Deck"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "9a5e68be3259",
+      "slug": "mj-explains-why-she-frolicks-in-final-fantasy-xiv",
+      "headline": "MJ Explains Why She Frolicks in Final Fantasy XIV",
+      "summary": "MJ from MassivelyOP discusses the joy of frolicking in the new Frosted Skies update of Final Fantasy XIV",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/23/the-stream-team-frolicking-in-loftias-frosted-skies/"
+        }
+      ],
+      "published_at": "2026-12-24T00:55:43.000Z",
+      "hype_signal": null,
+      "game": "final-fantasy-14-a-realm-reborn-frosted-skies",
+      "game_label": "Final Fantasy XIV: A Realm Reborn - Frosted Skies",
+      "checked": false
+    },
+    "source_headlines": [
+      "The Stream Team: Frolicking in Loftia’s Frosted Skies"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "786bf8cc6aa9",
+      "slug": "helldivers-2-holiday-event",
+      "headline": "Helldivers 2 Holiday Event",
+      "summary": "Helldivers 2 has a mini-event called Incandescent Wrath, with new stratagem and hellpod updates, until January 1st.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/23/helldivers-2-holds-a-little-in-game-holiday-celebration-promises-stratagem-and-hellpod-updates/"
+        }
+      ],
+      "published_at": "2026-12-23T21:00:28.000Z",
+      "hype_signal": null,
+      "game": "helldivers-2",
+      "game_label": "Helldivers 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "Helldivers 2 holds a little in-game holiday celebration, promises stratagem and hellpod updates"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "c47c0d2129c4",
+      "slug": "gta-6-player-accused-of-stealing-xbox-air-jordans",
+      "headline": "GTA 6 Player Accused of Stealing Xbox, Air Jordans",
+      "summary": "A Pennsylvania gamer has been accused of pulling a gun on a man during a GTA 6 gaming session, then stealing his Xbox and Air Jordans.",
+      "category": "releases",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gta/gun-wielding-gamer-arrested-for-stealing-mans-xbox-and-air-jordans-while-playing-gta-6-3439058/"
+        }
+      ],
+      "published_at": "2026-12-23T15:53:58.000Z",
+      "hype_signal": 0,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "Gun-wielding gamer arrested for stealing man’s Xbox and Air Jordans while playing GTA 6"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "6cbb64291de9",
+      "slug": "bungie-announces-open-play-week-and-crew-up-event",
+      "headline": "Bungie Announces Open Play Week and Crew Up Event",
+      "summary": "Bungie invites players to team up for open play week, with details on crew up event",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Bungie",
+          "url": "https://www.bungie.net/7/en/News/Article/symbiosis_open_play_week_crew_up"
+        }
+      ],
+      "published_at": "2026-11-10T14:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Marathon Symbiosis: Open Play Week and Crew Up Event"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "51e71ec9b1ba",
+      "slug": "minecraft-legends-studio-unions-with-cwa",
+      "headline": "Minecraft Legends Studio Unions with CWA",
+      "summary": "Blackbird Interactive, maker of Hardspace: Shipbreaker and Minecraft Legends, unionizes with CWA Canada after 90% vote in some provinces.",
+      "category": "industry",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada"
+        }
+      ],
+      "published_at": "2026-12-17T16:08:39.000Z",
+      "hype_signal": null,
+      "game": "hardspace-shipbreaker",
+      "game_label": "Hardspace: Shipbreaker",
+      "checked": false
+    },
+    "source_headlines": [
+      "Blackbird Interactive unionizes with CWA Canada"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "c625333c02d2",
+      "slug": "entity-brings-devolver-digital-to-web-browsers",
+      "headline": "Entity Brings Devolver Digital to Web Browsers",
+      "summary": "Devolver Digital signs with Entity to bring PC and console titles to web browsers for direct play.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/devolver-digital-partners-with-entity-to-bring-games-to-web-browsers/"
+        }
+      ],
+      "published_at": "2026-12-23T11:14:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Devolver Digital partners with Entity to bring games to web browsers"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "d7df56063aac",
+      "slug": "roblox-settles-texas-lawsuit-for-75m",
+      "headline": "Roblox Settles Texas Lawsuit for $75M",
+      "summary": "Roblox agrees to pay Texas $75M for child safety features",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "GamesBeat",
+          "url": "https://gamesbeat.com/roblox-settles-lawsuit-with-texas-and-agrees-to-pay-75m/"
+        }
+      ],
+      "published_at": "2026-12-23T23:56:40.000Z",
+      "hype_signal": 0,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Roblox settles lawsuit with Texas and agrees to pay $75M"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
+      "id": "4d712438436b",
+      "slug": "entergram-delays-aria-blue-i-natsuoto",
+      "headline": "Entergram Delays ARIA BLUE I. Natsuoto",
+      "summary": "Entergram and RICOL delay ARIA BLUE I. Natsuoto's release in Japan to February 25, 2027",
+      "category": "releases",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/aria-blue-i-natsuoto-delayed-to-february-25-2027-in-japan"
+        }
+      ],
+      "published_at": "2026-12-23T09:00:48.000Z",
+      "hype_signal": null,
+      "game": "aria-blue-i-natsuoto",
+      "game_label": "ARIA BLUE I. Natsuoto",
+      "checked": false
+    },
+    "source_headlines": [
+      "ARIA BLUE I. Natsuoto delayed to February 25, 2027 in Japan"
+    ],
+    "flags": [],
+    "created_at": "2026-12-24T01:25:30.882Z"
+  },
+  {
+    "card": {
       "id": "192d36d8408c",
       "slug": "saber-ceo-discusses-possible-mass-effect-game",
       "headline": "Saber CEO Discusses Possible Mass Effect Game",
@@ -2840,6 +4394,10 @@
         {
           "name": "PC Gamer",
           "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/"
+        },
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/platinumgames-project-g-g-game-on-hold/"
         }
       ],
       "published_at": "2026-12-23T17:23:59.000Z",
@@ -5069,6 +6627,10 @@
         {
           "name": "RPG Site",
           "url": "https://www.rpgsite.net/news/21999-monster-hunter-rise-netflix-delisting-date-mobile-iphone-android"
+        },
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/monster-hunter-rise-mobile-leaving-netflix-games/"
         }
       ],
       "published_at": "2026-12-23T11:44:00.000Z",
