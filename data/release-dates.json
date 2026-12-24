@@ -1627,5 +1627,67 @@
       "name": "Gematsu",
       "url": "https://gematsu.com/2026/12/wuthering-waves-version-4-0-update-embers-of-the-everbright-launches-december-22"
     }
+  },
+  {
+    "game": "Fortnite",
+    "released": "2017-07-25",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch",
+      "Nintendo Switch 2",
+      "iOS",
+      "Android"
+    ],
+    "note": "Early Access",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fortnite"
+    }
+  },
+  {
+    "game": "Where Winds Meet",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "iOS",
+      "Android"
+    ],
+    "source": {
+      "name": "RPG Site",
+      "url": "https://www.rpgsite.net/news/21881-where-winds-meet-michelle-yeoh-kingdom-come-deliverance-ii-the-blood-of-dawnwalker-collaboration-detroit"
+    }
+  },
+  {
+    "game": "Coral Island",
+    "ports": [
+      {
+        "released": "2026-12-07",
+        "platforms": [
+          "Nintendo Switch 2"
+        ]
+      }
+    ],
+    "source": {
+      "name": "Nintendo Life",
+      "url": "https://nintendolife.com/reviews/nintendo-switch-2/coral-island"
+    }
+  },
+  {
+    "game": "Inazuma Eleven RE",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ],
+    "source": {
+      "name": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date"
+    }
   }
 ]

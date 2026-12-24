@@ -1,5 +1,626 @@
 [
   {
+    "id": "d7df56063aac",
+    "slug": "roblox-will-pay-texas-75-million-to-end-a-child-safety-lawsuit",
+    "headline": "Roblox will pay Texas $75 million to end a child safety lawsuit",
+    "summary": "Roblox has settled the lawsuit Texas filed in November 2025 over child safety. It will pay $75 million and add age checks, tighter limits on chat between adults and children, and more parental controls. Independent assessors will check that it complies. Roblox denies the claims and admits no liability. Its separate case with the US Federal Trade Commission continues.",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "Texas Attorney General",
+        "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation",
+        "note": "The official announcement, which sets aside $1.25 million of the payment for a five-year online safety campaign."
+      },
+      {
+        "name": "GamesBeat",
+        "url": "https://gamesbeat.com/roblox-settles-lawsuit-with-texas-and-agrees-to-pay-75m/",
+        "note": "Places the deal beside the lawsuits Roblox still faces from the FTC, Pennsylvania and Utah."
+      },
+      {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30427/roblox-to-pay-texas-75-million-to-settle-child-safety-lawsuit",
+        "note": "Read the court papers: five yearly payments of $15 million, with the first due by February 3, 2027."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:43.680Z",
+    "hype_signal": 0,
+    "game": "roblox",
+    "game_label": "Roblox",
+    "checked": true
+  },
+  {
+    "id": "6a8f89563af8",
+    "slug": "fortnite-leak-points-to-sauron-crashing-the-new-years-event",
+    "headline": "Fortnite leak points to Sauron crashing the New Year’s event",
+    "summary": "Dataminers say The Lord of the Rings is coming to Fortnite around New Year’s Day. Their finds describe a Sauron boss who drops the One Ring, which turns players invisible but draws his Eye. Four outfits and a Gollum sidekick are also expected. Epic Games hasn’t announced the crossover, so treat it as unconfirmed.",
+    "category": "leaks",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "Dexerto",
+        "url": "https://www.dexerto.com/fortnite/fortnite-leak-reveals-lord-of-the-rings-crossover-with-sauron-boss-one-ring-weapon-3437635/",
+        "note": "Traces the claims to three known Fortnite leakers: HYPEX, Wensoing and Shiina."
+      },
+      {
+        "name": "GameRant",
+        "url": "https://gamerant.com/fortnite-lord-of-the-rings-lotr-leak-skins-gameplay/",
+        "note": "Lists the rumored outfits: Gandalf, Aragorn, Sauron, and either Frodo or Legolas."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:42.680Z",
+    "hype_signal": null,
+    "game": "fortnite",
+    "game_label": "Fortnite",
+    "checked": true,
+    "image": {
+      "url": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/cmxozixpo2suy07n06hivh5n5",
+      "credit": "Epic Games (Fortnite Winterfest 2026 shown)",
+      "credit_url": "https://www.fortnite.com/news"
+    }
+  },
+  {
+    "id": "ae9e80e141a8",
+    "slug": "brotatos-steam-workshop-is-offline-after-mods-carried-malware",
+    "headline": "Brotato’s Steam Workshop is offline after mods carried malware",
+    "summary": "Brotato’s developers have had its Steam Workshop suspended after malicious mods were uploaded. The files contacted an outside server, and the team blames AI tools for making such attacks easier. The Workshop will come back in a curated form, with developers approving each mod. No new mods will be accepted during the holiday break.",
+    "category": "patches",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/brotato-devs-forced-suspend-workshop-malicious-mods-ai/",
+        "note": "Covers the developers’ statement and their view that AI has made harmful mods more common."
+      },
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+        "note": "Describes the warning signs in the infected mods and how popular the game is on Steam."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:41.680Z",
+    "hype_signal": null,
+    "game": "brotato",
+    "game_label": "Brotato",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1942280/ss_79be0eea0299da76bc50cef160fb669509f74e0b.1920x1080.jpg",
+      "credit": "Blobfish, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1942280/"
+    }
+  },
+  {
+    "id": "edb10b7e3579",
+    "slug": "pearl-abyss-is-planning-a-new-desert-mmo-its-ceo-says",
+    "headline": "Pearl Abyss is planning a new Desert MMO, its CEO says",
+    "summary": "Pearl Abyss has begun planning an MMO with the working name “Desert Series MMO”, CEO Heo Jin-young told Korean site This Is Game. It is one of several unannounced projects at the studio. He also said Crimson Desert should reach Nintendo Switch 2 in the first half of 2027, while DokeV is still set for 2028.",
+    "category": "upcoming",
+    "platform_tags": [
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "MassivelyOP",
+        "url": "https://massivelyop.com/2026/12/23/pearl-abyss-is-in-early-development-on-another-mmo-in-the-black-desert-franchise/",
+        "note": "Stresses that the MMO is at an early stage, with no specific plans shared."
+      },
+      {
+        "name": "MMOHuts",
+        "url": "https://mmohuts.com/news/pearl-abyss-is-planning-a-new-desert-mmo-alongside-dokev-and-plan-8",
+        "note": "Counts three to four unannounced games, some in lighter genres, and puts DokeV in late 2028."
+      },
+      {
+        "name": "Instant Gaming News",
+        "url": "https://news.instant-gaming.com/en/articles/23743-pearl-abyss-is-working-on-several-unannounced-games-including-an-mmo-from-the-desert-series",
+        "note": "Suggests Crimson Desert could grow into a series through spin-offs or an expansion."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:40.680Z",
+    "hype_signal": null,
+    "game": "crimson-desert",
+    "game_label": "Crimson Desert",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3321460/667d1763ae26137aafbc3140963621f530b43289/ss_667d1763ae26137aafbc3140963621f530b43289.1920x1080.jpg",
+      "credit": "Pearl Abyss, via Steam (Crimson Desert shown)",
+      "credit_url": "https://store.steampowered.com/app/3321460/"
+    }
+  },
+  {
+    "id": "b68127b105b5",
+    "slug": "where-winds-meets-biggest-expansion-jiangnan-arrives-december-25",
+    "headline": "Where Winds Meet’s biggest expansion, Jiangnan, arrives December 25",
+    "summary": "Free-to-play wuxia RPG Where Winds Meet gets its largest expansion on December 25. Jiangnan opens the water city of Hangzhou, adds a story campaign spread over six regions and brings Game of Fates, a social deduction mode. Actor Michelle Yeoh joins in January as a commander players can fight.",
+    "category": "releases",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "GamesBeat",
+        "url": "https://gamesbeat.com/where-winds-meet-announces-michelle-yeoh-collaboration-ahead-of-jiangnan-expansion/",
+        "note": "Details Yeoh’s role and the January weapon designed with action choreographer Yuen Woo-ping."
+      },
+      {
+        "name": "RPG Site",
+        "url": "https://www.rpgsite.net/news/21881-where-winds-meet-michelle-yeoh-kingdom-come-deliverance-ii-the-blood-of-dawnwalker-collaboration-detroit",
+        "note": "Lists the 2027 crossovers: Kingdom Come: Deliverance II, The Blood of Dawnwalker and Detroit: Become Human."
+      },
+      {
+        "name": "MMOBomb",
+        "url": "https://www.mmobomb.com/news/where-winds-meet-largest-expansion-to-date-drops-christmas",
+        "note": "Gives the scale: more than 15,000 characters who react to you and over 500 boats."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:39.680Z",
+    "hype_signal": null,
+    "game": "where-winds-meet",
+    "game_label": "Where Winds Meet",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3564740/af0df561886ac8311c5ade34000f5cca518a7568/ss_af0df561886ac8311c5ade34000f5cca518a7568.1920x1080.jpg",
+      "credit": "Everstone Studio, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3564740/"
+    }
+  },
+  {
+    "id": "96d64ac5cfe1",
+    "slug": "letting-ai-play-fortnite-for-you-can-get-you-banned-epic-warns",
+    "headline": "Letting AI play Fortnite for you can get you banned, Epic warns",
+    "summary": "Epic Games says using AI agents against real players in Fortnite can lead to a suspension or ban. The warning came after streamers StableRonaldo and Lacy had OpenAI’s Skydive control their characters in a one-on-one match. Creators may still use AI agents to test their own unpublished islands.",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "Dexerto",
+        "url": "https://www.dexerto.com/fortnite/fortnite-threatens-to-ban-players-who-use-ai-to-play-the-game-following-skydive-1v1s-on-twitch-3438849/",
+        "note": "Says neither streamer has been punished, and that Riot suspended a League of Legends account over the same tool."
+      },
+      {
+        "name": "TheGamer",
+        "url": "https://www.thegamer.com/epic-threatens-fortnite-streamers-with-bans-for-ai-use/",
+        "note": "Reports that players called the rule hypocritical, given how strongly Epic’s boss has backed AI."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:38.680Z",
+    "hype_signal": 50,
+    "game": "fortnite",
+    "game_label": "Fortnite",
+    "checked": true,
+    "image": {
+      "url": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/cmx9b4p521rxi07o1uvultfl0",
+      "credit": "Epic Games (Fortnite Infinite shown)",
+      "credit_url": "https://www.fortnite.com/news"
+    }
+  },
+  {
+    "id": "80b7f6be70e9",
+    "slug": "ea-will-merge-with-savvy-games-to-form-savvy-entertainment",
+    "headline": "EA will merge with Savvy Games to form Savvy Entertainment",
+    "summary": "Saudi Arabia’s Public Investment Fund plans to combine Electronic Arts with Savvy Games Group in a new company, Savvy Entertainment. EA chief Andrew Wilson will run it, and EA stays as a brand. The deal, announced December 16, still needs approval from regulators.",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "Game Informer",
+        "url": "https://gameinformer.com/2026/12/16/electronic-arts-will-merge-with-saudi-owned-savvy-games-group-to-form-savvy",
+        "note": "Covers the announcement and who will lead the combined company."
+      },
+      {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
+        "note": "Notes the promise that studios in the group will keep their own creative identity."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:37.680Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2807960/1d5531516c4357004dd8056d0094bd68b5ff1aad/ss_1d5531516c4357004dd8056d0094bd68b5ff1aad.1920x1080.jpg",
+      "credit": "Electronic Arts, via Steam (Battlefield 6 shown)",
+      "credit_url": "https://store.steampowered.com/app/2807960/"
+    }
+  },
+  {
+    "id": "577faf19a045",
+    "slug": "persona-4-revival-passes-2-million-wishlists-ahead-of-february-launch",
+    "headline": "Persona 4 Revival passes 2 million wishlists ahead of February launch",
+    "summary": "Atlus says more than 2 million players have wishlisted Persona 4 Revival. The studio marked it with new art by character designer Shigenori Soejima, and a second trailer shows off the party’s alternate outfits. The remake launches February 18, 2027, on PC, PS5 and Xbox Series X|S, with a Switch 2 version on May 20.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/persona-4-revival-costume-change-vol-2-trailer",
+        "note": "Has the new “Costume Change Vol. 2” trailer and confirms the game will be on Game Pass."
+      },
+      {
+        "name": "One More Game",
+        "url": "https://onemoregame.ph/2026/12/persona-4-revival-2-million-wishlists/",
+        "note": "Lists the voice and subtitle languages, with Chinese audio to follow after launch."
+      },
+      {
+        "name": "Instant Gaming News",
+        "url": "https://news.instant-gaming.com/en/articles/23744-persona-4-revival-has-surpassed-2-million-wishlists",
+        "note": "Notes that the 2 million figure covers every platform."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:36.680Z",
+    "hype_signal": 50,
+    "game": "persona-4-revival",
+    "game_label": "Persona 4 Revival",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2963950/1a2103393ff9f370ba9c95affa6713a8436f9f29/ss_1a2103393ff9f370ba9c95affa6713a8436f9f29.1920x1080.jpg",
+      "credit": "Atlus, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2963950/"
+    }
+  },
+  {
+    "id": "52c28dc9d3f4",
+    "slug": "ninjas-in-pyjamas-and-omg-will-sit-out-the-2027-lpl-season",
+    "headline": "Ninjas in Pyjamas and OMG will sit out the 2027 LPL season",
+    "summary": "China’s top League of Legends league loses two more teams. Ninjas in Pyjamas and Oh My God both said on December 23 that they won’t compete in 2027, leaving 12 of the 14 teams from 2026. Neither gave a return date. FunPlus Phoenix and Royal Never Give Up left within the past 14 months.",
+    "category": "esports",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/ninjas-in-pyjamas-and-oh-my-god-leave-lpl/",
+        "note": "Says OMG calls its break temporary."
+      },
+      {
+        "name": "The Loadout",
+        "url": "https://theloadout.com/ninjas-in-pyjamas-omg-leave-lpl-2027",
+        "note": "Says the league has approved NiP’s absence, and that NiP let its whole roster go in November."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:35.680Z",
+    "hype_signal": null,
+    "game": "league-of-legends",
+    "game_label": "League of Legends",
+    "checked": true
+  },
+  {
+    "id": "50ee1ef31380",
+    "slug": "the-alters-is-rated-for-switch-2-hinting-at-an-unannounced-port",
+    "headline": "The Alters is rated for Switch 2, hinting at an unannounced port",
+    "summary": "Age ratings boards in the US and Germany now list a Nintendo Switch 2 version of The Alters, 11 bit studios’ sci-fi survival game. The studio hasn’t announced a port, and the ratings give no release date. The game came out in June 2025 on PC, PS5 and Xbox Series X|S.",
+    "category": "leaks",
+    "platform_tags": [
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "ESRB",
+        "url": "https://www.esrb.org/ratings/40578/the-alters/",
+        "note": "The US listing: rated Mature 17+ for PS5, Switch 2 and Xbox Series."
+      },
+      {
+        "name": "Twisted Voxel",
+        "url": "https://twistedvoxel.com/the-alters-nintendo-switch-2-rating/",
+        "note": "Spotted the German rating, which is 16, before the US listing showed Switch 2."
+      },
+      {
+        "name": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/This-highly-rated-game-could-be-coming-to-Nintendo-Switch-2-soon.1485427.0.html",
+        "note": "Recaps the story of Jan Dolski, the lone survivor of a failed expedition."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:34.680Z",
+    "hype_signal": null,
+    "game": "the-alters",
+    "game_label": "The Alters",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1601570/a0024c1de04857a5e413b86a2047ca4ee70b255a/ss_a0024c1de04857a5e413b86a2047ca4ee70b255a.1920x1080.jpg",
+      "credit": "11 bit studios, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1601570/"
+    }
+  },
+  {
+    "id": "de5de95cc6cb",
+    "slug": "monster-hunter-rise-leaves-netflix-five-weeks-after-it-arrived",
+    "headline": "Monster Hunter Rise leaves Netflix five weeks after it arrived",
+    "summary": "Netflix subscribers can play the mobile version of Monster Hunter Rise only until December 29. It joined the service in late November without the Sunbreak expansion. Neither Capcom nor Netflix has explained the removal, or said whether the mobile version will return elsewhere.",
+    "category": "industry",
+    "platform_tags": [
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/monster-hunter-rise-mobile-leaving-netflix-games/",
+        "note": "Confirms the last day from Netflix’s own page for the game."
+      },
+      {
+        "name": "What’s on Netflix",
+        "url": "https://www.whats-on-netflix.com/news/netflix-games/monster-hunter-rise-leaving-netflix-games-after-just-five-weeks-with-wwe-2k25-also-on-the-way-out/",
+        "note": "Adds that WWE 2K25 is marked as leaving soon, and Red Dead Redemption goes in December."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:33.680Z",
+    "hype_signal": null,
+    "game": "monster-hunter-rise",
+    "game_label": "Monster Hunter Rise",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1446780/ss_f8249da14987e3c2d10fd4024736f28774c713da.1920x1080.jpg",
+      "credit": "Capcom, via Steam (PC version shown)",
+      "credit_url": "https://store.steampowered.com/app/1446780/"
+    }
+  },
+  {
+    "id": "788fad5eb58e",
+    "slug": "two-spongebob-platformers-are-coming-to-switch-2-in-2027",
+    "headline": "Two SpongeBob platformers are coming to Switch 2 in 2027",
+    "summary": "THQ Nordic is bringing two SpongeBob SquarePants games to Nintendo Switch 2. Battle for Bikini Bottom – Rehydrated is due in spring 2027, and The Cosmic Shake follows in summer. Boxed copies of both will be game-key cards, so the games must be downloaded.",
+    "category": "upcoming",
+    "platform_tags": [
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
+        "note": "Reports the announcement and the seasons planned for each game."
+      },
+      {
+        "name": "Nintendo Everything",
+        "url": "https://nintendoeverything.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-the-cosmic-shake-coming-to-nintendo-switch-2/",
+        "note": "Has the details of the Switch 2 versions and their boxed releases."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:32.680Z",
+    "hype_signal": 60,
+    "game": "spongebob-squarepants-battle-for-bikini-bottom-rehydrated",
+    "game_label": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/969990/ss_7c2e060df8300baacac0d0c1e8b530953e476b3d.1920x1080.jpg",
+      "credit": "THQ Nordic, via Steam (PC version shown)",
+      "credit_url": "https://store.steampowered.com/app/969990/"
+    }
+  },
+  {
+    "id": "782986611c7f",
+    "slug": "critics-like-coral-island-on-switch-2-but-not-its-loading-times",
+    "headline": "Critics like Coral Island on Switch 2, but not its loading times",
+    "summary": "Two critics gave farming sim Coral Island 8 out of 10 on Nintendo Switch 2. Both praise its large, well-written cast and tropical setting. Both also found the loading times too long, and Siliconera saw lag in busy areas. The Switch 2 version came out on December 7.",
+    "category": "reviews",
+    "platform_tags": [
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/review-coral-island-makes-for-a-pleasant-switch-2-retreat/",
+        "note": "8/10. Best for people who already know farming games, as the size may overwhelm newcomers."
+      },
+      {
+        "name": "Nintendo Life",
+        "url": "https://nintendolife.com/reviews/nintendo-switch-2/coral-island",
+        "note": "8/10. Calls it addictive and rewarding, but finds the 3D visuals a little basic."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:31.680Z",
+    "hype_signal": null,
+    "game": "coral-island",
+    "game_label": "Coral Island",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158160/05227142ef1e3ed7cc4074b23680de1d7764f19f/ss_05227142ef1e3ed7cc4074b23680de1d7764f19f.1920x1080.jpg",
+      "credit": "Stairway Games, via Steam (PC version shown)",
+      "credit_url": "https://store.steampowered.com/app/1158160/"
+    }
+  },
+  {
+    "id": "4946f575765a",
+    "slug": "007-first-light-loses-its-steam-deck-verified-badge",
+    "headline": "007 First Light loses its Steam Deck Verified badge",
+    "summary": "Valve now lists 007 First Light as Unsupported on Steam Deck, down from Verified. Its testers found no graphics settings that keep the game running well enough on the handheld. Steam Deck HQ saw about 30 frames per second in most levels before a recent update lowered performance.",
+    "category": "patches",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Steam Deck HQ",
+        "url": "https://steamdeckhq.com/news/007-first-light-no-longer-steam-deck-verified/",
+        "note": "Links the drop to a recent update that also cut the frame rate on the Steam Machine."
+      },
+      {
+        "name": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/007-First-Light-loses-Steam-Deck-Verified-status-during-Steam-sale.1486532.0.html",
+        "note": "Says Valve tested a December 14 build, and the hotfix two days later had no Deck fixes."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:30.680Z",
+    "hype_signal": null,
+    "game": "007-first-light",
+    "game_label": "007 First Light",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/18787f52adabf0e5248548ed83562e6aac88f94d/ss_18787f52adabf0e5248548ed83562e6aac88f94d.1920x1080.jpg",
+      "credit": "IO Interactive, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3768760/"
+    }
+  },
+  {
+    "id": "6593c76176b9",
+    "slug": "ancient-dungeon-vr-lets-you-smash-walls-in-its-biggest-free-update",
+    "headline": "Ancient Dungeon VR lets you smash walls in its biggest free update",
+    "summary": "Free update Depths & Destruction is out now for VR dungeon crawler Ancient Dungeon on Meta Quest and PC. Walls, floors and furniture can be broken, and players can grab ledges and swim. It also adds two floors, their bosses and more than 25 enemies. The PS VR2 version comes later.",
+    "category": "patches",
+    "platform_tags": [
+      "vr",
+      "pc",
+      "playstation"
+    ],
+    "sources": [
+      {
+        "name": "UploadVR",
+        "url": "https://www.uploadvr.com/ancient-dungeon-vr-releases-its-biggest-free-update-yet/",
+        "note": "Lists the changes, including hundreds of new rooms, over 30 of them made by players."
+      },
+      {
+        "name": "VR.org",
+        "url": "https://vr.org/articles/dungeons-of-eternity-frostbound-ancient-dungeon-depths-destruction-steam-bundle-2026",
+        "note": "Says the game is still in early access on Steam, and the team aims to finish it in 2027."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:29.680Z",
+    "hype_signal": 20,
+    "game": "ancient-dungeon-vr",
+    "game_label": "Ancient Dungeon VR",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1125240/2705586558fbf241c31cde1ecedb0098ab9362d9/ss_2705586558fbf241c31cde1ecedb0098ab9362d9.1920x1080.jpg",
+      "credit": "Ancient Dungeon VR, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1125240/"
+    }
+  },
+  {
+    "id": "ee3aca1fe95c",
+    "slug": "steam-got-over-34000-new-games-in-2026-but-most-play-went-to-old-ones",
+    "headline": "Steam got over 34,000 new games in 2026, but most play went to old ones",
+    "summary": "More than 34,000 games reached Steam in 2026, according to SteamDB, up from about 21,000 in 2025. Yet Valve’s yearly recap shows 2026 releases took only 10% of playtime, down from 14%. Games at least eight years old took 46%. The typical player launched just four games.",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "TweakTown",
+        "url": "https://www.tweaktown.com/news/115393/steam-saw-34000-new-releases-in-2026-but-they-accounted-for-just-10-percent-of-total-playtime/index.html",
+        "note": "Explains that the playtime figures run from January 1 to December 14 and leave out offline play."
+      },
+      {
+        "name": "TalkEsport",
+        "url": "https://www.talkesport.com/news/steam-replay-2026-new-games-playtime/",
+        "note": "Counts 15,220 of the year’s games, or 43.7%, whose makers disclosed using generative AI."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:28.680Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://cdn.fastly.steamstatic.com/steamdeck/images/social_media_image.jpg",
+      "credit": "Valve, Steam Deck",
+      "credit_url": "https://www.steamdeck.com/en/press"
+    }
+  },
+  {
+    "id": "d75f12912bf1",
+    "slug": "inazuma-eleven-re-misses-2026-as-level-5-rethinks-its-design",
+    "headline": "Inazuma Eleven RE misses 2026 as Level-5 rethinks its design",
+    "summary": "Level-5 has delayed Inazuma Eleven RE, its remake of the first game in the soccer RPG series, and gave no new date. It was due in 2026. The studio says it is reviewing the game and may change its design and features. It is planned for PC, PS5, Switch and Switch 2.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date",
+        "note": "Carries Level-5’s message, which promises an update once a date is set."
+      },
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/inazuma-eleven-re-remake-delayed/",
+        "note": "Reminds readers that the original was a Nintendo DS game."
+      },
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed",
+        "note": "Points out that series sequel Victory Road was also delayed many times."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:27.680Z",
+    "hype_signal": 40,
+    "game": "inazuma-eleven-re",
+    "game_label": "Inazuma Eleven RE",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2799860/ss_9a85e64436ad96f1ceb06a9b71f433229d2834d2.1920x1080.jpg",
+      "credit": "LEVEL5, via Steam (Inazuma Eleven: Victory Road shown)",
+      "credit_url": "https://store.steampowered.com/app/2799860/"
+    }
+  },
+  {
+    "id": "36965ea2b502",
+    "slug": "the-company-behind-ogs-counter-strike-team-is-bankrupt",
+    "headline": "The company behind OG’s Counter-Strike team is bankrupt",
+    "summary": "A Danish court has declared OG CS ApS, the company that ran OG’s Counter-Strike team, bankrupt. It lost about €704,000 in 2025, and the players’ contracts have been terminated. OG’s Dota 2 and Honor of Kings teams belong to other companies and carry on.",
+    "category": "esports",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Esports Insider",
+        "url": "https://esportsinsider.com/2026/12/ogs-counter-strike-company-declared-bankrupt-months-after-e704379-loss",
+        "note": "Goes through the accounts, and says falling income from Majors was given as a reason."
+      },
+      {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/gg-for-og-ogs-cs-division-files-for-bankruptcy/",
+        "note": "Names the players affected, a lineup put together only about two months earlier."
+      }
+    ],
+    "published_at": "2026-12-24T10:48:26.680Z",
+    "hype_signal": null,
+    "game": "counter-strike-2",
+    "game_label": "Counter-Strike 2",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0/ss_9c8b8fd6ebb2c84a1c38541369e6c05db7f1fbe0.1920x1080.jpg",
+      "credit": "Valve, via Steam",
+      "credit_url": "https://store.steampowered.com/app/730/"
+    }
+  },
+  {
     "id": "26d22a18a2a0",
     "slug": "first-trailer-for-the-live-action-zelda-movie-shows-link-zelda-and-gan",
     "headline": "First trailer for the live-action Zelda movie shows Link, Zelda and Ganondorf",

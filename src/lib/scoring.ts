@@ -17,6 +17,7 @@ const SOURCE_QUALITY: Record<string, number> = {
   GameSpot: 1.0,
   "PlayStation Blog": 1.0,
   "Xbox Wire": 1.0,
+  "Texas Attorney General": 1.0,
   Polygon: 0.95,
   Eurogamer: 0.95,
   "PC Gamer": 0.9,
