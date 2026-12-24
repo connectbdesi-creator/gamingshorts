@@ -21754,7 +21754,7 @@
       "https://media.rawg.io/media/screenshots/dff/dff43018ce522a7a220104b2a6d27449.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-17T17:06:54.094Z"
+    "fetched_at": "2026-12-24T20:54:41.193Z"
   },
   {
     "slug": "fell-sell",
@@ -23659,5 +23659,110 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-24T15:20:28.163Z"
+  },
+  {
+    "slug": "divinity",
+    "name": "DIVINITY",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/2c6/2c6fce86a43a99d0dc4e9d822f4a5647.jpg",
+    "released": "2022-11-18",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Casual",
+      "Indie",
+      "Adventure",
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "macOS",
+      "Linux"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/2eb/2eb5d34888046b255b2a865e7098a251.jpg",
+      "https://media.rawg.io/media/screenshots/4f9/4f9fe36c627f7e24b3013ff1cbbad7ad.jpg",
+      "https://media.rawg.io/media/screenshots/0e5/0e5b257f6ecbda0da345f391bd5584ab.jpg",
+      "https://media.rawg.io/media/screenshots/b5c/b5c5e254c821102ab048af2183d8dc45.jpg",
+      "https://media.rawg.io/media/screenshots/da3/da39330ad943e9da854c7597bc318563.jpg",
+      "https://media.rawg.io/media/screenshots/46a/46aab3acd1504a21e9f4306063f48cf4.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-24T20:54:33.981Z"
+  },
+  {
+    "slug": "marvel-cosmic-invasion",
+    "name": "Marvel Cosmic Invasion",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/d38/d383be9a8e6b802295d9e6aeac901943.jpg",
+    "released": "2025-12-01",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "PlayStation 4",
+      "Xbox Series S/X",
+      "Nintendo Switch",
+      "Linux"
+    ],
+    "screenshots": [],
+    "stores": [],
+    "fetched_at": "2026-12-24T20:54:35.020Z"
+  },
+  {
+    "slug": "detroit-become-human",
+    "name": "Detroit: Become Human",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/951/951572a3dd1e42544bd39a5d5b42d234.jpg",
+    "released": "2018-05-25",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation 4"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/fb7/fb7490f7764ba05e7984a970ee1918d5.jpg",
+      "https://media.rawg.io/media/screenshots/586/586a30aeef1b41a80d781c742ab4fe68.jpg",
+      "https://media.rawg.io/media/screenshots/5e2/5e2affea5ffc1a5c1ae8c5cc0c0c3ce1.jpg",
+      "https://media.rawg.io/media/screenshots/631/6319d4cc8955831dfa50dcc4f231dc9b.jpg",
+      "https://media.rawg.io/media/screenshots/9c3/9c33b6424ced85f84271a62356b74950.jpg",
+      "https://media.rawg.io/media/screenshots/2d3/2d36bd87554caba0ae7462c6d17e605a.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-24T20:54:37.461Z"
+  },
+  {
+    "slug": "untitled",
+    "name": "UNTITLED",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/802/802391c3675398399886923d6e31fd01.jpg",
+    "released": "2017-06-02",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Indie"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/8fa/8faab769a3b3c168fcf2b0e6a5ea1e17.jpg",
+      "https://media.rawg.io/media/screenshots/f42/f426891e6086991c5bbd24cfeb0a2ae2.jpg",
+      "https://media.rawg.io/media/screenshots/e43/e43b621e8c67e7d1397d69407565b728.jpg",
+      "https://media.rawg.io/media/screenshots/f05/f05134a77dc59eaa50ce0d13284a06e1.jpg",
+      "https://media.rawg.io/media/screenshots/02d/02da357fe6efc785b467d56b4ce75e6e.jpg",
+      "https://media.rawg.io/media/screenshots/94c/94c80c23b90025c334541e26ad9ffc06.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-24T20:54:39.280Z"
   }
 ]
