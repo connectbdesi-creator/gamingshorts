@@ -30,8 +30,19 @@ function blankGame(name: string): GameInfo {
   };
 }
 
+/** Adds the platforms of later versions that are out by now. */
+function withReleasedPorts(info: GameInfo, now: Date): GameInfo {
+  const out = (info.ports ?? []).filter((port) => hasDatePassed(port.released, now)).flatMap((port) => port.platforms);
+  return out.length > 0 ? { ...info, platforms: [...new Set([...info.platforms, ...out])] } : info;
+}
+
+/** Whether a release date (YYYY-MM-DD) is today or earlier. */
+export function hasDatePassed(date: string, now = new Date()): boolean {
+  return date <= now.toISOString().slice(0, 10);
+}
+
 /** RAWG details with our own corrections on top. */
-export function mergeCorrections(games: GameInfo[], corrections: GameCorrection[]): GameInfo[] {
+export function mergeCorrections(games: GameInfo[], corrections: GameCorrection[], now = new Date()): GameInfo[] {
   const merged = new Map(games.map((g) => [g.slug, withoutPlaceholderDate(g)]));
   for (const { game, released, window, platforms, source, ...extras } of corrections) {
     const slug = gameSlug(game);
@@ -43,7 +54,7 @@ export function mergeCorrections(games: GameInfo[], corrections: GameCorrection[
       ...(platforms ? { platforms } : {}),
     });
   }
-  return [...merged.values()];
+  return Array.from(merged.values(), (info) => withReleasedPorts(info, now));
 }
 
 let cache: GameInfo[] | null = null;
@@ -85,9 +96,8 @@ export function getGameImages(slug: string): string[] {
 
 /** Whether a game is out, or null when we have no date for it. */
 export function isOut(info: GameInfo, now = new Date()): boolean | null {
-  const today = now.toISOString().slice(0, 10);
-  if (info.released) return info.released <= today;
-  if (info.release_window) return info.release_window.slice(-4) < today.slice(0, 4);
+  if (info.released) return hasDatePassed(info.released, now);
+  if (info.release_window) return info.release_window.slice(-4) < now.toISOString().slice(0, 4);
   return null;
 }
 

@@ -2,7 +2,7 @@ import { ExternalLink } from "lucide-react";
 import { PictureCredit } from "@/components/media/picture-credit";
 import { RemoteImage } from "@/components/media/remote-image";
 import { formatDate } from "@/lib/format";
-import { largeImage, smallImage } from "@/lib/game-info";
+import { hasDatePassed, largeImage, smallImage } from "@/lib/game-info";
 import { cn } from "@/lib/utils";
 import type { CardImage } from "@/types/card";
 import type { GameInfo } from "@/types/game-info";
@@ -63,7 +63,11 @@ function Details({ info }: { info: GameInfo }) {
       <div className="flex flex-col gap-1.5">
         {releaseDate && <InfoRow label="Release date" value={info.note ? `${releaseDate} (${info.note})` : releaseDate} />}
         {info.ports?.map((port) => (
-          <InfoRow key={port.released} label="Also coming" value={`${port.platforms.join(", ")}, ${formatDate(port.released)}`} />
+          <InfoRow
+            key={port.released}
+            label={hasDatePassed(port.released) ? "Also out" : "Also coming"}
+            value={`${port.platforms.join(", ")}, ${formatDate(port.released)}`}
+          />
         ))}
         {info.developers.length > 0 && (
           <InfoRow label="Developer(s)" value={info.developers.join(", ")} />
@@ -111,7 +115,7 @@ function Details({ info }: { info: GameInfo }) {
       )}
 
       <p className="text-xs text-foreground-subtle">
-        {info.date_source && (
+        {releaseDate && info.date_source && (
           <>
             Release date from <SourceLink {...info.date_source} />.{" "}
           </>

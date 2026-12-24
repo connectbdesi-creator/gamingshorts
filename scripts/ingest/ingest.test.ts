@@ -29,9 +29,12 @@ test("our release dates win over RAWG's", () => {
   assert.equal(vague.released, null);
   assert.deepEqual(vague.platforms, ["PC"]);
   assert.equal(isOut(vague, new Date("2026-12-23")), false);
-  const [ported] = mergeCorrections([rawg], [{ game: "Some Game", featured: true, ports: [{ released: "2027-08-01", platforms: ["PlayStation 5"] }], source }]);
+  const port = { game: "Some Game", featured: true, ports: [{ released: "2027-08-01", platforms: ["PlayStation 5"] }], source };
+  const [ported] = mergeCorrections([rawg], [port], new Date("2027-07-31"));
   assert.equal(ported.featured, true);
   assert.deepEqual(ported.platforms, ["PC"]);
+  const [portOut] = mergeCorrections([rawg], [port], new Date("2027-08-01"));
+  assert.deepEqual(portOut.platforms, ["PC", "PlayStation 5"]);
   assert.equal(mergeCorrections([], [{ game: "New Game", released: "2027-01-14", source }])[0].slug, "new-game");
 });
 

@@ -1668,13 +1668,20 @@
     "platforms": [
       "PC",
       "PlayStation 5",
-      "Xbox Series S/X",
-      "Nintendo Switch 2"
+      "Xbox Series S/X"
     ],
     "source": {
       "name": "Gematsu",
       "url": "https://www.gematsu.com/2023/10/coral-island-launches-november-14-for-ps5-xbox-series-and-pc"
-    }
+    },
+    "ports": [
+      {
+        "released": "2026-12-07",
+        "platforms": [
+          "Nintendo Switch 2"
+        ]
+      }
+    ]
   },
   {
     "game": "Inazuma Eleven RE",
