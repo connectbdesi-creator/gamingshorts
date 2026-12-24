@@ -1664,17 +1664,16 @@
   },
   {
     "game": "Coral Island",
-    "ports": [
-      {
-        "released": "2026-12-07",
-        "platforms": [
-          "Nintendo Switch 2"
-        ]
-      }
+    "released": "2023-11-14",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
     ],
     "source": {
-      "name": "Nintendo Life",
-      "url": "https://nintendolife.com/reviews/nintendo-switch-2/coral-island"
+      "name": "Gematsu",
+      "url": "https://www.gematsu.com/2023/10/coral-island-launches-november-14-for-ps5-xbox-series-and-pc"
     }
   },
   {
@@ -1688,6 +1687,64 @@
     "source": {
       "name": "Gematsu",
       "url": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date"
+    }
+  },
+  {
+    "game": "Crimson Desert",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "macOS"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3321460/"
+    }
+  },
+  {
+    "game": "Star Citizen",
+    "released": null,
+    "platforms": [
+      "PC"
+    ],
+    "source": {
+      "name": "Massively Overpowered",
+      "url": "https://massivelyop.com/2026/12/19/star-citizen-alpha-5-0-releases-with-a-new-planet-ship-updates-and-arena-commander-features/"
+    }
+  },
+  {
+    "game": "Ancient Dungeon VR",
+    "released": "2021-11-03",
+    "platforms": [
+      "PC",
+      "Meta Quest",
+      "PlayStation VR2"
+    ],
+    "note": "Early Access",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1125240/"
+    }
+  },
+  {
+    "game": "Brotato",
+    "released": "2023-06-23",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch",
+      "iOS",
+      "Android",
+      "macOS",
+      "Linux"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1942280/"
     }
   }
 ]
