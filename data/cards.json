@@ -32,7 +32,12 @@
     "hype_signal": 0,
     "game": "roblox",
     "game_label": "Roblox",
-    "checked": true
+    "checked": true,
+    "image": {
+      "url": "https://media.rawg.io/media/resize/1280/-/games/3af/3af386b6e26be6741b711ae6215ef42f.jpg",
+      "credit": "Roblox, via RAWG",
+      "credit_url": "https://rawg.io/games/roblox"
+    }
   },
   {
     "id": "6a8f89563af8",
@@ -478,7 +483,7 @@
     "game_label": "007 First Light",
     "checked": true,
     "image": {
-      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/18787f52adabf0e5248548ed83562e6aac88f94d/ss_18787f52adabf0e5248548ed83562e6aac88f94d.1920x1080.jpg",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/43c8cf3875cb6643ac7d8244e9fd39381609814a/ss_43c8cf3875cb6643ac7d8244e9fd39381609814a.1920x1080.jpg",
       "credit": "IO Interactive, via Steam",
       "credit_url": "https://store.steampowered.com/app/3768760/"
     }
