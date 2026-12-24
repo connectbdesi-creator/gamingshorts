@@ -23509,5 +23509,155 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-24T07:40:10.478Z"
+  },
+  {
+    "slug": "ace-combat",
+    "name": "Ace Combat",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/f43/f43c6adf635f7916e69500aa394f24aa.jpg",
+    "released": "2016-06-25",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Shooter"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/f43/f43c6adf635f7916e69500aa394f24aa.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-24T15:20:12.997Z"
+  },
+  {
+    "slug": "hedgewars",
+    "name": "Hedgewars",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/8b9/8b986ccc15f2854618056065ea04fdfe.jpeg",
+    "released": "2010-09-16",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Strategy",
+      "Arcade"
+    ],
+    "platforms": [
+      "PC",
+      "iOS",
+      "Android",
+      "macOS",
+      "Linux"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/060/0602b6d09bad042e15aee7bf84a78744.jpg",
+      "https://media.rawg.io/media/screenshots/d8b/d8bdffdc8eddc9d4cdff82ba482e4da6.jpg",
+      "https://media.rawg.io/media/screenshots/a93/a93b540fa41212889af24ab6ae6fa013.jpg",
+      "https://media.rawg.io/media/screenshots/d61/d61e1548c7116b53c96d1d3b4194cbe6.jpg",
+      "https://media.rawg.io/media/screenshots/6ae/6ae5aa1c6f9ced2114f2fc6202992313.jpg",
+      "https://media.rawg.io/media/screenshots/66f/66fdbb763ec249eb52efc257787488d2.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-24T15:20:14.478Z"
+  },
+  {
+    "slug": "mina-the-hollower",
+    "name": "Mina the Hollower",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/9e5/9e5914a9b6537391752af07412cd8ce3.jpg",
+    "released": "2026-05-28",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Adventure",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "macOS",
+      "Linux"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/df9/df99c82b99e526feff6423273faece09.jpg",
+      "https://media.rawg.io/media/screenshots/ccc/ccca7d6fe05bd03a318cc95f253177c0.jpg",
+      "https://media.rawg.io/media/screenshots/63b/63b57500c2e5848c16d01f167f7090e1.jpg",
+      "https://media.rawg.io/media/screenshots/569/5692157b2b55fc7631a695eb23c3c715.jpg",
+      "https://media.rawg.io/media/screenshots/934/93417d1bfc55a8f1e5d987440871512b.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-24T15:20:17.466Z"
+  },
+  {
+    "slug": "ocarina-of-time",
+    "name": "Ocarina of Time",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/d2b/d2b483d799d1619f757ae53f7d923216.jpg",
+    "released": "2023-03-17",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Adventure"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/d2b/d2b483d799d1619f757ae53f7d923216.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-24T15:20:18.404Z"
+  },
+  {
+    "slug": "trails",
+    "name": "Trails",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/1f3/1f3164d0a6a9e8ae0c812738b4021b08.jpg",
+    "released": "2025-05-29",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Casual",
+      "Indie"
+    ],
+    "platforms": [
+      "PC",
+      "macOS",
+      "Linux"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/63e/63eafcc34fa11257089ebb89800d590a.jpg",
+      "https://media.rawg.io/media/screenshots/28d/28d4ed5d97bf985b0c58bc29321a3c40.jpg",
+      "https://media.rawg.io/media/screenshots/4a1/4a13d289c95b9bb8b4d74ff879e828ba.jpg",
+      "https://media.rawg.io/media/screenshots/380/38064b55286c41f89bcc4a110a9669ad.jpg",
+      "https://media.rawg.io/media/screenshots/0ca/0cac496ab8e8184cda6ea16b73b77d39.jpg",
+      "https://media.rawg.io/media/screenshots/63c/63c2481a56598f71584e0b6fa9ab7354.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-24T15:20:22.103Z"
+  },
+  {
+    "slug": "iron-rebellion",
+    "name": "IRON REBELLION",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/533/5331ca8918d25591f6bed35d90933943.jpg",
+    "released": null,
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Indie",
+      "Action"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/103/1035f6572f20b8da21514763d62398ee.jpg",
+      "https://media.rawg.io/media/screenshots/288/288723b438cda6ef97620eaed86de346.jpg",
+      "https://media.rawg.io/media/screenshots/c83/c833a5865f6f890d544d8383b5758b52.jpg",
+      "https://media.rawg.io/media/screenshots/baf/baf4c240ee679a2da33ba400e67c0122.jpg",
+      "https://media.rawg.io/media/screenshots/533/5331ca8918d25591f6bed35d90933943.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-24T15:20:28.163Z"
   }
 ]
