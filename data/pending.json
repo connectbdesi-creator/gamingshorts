@@ -1,6 +1,1731 @@
 [
   {
     "card": {
+      "id": "24c0151c47b4",
+      "slug": "pokemon-winds-and-waves-could-revitalize-the-franchise",
+      "headline": "Pokémon Winds and Waves Could Revitalize the Franchise",
+      "summary": "New Pokémon and evolving battles may signal a special 10th generation",
+      "category": "upcoming",
+      "platform_tags": [
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/pokemon-winds-and-waves-could-completely-revitalize-the-franchise-in-2027"
+        }
+      ],
+      "published_at": "2026-12-24T16:00:00.000Z",
+      "hype_signal": null,
+      "game": "pokemon-winds-and-waves",
+      "game_label": "Pokémon Winds and Waves",
+      "checked": false
+    },
+    "source_headlines": [
+      "Pokémon Winds and Waves Could Completely Revitalize the Franchise in 2027"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.172Z"
+  },
+  {
+    "card": {
+      "id": "2442d0ff8636",
+      "slug": "capcom-reveals-resident-evil-requiem-details",
+      "headline": "Capcom Reveals Resident Evil: Requiem Details",
+      "summary": "Capcom discussed their approach to Resident Evil: Requiem, citing Leon's past heroics as a challenge",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/"
+        }
+      ],
+      "published_at": "2026-12-25T00:30:17.000Z",
+      "hype_signal": null,
+      "game": "resident-evil-requiem",
+      "game_label": "Resident Evil: Requiem",
+      "checked": false
+    },
+    "source_headlines": [
+      "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "f4a24521a368",
+      "slug": "fire-emblem-fortunes-weave-emotional-moment",
+      "headline": "Fire Emblem: Fortune's Weave Emotional Moment",
+      "summary": "Fire Emblem: Fortune's Weave features a surprising emotional moment with a single line of dialogue",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026"
+        }
+      ],
+      "published_at": "2026-12-24T10:00:00.000Z",
+      "hype_signal": null,
+      "game": "fire-emblem-fortunes-weave",
+      "game_label": "Fire Emblem: Fortune's Weave",
+      "checked": false
+    },
+    "source_headlines": [
+      "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "07a62bb7943f",
+      "slug": "knights-of-the-old-republic-remake-may-launch-soon",
+      "headline": "Knights of the Old Republic Remake May Launch Soon",
+      "summary": "Remake of classic RPG could launch within our lifetimes due to changes at its original dev team",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/"
+        }
+      ],
+      "published_at": "2026-12-24T21:55:31.000Z",
+      "hype_signal": 70,
+      "game": "knights-of-the-old-republic-remake",
+      "game_label": "Knights of the Old Republic Remake",
+      "checked": false
+    },
+    "source_headlines": [
+      " Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says "
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "0988c1542810",
+      "slug": "ff7r-dev-admits-mai-was-too-much",
+      "headline": "FF7R Dev Admits MAI Was Too Much",
+      "summary": "GamesRadar+ reports Square Enix dev acknowledges feedback, allowing for MAI tone-down",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-lets-you-tone-down-chadleys-ai-helper-after-players-told-the-devs-she-was-too-much-some-prefer-minimal-guidance/"
+        }
+      ],
+      "published_at": "2026-12-24T22:00:00.000Z",
+      "hype_signal": null,
+      "game": "final-fantasy-7-revelation",
+      "game_label": "Final Fantasy 7 Revelation",
+      "checked": false
+    },
+    "source_headlines": [
+      " Final Fantasy 7 Revelation lets you tone down MAI after players told the devs she was too much "
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "f2073b64e939",
+      "slug": "crimson-deserts-mmorpg-evolves-into-everything-game",
+      "headline": "Crimson Desert's MMORPG Evolves into 'Everything Game'",
+      "summary": "Pearl Abyss' director William Powers discusses genre-defying scope and feature creep",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/action-rpg/the-genre-shifted-but-the-ambition-didnt-how-crimson-desert-evolved-from-mmorpg-prequel-to-award-winning-everything-game/"
+        }
+      ],
+      "published_at": "2026-12-24T18:00:00.000Z",
+      "hype_signal": 50,
+      "game": "crimson-desert",
+      "game_label": "Crimson Desert",
+      "checked": false
+    },
+    "source_headlines": [
+      " \"The genre shifted, but the ambition didn't\": Crimson Desert's MMORPG to \"everything game\" evolution "
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "ee1d4a1840a9",
+      "slug": "naruto-shadow-rising-unveils-final-challenge",
+      "headline": "Naruto: Shadow Rising Unveils Final Challenge",
+      "summary": "Naruto: Shadow Rising sets a new hurdle for Naruto, his worth as Hokage",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/naruto-shadow-rising-kishimoto-final-obstacle/"
+        }
+      ],
+      "published_at": "2026-12-24T23:30:13.000Z",
+      "hype_signal": 20,
+      "game": "naruto-shadow-rising",
+      "game_label": "Naruto: Shadow Rising",
+      "checked": false
+    },
+    "source_headlines": [
+      "Masashi Kishimoto Is Introducing Naruto's Final Obstacle In Naruto: Shadow Rising"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "0960ebdcd01d",
+      "slug": "horror-games-to-watch-in-2027",
+      "headline": "Horror Games to Watch in 2027",
+      "summary": "Upcoming horror games to look forward to",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/most-anticipated-horror-games-of-2027/"
+        }
+      ],
+      "published_at": "2026-12-24T18:00:19.000Z",
+      "hype_signal": 80,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Here Are The Horror Games Releasing In 2027 That We're Looking Forward To"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "db91b610fdaa",
+      "slug": "best-christmas-games-that-arent-about-christmas",
+      "headline": "Best Christmas Games That Aren't About Christmas",
+      "summary": "Game Informer lists games that take place or are Christmas-adjacent",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Game Informer",
+          "url": "https://gameinformer.com/feature/2026/12/24/the-top-10-christmas-games-that-arent-actually-about-christmas"
+        }
+      ],
+      "published_at": "2026-12-24T20:00:00.000Z",
+      "hype_signal": null,
+      "game": "die-hard",
+      "game_label": "Die Hard",
+      "checked": false
+    },
+    "source_headlines": [
+      "The Top 10 Christmas Games That Aren't Actually About Christmas\n"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "082e6bd14cae",
+      "slug": "ace-attorney-series-returns-with-new-chapter",
+      "headline": "Ace Attorney Series Returns with New Chapter",
+      "summary": "Capcom confirms new Ace Attorney chapter in development for multiple platforms",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Game Informer",
+          "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-next-chapter-in-the-ace-attorney-saga-is-officially-in"
+        }
+      ],
+      "published_at": "2026-12-11T04:16:00.000Z",
+      "hype_signal": 50,
+      "game": "ace-attorney-next-chapter",
+      "game_label": "Ace Attorney: Next Chapter",
+      "checked": false
+    },
+    "source_headlines": [
+      "The Next Ace Attorney Chapter Is Officially In Development\n"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "c1b98d19e1c4",
+      "slug": "fans-react-to-devolver-digitals-new-ai-partnership",
+      "headline": "Fans React to Devolver Digital's New AI Partnership",
+      "summary": "Devolver Digital is partnering with an AI-driven platform, sparking fan discontent.",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/devolver-ai-partnership-controversy/"
+        }
+      ],
+      "published_at": "2026-12-24T18:26:39.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Indie Publisher Devolver Digital Partners with AI-Driven Platform, and Fans Are Not Happy"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "9dee4ce05f86",
+      "slug": "rdr2-mod-adds-nemesis-system-living-world",
+      "headline": "RDR2 Mod Adds Nemesis System, Living World",
+      "summary": "enRage mod enhances Red Dead Redemption 2 with a nemesis system and living world",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Shacknews",
+          "url": "https://www.shacknews.com/article/151708/shacknews-best-mod-2026-enrage-rdr2"
+        }
+      ],
+      "published_at": "2026-12-25T01:00:00.000Z",
+      "hype_signal": 20,
+      "game": "red-dead-redemption-2",
+      "game_label": "Red Dead Redemption 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "Shacknews Best Mod of 2026 - enRage for RDR2"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "ed2b41ec2483",
+      "slug": "monty-python-strategy-release-hailed-as-best",
+      "headline": "Monty Python Strategy Release Hailed as Best",
+      "summary": "2026 strategy game praised for unique gameplay",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/sea-power-ncma-best-strategy-release-2026-war-monty-python/"
+        }
+      ],
+      "published_at": "2026-12-24T16:15:00.000Z",
+      "hype_signal": 70,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "The Best Strategy Release of 2026 Makes War Feel Like Monty Python"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "34487f26a6b1",
+      "slug": "japanese-charts-nintendo-dominates-at-end-of-year",
+      "headline": "Japanese Charts: Nintendo Dominates at End of Year",
+      "summary": "Rhythm Heaven Groove tops charts in Japan, Switch Sports Resort follows closely.",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches"
+        }
+      ],
+      "published_at": "2026-12-24T15:00:00.000Z",
+      "hype_signal": null,
+      "game": "rhythm-heaven-groove",
+      "game_label": "Rhythm Heaven Groove",
+      "checked": false
+    },
+    "source_headlines": [
+      "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "2f2bf5f12ee5",
+      "slug": "push-squares-best-ps5-open-world-game",
+      "headline": "Push Square's Best PS5 Open World Game",
+      "summary": "Push Square announces best PS5 open world game for 2026, with Assassin's Creed: Black Flag Resynced as bronze winner.",
+      "category": "releases",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026"
+        }
+      ],
+      "published_at": "2026-12-24T20:00:00.000Z",
+      "hype_signal": 0,
+      "game": "assassins-creed-black-flag-resynced",
+      "game_label": "Assassin's Creed: Black Flag Resynced",
+      "checked": false
+    },
+    "source_headlines": [
+      "Game of the Year: Best PS5 Open World Game of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "dc5e4fe21f89",
+      "slug": "xbox-fan-creates-viral-custom-backgrounds",
+      "headline": "Xbox Fan Creates Viral Custom Backgrounds",
+      "summary": "Xbox Insider creates dynamic backgrounds, now going viral on social media",
+      "category": "leaks",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/xbox-fan-goes-viral-with-custom-dynamic-backgrounds-for-series-xs"
+        }
+      ],
+      "published_at": "2026-12-24T16:00:00.000Z",
+      "hype_signal": 20,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Xbox Fan Goes Viral With Custom Dynamic Backgrounds For Series X|S"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "e47032221bcf",
+      "slug": "nintendo-wins-publisher-of-year",
+      "headline": "Nintendo Wins Publisher of Year",
+      "summary": "EDGE awards 2026 honor Nintendo as top publisher, best game is Grand Theft Auto 6",
+      "category": "releases",
+      "platform_tags": [
+        "switch",
+        "mobile",
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/2026-edge-awards-top-10-games-of-the-year-nintendo-wins-publisher-of-the-year-more/"
+        }
+      ],
+      "published_at": "2026-12-24T18:15:54.000Z",
+      "hype_signal": 0,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "2026 EDGE awards, top 10 games of the year – Nintendo wins Publisher of the Year, more"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "e14404099529",
+      "slug": "return-of-reckoning-adds-64-bit-linux-support",
+      "headline": "Return of Reckoning Adds 64-bit Linux Support",
+      "summary": "Return of Reckoning client gains 64-bit Linux support, a major upgrade for the game.",
+      "category": "releases",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/return-of-reckoning-a-third-party-warhammer-online-age-of-reckoning-client-adds-64-bit-linux-support/"
+        }
+      ],
+      "published_at": "2026-12-21T08:14:48.000Z",
+      "hype_signal": null,
+      "game": "warhammer-online-age-of-reckoning",
+      "game_label": "Warhammer Online: Age of Reckoning",
+      "checked": false
+    },
+    "source_headlines": [
+      "Return of Reckoning, a third-party Warhammer Online: Age of Reckoning client adds 64-bit Linux support"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "71b3a937606b",
+      "slug": "arknights-joins-forces-with-my-little-pony",
+      "headline": "Arknights Joins Forces with My Little Pony",
+      "summary": "Arknights collaborates with My Little Pony for limited-time event",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "mobile",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Pocket Gamer",
+          "url": "https://www.pocketgamer.com/arknights/my-little-pony-collaboration/"
+        }
+      ],
+      "published_at": "2026-12-18T16:04:00.000Z",
+      "hype_signal": 20,
+      "game": "arknights",
+      "game_label": "Arknights",
+      "checked": false
+    },
+    "source_headlines": [
+      "Arknights teams up with My Little Pony for friendship-filled collaboration"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "5f4f38cbd3fe",
+      "slug": "river-city-girls-joins-river-city-survivors",
+      "headline": "River City Girls Joins River City Survivors",
+      "summary": "River City Girls playable characters join River City Survivors, bringing new action to the game.",
+      "category": "releases",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Pocket Gamer",
+          "url": "https://www.pocketgamer.com/river-city-survivors-downtown-of-the-dead/river-city-girls-collab-now-available/"
+        }
+      ],
+      "published_at": "2026-12-17T17:29:00.000Z",
+      "hype_signal": null,
+      "game": "river-city-survivors",
+      "game_label": "River City Survivors",
+      "checked": false
+    },
+    "source_headlines": [
+      "River City Survivors teams up with River City Girls to give you even more two-fisted action"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "3fe7b08bf276",
+      "slug": "havenfall-isles-farming-adventure-coming-to-quest-3",
+      "headline": "Havenfall Isles Farming Adventure Coming to Quest 3",
+      "summary": "Havenfall Isles launches in Early Access on Quest 3 on January 14",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/cozy-farming-adventure-havenfall-isles-comes-to-quest-3-in-january-free-demo-out-now/"
+        }
+      ],
+      "published_at": "2026-12-10T22:16:47.000Z",
+      "hype_signal": 0,
+      "game": "havenfall-isles",
+      "game_label": "Havenfall Isles",
+      "checked": false
+    },
+    "source_headlines": [
+      " Cozy Farming Adventure Havenfall Isles Comes To Quest 3 In January - Free Demo Out Now "
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "84dd29f505c8",
+      "slug": "nioh-3-season-pass-dlc-complete",
+      "headline": "Nioh 3 Season Pass DLC Complete",
+      "summary": "Nioh 3 Season Pass DLC Bloody Insurrection is now available, completing the game's storyline",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21982-nioh-3-second-dlc-bloody-insurrection-version-3-update-are-now-available"
+        }
+      ],
+      "published_at": "2026-12-17T15:12:00.000Z",
+      "hype_signal": 20,
+      "game": "nioh-3",
+      "game_label": "Nioh 3",
+      "checked": false
+    },
+    "source_headlines": [
+      "Nioh 3 second DLC Bloody Insurrection and Version 3 update are now available"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "c713675cd18a",
+      "slug": "massivelyop-resolutions-for-2027",
+      "headline": "MassivelyOP Resolutions for 2027",
+      "summary": "MOP discusses MMO resolutions for 2027",
+      "category": "reviews",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/24/massively-overthinking-our-mmo-goals-and-resolutions-for-2027/"
+        }
+      ],
+      "published_at": "2026-12-25T01:00:06.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Massively Overthinking: Our MMO goals and resolutions for 2027"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "efd504a3ac68",
+      "slug": "devs-patch-notes-warning",
+      "headline": "Dev's Patch Notes Warning",
+      "summary": "MMO dev discusses player input, potential for over-reaction",
+      "category": "patches",
+      "platform_tags": [
+        "pc",
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/24/vague-patch-notes-how-closely-should-mmo-developers-listen-to-players/"
+        }
+      ],
+      "published_at": "2026-12-24T17:00:07.000Z",
+      "hype_signal": 20,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Vague Patch Notes: How closely should MMO developers listen to players?"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "dd04f1e1149a",
+      "slug": "casio-graphing-calculator-ai-turns-user-hostile",
+      "headline": "Casio Graphing Calculator AI Turns User Hostile",
+      "summary": "Developer runs AI chatbot on Casio calculator, insults users",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/entertainment/someone-put-an-ai-chatbot-on-a-calculator-that-insults-users-and-refuses-to-do-math-3439219/"
+        }
+      ],
+      "published_at": "2026-12-24T18:43:14.000Z",
+      "hype_signal": 20,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Someone put an AI chatbot on a calculator that insults users and refuses to do math"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:18:56.173Z"
+  },
+  {
+    "card": {
+      "id": "bcb32f104d60",
+      "slug": "marathon-update-nightfall-refresh-and-symbiosis",
+      "headline": "Marathon Update: Nightfall Refresh and Symbiosis",
+      "summary": "Bungie shares updates on Marathon game development, including a refresh of Nightfall and Symbiosis features.",
+      "category": "patches",
+      "platform_tags": [
+        "pc",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Bungie",
+          "url": "https://www.bungie.net/7/en/News/Article/nightfallrefreshandsymbiosis"
+        },
+        {
+          "name": "Bungie",
+          "url": "https://www.bungie.net/7/en/News/Article/marathon_update_1_1_9_1"
+        },
+        {
+          "name": "Bungie",
+          "url": "https://www.bungie.net/7/en/News/Article/nighfall_refresh_symbiosis_roadmap"
+        }
+      ],
+      "published_at": "2026-09-14T17:00:00.000Z",
+      "hype_signal": 60,
+      "game": "marathon",
+      "game_label": "Marathon",
+      "checked": false
+    },
+    "source_headlines": [
+      "Marathon Development Update - Nightfall Refresh and Symbiosis",
+      "Marathon Update 1.1.9.1",
+      "Marathon: Nightfall Refresh and Symbiosis Roadmap"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "c636a2e3e338",
+      "slug": "nway-shuts-down-following-power-rangers-delisting",
+      "headline": "nWay Shuts Down Following Power Rangers Delisting",
+      "summary": "Developer of Power Rangers: Battle for the Grid to close down",
+      "category": "releases",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down"
+        }
+      ],
+      "published_at": "2026-12-14T16:31:00.000Z",
+      "hype_signal": null,
+      "game": "power-rangers-battle-for-the-grid",
+      "game_label": "Power Rangers: Battle for the Grid",
+      "checked": false
+    },
+    "source_headlines": [
+      "Power Rangers: Battle for the Grid developer nWay is shutting down"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "c4693a6b1bd8",
+      "slug": "photon-studios-developer-behind-vampire-the-masquerade-bloodlines-2",
+      "headline": "Photon Studios: Developer Behind 'Vampire: The Masquerade - Bloodlines 2'",
+      "summary": "Exit Games GmbH develops games, including 'Vampire: The Masquerade - Bloodlines 2'",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/company-spotlight-photon-engine/"
+        }
+      ],
+      "published_at": "2026-12-24T09:00:00.000Z",
+      "hype_signal": 70,
+      "game": "vampire-the-masquerade-bloodlines-2",
+      "game_label": "Vampire: The Masquerade - Bloodlines 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "Company Spotlight: Photon"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "4c75347d2f90",
+      "slug": "kojima-productions-boards-death-stranding",
+      "headline": "Kojima Productions Boards Death Stranding",
+      "summary": "Kojima Productions explored Iceland to plan Death Stranding, developed a board game adaptation, and climbed mountains for inspiration.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Automaton",
+          "url": "https://automaton-media.com/en/news/kojima-productions-built-a-death-stranding-boardgame-spent-two-weeks-exploring-iceland-and-climbed-mountains-to-better-understand-the-experience-when-planning-the-title-developers/"
+        }
+      ],
+      "published_at": "2026-12-24T14:00:00.000Z",
+      "hype_signal": null,
+      "game": "death-stranding",
+      "game_label": "Death Stranding",
+      "checked": false
+    },
+    "source_headlines": [
+      "Kojima Productions built a Death Stranding boardgame, spent two weeks exploring Iceland, and climbed mountains “to better understand the experience” when planning the title, developers say"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "590be057035f",
+      "slug": "novects-killuminate-character-animations-hand-drawn",
+      "headline": "Novect's Killuminate Character Animations Hand-Drawn",
+      "summary": "Artist Kanemune drew all character animations for Killuminate",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/all-killuminate-character-animations-are-hand-drawn/"
+        }
+      ],
+      "published_at": "2026-12-24T16:00:00.000Z",
+      "hype_signal": null,
+      "game": "killuminate",
+      "game_label": "Killuminate",
+      "checked": false
+    },
+    "source_headlines": [
+      "All Killuminate Character Animations Are Hand-Drawn"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "06184f2649c7",
+      "slug": "games-outdoing-harry-potter",
+      "headline": "Games Outdoing Harry Potter",
+      "summary": "Polygon lists six fantasy games superior to Harry Potter",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/best-fantasy-books-like-harry-potter-magical-schools/"
+        }
+      ],
+      "published_at": "2026-12-25T01:00:17.000Z",
+      "hype_signal": 30,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "e64d79e70d85",
+      "slug": "co-op-gaming-for-busy-lives",
+      "headline": "Co-op Gaming for Busy Lives",
+      "summary": "10 co-op games for short schedules, including Overcooked! and Gears of War: E-Day.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/low-commitment-co-op-games/"
+        }
+      ],
+      "published_at": "2026-12-24T20:45:17.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "10 Must-Play Co-Op Games for People With Real-Life Schedules"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "cbaaa4285bd3",
+      "slug": "fable-devs-support-breaking-stuff-as-comedy",
+      "headline": "Fable Devs Support 'Breaking Stuff' as Comedy",
+      "summary": "Fable 4 devs say breaking game worlds is funny, compares to Sims",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/"
+        }
+      ],
+      "published_at": "2026-12-24T22:02:10.000Z",
+      "hype_signal": 80,
+      "game": "fable-4",
+      "game_label": "Fable 4",
+      "checked": false
+    },
+    "source_headlines": [
+      " Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims' "
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "53b410e38788",
+      "slug": "mortal-shell-2-crowned-top-pc-game",
+      "headline": "Mortal Shell 2 Crowned Top PC Game",
+      "summary": "Rock Paper Shotgun names Mortal Shell 2 top PC game of 2026",
+      "category": "reviews",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026"
+        }
+      ],
+      "published_at": "2026-12-24T12:00:00.000Z",
+      "hype_signal": 100,
+      "game": "mortal-shell-2",
+      "game_label": "Mortal Shell 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "6d5f2d3cff5a",
+      "slug": "gta-6-developer-favorite-feature",
+      "headline": "GTA 6 Developer Favorite Feature",
+      "summary": "Rockstar's Rob Nelson reveals dog poop throwing as his favorite GTA 6 feature",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites/"
+        }
+      ],
+      "published_at": "2026-12-24T19:00:00.000Z",
+      "hype_signal": null,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      " Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites "
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "e59d07db49b7",
+      "slug": "steam-users-can-get-6-underrated-games",
+      "headline": "Steam Users Can Get 6 Underrated Games",
+      "summary": "Steam users can purchase 6 lesser-known games for $18 total.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/steam-sale-cheap-hidden-gems-new-year/"
+        }
+      ],
+      "published_at": "2026-12-24T23:46:13.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Steam Users Can Grab $4 Hidden Gems For New Year's"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "15087e4cd411",
+      "slug": "escape-from-tarkov-arena-expansion-hub-announced",
+      "headline": "Escape from Tarkov Arena Expansion Hub Announced",
+      "summary": "Escape from Tarkov: Arena gets expansion hub offering TarCoins rewards",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/tarkov-arena-expansion-hub-coming/"
+        }
+      ],
+      "published_at": "2026-12-24T22:28:16.000Z",
+      "hype_signal": 30,
+      "game": "escape-from-tarkov-arena",
+      "game_label": "Escape from Tarkov: Arena",
+      "checked": false
+    },
+    "source_headlines": [
+      "Escape from Tarkov: Arena is Getting Its Own Expansion Hub"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "cd8eabc94257",
+      "slug": "capcom-dominated-2026-says-year-in-review",
+      "headline": "Capcom Dominated 2026, Says Year-In-Review",
+      "summary": "Capcom's successful release year, according to Insider Gaming.",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/capcom-had-best-2026/"
+        }
+      ],
+      "published_at": "2026-12-24T16:00:00.000Z",
+      "hype_signal": 80,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Year In Review: Capcom May Have Had The Best 2026 of Anyone"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "bd9527bc2374",
+      "slug": "persona-6-seen-briefly-during-the-game-awards",
+      "headline": "Persona 6 Seen Briefly During The Game Awards",
+      "summary": "Persona 6 was shown briefly during a tribute to Persona series music at The Game Awards 2026",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Game Informer",
+          "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/we-got-another-quick-glimpse-of-persona-6-at-the-game-awards-2026"
+        }
+      ],
+      "published_at": "2026-12-11T04:33:00.000Z",
+      "hype_signal": 40,
+      "game": "persona-6",
+      "game_label": "Persona 6",
+      "checked": false
+    },
+    "source_headlines": [
+      "We Got Another Brief Glimpse Of Persona 6 At The Game Awards\n"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "f8b5dfc04a44",
+      "slug": "destructoid-reveals-top-fc-27-players",
+      "headline": "Destructoid Reveals Top FC 27 Players",
+      "summary": "Destructoid shares best players for FC 27 Cold Start Evolution",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/best-players-for-fc-27-cold-start-evolution/"
+        }
+      ],
+      "published_at": "2026-12-24T18:37:20.000Z",
+      "hype_signal": 0,
+      "game": "fc-27-cold-start-evolution",
+      "game_label": "FC 27 Cold Start Evolution",
+      "checked": false
+    },
+    "source_headlines": [
+      "Best players for FC 27 Cold Start Evolution"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "4dead167a749",
+      "slug": "bungies-marathon-reigns-supreme",
+      "headline": "Bungie's Marathon Reigns Supreme",
+      "summary": "Bungie's FPS game Marathon excels in its genre, according to Shacknews.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Shacknews",
+          "url": "https://www.shacknews.com/article/151722/shacknews-best-fps-game-2026-marathon"
+        }
+      ],
+      "published_at": "2026-12-25T02:00:00.000Z",
+      "hype_signal": 0,
+      "game": "marathon",
+      "game_label": "Marathon",
+      "checked": false
+    },
+    "source_headlines": [
+      "Shacknews Best FPS Game of 2026 - Marathon"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "068e4e32a8e1",
+      "slug": "dualshockers-2026-game-of-the-year-awards-best-rpgs",
+      "headline": "DualShockers' 2026 Game of the Year Awards: Best RPGs",
+      "summary": "DualShockers selects best RPGs of 2026",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/dualshockers-2026-goty-best-rpgs/"
+        }
+      ],
+      "published_at": "2026-12-24T18:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "DualShockers' 2026 Game of the Year Awards: Best RPGs"
+    ],
+    "flags": [
+      "Headline repeats the source's headline"
+    ],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "3e468c0123c8",
+      "slug": "village-in-the-shade-tops-my-goty-list",
+      "headline": "Village in the Shade Tops My GOTY List",
+      "summary": "Author praises horror farm sim for excellence",
+      "category": "reviews",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/the-dark-horse-of-2026-how-a-horror-farm-sim-became-my-goty"
+        }
+      ],
+      "published_at": "2026-12-24T16:00:00.000Z",
+      "hype_signal": 10,
+      "game": "village-in-the-shade",
+      "game_label": "Village in the Shade",
+      "checked": false
+    },
+    "source_headlines": [
+      "Feature: The Dark Horse Of 2026 - How A Horror Farm Sim Became My GOTY"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "44208552ce13",
+      "slug": "pokemon-pokopia-gets-small-patch",
+      "headline": "Pokémon Pokopia Gets Small Patch",
+      "summary": "Pokémon Pokopia receives minor update to Version 3.0.1 with fixes, announced on Nintendo's official support page.",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-1-here-are-the-full-patch-notes"
+        }
+      ],
+      "published_at": "2026-12-23T01:25:00.000Z",
+      "hype_signal": 20,
+      "game": "pokemon-pokopia",
+      "game_label": "Pokémon Pokopia",
+      "checked": false
+    },
+    "source_headlines": [
+      "Pokémon Pokopia Updated To Version 3.0.1, Here Are The Full Patch Notes"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "ed74cf638031",
+      "slug": "team-cherry-announces-steelslayer-dlc",
+      "headline": "Team Cherry Announces Steelslayer DLC",
+      "summary": "Team Cherry announces new free DLC for Hollow Knight: Silksong, Steelslayer, with teaser trailer",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/hollow-knight-silksong-steelslayer-announced-new-free-dlc-coming-2027"
+        }
+      ],
+      "published_at": "2026-12-23T13:00:00.000Z",
+      "hype_signal": null,
+      "game": "hollow-knight-silksong",
+      "game_label": "Hollow Knight: Silksong",
+      "checked": false
+    },
+    "source_headlines": [
+      "Hollow Knight: Silksong - Steelslayer Announced, New Free DLC Coming 2027"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "f6376687985a",
+      "slug": "madmoas-hellbound-adventure-set-for-switch",
+      "headline": "MadMoa's Hellbound Adventure Set for Switch",
+      "summary": "Indie game developer MadMoa is releasing Dumbriel: Magnificent Adventure in Hell on Nintendo Switch",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/dumbriel-magnificent-adventure-in-hell-heading-to-nintendo-switch/"
+        }
+      ],
+      "published_at": "2026-12-24T22:21:51.000Z",
+      "hype_signal": null,
+      "game": "dumbriel-magnificent-adventure-in-hell",
+      "game_label": "Dumbriel: Magnificent Adventure in Hell",
+      "checked": false
+    },
+    "source_headlines": [
+      "Dumbriel: Magnificent Adventure in Hell heading to Nintendo Switch"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "f3eafd45e722",
+      "slug": "new-arcade-racer-no-plates-teased",
+      "headline": "New Arcade Racer No Plates Teased",
+      "summary": "Developer spent long time making game, fans say it's worth it",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/fans-of-arcade-racers-should-keep-no-plates-on-their-radar/"
+        }
+      ],
+      "published_at": "2026-12-21T08:23:40.000Z",
+      "hype_signal": 50,
+      "game": "no-plates",
+      "game_label": "No Plates",
+      "checked": false
+    },
+    "source_headlines": [
+      "Fans of arcade racers should keep NO PLATES on their radar"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "12998f06e016",
+      "slug": "vampire-survivors-sees-massive-update",
+      "headline": "Vampire Survivors Sees Massive Update",
+      "summary": "A free update is out now and a major expansion is coming next year",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/vampire-survivors-final-update-dlc-terraria-collab-announced-with-another-free-update-out-now/"
+        }
+      ],
+      "published_at": "2026-12-18T11:00:20.000Z",
+      "hype_signal": 50,
+      "game": "vampire-survivors-final-update",
+      "game_label": "Vampire Survivors: Final Update",
+      "checked": false
+    },
+    "source_headlines": [
+      "Vampire Survivors \"Final Update\" DLC Terraria collab announced with another free update out now"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "aa64cea99191",
+      "slug": "potion-craft-alchemical-simulator",
+      "headline": "Potion Craft: Alchemical Simulator",
+      "summary": "A fantasy alchemy game lets you turn your hobby into a business",
+      "category": "releases",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Pocket Gamer",
+          "url": "https://www.pocketgamer.com/potion-craft/ios-and-android-out-now/"
+        }
+      ],
+      "published_at": "2026-12-17T17:42:00.000Z",
+      "hype_signal": 0,
+      "game": "potion-craft",
+      "game_label": "Potion Craft",
+      "checked": false
+    },
+    "source_headlines": [
+      "Potion Craft lets you embrace your inner alchemist as it launches for iOS and Android"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "579572a59a03",
+      "slug": "ancient-dungeon-update-digs-deeper",
+      "headline": "Ancient Dungeon Update Digs Deeper",
+      "summary": "A new floor, destruction system, and monsters will be added in Ancient Dungeon's latest update.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/ancient-dungeon-reveals-new-floor-destruction-system-monsters-to-come-in-new-update/"
+        }
+      ],
+      "published_at": "2026-12-11T18:06:05.000Z",
+      "hype_signal": 50,
+      "game": "ancient-dungeon",
+      "game_label": "Ancient Dungeon",
+      "checked": false
+    },
+    "source_headlines": [
+      " Ancient Dungeon Reveals New Floor, Destruction System, &amp; Monsters To Come In New Update "
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "abad9b780371",
+      "slug": "caves-of-qud-switch-2-upgrade-now-available",
+      "headline": "Caves of Qud Switch 2 Upgrade Now Available",
+      "summary": "Caves of Qud has a free upgrade on Nintendo Switch 2 in the Americas, set to roll out to other regions in early 2027.",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21970-caves-of-qud-nintendo-switch-2-edition-free-download-upgrade-eshop-americas-europe"
+        }
+      ],
+      "published_at": "2026-12-17T17:00:00.000Z",
+      "hype_signal": null,
+      "game": "caves-of-qud",
+      "game_label": "Caves of Qud",
+      "checked": false
+    },
+    "source_headlines": [
+      "Caves of Qud is now available on Nintendo Switch 2 in the Americas region, free Switch 2 Edition upgrade"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "337f00b89f45",
+      "slug": "echoes-of-aincrad-gets-tougher-patch-ahead",
+      "headline": "Echoes of Aincrad Gets Tougher Patch Ahead",
+      "summary": "Echoes of Aincrad update adds new difficult level",
+      "category": "patches",
+      "platform_tags": [
+        "pc",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21981-echoes-aincrad-update-patch-to-version-111-appears-one-day-ahead-genesis-maidens-dlc-release"
+        }
+      ],
+      "published_at": "2026-12-17T13:46:00.000Z",
+      "hype_signal": 20,
+      "game": "echoes-of-aincrad",
+      "game_label": "Echoes of Aincrad",
+      "checked": false
+    },
+    "source_headlines": [
+      "Echoes of Aincrad update patch to Version 1.1.1 appears one day ahead of Genesis Maidens DLC release"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "b25814f2ec98",
+      "slug": "massively-ops-mj-stars-in-project-gorgon-christmas-retelling",
+      "headline": "Massively OP's MJ Stars in Project Gorgon Christmas Retelling",
+      "summary": "Massively OP's MJ stars as a spider in a Project Gorgon retelling on Christmas Eve.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/24/the-stream-team-the-project-gorgon-christmas-spider-story/"
+        }
+      ],
+      "published_at": "2026-12-24T18:55:42.000Z",
+      "hype_signal": null,
+      "game": "project-gorgon",
+      "game_label": "Project Gorgon",
+      "checked": false
+    },
+    "source_headlines": [
+      "The Stream Team: The Project Gorgon Christmas spider story"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "e87aec263211",
+      "slug": "police-cancel-dog-auction-amid-backlash",
+      "headline": "Police Cancel Dog Auction Amid Backlash",
+      "summary": "Police cancel auction of drug-sniffing dog after high bidder sparks outrage.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/entertainment/police-cancel-auction-for-drug-sniffing-dog-after-50-starting-bid-sparks-outrage-3439227/"
+        }
+      ],
+      "published_at": "2026-12-24T20:24:37.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Police cancel auction for drug-sniffing dog after $50 starting bid sparks outrage"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "41d0d26bbff4",
+      "slug": "starward-and-nanoha-exgv-collaboration-starts-today",
+      "headline": "Starward and Nanoha EXGV Collaboration Starts Today",
+      "summary": "Collaboration event begins with four new characters, Nanoha Takamachi redeemable for free",
+      "category": "releases",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/24/mysterious-mages-join-starward/"
+        }
+      ],
+      "published_at": "2026-12-24T21:00:00.000Z",
+      "hype_signal": 20,
+      "game": "starward-magical-girl-lyrical-nanoha-exceeds",
+      "game_label": "Starward × Magical Girl Lyrical Nanoha Exceeds",
+      "checked": false
+    },
+    "source_headlines": [
+      "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "64f33908f5d5",
+      "slug": "james-bond-game-surpasses-5-million-copies-sold",
+      "headline": "James Bond Game Surpasses 5 Million Copies Sold",
+      "summary": "IO Interactive's 007 game hits milestone before end of year",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold"
+        }
+      ],
+      "published_at": "2026-12-15T16:31:00.000Z",
+      "hype_signal": null,
+      "game": "007-first-light",
+      "game_label": "007 First Light",
+      "checked": false
+    },
+    "source_headlines": [
+      "007 First Light reaches over 5 million copies sold"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "bfad01ba5b66",
+      "slug": "hungry-studio-brings-block-blast-lite-to-ios",
+      "headline": "Hungry Studio Brings Block Blast Lite to iOS",
+      "summary": "Hungry Studio has released Block Blast Lite on iOS, a lightweight version of its popular puzzle game, after 17.5 million downloads on Google Play",
+      "category": "releases",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/block-blast-lite-arrives-on-ios-after-google-play-debut/"
+        }
+      ],
+      "published_at": "2026-12-24T10:28:00.000Z",
+      "hype_signal": null,
+      "game": "block-blast-lite",
+      "game_label": "Block Blast Lite",
+      "checked": false
+    },
+    "source_headlines": [
+      "Block Blast Lite arrives on iOS after Google Play debut"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
+      "id": "f857c81a2e39",
+      "slug": "teddies-voice-acting-compared-in-new-persona-4-revival-trailer",
+      "headline": "Teddie's Voice Acting Compared in New Persona 4 Revival Trailer",
+      "summary": "New trailer showcases Teddie's voice acting in Chinese, English, and Japanese.",
+      "category": "leaks",
+      "platform_tags": [
+        "playstation",
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/next-persona-4-revival-voice-acting-clip-features-teddie/"
+        }
+      ],
+      "published_at": "2026-12-24T18:00:00.000Z",
+      "hype_signal": 20,
+      "game": "persona-4-revival",
+      "game_label": "Persona 4 Revival",
+      "checked": false
+    },
+    "source_headlines": [
+      "Next Persona 4 Revival Voice Acting Clip Features Teddie"
+    ],
+    "flags": [],
+    "created_at": "2026-12-25T01:19:17.154Z"
+  },
+  {
+    "card": {
       "id": "0e3f071fc7c7",
       "slug": "fable-marriage-divorce-split-financially",
       "headline": "Fable Marriage Divorce Split Financially",
