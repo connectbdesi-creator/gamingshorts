@@ -1753,5 +1753,119 @@
       "name": "Steam",
       "url": "https://store.steampowered.com/app/1942280/"
     }
+  },
+  {
+    "game": "Call of Duty: Modern Warfare 4",
+    "released": "2026-10-23",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "source": {
+      "name": "Activision",
+      "url": "https://www.callofduty.com/blog/2026/05/call-of-duty-modern-warfare-4-announcement"
+    }
+  },
+  {
+    "game": "Path of Exile 2",
+    "released": "2026-12-11",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "macOS"
+    ],
+    "source": {
+      "name": "RPG Site",
+      "url": "https://www.rpgsite.net/news/21188-path-of-exile-2-reaches-its-10-full-release-on-december-11"
+    }
+  },
+  {
+    "game": "Vampire Survivors",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "PlayStation 4",
+      "Xbox Series S/X",
+      "Xbox One",
+      "Nintendo Switch",
+      "iOS",
+      "Android",
+      "macOS"
+    ],
+    "released": "2022-10-20",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1794680/"
+    }
+  },
+  {
+    "game": "Monster Hunter Outlanders",
+    "released": "2026-10-29",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "source": {
+      "name": "Gematsu",
+      "url": "https://www.gematsu.com/2026/09/monster-hunter-outlanders-launches-october-29"
+    }
+  },
+  {
+    "game": "Caves of Qud",
+    "released": "2024-12-05",
+    "platforms": [
+      "PC",
+      "macOS",
+      "Linux",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/333640/"
+    }
+  },
+  {
+    "game": "Well Dweller",
+    "released": "2026-09-22",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ],
+    "source": {
+      "name": "OpenCritic",
+      "url": "https://opencritic.com/game/21304/well-dweller"
+    }
+  },
+  {
+    "game": "Battle Realms: Zen Edition",
+    "released": "2025-01-27",
+    "platforms": [
+      "PC"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1025600/"
+    }
+  },
+  {
+    "game": "Power Rangers: Battle for the Grid",
+    "released": "2019-03-26",
+    "platforms": [
+      "PC",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch"
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Power_Rangers:_Battle_for_the_Grid"
+    }
   }
 ]
