@@ -1,6 +1,7 @@
-// Loads every published story's and upcoming game's picture the way a visitor's browser would, and fails if one is missing or too big.
+// Loads every published story's and upcoming game's picture the way a visitor's browser would, and fails if one, or its small copy, is missing or too big.
 import { getAllCards, getStoryPicture } from "../src/lib/cards";
 import { getUndatedGames, getUpcomingGames } from "../src/lib/game-info";
+import { smallImage } from "../src/lib/images";
 import { getSiteUrl } from "../src/lib/site";
 
 /** Bigger pictures make the page slow, above all on phones. */
@@ -23,18 +24,24 @@ async function check(url: string): Promise<string | null> {
   }
 }
 
+async function checkBoth(url: string): Promise<string | null> {
+  const small = smallImage(url);
+  const smallProblem = small === url ? null : await check(small);
+  return (await check(url)) ?? (smallProblem && `small copy: ${smallProblem}`);
+}
+
 async function main() {
   let failed = 0;
   for (const card of getAllCards()) {
     const picture = getStoryPicture(card);
-    const problem = picture ? await check(picture.url) : "no picture";
+    const problem = picture ? await checkBoth(picture.url) : "no picture";
     if (!problem) continue;
     failed++;
     console.log(`FAILED ${card.slug}: ${problem} ${picture?.url ?? ""}`);
   }
   console.log(`${getAllCards().length - failed} of ${getAllCards().length} pictures load.`);
   for (const game of [...getUpcomingGames(), ...getUndatedGames()]) {
-    const problem = game.image ? await check(game.image.url) : null;
+    const problem = game.image ? await checkBoth(game.image.url) : null;
     if (!problem) continue;
     failed++;
     console.log(`FAILED release calendar, ${game.name}: ${problem} ${game.image?.url}`);

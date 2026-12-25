@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { gameSlug } from "@/lib/game-names";
+import { smallImage } from "@/lib/images";
 import type { Card } from "@/types/card";
 import type { GameCorrection, GameInfo } from "@/types/game-info";
 
@@ -70,16 +71,6 @@ export function getGameNames(): { slug: string; label: string }[] {
 
 export function getGameInfo(slug: string): GameInfo | undefined {
   return getAllGameInfo().find((g) => g.slug === slug);
-}
-
-/** RAWG serves a 640px-wide copy of every picture under /media/resize/640/-/. */
-export function smallImage(url: string): string {
-  return url.replace("media.rawg.io/media/", "media.rawg.io/media/resize/640/-/");
-}
-
-/** And a 1280px-wide copy. */
-export function largeImage(url: string): string {
-  return url.replace(/media\.rawg\.io\/media\/(?:resize\/\d+\/-\/)?/, "media.rawg.io/media/resize/1280/-/");
 }
 
 /** RAWG screenshots that don't suit a news story. */

@@ -1,6 +1,7 @@
 import { BriefcaseBusiness, CalendarClock, Megaphone, Rocket, Star, Trophy, Wrench, type LucideIcon } from "lucide-react";
 import { RemoteImage } from "@/components/media/remote-image";
 import { getCategory, type CategorySlug } from "@/lib/categories";
+import { largeImage, smallImage } from "@/lib/images";
 import { cn } from "@/lib/utils";
 import type { Card } from "@/types/card";
 
@@ -53,7 +54,8 @@ export function StoryArt({
   const Icon = ICONS[card.category];
   const title = card.game_label ?? category?.shortLabel ?? card.category;
   const large = size === "lg";
-  const picture = card.image?.url ?? (large ? card.game_image?.replace("/resize/640/", "/resize/1280/") : card.game_image);
+  const original = card.image?.url ?? card.game_image;
+  const picture = original && (large ? largeImage(original) : smallImage(original));
   // Sized by the artwork's own width, so narrow cards don't overflow.
   const titleSize =
     title.length > 24

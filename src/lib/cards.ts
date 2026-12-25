@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
-import { getGameImages, largeImage } from "@/lib/game-info";
+import { getGameImages } from "@/lib/game-info";
+import { largeImage } from "@/lib/images";
 import { rankByImportance } from "@/lib/scoring";
 import type { Card } from "@/types/card";
 
