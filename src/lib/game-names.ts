@@ -36,6 +36,8 @@ export function kebabCase(text: string): string {
     .replace(/[^a-z0-9\s-]/g, "")
     .trim()
     .replace(/[\s-]+/g, "-")
+    // At most 70 characters, cut at the end of a word.
+    .replace(/^(.{1,70})(?:-.*)?$/, "$1")
     .slice(0, 70)
     .replace(/^-+|-+$/g, "");
 }

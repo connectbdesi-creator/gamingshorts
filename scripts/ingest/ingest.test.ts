@@ -67,6 +67,7 @@ test("film news from gaming outlets is recognised", () => {
 
 test("a repeated headline gets its own address", () => {
   assert.equal(slugify("Big News!", new Set(["big-news", "big-news-2"])), "big-news-3");
+  assert.equal(slugify("Monster brawler GigaBash Mobile is now on iPhone, with Android crossplay", new Set()), "monster-brawler-gigabash-mobile-is-now-on-iphone-with-android");
 });
 
 test("guides, shopping posts and rankings are not news", () => {
