@@ -1499,10 +1499,16 @@
   },
   {
     "game": "Fable",
+    "released": "2027-02-23",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
     "featured": true,
     "source": {
       "name": "Game Informer",
-      "url": "https://gameinformer.com/2027"
+      "url": "https://gameinformer.com/exclusive/2026/12/21/you-probably-cant-marry-everyone-in-fable-but-you-can-try"
     }
   },
   {
@@ -1879,6 +1885,117 @@
     "source": {
       "name": "LevelUp",
       "url": "https://www.levelup.com/en/news/saber-interactive-ceo-says-a-star-wars-kotor-2-remake-is-much-more-likely-than-not-after-the-first-game/"
+    }
+  },
+  {
+    "game": "Sonic Frontiers",
+    "released": "2022-11-08",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sonic_Frontiers"
+    }
+  },
+  {
+    "game": "Helldivers 2",
+    "released": "2024-02-08",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Helldivers_2"
+    }
+  },
+  {
+    "game": "Escape from Tarkov",
+    "released": "2025-11-15",
+    "platforms": [
+      "PC"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3932890/"
+    }
+  },
+  {
+    "game": "LEGO The Incredibles",
+    "released": "2018-06-15",
+    "platforms": [
+      "PC",
+      "macOS",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/818320/"
+    }
+  },
+  {
+    "game": "Schrödinger’s Call",
+    "released": "2026-05-27",
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2090390/"
+    }
+  },
+  {
+    "game": "GigaBash",
+    "released": "2022-08-04",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch",
+      "iOS",
+      "Android"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1546400/"
+    }
+  },
+  {
+    "game": "Jurassic Park: Survival",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2208810/"
+    }
+  },
+  {
+    "game": "Dungeons of Eternity",
+    "released": "2023-10-05",
+    "platforms": [
+      "Meta Quest",
+      "PC"
+    ],
+    "source": {
+      "name": "UploadVR",
+      "url": "https://www.uploadvr.com/dungeons-of-eternitys-tomb-extraction-update-is-a-rune-aissance-for-an-aging-game/"
     }
   }
 ]
