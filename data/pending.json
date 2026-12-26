@@ -1,6 +1,709 @@
 [
   {
     "card": {
+      "id": "83495b36062a",
+      "slug": "kotakus-favorite-non-games-of-2026",
+      "headline": "Kotaku's Favorite Non-Games of 2026",
+      "summary": "Kotaku highlights non-games from 2026",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011"
+        }
+      ],
+      "published_at": "2026-12-24T19:00:08.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Everything We Loved In 2026 (That Wasn’t A Video Game)"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "aded75911ebe",
+      "slug": "4-fantasy-rpgs-set-to-launch-in-2027",
+      "headline": "4 Fantasy RPGs Set to Launch in 2027",
+      "summary": "Four upcoming fantasy RPGs will fill the void until Dragon Age",
+      "category": "upcoming",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/dragon-age-alternatives-2027-rpgs/"
+        }
+      ],
+      "published_at": "2026-12-25T22:30:17.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "f525ddef0fc1",
+      "slug": "rps-selection-box-julians-bonus-games",
+      "headline": "RPS Selection Box: Julian's Bonus Games",
+      "summary": "RPS team criticizes their 2026 Advent Calendar picks, claiming they favor popular games over hidden gems.",
+      "category": "reviews",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026"
+        }
+      ],
+      "published_at": "2026-12-25T16:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "The RPS Selection Box: Julian's bonus games of the year 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "eaeaa4a95fee",
+      "slug": "dd-revives-forgotten-element",
+      "headline": "D&D Revives Forgotten Element",
+      "summary": "Dungeons & Dragons is set to revive an old relic from its past, but it wasn't a feature from Fifth Edition.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/tabletop-gaming/the-best-thing-about-d-and-d-wasnt-even-in-fifth-edition-and-dungeons-and-dragons-needs-to-bring-it-back/"
+        }
+      ],
+      "published_at": "2026-12-25T12:00:00.000Z",
+      "hype_signal": null,
+      "game": "dungeons-dragons",
+      "game_label": "Dungeons & Dragons",
+      "checked": false
+    },
+    "source_headlines": [
+      " The best thing about D&D wasn't even in Fifth Edition, and Dungeons & Dragons needs to bring it back "
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "5f1811464e6d",
+      "slug": "gege-akutami-to-explore-heian-era-in-new-manga",
+      "headline": "Gege Akutami to Explore Heian Era in New Manga",
+      "summary": "Gege Akutami to expand Heian era in new prequel manga",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/jujutsu-kaisen-new-heian-era-manga/"
+        }
+      ],
+      "published_at": "2026-12-25T21:30:14.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Jujutsu Kaisen Creator Gege Akutami Reveals Hope For A New Heian Era Manga"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "918f43c80c79",
+      "slug": "stardew-valley-player-introduces-vampirism-mechanics",
+      "headline": "Stardew Valley Player Introduces Vampirism Mechanics",
+      "summary": "A player has added new vampirism mechanics to Stardew Valley, allowing them to play as a vampire",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/a-stardew-valley-player-has-turned-the-farming-sim-into-a-vampire-game/"
+        }
+      ],
+      "published_at": "2026-12-25T17:00:18.000Z",
+      "hype_signal": null,
+      "game": "stardew-valley",
+      "game_label": "Stardew Valley",
+      "checked": false
+    },
+    "source_headlines": [
+      "Stardew Valley Player Adds New Vampirism Mechanic"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "31d03881e1ff",
+      "slug": "untar-control-explained-in-escape-from-tarkov-season-2",
+      "headline": "UNTAR Control Explained in Escape from Tarkov Season 2",
+      "summary": "Escape from Tarkov Season 2 introduces new modifiers, UNTAR Control, with various effects on gameplay.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/all-escape-from-tarkov-season-2-modifiers-explained/"
+        }
+      ],
+      "published_at": "2026-12-25T21:26:36.000Z",
+      "hype_signal": null,
+      "game": "escape-from-tarkov",
+      "game_label": "Escape from Tarkov",
+      "checked": false
+    },
+    "source_headlines": [
+      "Every Escape from Tarkov Season 2 Modifier—UNTAR Control, Explained"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "605bcdf45d43",
+      "slug": "riot-games-announces-league-new-dawn-update",
+      "headline": "Riot Games Announces League New Dawn Update",
+      "summary": "Riot Games reveals plans for League New Dawn update",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/league-of-legends-new-dawn-five-hopes/"
+        }
+      ],
+      "published_at": "2026-12-25T10:00:00.000Z",
+      "hype_signal": 60,
+      "game": "league-of-legends-new-dawn",
+      "game_label": "League of Legends New Dawn",
+      "checked": false
+    },
+    "source_headlines": [
+      "League of Legends New Dawn: Five Updates I’m Hoping For"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "2b096d549fe2",
+      "slug": "crossfire-trailer-reveals-existential-threat",
+      "headline": "Crossfire Trailer Reveals Existential Threat",
+      "summary": "Crossfire studio reveals adaptive cover system and existential threat driving narrative, featuring AI-enhanced devices called xenobots.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Game Informer",
+          "url": "https://gameinformer.com/preview/2026/12/10/crossfire-reveals-the-existential-threat-that-drives-its-narrative"
+        }
+      ],
+      "published_at": "2026-12-11T03:44:00.000Z",
+      "hype_signal": 30,
+      "game": "crossfire",
+      "game_label": "Crossfire",
+      "checked": false
+    },
+    "source_headlines": [
+      "Crossfire Preview - Crossfire Reveals The Existential Threat That Drives Its Narrative\n"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "fe45d4bf9a91",
+      "slug": "fable-4-rumor-marriages-may-be-invalid",
+      "headline": "Fable 4 Rumor: Marriages May Be Invalid",
+      "summary": "A Fable 4 rumor suggests that marriages in the game might be invalid, sparking concern among players. Game director Adam Piggott has not commented on the claim.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/fable-players-might-want-a-prenup-before-getting-married/"
+        }
+      ],
+      "published_at": "2026-12-25T21:56:20.000Z",
+      "hype_signal": 60,
+      "game": "fable-4",
+      "game_label": "Fable 4",
+      "checked": false
+    },
+    "source_headlines": [
+      "Fable Players Might Want a Prenup Before Getting Married"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "6036345b96c4",
+      "slug": "new-details-uncovered-in-zelda-live-action-trailer",
+      "headline": "New Details Uncovered in Zelda Live-Action Trailer",
+      "summary": "DualShockers reveals 13 previously missed details in the Legend of Zelda live-action trailer, including costume designs and props.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/details-you-probably-missed-in-the-legend-of-zelda-live-action-trailer/"
+        }
+      ],
+      "published_at": "2026-12-24T15:30:00.000Z",
+      "hype_signal": 40,
+      "game": "the-legend-of-zelda",
+      "game_label": "The Legend of Zelda",
+      "checked": false
+    },
+    "source_headlines": [
+      "13 Details You Probably Missed In The Legend of Zelda Live-Action Trailer"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "658a8d685c94",
+      "slug": "the-legend-of-zelda-movie-poster-revealed",
+      "headline": "The Legend of Zelda Movie Poster Revealed",
+      "summary": "Nintendo and Sony shared a promotional poster for the live-action Legend of Zelda movie",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster"
+        }
+      ],
+      "published_at": "2026-12-24T01:55:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "ICYMI: Here's A Look At The Legend Of Zelda's Movie Poster"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "87bea1df2cc6",
+      "slug": "gran-turismo-creator-accused-of-ai-slop",
+      "headline": "Gran Turismo Creator Accused of AI Slop",
+      "summary": "Kaz Yamauchi shared AI-generated anniversary image, replaced after backlash",
+      "category": "releases",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/i-recreated-it-gran-turismo-creator-under-fire-for-ai-slop-anniversary-post"
+        }
+      ],
+      "published_at": "2026-12-24T13:00:00.000Z",
+      "hype_signal": 30,
+      "game": "gran-turismo",
+      "game_label": "Gran Turismo",
+      "checked": false
+    },
+    "source_headlines": [
+      "'I Recreated It': Gran Turismo Creator Under Fire for AI Slop Anniversary Post"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "5e08e1aff526",
+      "slug": "nintendo-switch-2-has-untapped-potential",
+      "headline": "Nintendo Switch 2 Has Untapped Potential",
+      "summary": "Eiji Aonuma believes Switch 2 has untapped potential for future games",
+      "category": "leaks",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/zelda-producer-says-nintendo-switch-2-has-a-lot-of-untapped-potential-future-games/"
+        }
+      ],
+      "published_at": "2026-12-25T16:01:14.000Z",
+      "hype_signal": 60,
+      "game": "nintendo-switch-2",
+      "game_label": "Nintendo Switch 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "Zelda producer says Nintendo Switch 2 “has a lot of untapped potential,” thinking about leveraging its capabilities for future games"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "19d6f89ed04e",
+      "slug": "linux-mint-27-adrien-released",
+      "headline": "Linux Mint 27 Adrien Released",
+      "summary": "Linux Mint 27 'Adrien' is now available, built on Ubuntu 26.04 LTS with Linux kernel 7.0.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/linux-mint-27-adrien-released-with-full-wayland-support/"
+        }
+      ],
+      "published_at": "2026-12-18T13:18:14.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Linux Mint 27 \"Adrien\" released with full Wayland support"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "c663b99d8615",
+      "slug": "indie-bundle-deal-available",
+      "headline": "Indie Bundle Deal Available",
+      "summary": "Humble Bundle offers a new indie game bundle, Dig, Drive, and Discover: Indie Adventures.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/dig-drive-and-discover-indie-adventures-is-another-good-games-bundle/"
+        }
+      ],
+      "published_at": "2026-12-18T08:34:09.000Z",
+      "hype_signal": 30,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Dig, Drive, and Discover: Indie Adventures is another good games bundle"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "7bfad5dd6700",
+      "slug": "shady-the-bees-brings-chaotic-shop-simulator-to-vr",
+      "headline": "Shady & The Bees Brings Chaotic Shop Simulator to VR",
+      "summary": "Shady & The Bees is a day/night shop simulator for Meta Quest",
+      "category": "releases",
+      "platform_tags": [
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/shady-the-bees-is-an-unhinged-shop-simulator-on-meta-quest/"
+        }
+      ],
+      "published_at": "2026-12-10T22:16:45.000Z",
+      "hype_signal": null,
+      "game": "shady-the-bees",
+      "game_label": "Shady & The Bees",
+      "checked": false
+    },
+    "source_headlines": [
+      " Shady &amp; The Bees Is An Unhinged Shop Simulator On Meta Quest "
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "32aea68f3782",
+      "slug": "destiny-2-enters-maintenance-mode",
+      "headline": "Destiny 2 Enters Maintenance Mode",
+      "summary": "Sony and Bungie announced maintenance mode for Destiny 2",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/25/mmo-year-in-review-may-2026/"
+        }
+      ],
+      "published_at": "2026-12-25T21:00:00.000Z",
+      "hype_signal": 0,
+      "game": "destiny-2",
+      "game_label": "Destiny 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "MMO Year in Review: Mausoleum of Triumph (May 2026)"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "cb801ffe38d1",
+      "slug": "bungie-teases-marathon-updates",
+      "headline": "Bungie Teases Marathon Updates",
+      "summary": "Bungie announces several updates for Marathon, including Nightfall Refresh in October and Symbiosis in December.",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Bungie",
+          "url": "https://www.bungie.net/7/en/News/Article/futureofmarathon"
+        }
+      ],
+      "published_at": "2026-09-24T17:00:00.000Z",
+      "hype_signal": 50,
+      "game": "marathon",
+      "game_label": "Marathon",
+      "checked": false
+    },
+    "source_headlines": [
+      "The Future of Marathon"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "cd45675b8416",
+      "slug": "industry-veteran-reflects-on-2026",
+      "headline": "Industry Veteran Reflects on 2026",
+      "summary": "Mark DeLoura shares reflections on 2026",
+      "category": "industry",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/end-of-year-reflections-on-2026-ft-mark-deloura"
+        }
+      ],
+      "published_at": "2026-12-11T15:30:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "End-of-year reflections on 2026, ft. Mark DeLoura"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "1b0e8f565c17",
+      "slug": "roblox-sued-over-child-safety-claims",
+      "headline": "Roblox Sued Over Child Safety Claims",
+      "summary": "FTC alleges Roblox misled parents about platform safety",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/ftc-sues-roblox-over-alleged-deception-about-child-safety/"
+        }
+      ],
+      "published_at": "2026-12-22T13:20:00.000Z",
+      "hype_signal": null,
+      "game": "roblox",
+      "game_label": "Roblox",
+      "checked": false
+    },
+    "source_headlines": [
+      "FTC sues Roblox over alleged deception about child safety"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "1513f5bb208e",
+      "slug": "line-games-unveils-ember-and-blade-developer-interviews",
+      "headline": "Line Games Unveils Ember and Blade Developer Interviews",
+      "summary": "Line Games releases developer interviews for Ember and Blade before early access launch.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "GamesBeat",
+          "url": "https://gamesbeat.com/line-games-releases-developer-interview-showcase-ahead-of-ember-and-blade-early-access-launch/"
+        }
+      ],
+      "published_at": "2026-12-25T05:00:00.000Z",
+      "hype_signal": 40,
+      "game": "ember-and-blade",
+      "game_label": "Ember and Blade",
+      "checked": false
+    },
+    "source_headlines": [
+      "Line Games releases developer interview showcase ahead of Ember and Blade early access launch"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "05e2ceaa5b32",
+      "slug": "cyberconnect2-ceo-debunks-chainsaw-man-game-rumor",
+      "headline": "CyberConnect2 CEO Debunks Chainsaw Man Game Rumor",
+      "summary": "CEO Hiroshi Matsuyama confirms no Chainsaw Man game development",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Automaton",
+          "url": "https://automaton-media.com/en/news/cyberconnect2-is-not-making-a-chainsaw-man-action-game-ceo-hiroshi-matsuyama-debunks-the-viral-rumor/"
+        }
+      ],
+      "published_at": "2026-12-25T05:15:09.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "CyberConnect2 is not making a Chainsaw Man action game, CEO Hiroshi Matsuyama debunks the viral rumor"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.424Z"
+  },
+  {
+    "card": {
+      "id": "6c7e40717b83",
+      "slug": "reverie-in-the-moonlight-reviewed",
+      "headline": "Reverie in the Moonlight Reviewed",
+      "summary": "Reverie in the Moonlight is a Vampire Survivor-style roguelike with some issues, according to Siliconera's review.",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/review-reverie-in-the-moonlight-is-a-lighter-vampire-survivors-style-roguelike/"
+        }
+      ],
+      "published_at": "2026-12-25T14:00:00.000Z",
+      "hype_signal": 30,
+      "game": "reverie-in-the-moonlight",
+      "game_label": "Reverie in the Moonlight",
+      "checked": false
+    },
+    "source_headlines": [
+      "Review: Reverie in the Moonlight Is a Lighter Vampire Survivors Style Roguelike"
+    ],
+    "flags": [],
+    "created_at": "2026-12-26T01:08:22.425Z"
+  },
+  {
+    "card": {
       "id": "4af792994685",
       "slug": "lego-racers-gets-new-tracks-after-fan-remake",
       "headline": "Lego Racers Gets New Tracks After Fan Remake",
