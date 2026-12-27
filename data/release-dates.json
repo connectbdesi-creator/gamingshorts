@@ -222,6 +222,7 @@
   },
   {
     "game": "Final Fantasy VII: Revelation",
+    "released": "2027-04-08",
     "platforms": [
       "PC",
       "PlayStation 5",
@@ -229,8 +230,8 @@
       "Nintendo Switch 2"
     ],
     "source": {
-      "name": "Game Informer",
-      "url": "https://gameinformer.com/2027"
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4354570/"
     },
     "featured": true
   },
@@ -1996,6 +1997,86 @@
     "source": {
       "name": "UploadVR",
       "url": "https://www.uploadvr.com/dungeons-of-eternitys-tomb-extraction-update-is-a-rune-aissance-for-an-aging-game/"
+    }
+  },
+  {
+    "game": "Defilade",
+    "released": "2026-12-15",
+    "platforms": [
+      "PC"
+    ],
+    "note": "Early Access",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5246700/"
+    }
+  },
+  {
+    "game": "Torchlight: Infinite",
+    "released": "2023-05-09",
+    "platforms": [
+      "PC",
+      "iOS",
+      "Android"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1974050/"
+    }
+  },
+  {
+    "game": "Lumines Arise",
+    "released": "2025-11-11",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "PlayStation VR2",
+      "Meta Quest"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2370000/"
+    }
+  },
+  {
+    "game": "The Mermaid Mask",
+    "released": "2026-07-16",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1696770/"
+    }
+  },
+  {
+    "game": "Screamer",
+    "released": "2026-03-26",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2814990/"
+    }
+  },
+  {
+    "game": "Marvel Rivals",
+    "released": "2024-12-06",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "PlayStation 4"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2767030/"
     }
   }
 ]
