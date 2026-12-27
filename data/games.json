@@ -24435,5 +24435,56 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-26T22:50:09.683Z"
+  },
+  {
+    "slug": "nintendo-land",
+    "name": "Nintendo Land",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/61b/61bdb339b511786cf1495fb99da0b10c.jpg",
+    "released": "2012-11-18",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Family"
+    ],
+    "platforms": [
+      "Wii U"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/4f5/4f57dca28ff4d1043f69018f629c5092.jpg",
+      "https://media.rawg.io/media/screenshots/44a/44acea97416023980e08fa4106a31aaf.jpg",
+      "https://media.rawg.io/media/screenshots/eda/eda35b0cf2334bf997120fac140ae9b4.jpg",
+      "https://media.rawg.io/media/screenshots/314/314158a75a50cb850926ebe3afdced48.jpg",
+      "https://media.rawg.io/media/screenshots/dfe/dfe11d88d06162eaa951c89209fc18cd.jpg",
+      "https://media.rawg.io/media/screenshots/313/3137b32d795d06c1e2054381acfb0cd1.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-27T02:31:27.990Z"
+  },
+  {
+    "slug": "meteora",
+    "name": "METEORA ™",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/122/12289af4d4d66e44f00df79ffd7e7574.jpg",
+    "released": "2025-05-23",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "RPG"
+    ],
+    "platforms": [
+      "iOS",
+      "macOS"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/c03/c0341ef4f2ebb2c8c2cabf6c36f8d256.jpg",
+      "https://media.rawg.io/media/screenshots/de2/de2fa2e5df14ebd3693c86b558ea02c9.jpg",
+      "https://media.rawg.io/media/screenshots/10d/10dfb0b06eaf876580ed145c3e412b53.jpg",
+      "https://media.rawg.io/media/screenshots/6fa/6fa46cd257dd65263183f9d96a30e009.jpg",
+      "https://media.rawg.io/media/screenshots/433/4330a4a16a1e1e282014d332112ae74a.jpg",
+      "https://media.rawg.io/media/screenshots/dfa/dfaefa5d218df7422549bfa6275495dd.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-27T02:31:29.192Z"
   }
 ]
