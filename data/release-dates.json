@@ -2078,5 +2078,19 @@
       "name": "Steam",
       "url": "https://store.steampowered.com/app/2767030/"
     }
+  },
+  {
+    "game": "GoldenEye 007",
+    "released": "1997-08-25",
+    "platforms": [
+      "Nintendo 64",
+      "Nintendo Switch",
+      "Xbox One",
+      "Xbox Series S/X"
+    ],
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GoldenEye_007_(1997_video_game)"
+    }
   }
 ]

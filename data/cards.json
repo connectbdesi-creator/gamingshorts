@@ -153,7 +153,10 @@
     "summary": "Shinji Mikami says the first game from his studio Unbound is due in 2027, and calls it “understatedly fresh.” He didn’t name it. Unbound is making several projects, and publisher Shift Up lists its game LUFONA: Lior’s Nocturne for 2027 on Steam, but nobody has confirmed that is the one he meant.",
     "category": "upcoming",
     "platform_tags": [
-      "pc"
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
     ],
     "sources": [
       {
@@ -176,7 +179,8 @@
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4924600/b21b8be5baa5a04633da3bcc0685b1450236521b/ss_b21b8be5baa5a04633da3bcc0685b1450236521b.1920x1080.jpg",
       "credit": "Shift Up, via Steam (LUFONA: Lior’s Nocturne shown)",
       "credit_url": "https://store.steampowered.com/app/4924600/"
-    }
+    },
+    "updated_at": "2026-12-27T11:30:55.170Z"
   },
   {
     "id": "96b483c27fa1",
@@ -196,7 +200,7 @@
       {
         "name": "Twisted Voxel",
         "url": "https://twistedvoxel.com/valve-steamworks-faster-identity-verification/",
-        "note": "Notes that reviews of finished builds were still running 12 to 14 days behind."
+        "note": "Notes that reviews of finished builds had stretched to 12 to 14 business days."
       },
       {
         "name": "TweakTown",
@@ -213,7 +217,8 @@
       "url": "https://cdn.fastly.steamstatic.com/store/about/social-og.jpg",
       "credit": "Valve, Steam",
       "credit_url": "https://store.steampowered.com/about/"
-    }
+    },
+    "updated_at": "2026-12-27T11:30:55.170Z"
   },
   {
     "id": "5a4bdb128b12",
@@ -251,7 +256,7 @@
     "id": "813ee67c0c16",
     "slug": "marvel-rivals-gear-for-switch-2-turns-up-in-shops-before-the-game-has",
     "headline": "Marvel Rivals gear for Switch 2 turns up in shops before the game has a date",
-    "summary": "Shoppers have spotted a Hulk-themed Marvel Rivals accessory kit for Switch 2 on store shelves. NetEase confirmed in March that a Switch 2 version was in development but hasn’t given a release date. The kit suggests the launch could be near, though neither NetEase nor Nintendo has said so.",
+    "summary": "Shoppers have spotted a Hulk-themed Marvel Rivals accessory kit for Switch 2 on store shelves. A Marvel Games producer said in March that a Switch 2 version was in development, but there is no release date. The kit suggests the launch could be near, though neither NetEase nor Nintendo has said so.",
     "category": "leaks",
     "platform_tags": [
       "switch"
@@ -282,7 +287,8 @@
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2767030/2e330e5bf94dc550c6d9af845a52ab5ddd86609d/ss_2e330e5bf94dc550c6d9af845a52ab5ddd86609d.1920x1080.jpg",
       "credit": "NetEase Games, via Steam",
       "credit_url": "https://store.steampowered.com/app/2767030/"
-    }
+    },
+    "updated_at": "2026-12-27T11:30:55.170Z"
   },
   {
     "id": "93f13091b80a",
