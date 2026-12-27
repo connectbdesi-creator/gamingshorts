@@ -7,12 +7,22 @@ import { getSiteUrl } from "../src/lib/site";
 /** Bigger pictures make the page slow, above all on phones. */
 const MAX_KB = 1000;
 
-async function check(url: string): Promise<string | null> {
+/** Wikimedia answers 429 when several runs come close together, so wait and ask again before calling the picture broken. */
+const MAX_RETRIES = 3;
+
+async function check(url: string, retries = 0): Promise<string | null> {
   try {
     const response = await fetch(url, {
       headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/140.0 Safari/537.36", Referer: `${getSiteUrl()}/` },
       signal: AbortSignal.timeout(20_000),
     });
+    if (response.status === 429 && retries < MAX_RETRIES) {
+      const asked = Number(response.headers.get("retry-after"));
+      const seconds = Math.min(asked > 0 ? asked : 10 * 2 ** retries, 60);
+      console.log(`wait   ${seconds} s, too many requests: ${url}`);
+      await new Promise((resolve) => setTimeout(resolve, seconds * 1000));
+      return check(url, retries + 1);
+    }
     const type = response.headers.get("content-type") ?? "";
     if (!response.ok || !type.startsWith("image/")) return `${response.status} ${type}`;
     const kb = Math.round((await response.arrayBuffer()).byteLength / 1024);
