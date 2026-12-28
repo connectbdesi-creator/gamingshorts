@@ -1,6 +1,1204 @@
 [
   {
     "card": {
+      "id": "03461fc03426",
+      "slug": "xbox-reveals-2027-lineup",
+      "headline": "Xbox Reveals 2027 Lineup",
+      "summary": "Xbox is expected to feature Fable, Project Helix, Fallout 3 Remaster, and The Elder Scrolls 6: Sentinel in 2027.",
+      "category": "upcoming",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027"
+        }
+      ],
+      "published_at": "2026-12-27T17:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "What to Expect From Xbox in 2027"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "842a5e81158f",
+      "slug": "pc-gamer-predicts-top-10-games-of-2026",
+      "headline": "PC Gamer Predicts Top 10 Games of 2026",
+      "summary": "PC Gamer's Andrea Shearon shares her top 10 games of 2026 with limited crafting content",
+      "category": "leaks",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/"
+        }
+      ],
+      "published_at": "2026-12-27T17:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " PC Gamer crafting menace Andrea Shearon's top 10 games of 2026 "
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "b67ba1685aaf",
+      "slug": "rock-paper-shotguns-most-anticipated-pc-games-for-2027",
+      "headline": "Rock Paper Shotgun's Most Anticipated PC Games for 2027",
+      "summary": "Author Julian shares his most anticipated PC games for 2027, stating he's replacing old picks with new ones",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027"
+        }
+      ],
+      "published_at": "2026-12-27T17:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Julian's most anticipated PC games for 2027"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "0d2dbf64989c",
+      "slug": "xbox-to-regain-competitive-edge",
+      "headline": "Xbox to Regain Competitive Edge",
+      "summary": "Shawn Layden wants Xbox to regain its competitive edge due to strong upcoming console competition",
+      "category": "releases",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/platforms/xbox-series-x/ex-playstation-boss-wants-xbox-to-get-its-mojo-back-because-the-competition-will-be-good-for-sony-that-will-make-both-of-them-stronger/"
+        }
+      ],
+      "published_at": "2026-12-27T16:06:01.000Z",
+      "hype_signal": 60,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " Ex-PlayStation boss wants Xbox to get \"its mojo back\" because the competition will be good for Sony "
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "a2ab10afda5d",
+      "slug": "capcom-developer-talks-new-game",
+      "headline": "Capcom Developer Talks New Game",
+      "summary": "Capcom director gives update on new game, a mysterious original action game from his new studio",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/devil-may-cry-director-update-new-game/"
+        }
+      ],
+      "published_at": "2026-12-27T23:03:13.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Devil May Cry Director Gives Update on His New Game"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "7ce9b7a0a2ca",
+      "slug": "gta-6-money-tips",
+      "headline": "GTA 6 Money Tips",
+      "summary": "TheGamer suggests strategies for making money outside GTA 6's campaign",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/grand-theft-auto-6-how-to-get-rich-without-completing-missions/"
+        }
+      ],
+      "published_at": "2026-12-27T22:16:14.000Z",
+      "hype_signal": 50,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "Best Ways To Make Money Outside The Campaign In GTA 6"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "1080ba41d172",
+      "slug": "clutch-racing-adventure-set-for-2027-launch",
+      "headline": "Clutch Racing Adventure Set for 2027 Launch",
+      "summary": "Maverick Games' Clutch coming to PS5, Xbox Series X|S, PC March 8, 2027",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Game Informer",
+          "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/high-octane-racer-clutch-sets-its-sights-on-march-2027-release-date"
+        }
+      ],
+      "published_at": "2026-12-11T02:18:00.000Z",
+      "hype_signal": 60,
+      "game": "clutch",
+      "game_label": "Clutch",
+      "checked": false
+    },
+    "source_headlines": [
+      "Clutch Sets Its Sights On a March 2027 Release\n"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "544de03e3536",
+      "slug": "indie-rts-game-aims-for-aged-audience",
+      "headline": "Indie RTS Game Aims for Aged Audience",
+      "summary": "Upcoming indie real-time strategy game targets older players, according to developer.",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/upcoming-indie-rts-needs-your-grandpa-s-help/"
+        }
+      ],
+      "published_at": "2026-12-27T23:47:08.000Z",
+      "hype_signal": 20,
+      "game": "grandpas-rts",
+      "game_label": "Grandpa's RTS",
+      "checked": false
+    },
+    "source_headlines": [
+      "Upcoming Indie RTS Needs Your Grandpa's Help"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "f8a495e9dae2",
+      "slug": "9-hidden-gems-of-2026",
+      "headline": "9 Hidden Gems of 2026",
+      "summary": "Nine games highlighted as hidden gems, including Soulquest and The Sinking City 2",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/dualshockers-2026-goty-best-hidden-gems/"
+        }
+      ],
+      "published_at": "2026-12-27T18:30:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "DualShockers’ 2026 Game of the Year Awards: Best Hidden Gems"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "b03ab8e6f8e4",
+      "slug": "authors-tribute-to-ocarina-of-time",
+      "headline": "Author's Tribute to Ocarina Of Time",
+      "summary": "A Nintendo Life writer pays tribute to The Legend of Zelda: Ocarina of Time",
+      "category": "reviews",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time"
+        }
+      ],
+      "published_at": "2026-12-26T20:00:00.000Z",
+      "hype_signal": null,
+      "game": "the-legend-of-zelda-ocarina-of-time",
+      "game_label": "The Legend of Zelda: Ocarina of Time",
+      "checked": false
+    },
+    "source_headlines": [
+      "Feature: Thank You, Mum, For The Last Ocarina Of Time"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "d0465ab8e256",
+      "slug": "2026s-top-native-linux-releases",
+      "headline": "2026's Top Native Linux Releases",
+      "summary": "2026's top-rated Native Linux games highlighted",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/heres-some-of-the-most-highly-rated-native-linux-games-released-in-2026/"
+        }
+      ],
+      "published_at": "2026-12-16T09:42:26.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Here's some of the most highly rated Native Linux releases of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "365003e69020",
+      "slug": "jalen-brunson-joins-dunk-city-dynasty",
+      "headline": "Jalen Brunson Joins Dunk City Dynasty",
+      "summary": "Jalen Brunson joins Dunk City Dynasty for Season 11",
+      "category": "leaks",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Pocket Gamer",
+          "url": "https://www.pocketgamer.com/dunk-city-dynasty/season-11-part-1/"
+        }
+      ],
+      "published_at": "2026-12-26T03:30:00.000Z",
+      "hype_signal": 20,
+      "game": "dunk-city-dynasty",
+      "game_label": "Dunk City Dynasty",
+      "checked": false
+    },
+    "source_headlines": [
+      "Dunk City Dynasty adds Jalen Brunson for the first half of Season 11"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "6d078b808575",
+      "slug": "stuffed-two-foot-hero-drops-winter-update",
+      "headline": "Stuffed: Two Foot Hero Drops Winter Update",
+      "summary": "Stuffed: Two Foot Hero releases new winter update with procedurally generated maps, weapons, and enemies.",
+      "category": "releases",
+      "platform_tags": [
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/vr-wave-shooter-stuffed-two-foot-hero-introduces-new-frosty-foes-in-todays-winter-update/"
+        }
+      ],
+      "published_at": "2026-12-08T19:50:00.000Z",
+      "hype_signal": null,
+      "game": "stuffed-two-foot-hero",
+      "game_label": "Stuffed: Two Foot Hero",
+      "checked": false
+    },
+    "source_headlines": [
+      " VR Wave Shooter Stuffed: Two Foot Hero Introduces New Frosty Foes In Today&#x27;s Winter Update "
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "989fbe0e7011",
+      "slug": "soulframes-yearly-report-reveals-world-growth",
+      "headline": "Soulframe's Yearly Report Reveals World Growth",
+      "summary": "Soulframe concludes the year with Thawtide and a letter, stating the game's future is shaped by player interactions.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/27/the-mop-up-soulframe-coasts-out-of-the-year-on-a-warm-flow-of-thawtide/"
+        }
+      ],
+      "published_at": "2026-12-27T21:00:55.000Z",
+      "hype_signal": 0,
+      "game": "soulframe",
+      "game_label": "Soulframe",
+      "checked": false
+    },
+    "source_headlines": [
+      "The MOP Up: Soulframe coasts out of the year on a warm flow of Thawtide"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "514b9e2c9b25",
+      "slug": "minecraft-channels-under-fire",
+      "headline": "Minecraft Channels Under Fire",
+      "summary": "YouTube channels posting suggestive Minecraft videos have millions of views, prompting creators and viewers to call for removal.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/uncategorized/youtube-under-fire-as-suggestive-minecraft-channels-rack-up-millions-of-views-3439526/"
+        }
+      ],
+      "published_at": "2026-12-27T21:35:19.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "YouTube under fire as suggestive Minecraft channels rack up millions of views"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "971d01886ab1",
+      "slug": "xbox-to-acquire-arkane-lyon",
+      "headline": "Xbox to Acquire Arkane Lyon",
+      "summary": "Xbox nears finalization of Arkane Lyon acquisition",
+      "category": "leaks",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox"
+        }
+      ],
+      "published_at": "2026-12-01T21:13:48.000Z",
+      "hype_signal": null,
+      "game": "marvels-blade",
+      "game_label": "Marvel's Blade",
+      "checked": false
+    },
+    "source_headlines": [
+      "Report: Xbox is close to finalizing a sale of Arkane Lyon"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "cefd0d32cea9",
+      "slug": "top-mobile-games-industry-trends",
+      "headline": "Top Mobile Games Industry Trends",
+      "summary": "Industry experts discuss top trends of the year",
+      "category": "industry",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/the-top-mobile-games-industry-trends-of-the-year-week-in-mobile-games-podcast/"
+        }
+      ],
+      "published_at": "2026-12-19T13:11:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "The top mobile games industry trends of the year | Week in Mobile Games podcast"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "49aaf145256f",
+      "slug": "consequences-unfold-in-the-summer-hikaru-died-vol-8",
+      "headline": "Consequences Unfold in The Summer Hikaru Died Vol. 8",
+      "summary": "The manga volume 8 reveals consequences of actions and decisions, according to the source.",
+      "category": "releases",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/theres-no-going-back-after-the-summer-hikaru-died-volume-8/"
+        }
+      ],
+      "published_at": "2026-12-27T20:00:00.000Z",
+      "hype_signal": null,
+      "game": "the-summer-hikaru-died",
+      "game_label": "The Summer Hikaru Died",
+      "checked": false
+    },
+    "source_headlines": [
+      "There’s No Going Back After The Summer Hikaru Died Volume 8 "
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "63a881c2d886",
+      "slug": "hacker-explores-gta-6-on-new-urine-proof-devices",
+      "headline": "Hacker Explores GTA 6 on New, Urine-Proof Devices",
+      "summary": "A hacker is testing GTA 6 on alternative devices, including ones resistant to urine",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952"
+        }
+      ],
+      "published_at": "2026-12-27T23:16:29.000Z",
+      "hype_signal": 20,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "f04d9a64b56f",
+      "slug": "baldurs-gate-3-prequel-announced-for-2027",
+      "headline": "Baldur's Gate 3 Prequel Announced for 2027",
+      "summary": "An official prequel novel for Baldur's Gate 3 explores Shadowheart's past, set to release in June 2027",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "pc",
+        "pc",
+        "pc",
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/"
+        }
+      ],
+      "published_at": "2026-12-28T00:45:17.000Z",
+      "hype_signal": 0,
+      "game": "baldurs-gate-3",
+      "game_label": "Baldur's Gate 3",
+      "checked": false
+    },
+    "source_headlines": [
+      "Baldur's Gate 3 Prequel Officially Announced for June 2027 Release"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "826e93864a83",
+      "slug": "ff7-remake-characters-coming-to-fortnite",
+      "headline": "FF7 Remake Characters Coming to Fortnite",
+      "summary": "Insider claims six FF7 Remake characters will appear in Fortnite collaboration",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/fortnite-final-fantasy-7-ff7-remake-collab-january-2027/"
+        }
+      ],
+      "published_at": "2026-12-27T20:13:12.000Z",
+      "hype_signal": 30,
+      "game": "final-fantasy-7-remake",
+      "game_label": "Final Fantasy 7 Remake",
+      "checked": false
+    },
+    "source_headlines": [
+      "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "90bc3841f38e",
+      "slug": "pc-gamer-awards-powera-lucidsound-ls500-wins",
+      "headline": "PC Gamer Awards: PowerA LucidSound LS500 Wins",
+      "summary": "PowerA LucidSound LS500 headset wins PC Gamer Hardware Award, praised for affordability and design.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500/"
+        }
+      ],
+      "published_at": "2026-12-27T14:00:00.000Z",
+      "hype_signal": 50,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " PC Gamer Hardware Awards: The best gaming headset of 2026 is... the PowerA LucidSound LS500 "
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "bfe8a68dc26a",
+      "slug": "filoni-teases-ahsoka-and-anakin-bond-in-season-2",
+      "headline": "Filoni Teases Ahsoka and Anakin Bond in Season 2",
+      "summary": "Dave Filoni talks Ahsoka Tano and Anakin Skywalker connection in upcoming season",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/entertainment/star-wars-tv-shows/dave-filoni-is-fascinated-by-star-wars-fans-focusing-on-ahsoka-tanos-i-am-no-jedi-line-and-teases-her-bond-with-anakin-skywalker/"
+        }
+      ],
+      "published_at": "2026-12-28T00:00:00.000Z",
+      "hype_signal": null,
+      "game": "ahsoka",
+      "game_label": "Ahsoka",
+      "checked": false
+    },
+    "source_headlines": [
+      " Dave Filoni is \"fascinated\" by Star Wars fans focusing on Ahsoka Tano's \"I am no Jedi\" line "
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "db6165d8dba2",
+      "slug": "hideaki-itsunos-next-game-announced-for-2027",
+      "headline": "Hideaki Itsuno's Next Game Announced for 2027",
+      "summary": "Hideaki Itsuno hopes to announce his next game in 2027",
+      "category": "upcoming",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/devil-may-cry/after-leaving-capcom-devil-may-cry-and-dragons-dogma-director-hideaki-itsuno-hopes-to-announce-his-all-new-action-game-in-2027/"
+        }
+      ],
+      "published_at": "2026-12-27T14:09:37.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " Devil May Cry and Dragon's Dogma director Hideaki Itsuno hopes to announce his new game in 2027 "
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "f32c65194660",
+      "slug": "black-clover-season-2-reveal-lucius-zogratis",
+      "headline": "Black Clover Season 2 Reveal Lucius Zogratis",
+      "summary": "Season 2 finale introduces Lucius Zogratis as ultimate villain",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/black-clover-lucius-zogratis-finalvillain-season-2/"
+        }
+      ],
+      "published_at": "2026-12-27T22:30:14.000Z",
+      "hype_signal": null,
+      "game": "black-clover-season-2",
+      "game_label": "Black Clover Season 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "Black Clover Season 2 Unleashes The Final Villain Lucius Zogratis"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "3baab14e7319",
+      "slug": "shinji-mikamis-unbound-reveals-three-games",
+      "headline": "Shinji Mikami's Unbound Reveals Three Games",
+      "summary": "Shinji Mikami announces three new games from his studio Unbound, including horror game Project Sanguis and whimsical game Codename: Rain.",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Game Informer",
+          "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/resident-evil-mastermind-shinji-mikami-reveals-3-games-from-his-new"
+        }
+      ],
+      "published_at": "2026-12-11T02:11:00.000Z",
+      "hype_signal": 75,
+      "game": "unbound",
+      "game_label": "Unbound",
+      "checked": false
+    },
+    "source_headlines": [
+      "Resident Evil Mastermind Shinji Mikami Reveals 3 Games From His New Studio\n"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "cd66cf3e5ba7",
+      "slug": "square-enix-servers-under-fire",
+      "headline": "Square Enix Servers Under Fire",
+      "summary": "Doja Cat criticizes Square Enix for server issues with Final Fantasy XIV.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/doja-cat-rips-into-square-enix-and-it-seems-ff14-is-to-blame/"
+        }
+      ],
+      "published_at": "2026-12-27T18:50:21.000Z",
+      "hype_signal": null,
+      "game": "final-fantasy-14",
+      "game_label": "Final Fantasy XIV",
+      "checked": false
+    },
+    "source_headlines": [
+      "Doja Cat rips into Square Enix, and it seems FF14 is to blame"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "f130d9e5d90a",
+      "slug": "shacknews-names-best-narrative-game",
+      "headline": "Shacknews Names Best Narrative Game",
+      "summary": "Shacknews names Mixtape as best narrative game of 2026",
+      "category": "releases",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Shacknews",
+          "url": "https://www.shacknews.com/article/151729/best-narrative-game-2026"
+        }
+      ],
+      "published_at": "2026-12-28T03:00:00.000Z",
+      "hype_signal": null,
+      "game": "mixtape",
+      "game_label": "Mixtape",
+      "checked": false
+    },
+    "source_headlines": [
+      "Shacknews Best Narrative Game of 2026 - Mixtape"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "df43a257d268",
+      "slug": "essential-jrpg-party-members",
+      "headline": "Essential JRPG Party Members",
+      "summary": "DualShockers lists 10 key companions for JRPG parties",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/10-jrpg-companions-who-are-must-haves-in-your-party/"
+        }
+      ],
+      "published_at": "2026-12-27T23:30:00.000Z",
+      "hype_signal": 50,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "10 JRPG Companions Who Are Must-Haves In Your Party"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "d331dc9d9f37",
+      "slug": "rune-factory-6-update-from-developer",
+      "headline": "Rune Factory 6 Update from Developer",
+      "summary": "Marvelous developer updates fans on Rune Factory 6 release",
+      "category": "upcoming",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6"
+        }
+      ],
+      "published_at": "2026-12-28T00:00:00.000Z",
+      "hype_signal": 20,
+      "game": "rune-factory-6",
+      "game_label": "Rune Factory 6",
+      "checked": false
+    },
+    "source_headlines": [
+      "Rune Factory Dev Says Fans Will Have To Wait \"Just A Little Longer\" For Rune Factory 6"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "a6cad97390e5",
+      "slug": "housemarques-saros-takes-sixth-spot",
+      "headline": "Housemarque's Saros Takes Sixth Spot",
+      "summary": "Housemarque's shooter Saros is praised by writer",
+      "category": "reviews",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-6-saros-is-a-dazzling-second-act-in-housemarques-generational-shooter-duology"
+        }
+      ],
+      "published_at": "2026-12-27T16:00:00.000Z",
+      "hype_signal": null,
+      "game": "saros",
+      "game_label": "Saros",
+      "checked": false
+    },
+    "source_headlines": [
+      "Game of the Year: #6 - Saros Is a Dazzling Second Act in Housemarque's Generational Shooter Duology"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "e75920be7944",
+      "slug": "zelda-ocarina-of-time-tops-nintendo-switch-2-eshop",
+      "headline": "Zelda: Ocarina of Time Tops Nintendo Switch 2 eShop",
+      "summary": "Zelda: Ocarina of Time leads eShop charts for holidays",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-december-27-2026/"
+        }
+      ],
+      "published_at": "2026-12-27T06:30:16.000Z",
+      "hype_signal": 0,
+      "game": "zelda-ocarina-of-time",
+      "game_label": "Zelda: Ocarina of Time",
+      "checked": false
+    },
+    "source_headlines": [
+      "Nintendo Switch 2 eShop charts – December 27, 2026 – Zelda: Ocarina of Time leads for the holidays"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "cd9dd3d533e5",
+      "slug": "gog-integration-added-to-faugus-launcher",
+      "headline": "GOG Integration Added to Faugus Launcher",
+      "summary": "Faugus Launcher version 2.6.5 now supports GOG, a popular digital distribution platform",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/faugus-launcher-2-6-5-brings-full-gog-support/"
+        }
+      ],
+      "published_at": "2026-12-16T09:31:40.000Z",
+      "hype_signal": null,
+      "game": "faugus-launcher",
+      "game_label": "Faugus Launcher",
+      "checked": false
+    },
+    "source_headlines": [
+      "Faugus Launcher 2.6.5 brings full GOG support"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "2279786fae51",
+      "slug": "payday-aces-high-confirms-psvr2-release-free-dlc",
+      "headline": "Payday: Aces High Confirms PSVR2 Release, Free DLC",
+      "summary": "Payday: Aces High to release on PSVR2, with free DLC",
+      "category": "releases",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/payday-aces-high-confirms-playstation-vr2-release-window-plus-free-dlc-trailer/"
+        }
+      ],
+      "published_at": "2026-12-09T19:25:20.000Z",
+      "hype_signal": 50,
+      "game": "payday-aces-high",
+      "game_label": "Payday: Aces High",
+      "checked": false
+    },
+    "source_headlines": [
+      " Payday: Aces High Confirms PlayStation VR2 Release Window, Plus Free DLC Trailer "
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "8978f73a3c41",
+      "slug": "flatout-4-total-insanity-vr-coming-dec-15",
+      "headline": "FlatOut 4: Total Insanity VR Coming Dec 15",
+      "summary": "FlatOut 4: Total Insanity VR for PS VR2, Dec 15 release.",
+      "category": "releases",
+      "platform_tags": [
+        "playstation",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/arcade-racer-flatout-4-total-insanity-vr-speeds-onto-playstation-vr2-next-week/"
+        }
+      ],
+      "published_at": "2026-12-08T19:50:00.000Z",
+      "hype_signal": null,
+      "game": "flatout-4-total-insanity-vr",
+      "game_label": "FlatOut 4: Total Insanity VR",
+      "checked": false
+    },
+    "source_headlines": [
+      " Arcade Racer FlatOut 4: Total Insanity VR Speeds Onto PlayStation VR2 Next Week "
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "5feda88cafe5",
+      "slug": "golden-yachties-best-worst-mmo-bug",
+      "headline": "Golden Yachties: Best Worst MMO Bug",
+      "summary": "MassivelyOP recognizes worst MMORPG bug",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/27/massivelyops-2026-golden-yachties-best-worst-mmo-bug/"
+        }
+      ],
+      "published_at": "2026-12-27T19:00:11.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "MassivelyOP’s 2026 Golden Yachties: Best worst MMO bug"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "f5d2f9e49c9e",
+      "slug": "xqc-admits-to-phone-addiction-in-showers",
+      "headline": "xQc Admits to Phone Addiction in Showers",
+      "summary": "Streamer xQc reveals phone scrolling habit",
+      "category": "leaks",
+      "platform_tags": [
+        "mobile",
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/entertainment/xqc-sparks-debate-after-revealing-he-uses-his-phone-in-the-shower-3439522/"
+        }
+      ],
+      "published_at": "2026-12-27T21:35:11.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "xQc sparks debate after revealing he uses his phone in the shower"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "b79331cb79af",
+      "slug": "grey-gamers-take-spotlight",
+      "headline": "Grey Gamers Take Spotlight",
+      "summary": "GamesIndustry.biz highlights industry figures' best features",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026"
+        }
+      ],
+      "published_at": "2026-12-27T16:12:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "The rise of the grey gamers | Best of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "1d6ae11b044a",
+      "slug": "blizzard-creates-team-for-older-titles",
+      "headline": "Blizzard Creates Team for Older Titles",
+      "summary": "Blizzard establishes team to manage older games",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedicated-to-managing-older-titles"
+        }
+      ],
+      "published_at": "2026-12-01T20:15:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Blizzard establishes a team dedicated to managing older titles"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "3d79e78bfd83",
+      "slug": "ea-savvy-roblox-ads-and-spyke-games-success",
+      "headline": "EA, Savvy, Roblox Ads and Spyke Games' Success",
+      "summary": "EA and Savvy discuss mobile gaming future and Roblox ads",
+      "category": "industry",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/ea-and-savvys-future-creator-concerns-over-roblox-ads-and-spyke-games-recipe-for-repeat-success-week-in-views/"
+        }
+      ],
+      "published_at": "2026-12-18T17:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "EA and Savvy's future, creator concerns over Roblox ads and Spyke Games' recipe for repeat success | Week in Views"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
+      "id": "cd25b9794321",
+      "slug": "manga-review-isekai-otome-tale",
+      "headline": "Manga Review: Isekai Otome Tale",
+      "summary": "Manga review praises unique twist on villainess tropes",
+      "category": "reviews",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-is-fun/"
+        }
+      ],
+      "published_at": "2026-12-26T20:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Even Though I’m a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiance Is Fun"
+    ],
+    "flags": [],
+    "created_at": "2026-12-28T01:07:22.487Z"
+  },
+  {
+    "card": {
       "id": "e6443627d00b",
       "slug": "ai-engineer-suggests-relaxing-robot-killing-rule",
       "headline": "AI Engineer Suggests Relaxing Robot Killing Rule",
@@ -2659,6 +3857,10 @@
         {
           "name": "Gematsu",
           "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc"
+        },
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/ever-fables-a-dark-fairy-tale-adventure-game-announced-for-nintendo-switch-2/"
         }
       ],
       "published_at": "2026-12-27T14:30:58.000Z",
