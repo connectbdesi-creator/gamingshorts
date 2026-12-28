@@ -17,8 +17,8 @@ async function check(url: string, retries = 0): Promise<string | null> {
       signal: AbortSignal.timeout(20_000),
     });
     if (response.status === 429 && retries < MAX_RETRIES) {
-      const asked = Number(response.headers.get("retry-after"));
-      const seconds = Math.min(asked > 0 ? asked : 10 * 2 ** retries, 60);
+      const asked = Number(response.headers.get("retry-after")) || 0; // Wikimedia often says 1 s, which is too short.
+      const seconds = Math.min(Math.max(asked, 10 * 2 ** retries), 60);
       console.log(`wait   ${seconds} s, too many requests: ${url}`);
       await new Promise((resolve) => setTimeout(resolve, seconds * 1000));
       return check(url, retries + 1);
