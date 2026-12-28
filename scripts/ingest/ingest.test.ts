@@ -22,6 +22,11 @@ test("our release dates win over RAWG's", () => {
   const [placeholder] = mergeCorrections([rawg], []);
   assert.equal(placeholder.released, null);
   assert.equal(placeholder.release_window, "2027");
+  const now = new Date("2026-12-28");
+  const [newYear] = mergeCorrections([{ ...rawg, released: "2027-01-01" }], [], now);
+  assert.deepEqual([newYear.released, newYear.release_window], [null, "2027"]);
+  const [farAway] = mergeCorrections([{ ...rawg, released: "2030-01-01" }], [], now);
+  assert.deepEqual([farAway.released, farAway.release_window], [null, undefined]);
   const [dated] = mergeCorrections([rawg], [{ game: "Some Game", released: "2027-05-20", source }]);
   assert.equal(dated.released, "2027-05-20");
   assert.equal(dated.release_window, undefined);

@@ -9,9 +9,12 @@ function readData<T>(file: string): T {
   return JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", file), "utf8")) as T;
 }
 
-/** RAWG uses 31 December as a stand-in for "sometime this year". */
-function withoutPlaceholderDate(info: GameInfo): GameInfo {
-  return info.released?.endsWith("-12-31") ? { ...info, released: null, release_window: info.released.slice(0, 4) } : info;
+/** RAWG uses 31 December or 1 January as a stand-in for a year, and a year far ahead for "nobody knows". */
+function withoutPlaceholderDate(info: GameInfo, now: Date): GameInfo {
+  if (!info.released) return info;
+  const year = info.released.slice(0, 4);
+  if (Number(year) > now.getUTCFullYear() + 2) return { ...info, released: null };
+  return /-(12-31|01-01)$/.test(info.released) ? { ...info, released: null, release_window: year } : info;
 }
 
 function blankGame(name: string): GameInfo {
@@ -44,7 +47,7 @@ export function hasDatePassed(date: string, now = new Date()): boolean {
 
 /** RAWG details with our own corrections on top. */
 export function mergeCorrections(games: GameInfo[], corrections: GameCorrection[], now = new Date()): GameInfo[] {
-  const merged = new Map(games.map((g) => [g.slug, withoutPlaceholderDate(g)]));
+  const merged = new Map(games.map((g) => [g.slug, withoutPlaceholderDate(g, now)]));
   for (const { game, released, window, platforms, source, ...extras } of corrections) {
     const slug = gameSlug(game);
     const info = merged.get(slug) ?? blankGame(game);
