@@ -1576,6 +1576,7 @@
   },
   {
     "game": "Sonic Racing: CrossWorlds",
+    "released": "2025-09-25",
     "platforms": [
       "PC",
       "PlayStation 5",
@@ -2091,6 +2092,61 @@
     "source": {
       "name": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/GoldenEye_007_(1997_video_game)"
+    }
+  },
+  {
+    "game": "Intergalactic: The Heretic Prophet",
+    "platforms": [
+      "PlayStation 5"
+    ],
+    "source": {
+      "name": "PlayStation",
+      "url": "https://www.playstation.com/en-us/games/intergalactic-the-heretic-prophet/"
+    }
+  },
+  {
+    "game": "Gang of Dragon",
+    "platforms": [
+      "PC"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4146000/"
+    }
+  },
+  {
+    "game": "Marbles on Stream",
+    "released": "2019-11-07",
+    "platforms": [
+      "PC"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1170970/"
+    }
+  },
+  {
+    "game": "Schedule I",
+    "released": "2025-03-25",
+    "platforms": [
+      "PC"
+    ],
+    "note": "Early Access",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3164500/"
+    }
+  },
+  {
+    "game": "Queen’s Domain",
+    "released": "2026-10-30",
+    "platforms": [
+      "PC",
+      "Nintendo Switch 2"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1799840/"
     }
   }
 ]
