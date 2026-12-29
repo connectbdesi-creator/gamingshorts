@@ -30,13 +30,15 @@ export interface GameInfo {
   note?: string;
   /** One of the biggest games on the way: shown first on the release calendar and in "Coming up". */
   featured?: boolean;
-  /** Later releases on other platforms. */
+  /** Later releases: other platforms, or the full game after early access. */
   ports?: GamePort[];
 }
 
 export interface GamePort {
   released: string;
   platforms: string[];
+  /** "Full release", for a game leaving early access. */
+  note?: string;
 }
 
 /** A fact RAWG has wrong or late, checked by us: data/release-dates.json. Whatever is set wins over RAWG. */

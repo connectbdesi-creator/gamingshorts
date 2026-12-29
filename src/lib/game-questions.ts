@@ -22,7 +22,7 @@ export function getGameQuestions(name: string, info: GameInfo): GameQuestion[] {
           ? `${name} came out in ${window}.`
           : `${name} is planned for ${window}, with no exact date yet.`
         : out
-          ? `${name} came out on ${formatDate(released)}.`
+          ? `${name} came out ${info.note ? `in ${info.note} ` : ""}on ${formatDate(released)}.`
           : `${name} is due ${info.note ? `in ${info.note} ` : ""}on ${formatDate(released)}. Dates can change.`,
     });
   }

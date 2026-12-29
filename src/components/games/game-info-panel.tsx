@@ -67,7 +67,7 @@ function Details({ info }: { info: GameInfo }) {
           <InfoRow
             key={port.released}
             label={hasDatePassed(port.released) ? "Also out" : "Also coming"}
-            value={`${port.platforms.join(", ")}, ${formatDate(port.released)}`}
+            value={`${port.platforms.join(", ")}, ${formatDate(port.released)}${port.note ? ` (${port.note})` : ""}`}
           />
         ))}
         {info.developers.length > 0 && (

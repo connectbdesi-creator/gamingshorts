@@ -121,7 +121,7 @@ export function getFeaturedGames(now = new Date()): GameInfo[] {
 /** Games already out, or out sooner elsewhere, that reach another platform later. */
 export function getUpcomingPorts(now = new Date()): DatedGame[] {
   const today = now.toISOString().slice(0, 10);
-  return getAllGameInfo().flatMap((g) => (g.ports ?? []).filter((p) => p.released >= today).map((port) => ({ ...g, ...port })));
+  return getAllGameInfo().flatMap((g) => (g.ports ?? []).filter((p) => p.released >= today).map((port) => ({ ...g, note: undefined, ...port })));
 }
 
 /** Games announced for a year or season, with no exact date. */
