@@ -22326,7 +22326,7 @@
       "https://media.rawg.io/media/screenshots/3d9/3d99ce8a3dd681587cce936eded78b87.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-22T00:56:18.499Z"
+    "fetched_at": "2026-12-29T02:21:22.975Z"
   },
   {
     "slug": "divinity-original-sin-2",
@@ -24901,5 +24901,63 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-28T18:59:25.454Z"
+  },
+  {
+    "slug": "nine-parchments",
+    "name": "Nine Parchments",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/4e8/4e816d620f393541e269c1dd9a575be5.jpg",
+    "released": "2017-12-05",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Arcade",
+      "Action",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "PlayStation 4",
+      "Nintendo Switch"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/430/4305f217adf72174c05c0e69e9eaa678.jpg",
+      "https://media.rawg.io/media/screenshots/f4e/f4e2adc2ababe78a32fb11ab494c5700.jpg",
+      "https://media.rawg.io/media/screenshots/4ba/4ba82d2e1694613d1c3574f653267931.jpg",
+      "https://media.rawg.io/media/screenshots/f31/f310edbb999a3df002baad246e1770a9.jpg",
+      "https://media.rawg.io/media/screenshots/896/896cdf312518cf247c28901df5eb535b.jpg",
+      "https://media.rawg.io/media/screenshots/749/7496704be7e1ca1db3afcad715a7e517.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-29T02:21:20.315Z"
+  },
+  {
+    "slug": "goddess-of-victory-nikke",
+    "name": "GODDESS OF VICTORY: NIKKE",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/95d/95d15374273a002840c7313144bb939f_ZA7Cc5Q.jpg",
+    "released": "2022-11-02",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Card",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "iOS",
+      "Android"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/cd6/cd67f57c83fa080baefd0e4d0e2d7d5e_3JGHwV4.jpg",
+      "https://media.rawg.io/media/screenshots/95f/95f76e46eb9ffdbf8b3f06f900030679_2hW1HsC.jpg",
+      "https://media.rawg.io/media/screenshots/346/346f518433ac750623db3dc4377d6662_UKiiLIM.jpg",
+      "https://media.rawg.io/media/screenshots/816/8160452ca67fc74c2ac949015f1b2004_Cpu9Z19.jpg",
+      "https://media.rawg.io/media/screenshots/b12/b126c0abfabdd62b063828dbec5e245e_mssXjv5.jpg",
+      "https://media.rawg.io/media/screenshots/95d/95d15374273a002840c7313144bb939f_ZA7Cc5Q.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-29T02:21:22.155Z"
   }
 ]

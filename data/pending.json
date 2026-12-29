@@ -1,6 +1,426 @@
 [
   {
     "card": {
+      "id": "f5571ff771a5",
+      "slug": "notable-video-game-disappointments-in-2026",
+      "headline": "Notable Video Game Disappointments in 2026",
+      "summary": "Notable video game disappointments in 2026 include layoffs, disc-less PS consoles, and AI issues",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/the-17-biggest-video-game-disappointments-of-2026-2001013055"
+        }
+      ],
+      "published_at": "2026-12-28T22:45:47.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "The 17 Biggest Video Game Disappointments Of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T02:21:17.409Z"
+  },
+  {
+    "card": {
+      "id": "e309a2200a75",
+      "slug": "bethesdas-2026-plans-for-fallout-and-elder-scrolls",
+      "headline": "Bethesda's 2026 Plans for Fallout and Elder Scrolls",
+      "summary": "Bethesda shares development status of Fallout and Elder Scrolls 6: Sentinel",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/"
+        }
+      ],
+      "published_at": "2026-12-28T14:00:00.000Z",
+      "hype_signal": 50,
+      "game": "fallout-and-elder-scrolls-6-sentinel",
+      "game_label": "Fallout and Elder Scrolls 6: Sentinel",
+      "checked": false
+    },
+    "source_headlines": [
+      " The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026 "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T02:21:17.409Z"
+  },
+  {
+    "card": {
+      "id": "9bfd76999b9e",
+      "slug": "game-engine-ownership-matters",
+      "headline": "Game Engine Ownership Matters",
+      "summary": "Devs discuss custom vs off-the-shelf engines",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/we-prefer-to-keep-ownership-over-it-divinity-007-first-light-and-control-devs-on-the-power-of-custom-game-engines/"
+        }
+      ],
+      "published_at": "2026-12-28T15:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " \"We prefer to keep ownership over it”: Divinity, 007 First Light, and Control devs on the power of custom game engines "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T02:21:17.409Z"
+  },
+  {
+    "card": {
+      "id": "fd9e064e19e4",
+      "slug": "dead-rising-wreckoning-announced-at-game-awards",
+      "headline": "Dead Rising Wreckoning Announced at Game Awards",
+      "summary": "New Dead Rising game stars Frank West, premiering at Game Awards",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Game Informer",
+          "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/frank-west-returns-in-dead-rising-wreckoning"
+        }
+      ],
+      "published_at": "2026-12-11T01:39:00.000Z",
+      "hype_signal": null,
+      "game": "dead-rising-wreckoning",
+      "game_label": "Dead Rising Wreckoning",
+      "checked": false
+    },
+    "source_headlines": [
+      "Frank West Returns In Dead Rising Wreckoning\n"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T02:21:17.409Z"
+  },
+  {
+    "card": {
+      "id": "eeded222db65",
+      "slug": "wow-forever-professions-training-locations",
+      "headline": "WoW Forever Professions Training Locations",
+      "summary": "Destructoid provides guide on professions past 150 training in WoW Forever",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/where-to-train-every-profession-past-150-and-225-in-wow-forever/"
+        }
+      ],
+      "published_at": "2026-12-28T18:51:57.000Z",
+      "hype_signal": null,
+      "game": "wow-forever",
+      "game_label": "WoW Forever",
+      "checked": false
+    },
+    "source_headlines": [
+      "Where to train every profession past 150 and 225 in WoW Forever"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T02:21:17.409Z"
+  },
+  {
+    "card": {
+      "id": "e5aa113c7fe7",
+      "slug": "capcom-reveals-secret-to-onimusha-swordplay",
+      "headline": "Capcom Reveals Secret to Onimusha Swordplay",
+      "summary": "Motion capture formed the basis of Onimusha swordplay, according to Capcom.",
+      "category": "releases",
+      "platform_tags": [
+        "playstation",
+        "pc",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/capcom-reveals-the-secret-behind-onimusha-swordplay/"
+        }
+      ],
+      "published_at": "2026-12-28T17:01:00.000Z",
+      "hype_signal": null,
+      "game": "onimusha",
+      "game_label": "Onimusha",
+      "checked": false
+    },
+    "source_headlines": [
+      "Capcom Reveals the Secret Behind Onimusha Swordplay"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T02:21:17.409Z"
+  },
+  {
+    "card": {
+      "id": "36f216fcba3f",
+      "slug": "caladrius-2-dark-element-launches-on-switch",
+      "headline": "Caladrius 2: Dark Element Launches on Switch",
+      "summary": "Caladrius 2: Dark Element will be released on Nintendo Switch in a physical format, with both standard and deluxe editions available.",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/caladrius-2-dark-element-confirmed-for-nintendo-switch-physical-release-pre-orders-open/"
+        }
+      ],
+      "published_at": "2026-12-28T20:00:05.000Z",
+      "hype_signal": null,
+      "game": "caladrius-2-dark-element",
+      "game_label": "Caladrius 2: Dark Element",
+      "checked": false
+    },
+    "source_headlines": [
+      "Caladrius 2: Dark Element confirmed for Nintendo Switch physical release, pre-orders open"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T02:21:17.409Z"
+  },
+  {
+    "card": {
+      "id": "35e08ed0cd3e",
+      "slug": "hide-the-corpse-vr-out-now",
+      "headline": "Hide the Corpse VR Out Now",
+      "summary": "Sandbox game Hide the Corpse is now available on PC VR",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/dark-comedy-sandbox-game-hide-the-corpse-is-out-for-pc-vr/"
+        }
+      ],
+      "published_at": "2026-12-08T19:30:33.000Z",
+      "hype_signal": null,
+      "game": "hide-the-corpse",
+      "game_label": "Hide the Corpse",
+      "checked": false
+    },
+    "source_headlines": [
+      " Dark Comedy Sandbox Game Hide The Corpse Is Out For PC VR "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T02:21:17.409Z"
+  },
+  {
+    "card": {
+      "id": "944dd55cc02f",
+      "slug": "massively-ops-mj-and-larry-explore-frozen-sea",
+      "headline": "Massively OP's MJ and Larry Explore Frozen Sea",
+      "summary": "The Stream Team continues their Nine Parchments adventure, exploring the Frozen Sea",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/28/the-stream-team-going-forth-on-the-frozen-sea-in-nine-parchments/"
+        }
+      ],
+      "published_at": "2026-12-29T00:55:46.000Z",
+      "hype_signal": null,
+      "game": "nine-parchments",
+      "game_label": "Nine Parchments",
+      "checked": false
+    },
+    "source_headlines": [
+      "The Stream Team: Going forth on the Frozen Sea in Nine Parchments"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T02:21:17.409Z"
+  },
+  {
+    "card": {
+      "id": "1d81ff401b8a",
+      "slug": "massivelyops-favorite-mmo-streams-of-2026",
+      "headline": "MassivelyOP's Favorite MMO Streams of 2026",
+      "summary": "The MassivelyOP Stream Team shares their favorite MMO streams of 2026",
+      "category": "reviews",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/28/the-best-massivelyop-mmo-live-streams-of-2026/"
+        }
+      ],
+      "published_at": "2026-12-28T21:00:33.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "The best MassivelyOP MMO live streams of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T02:21:17.409Z"
+  },
+  {
+    "card": {
+      "id": "003c29f093bb",
+      "slug": "xbox-series-s-modder-creates-handheld",
+      "headline": "Xbox Series S Modder Creates Handheld",
+      "summary": "A console modder has created a portable Xbox Series S that can run GTA 6 natively.",
+      "category": "leaks",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gta/modder-turns-xbox-series-s-into-handheld-capable-of-playing-gta-6-3439704/"
+        }
+      ],
+      "published_at": "2026-12-28T15:54:00.000Z",
+      "hype_signal": 70,
+      "game": "modded-xbox-series-s",
+      "game_label": "Modded Xbox Series S",
+      "checked": false
+    },
+    "source_headlines": [
+      "Modder turns Xbox Series S into handheld capable of playing GTA 6"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T02:21:17.409Z"
+  },
+  {
+    "card": {
+      "id": "69e33b48cdd2",
+      "slug": "games-show-mundanity-as-compelling",
+      "headline": "Games Show Mundanity as Compelling",
+      "summary": "Games Grand Theft Auto VI, World of Warcraft, appeal to players during downtime",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/design/grand-theft-auto-vi-and-world-of-warcraft-forever-show-that-mundanity-is-having-a-moment"
+        }
+      ],
+      "published_at": "2026-11-24T15:42:06.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Opinion: Grand Theft Auto VI and World of Warcraft: Forever show that mundanity is having a moment"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T02:21:17.409Z"
+  },
+  {
+    "card": {
+      "id": "722bc9f2286a",
+      "slug": "nippon-ichi-software-rewards-tax-payers-with-free-copies-of-disgaea-6",
+      "headline": "Nippon Ichi Software Rewards Tax-Payers with Free Copies of Disgaea 6 and Phantom Brave",
+      "summary": "Nippon Ichi Software offers free copies of Disgaea 6 and Phantom Brave to Japanese citizens who pay their taxes",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Automaton",
+          "url": "https://automaton-media.com/en/news/nippon-ichi-software-now-offers-free-copies-of-village-in-the-shade-to-japanese-citizens-as-a-reward-for-paying-their-taxes/"
+        }
+      ],
+      "published_at": "2026-12-28T10:33:28.000Z",
+      "hype_signal": null,
+      "game": "disgaea-6",
+      "game_label": "Disgaea 6",
+      "checked": false
+    },
+    "source_headlines": [
+      "Nippon Ichi Software now offers free copies of Village in the Shade to Japanese citizens as a reward for paying their taxes"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T02:21:17.409Z"
+  },
+  {
+    "card": {
+      "id": "c6d3adc8eefc",
+      "slug": "dorothy-character-added-to-goddess-of-victory-nikke-update",
+      "headline": "Dorothy Character Added to Goddess of Victory: NIKKE Update",
+      "summary": "Goddess of Victory: NIKKE is getting a new Dorothy character as part of its New Year's Eve update and Beard Papa promotion.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/goddess-of-victory-nikke-new-dorothy-and-beard-papa-event-announced/"
+        }
+      ],
+      "published_at": "2026-12-28T21:00:00.000Z",
+      "hype_signal": null,
+      "game": "goddess-of-victory-nikke",
+      "game_label": "Goddess of Victory: NIKKE",
+      "checked": false
+    },
+    "source_headlines": [
+      "Goddess of Victory: NIKKE New Dorothy and Beard Papa Event Announced"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T02:21:17.409Z"
+  },
+  {
+    "card": {
       "id": "ce8eb2771382",
       "slug": "ps5-game-lineup-revealed",
       "headline": "PS5 Game Lineup Revealed",
@@ -2796,6 +3216,10 @@
         {
           "name": "VGC",
           "url": "https://www.videogameschronicle.com/features/pokemon-winds-and-waves/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206"
         }
       ],
       "published_at": "2026-12-28T16:00:30.000Z",
