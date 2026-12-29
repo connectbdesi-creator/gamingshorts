@@ -1,6 +1,984 @@
 [
   {
     "card": {
+      "id": "80aed76ddf37",
+      "slug": "actor-sues-rockstar-over-gta-6-character",
+      "headline": "Actor Sues Rockstar Over GTA 6 Character",
+      "summary": "George Anthony Richardson alleges Rockstar used his likeness in GTA 6",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie"
+        }
+      ],
+      "published_at": "2026-12-29T00:02:58.000Z",
+      "hype_signal": null,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "6715b961d456",
+      "slug": "steam-puzzle-game-leaked-with-copyright-infringement",
+      "headline": "Steam Puzzle Game Leaked with Copyright Infringement",
+      "summary": "Game developer claims Steam version exploits copyrighted material, no game details provided",
+      "category": "leaks",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/dev-behind-beloved-puzzle-game-says-rogue-steam-version-blatantly-exploits-my-copyrighted-material-2001014201"
+        }
+      ],
+      "published_at": "2026-12-28T19:21:34.000Z",
+      "hype_signal": 30,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Dev Behind Beloved Puzzle Game Says Rogue Steam Version ‘Blatantly Exploits My Copyrighted Material’"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "468f45bf6319",
+      "slug": "indie-studio-releases-game-early-to-combat-ai-clones",
+      "headline": "Indie Studio Releases Game Early to Combat AI Clones",
+      "summary": "Indie studio releases game on Roblox to prevent AI clones",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/"
+        }
+      ],
+      "published_at": "2026-12-28T23:05:24.000Z",
+      "hype_signal": 10,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "91b571490521",
+      "slug": "amd-radeon-rx-9070-gre-wins-pc-gamer-hardware-award",
+      "headline": "AMD Radeon RX 9070 GRE Wins PC Gamer Hardware Award",
+      "summary": "AMD's RX 9070 GRE GPU takes top prize from PC Gamer Hardware Awards",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/"
+        }
+      ],
+      "published_at": "2026-12-28T12:00:00.000Z",
+      "hype_signal": 80,
+      "game": "amd-radeon-rx-9070-gre",
+      "game_label": "AMD Radeon RX 9070 GRE",
+      "checked": false
+    },
+    "source_headlines": [
+      " PC Gamer Hardware Awards: The best GPU of 2026 is... the AMD Radeon RX 9070 GRE "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "c1c841667a16",
+      "slug": "rockstar-games-lead-cites-gta-6s-impact",
+      "headline": "Rockstar Games Lead Cites GTA 6's Impact",
+      "summary": "Rockstar Games lead believes GTA 6's influence on some young men",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/rpg-dev-hopes-gta-6-lead-jason-seriously-helps-some-young-men-learn-to-respect-women/"
+        }
+      ],
+      "published_at": "2026-12-29T08:00:00.000Z",
+      "hype_signal": 50,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      " RPG dev hopes GTA 6 lead Jason seriously helps some young men \"learn to respect women\" "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "da2511d25cfa",
+      "slug": "gta-6-glitch-allows-death-ignorance",
+      "headline": "GTA 6 Glitch Allows Death Ignorance",
+      "summary": "A glitch in GTA 6 prevents the game over screen from appearing when Jason or Lucia dies, allowing players to continue playing.",
+      "category": "leaks",
+      "platform_tags": [
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-glitch-keep-playing-jason-lucia-dies/"
+        }
+      ],
+      "published_at": "2026-12-29T09:39:18.000Z",
+      "hype_signal": null,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "GTA 6 Glitch Lets You Keep Playing If Jason or Lucia Dies"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "c67e1638689c",
+      "slug": "gta-6-mutated-strawberry-puzzle-solved",
+      "headline": "GTA 6 Mutated Strawberry Puzzle Solved",
+      "summary": "Kyle McKittrick provides solution to puzzle in GTA 6, leaving player dilemma",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/mutated-strawberry-gta-6/"
+        }
+      ],
+      "published_at": "2026-12-28T12:00:00.000Z",
+      "hype_signal": 20,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "Should You Eat Mutated Strawberry in GTA 6? Both Answers & Solution, Explained"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "ec7ad7d36aae",
+      "slug": "escape-from-tarkov-map-reveal",
+      "headline": "Escape from Tarkov Map Reveal",
+      "summary": "Destructoid shares extraction spots in End of the Line map",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/all-extraction-spots-in-escape-from-tarkov-end-of-the-line-map/"
+        }
+      ],
+      "published_at": "2026-12-28T20:19:47.000Z",
+      "hype_signal": null,
+      "game": "escape-from-tarkov",
+      "game_label": "Escape from Tarkov",
+      "checked": false
+    },
+    "source_headlines": [
+      "All extraction spots in Escape from Tarkov End of the Line map"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "3f944742a9e6",
+      "slug": "bethesda-staff-port-and-revamp-classic-fps",
+      "headline": "Bethesda Staff Port and Revamp Classic FPS",
+      "summary": "Ex-Bethesda developers have reworked Unreal Tournament 1999 using porting and AI tools, resulting in a free remake.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/former-bethesda-devs-revamp-fps-grandfather-for-free/"
+        }
+      ],
+      "published_at": "2026-12-29T07:06:00.000Z",
+      "hype_signal": null,
+      "game": "unreal-tournament-1999",
+      "game_label": "Unreal Tournament 1999",
+      "checked": false
+    },
+    "source_headlines": [
+      "Former Bethesda Devs Revamp FPS Grandfather for Free"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "3b244bdfd002",
+      "slug": "metroid-ravenous-eshop-download-card-features-lenticular-art",
+      "headline": "Metroid Ravenous eShop Download Card Features Lenticular Art",
+      "summary": "A Switch eShop download card for Metroid Ravenous shows lenticular art that changes with movement",
+      "category": "leaks",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art"
+        }
+      ],
+      "published_at": "2026-12-29T01:00:00.000Z",
+      "hype_signal": null,
+      "game": "metroid-ravenous",
+      "game_label": "Metroid Ravenous",
+      "checked": false
+    },
+    "source_headlines": [
+      "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "cba5582b375d",
+      "slug": "square-enix-teases-new-content-for-final-fantasy-tactics",
+      "headline": "Square Enix Teases New Content for Final Fantasy Tactics",
+      "summary": "Square Enix announced new content for Final Fantasy Tactics: The Ivalice Chronicles, with director Kazutoyo Maehiro revealing the update in a message to 4Gamer.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/final-fantasy-tactics-the-ivalice-chronicles-getting-new-content/"
+        }
+      ],
+      "published_at": "2026-12-29T02:37:17.000Z",
+      "hype_signal": null,
+      "game": "final-fantasy-tactics-the-ivalice-chronicles",
+      "game_label": "Final Fantasy Tactics: The Ivalice Chronicles",
+      "checked": false
+    },
+    "source_headlines": [
+      "Final Fantasy Tactics: The Ivalice Chronicles getting new content"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "0e9de81868fe",
+      "slug": "ge-proton-11-20-brings-linux-game-updates",
+      "headline": "GE-Proton 11-20 Brings Linux Game Updates",
+      "summary": "GE-Proton 11-20 brings improvements for classic Blizzard games and fixes for Wayland and X11.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/ge-proton-11-20-brings-improvements-for-classic-blizzard-games-plus-fixes-for-wayland-and-x11/"
+        }
+      ],
+      "published_at": "2026-12-29T09:26:04.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "GE-Proton 11-20 brings improvements for classic Blizzard games plus fixes for Wayland and X11"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "6b11e7655512",
+      "slug": "demeo-x-dnd-battlemarked-campaign-editor-released",
+      "headline": "Demeo x DnD: Battlemarked Campaign Editor Released",
+      "summary": "Demeo x DnD: Battlemarked now has a campaign editor beta on Steam",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/demeo-x-dungeons-dragons-battlemarked-gets-a-campaign-editor-on-steam/"
+        }
+      ],
+      "published_at": "2026-12-08T19:30:31.000Z",
+      "hype_signal": 60,
+      "game": "demeo-x-dungeons-dnd-battlemarked",
+      "game_label": "Demeo x Dungeons & DnD: Battlemarked",
+      "checked": false
+    },
+    "source_headlines": [
+      " Demeo x Dungeons &amp; Dragons: Battlemarked Gets A Campaign Editor On Steam "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "b91494f1951e",
+      "slug": "deadlock-holiday-event-unleashes-game-breaking-items",
+      "headline": "Deadlock Holiday Event Unleashes Game-Breaking Items",
+      "summary": "Valve's Deadlock patch brings back Broker and various items during holiday event",
+      "category": "leaks",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/28/deadlock-temporarily-introduces-some-game-breaking-items-during-its-ongoing-holiday-event/"
+        }
+      ],
+      "published_at": "2026-12-29T00:00:05.000Z",
+      "hype_signal": null,
+      "game": "deadlock",
+      "game_label": "Deadlock",
+      "checked": false
+    },
+    "source_headlines": [
+      "Deadlock temporarily introduces some game-breaking items during its ongoing holiday event"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "b06099401377",
+      "slug": "new-world-rogue-server-shut-down-over-amazon-threat",
+      "headline": "New World Rogue Server Shut Down Over Amazon Threat",
+      "summary": "Amazon threatens legal action against rogue server Project Azoth, which aimed to keep New World alive after its scheduled shutdown",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/28/new-world-rogue-server-project-azoth-shuts-down-after-amazon-threatens-legal-action/"
+        }
+      ],
+      "published_at": "2026-12-28T19:30:47.000Z",
+      "hype_signal": null,
+      "game": "new-world",
+      "game_label": "New World",
+      "checked": false
+    },
+    "source_headlines": [
+      "New World rogue server Project Azoth shuts down after Amazon threatens legal action"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "90de685c2b24",
+      "slug": "twitch-streamer-to-spend-2026-in-isolation",
+      "headline": "Twitch Streamer to Spend 2026 in Isolation",
+      "summary": "StableRonaldo to spend 72 hours in white room",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/twitch/stableronaldo-spending-the-rest-of-2026-isolated-in-white-room-with-zero-human-interaction-3439674/"
+        }
+      ],
+      "published_at": "2026-12-28T15:29:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "StableRonaldo spending the rest of 2026 isolated in white room with zero human interaction"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "207f9a7c91d8",
+      "slug": "yango-group-focuses-on-mobile-gaming",
+      "headline": "Yango Group Focuses on Mobile Gaming",
+      "summary": "Yango Group focuses on mobile gaming, expands in Asia",
+      "category": "industry",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/company-spotlight-yango-group/"
+        }
+      ],
+      "published_at": "2026-12-29T09:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Company Spotlight: Yango Group"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "34d40f3a72af",
+      "slug": "tokyo-stories-set-for-2027-release",
+      "headline": "Tokyo Stories Set for 2027 Release",
+      "summary": "Tokyo Stories, a PC game from Drecom, is targeting a 2027 release after four years of delays.",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Automaton",
+          "url": "https://automaton-media.com/en/news/japanese-urban-liminal-space-exploration-game-tokyo-stories-to-release-in-2027-after-4-years-of-postponements/"
+        }
+      ],
+      "published_at": "2026-12-28T10:31:09.000Z",
+      "hype_signal": null,
+      "game": "tokyo-stories",
+      "game_label": "Tokyo Stories",
+      "checked": false
+    },
+    "source_headlines": [
+      "Japanese urban liminal space exploration game Tokyo Stories to release in 2027 after 4 years of postponements"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "5b602c9e77f9",
+      "slug": "siliconera-predicts-switch-game-of-the-year",
+      "headline": "Siliconera Predicts Switch Game of the Year",
+      "summary": "Siliconera predicts Nintendo Switch game of the year 2026, stating it looks like a last award",
+      "category": "upcoming",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/siliconeras-switch-game-of-the-year-2026/"
+        }
+      ],
+      "published_at": "2026-12-28T20:00:00.000Z",
+      "hype_signal": 20,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Siliconera’s Switch Game of the Year 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "cd491adbda9c",
+      "slug": "tumblr-revolted-against-harry-potter-show",
+      "headline": "Tumblr Revolted Against Harry Potter Show",
+      "summary": "Tumblr users trended #grilled cheese after a show backlash, while creator Gonnar von Sottner made a claim about a supposed trend.",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/tumblr-revolts-against-harry-potter-hbo-show-and-gets-grilled-cheese-trending-instead-2001014232"
+        }
+      ],
+      "published_at": "2026-12-28T21:55:54.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Tumblr Revolts Against Harry Potter HBO Show And Gets Grilled Cheese Trending Instead"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "3c7a861f19bb",
+      "slug": "tabletop-simulator-dev-rejects-ai-art-rumors",
+      "headline": "Tabletop Simulator Dev Rejects AI Art Rumors",
+      "summary": "Berserk Games denies AI-generated art use amid community suspicions",
+      "category": "leaks",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/"
+        }
+      ],
+      "published_at": "2026-12-28T22:42:48.000Z",
+      "hype_signal": null,
+      "game": "tabletop-simulator",
+      "game_label": "Tabletop Simulator",
+      "checked": false
+    },
+    "source_headlines": [
+      " Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "f3708899864c",
+      "slug": "wooting-60he-v2-wins-pc-gamer-hardware-award",
+      "headline": "Wooting 60HE v2 Wins PC Gamer Hardware Award",
+      "summary": "Wooting's gaming keyboard is named best of 2026 by PC Gamer.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/"
+        }
+      ],
+      "published_at": "2026-12-27T12:00:00.000Z",
+      "hype_signal": 60,
+      "game": "wooting-60he-v2",
+      "game_label": "Wooting 60HE v2",
+      "checked": false
+    },
+    "source_headlines": [
+      " PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2 "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "f44a205dafe3",
+      "slug": "n64-classic-endures-despite-ocarina-3d",
+      "headline": "N64 Classic Endures Despite Ocarina 3D",
+      "summary": "Zelda's Ocarina of Time defied expectations with its action-focused gameplay, not a traditional RPG.",
+      "category": "releases",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/the-legend-of-zelda/concerns-that-zelda-ocarina-of-time-is-too-much-like-super-mario-didnt-bother-nintendo-one-bit-nearly-28-years-ago-look-how-popular-mario-64-has-been/"
+        }
+      ],
+      "published_at": "2026-12-28T14:43:01.000Z",
+      "hype_signal": null,
+      "game": "the-legend-of-zelda-ocarina-of-time",
+      "game_label": "The Legend of Zelda: Ocarina of Time",
+      "checked": false
+    },
+    "source_headlines": [
+      " Concerns over Ocarina of Time's action focus didn't faze Nintendo thanks to Mario 64's popularity "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "92f55dc1125c",
+      "slug": "ai-defenders-rise",
+      "headline": "AI Defenders Rise",
+      "summary": "Marbles on Stream CEO defends AI use after reviews are heavily negative",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/marbles-on-stream-ai-disclosure-review-bomb-ceo-statement/"
+        }
+      ],
+      "published_at": "2026-12-29T08:49:59.000Z",
+      "hype_signal": 20,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Marbles On Stream Defends AI Use As Steam Reviews Hit Overwhelmingly Negative"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "ee64186cc094",
+      "slug": "esports-viewership-dominated-by-mlbb-and-lol",
+      "headline": "Esports Viewership Dominated by MLBB and LoL",
+      "summary": "Esports Charts reports MLBB, League of Legends, and Counter-Strike 2 as most-watched tournaments in 2026.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/most-watched-esports-tournaments-2026/"
+        }
+      ],
+      "published_at": "2026-12-29T09:00:00.000Z",
+      "hype_signal": 0,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "What Were The Most-Watched Esports Tournaments in 2026?"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "5021561c7829",
+      "slug": "shacknews-names-007-first-light-pc-game-of-2026",
+      "headline": "Shacknews Names 007 First Light PC Game of 2026",
+      "summary": "007 First Light is named best PC game of 2026",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Shacknews",
+          "url": "https://www.shacknews.com/article/151715/best-pc-game-2026-007-first-light"
+        }
+      ],
+      "published_at": "2026-12-29T03:00:00.000Z",
+      "hype_signal": null,
+      "game": "007-first-light",
+      "game_label": "007 First Light",
+      "checked": false
+    },
+    "source_headlines": [
+      "Shacknews Best PC Game of 2026 - 007 First Light"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "e08a80dc4cb1",
+      "slug": "gta-6-may-feature-enhanced-security-measures",
+      "headline": "GTA 6 May Feature Enhanced Security Measures",
+      "summary": "Security expert claims GTA 6 will include improved bank security, following a trend of increasing player frustration with in-game heists.",
+      "category": "leaks",
+      "platform_tags": [
+        "playstation",
+        "xbox",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/gta-6-mission-sinfrontera-national-bank-security-expert/"
+        }
+      ],
+      "published_at": "2026-12-29T03:46:34.000Z",
+      "hype_signal": 60,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "GTA 6 Mission: Sinfrontera National Bank / Security Expert"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "281926bb8e10",
+      "slug": "best-ps5-story-game-of-2026-revealed",
+      "headline": "Best PS5 Story Game of 2026 Revealed",
+      "summary": "Push Square announces its top pick for PS5 story game of 2026, which is not specified",
+      "category": "releases",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-story-game-of-2026"
+        }
+      ],
+      "published_at": "2026-12-28T20:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Game of the Year: Best PS5 Story Game of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "07c33788b975",
+      "slug": "gemrb-096-speeds-up-classic-rpg-gameplay",
+      "headline": "GemRB 0.9.6 speeds up classic RPG gameplay",
+      "summary": "GemRB 0.9.6 improves pathfinding for Baldur's Gate and Planescape: Torment",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/open-source-infinity-engine-remake-gemrb-0-9-6-brings-faster-smarter-pathfinding/"
+        }
+      ],
+      "published_at": "2026-12-29T09:08:59.000Z",
+      "hype_signal": null,
+      "game": "gemrb",
+      "game_label": "GemRB",
+      "checked": false
+    },
+    "source_headlines": [
+      "Open source Infinity Engine remake GemRB 0.9.6 brings faster, smarter pathfinding"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "10cc1504d29f",
+      "slug": "frozen-flame-update-pledges-engine-upgrade",
+      "headline": "Frozen Flame Update Pledges Engine Upgrade",
+      "summary": "Survival RPG Frozen Flame releases update with engine upgrade, mechanic changes, and full co-op focus",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/28/frozen-flame-releases-a-new-update-with-an-engine-upgrade-mechanic-changes-and-a-full-co-op-focus/"
+        }
+      ],
+      "published_at": "2026-12-28T22:00:08.000Z",
+      "hype_signal": 20,
+      "game": "frozen-flame",
+      "game_label": "Frozen Flame",
+      "checked": false
+    },
+    "source_headlines": [
+      "Frozen Flame releases a new update with an engine upgrade, mechanic changes, and a full co-op focus"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "b770d3ecba0f",
+      "slug": "messi-offers-help-to-flooded-town",
+      "headline": "Messi Offers Help to Flooded Town",
+      "summary": "Lionel Messi offers to help a flooded town after receiving a letter from an 11-year-old girl",
+      "category": "releases",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/entertainment/messi-offers-to-help-flooded-town-after-11-year-old-girls-letter-to-him-goes-viral-3439773/"
+        }
+      ],
+      "published_at": "2026-12-28T19:13:59.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Messi offers to help flooded town after 11-year-old girl’s letter to him goes viral"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "818f2fe1df42",
+      "slug": "yager-studios-files-for-insolvency",
+      "headline": "Yager Studios Files for Insolvency",
+      "summary": "Yager Studios, owned by Tencent, filed for insolvency with German authorities despite ongoing projects",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century"
+        }
+      ],
+      "published_at": "2026-11-30T19:15:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Tencent-owned Yager files for insolvency after over a decade of tumultuous projects"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "f900a31d8c59",
+      "slug": "aniplex-gaming-hub-launches-on-x",
+      "headline": "Aniplex Gaming Hub Launches on X",
+      "summary": "Aniplex Gaming Hub launches with giveaways, Steam code giveaways planned for flagship games",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "xbox",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Automaton",
+          "url": "https://automaton-media.com/en/news/aniplex-gaming-hub-official-english-x-account-launched-with-steam-code-giveaways-planned-for-flagship-aniplex-games/"
+        }
+      ],
+      "published_at": "2026-12-28T14:00:00.000Z",
+      "hype_signal": 50,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Aniplex Gaming Hub official English X account launched, with Steam code giveaways planned for flagship Aniplex games"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
+      "id": "48240673dce6",
+      "slug": "new-ruridragon-anime-trailer-released",
+      "headline": "New RuriDragon Anime Trailer Released",
+      "summary": "Kyoto Animation releases new anime trailer for RuriDragon",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/new-ruridragon-anime-trailer-appears-ahead-of-2027-debut/"
+        }
+      ],
+      "published_at": "2026-12-28T23:00:00.000Z",
+      "hype_signal": 10,
+      "game": "ruridragon",
+      "game_label": "RuriDragon",
+      "checked": false
+    },
+    "source_headlines": [
+      "New RuriDragon Anime Trailer Appears Ahead of 2027 Debut"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T09:54:14.994Z"
+  },
+  {
+    "card": {
       "id": "f5571ff771a5",
       "slug": "notable-video-game-disappointments-in-2026",
       "headline": "Notable Video Game Disappointments in 2026",
@@ -464,6 +1442,14 @@
         {
           "name": "Kotaku",
           "url": "https://kotaku.com/grand-theft-auto-6-gta6-kordell-voice-actor-michael-jai-white-2001014165"
+        },
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/grand-theft-auto-6-actor-sues-rockstar-games/"
+        },
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/gta-6-mission-crosstown-traffic/"
         }
       ],
       "published_at": "2026-12-28T15:30:42.000Z",
@@ -1856,6 +2842,10 @@
         {
           "name": "Nintendo Everything",
           "url": "https://nintendoeverything.com/nintendo-reveals-japans-most-downloaded-switch-2-and-switch-games-of-2026/"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026"
         }
       ],
       "published_at": "2026-12-28T12:25:18.000Z",
