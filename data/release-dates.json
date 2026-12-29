@@ -2199,6 +2199,8 @@
     "released": "2024-10-24",
     "platforms": [
       "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
       "Nintendo Switch",
       "Nintendo Switch 2"
     ],
@@ -2293,6 +2295,33 @@
     "source": {
       "name": "Gematsu",
       "url": "https://www.gematsu.com/2026/12/the-end-of-history-launches-january-11-2027"
+    }
+  },
+  {
+    "game": "Avatar Legends: The Fighting Game",
+    "released": "2026-07-23",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Nintendo Switch"
+    ],
+    "ports": [
+      {
+        "released": "2026-09-03",
+        "platforms": [
+          "Xbox Series S/X"
+        ]
+      },
+      {
+        "released": "2026-10-29",
+        "platforms": [
+          "Nintendo Switch 2"
+        ]
+      }
+    ],
+    "source": {
+      "name": "Gematsu",
+      "url": "https://www.gematsu.com/2026/07/avatar-legends-the-fighting-game-for-xbox-series-delayed-to-september-3"
     }
   }
 ]
