@@ -1,6 +1,1451 @@
 [
   {
     "card": {
+      "id": "250904f9680f",
+      "slug": "warner-bros-shuts-down-game-of-thrones-mod",
+      "headline": "Warner Bros. Shuts Down Game of Thrones Mod",
+      "summary": "Warner Bros. took down a popular Game of Thrones mod for Mount and Blade 2 amid allegations of bigotry and copyright infringement.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down"
+        }
+      ],
+      "published_at": "2026-12-29T17:47:27.000Z",
+      "hype_signal": null,
+      "game": "mount-and-blade-2",
+      "game_label": "Mount and Blade 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "Huge Game of Thrones Mod for Mount and Blade 2 Taken Down Amid Allegations of Bigotry and Copyright Infringement"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "42e804977cf5",
+      "slug": "dolphin-emulator-team-defends-ai-driven-coding-policy",
+      "headline": "Dolphin Emulator Team Defends AI-Driven Coding Policy",
+      "summary": "Dolphin emulator developers address criticism over AI use",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "switch",
+        "playstation",
+        "xbox",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/gamecube-emulator-devs-criticized-for-suddenly-relying-on-ai-to-code-23-year-old-software-2001014491"
+        }
+      ],
+      "published_at": "2026-12-29T21:11:00.000Z",
+      "hype_signal": 20,
+      "game": "dolphin-emulator",
+      "game_label": "Dolphin Emulator",
+      "checked": false
+    },
+    "source_headlines": [
+      "GameCube Emulator Devs Criticized For Suddenly Relying On AI To Code 23-Year-Old Software"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "5305f95dbec5",
+      "slug": "patrick-gibson-on-bond-game-experience",
+      "headline": "Patrick Gibson on Bond Game Experience",
+      "summary": "007: First Light lead Patrick Gibson says playing Bond in a videogame felt like being in a theater.",
+      "category": "reviews",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/"
+        }
+      ],
+      "published_at": "2026-12-29T23:07:14.000Z",
+      "hype_signal": 60,
+      "game": "007-first-light",
+      "game_label": "007: First Light",
+      "checked": false
+    },
+    "source_headlines": [
+      " Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "877a4a97533e",
+      "slug": "classic-games-make-a-comeback",
+      "headline": "Classic Games Make a Comeback",
+      "summary": "2026 saw a resurgence of classic games, with some seemingly dead titles experiencing a revival.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/2026-was-an-all-timer-year-for-classic-games-including-some-that-seemed-totally-dead/"
+        }
+      ],
+      "published_at": "2026-12-29T15:00:00.000Z",
+      "hype_signal": 60,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " 2026 was an all-timer year for classic games, including some that seemed totally dead "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "f08e3ee76759",
+      "slug": "playstation-boss-praises-low-budget-creative-games",
+      "headline": "PlayStation Boss Praises Low-Budget Creative Games",
+      "summary": "Clair Obscur's RPG set a standard, says ex-PlayStation boss",
+      "category": "releases",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/rpg/clair-obscur-expedition-33-shows-what-games-can-do-with-a-lower-budget-but-with-high-creativity-says-ex-playstation-boss/"
+        }
+      ],
+      "published_at": "2026-12-29T19:30:00.000Z",
+      "hype_signal": 70,
+      "game": "clair-obscur",
+      "game_label": "Clair Obscur",
+      "checked": false
+    },
+    "source_headlines": [
+      " Clair Obscur shows the power of \"a lower budget but with high creativity,\" says ex-PlayStation boss "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "6e8e0256e887",
+      "slug": "naughty-dogs-next-game-could-be-risky",
+      "headline": "Naughty Dog's Next Game Could Be Risky",
+      "summary": "PlayStation's A1 studio to unveil 2027 project",
+      "category": "upcoming",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet/"
+        }
+      ],
+      "published_at": "2026-12-29T16:00:22.000Z",
+      "hype_signal": null,
+      "game": "intergalactic-the-heretic-prophet",
+      "game_label": "Intergalactic: The Heretic Prophet",
+      "checked": false
+    },
+    "source_headlines": [
+      "Intergalactic: The Heretic Prophet could mark Naughty Dog’s biggest creative risk in decades"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "7d0ab0c2697a",
+      "slug": "hbo-harry-potter-series-could-influence-hogwarts-legacy-2",
+      "headline": "HBO Harry Potter Series Could Influence Hogwarts Legacy 2",
+      "summary": "HBO's Harry Potter series might help fans form opinions about Hogwarts Legacy 2's story before playing",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/hogwarts-legacy-2-hbo-harry-potter-tv-series-story-connection-risk/"
+        }
+      ],
+      "published_at": "2026-12-29T22:11:19.000Z",
+      "hype_signal": null,
+      "game": "hogwarts-legacy-2",
+      "game_label": "Hogwarts Legacy 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "Hogwarts Legacy 2's Harry Potter TV Series Connection Is a Big Risk"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "f9f7f9cf1727",
+      "slug": "hidden-gems-of-2026",
+      "headline": "Hidden Gems of 2026",
+      "summary": "Insider Gaming highlights 10 notable video games for 2026.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/hidden-gem-games-2026/"
+        }
+      ],
+      "published_at": "2026-12-29T18:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "10 Hidden Gem Games of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "638c46d89105",
+      "slug": "sony-to-use-personal-info-for-ai-training",
+      "headline": "Sony to Use Personal Info for AI Training",
+      "summary": "Sony can use player data to train AI for games, with no opt-out option available",
+      "category": "industry",
+      "platform_tags": [
+        "playstation",
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/sony-can-use-your-personal-info-to-train-ai-now-and-it-doesnt-seem-you-can-opt-out/"
+        }
+      ],
+      "published_at": "2026-12-29T20:23:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Sony can use your personal info to train AI now, and it doesn’t seem you can opt out"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "667e1de21295",
+      "slug": "dualshockers-2026-game-of-the-year-awards-best-multiplayer-games",
+      "headline": "DualShockers' 2026 Game of the Year Awards: Best Multiplayer Games",
+      "summary": "DualShockers announces its 2026 Game of the Year Awards for multiplayer games, including MMOs, Shooters, and Fighting Games.",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/dualshockers-2026-game-of-the-year-awards-best-multiplayer-games/"
+        }
+      ],
+      "published_at": "2026-12-29T22:01:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "DualShockers' 2026 Game of the Year Awards: Best Multiplayer Games"
+    ],
+    "flags": [
+      "Headline repeats the source's headline"
+    ],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "800916ba0503",
+      "slug": "halo-master-chief-collection-players-alert-to-potential-hack",
+      "headline": "Halo: Master Chief Collection Players Alert to Potential Hack",
+      "summary": "Halo: The Master Chief Collection players are reporting a possible PC hijacking exploit, with one user claiming to have found a way to bypass game verification",
+      "category": "leaks",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/halo-the-master-chief-collection-players-warn-of-possible-pc-hijacking-exploit/"
+        }
+      ],
+      "published_at": "2026-12-29T19:31:00.000Z",
+      "hype_signal": 30,
+      "game": "halo-the-master-chief-collection",
+      "game_label": "Halo: The Master Chief Collection",
+      "checked": false
+    },
+    "source_headlines": [
+      "Halo: The Master Chief Collection Players Warn of Possible PC Hijacking Exploit"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "91b15050fe9b",
+      "slug": "gta-6-patch-could-fix-vignetting-issue",
+      "headline": "GTA 6 Patch Could Fix Vignetting Issue",
+      "summary": "GTA 6 may fix vignetting with upcoming patch, according to source.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints"
+        }
+      ],
+      "published_at": "2026-12-29T13:15:00.000Z",
+      "hype_signal": 50,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "8bf6d615047c",
+      "slug": "gta-6-vignette-removal-fix-delayed",
+      "headline": "GTA 6 Vignette Removal Fix Delayed",
+      "summary": "Rockstar Games' tweak to remove dark edges in GTA 6 is delayed",
+      "category": "leaks",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/rockstar-adds-highly-requested-vignette-removal-to-gta-6-but-theres-a-snag"
+        }
+      ],
+      "published_at": "2026-12-29T12:00:00.000Z",
+      "hype_signal": null,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "cddfa93f9625",
+      "slug": "switch-sports-resort-leads-uk-charts",
+      "headline": "Switch Sports Resort Leads UK Charts",
+      "summary": "Nintendo Switch Sports Resort surpasses Zelda's sales in UK charts",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/uk-software-sales-chart-for-the-week-ending-december-26-2026-nintendo-switch-sports-resort-takes-the-lead-from-zelda/"
+        }
+      ],
+      "published_at": "2026-12-29T12:40:48.000Z",
+      "hype_signal": null,
+      "game": "nintendo-switch-sports-resort",
+      "game_label": "Nintendo Switch Sports Resort",
+      "checked": false
+    },
+    "source_headlines": [
+      "UK software sales chart for the week ending December 26, 2026 – Nintendo Switch Sports Resort takes the lead from Zelda"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "3d87a57374b7",
+      "slug": "steam-workshop-shut-down-over-malicious-mods",
+      "headline": "Steam Workshop Shut Down Over Malicious Mods",
+      "summary": "Brotato developers suspend Steam Workshop due to malicious mods",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/brotato-workshop-gets-disabled-due-to-the-rise-of-malicious-mods/"
+        }
+      ],
+      "published_at": "2026-12-29T09:34:52.000Z",
+      "hype_signal": null,
+      "game": "brotato",
+      "game_label": "Brotato",
+      "checked": false
+    },
+    "source_headlines": [
+      "Brotato workshop gets disabled due to the rise of malicious mods"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "f2fab93f9bc7",
+      "slug": "lumines-arise-coming-to-quest-3",
+      "headline": "Lumines Arise Coming to Quest 3",
+      "summary": "Camouflaj, newly independent studio, is porting Lumines Arise to Quest 3",
+      "category": "releases",
+      "platform_tags": [
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/lumines-arise-is-being-ported-to-quest-3-by-newly-independent-studio-camouflaj/"
+        }
+      ],
+      "published_at": "2026-12-08T19:50:00.000Z",
+      "hype_signal": 20,
+      "game": "lumines-arise",
+      "game_label": "Lumines Arise",
+      "checked": false
+    },
+    "source_headlines": [
+      " Lumines Arise Is Being Ported To Quest 3 By Newly Independent Studio Camouflaj "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "d9309bed19a8",
+      "slug": "massivelyop-podcast-celebrates-13-years",
+      "headline": "MassivelyOP Podcast Celebrates 13 Years",
+      "summary": "The MassivelyOP Podcast reached a milestone year in 2026",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/29/the-massivelyop-podcast-in-review-2026-edition/"
+        }
+      ],
+      "published_at": "2026-12-29T21:00:51.000Z",
+      "hype_signal": 0,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "The MassivelyOP Podcast in review, 2026 edition"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "f789bcb639a2",
+      "slug": "gta-6-scam-call-center-discovered",
+      "headline": "GTA 6 Scam Call Center Discovered",
+      "summary": "Players found a hidden scam call center with a bot farm in GTA 6, but can't get revenge on scammers.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/"
+        }
+      ],
+      "published_at": "2026-12-29T21:00:53.000Z",
+      "hype_signal": null,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "GTA 6 players discover hidden scam call center & bot farm but can’t get revenge"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "6df3cce8a355",
+      "slug": "xbox-releases-lunar-new-year-special-edition-controller",
+      "headline": "Xbox Releases Lunar New Year Special Edition Controller",
+      "summary": "Microsoft is releasing a new Xbox controller for Lunar New Year",
+      "category": "releases",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/"
+        }
+      ],
+      "published_at": "2026-12-29T17:05:00.000Z",
+      "hype_signal": 0,
+      "game": "xbox-wireless-controller-lunar-new-year-special-edition",
+      "game_label": "XBOX Wireless Controller – Lunar New Year Special Edition",
+      "checked": false
+    },
+    "source_headlines": [
+      "Introducing the Lunar New Year Special Edition Controller"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "ac1a19d5bc81",
+      "slug": "unity-shareholder-silver-lake-sells-207m-of-shares",
+      "headline": "Unity Shareholder Silver Lake Sells $207m of Shares",
+      "summary": "Unity game engine and ads company sees $207m in share sales",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/silver-lake-sells-207m-shares-in-unity/"
+        }
+      ],
+      "published_at": "2026-12-29T15:51:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Silver Lake sells $207m of shares in Unity"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "9e1e000104bd",
+      "slug": "industry-jobs-worry-amid-turmoil",
+      "headline": "Industry Jobs Worry Amid Turmoil",
+      "summary": "Game studio layoffs may reach 20,000 by 2027, says Amir Satvat.",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "GamesBeat",
+          "url": "https://gamesbeat.com/gaming-layoffs-could-hit-20000-in-2027-amir-satvat/"
+        }
+      ],
+      "published_at": "2026-12-29T17:15:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Gaming layoffs could hit 20,000 in 2027 | Amir Satvat"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "81314e441bf7",
+      "slug": "gigi-murins-world-of-whimsy-announced",
+      "headline": "Gigi Murin's World of Whimsy Announced",
+      "summary": "Hololive indie label reveals chaotic sandbox colony simulator with god-like gameplay",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Automaton",
+          "url": "https://automaton-media.com/en/news/hololives-indie-label-announces-gigi-murins-world-of-whimsy-a-chaotic-sandbox-colony-simulator-in-which-you-play-god-and-make-vtuber-fans-go-to-war/"
+        }
+      ],
+      "published_at": "2026-12-28T14:59:00.000Z",
+      "hype_signal": null,
+      "game": "gigi-murins-world-of-whimsy",
+      "game_label": "Gigi Murin's World of Whimsy",
+      "checked": false
+    },
+    "source_headlines": [
+      "Hololive’s indie label announces Gigi Murin’s World of Whimsy, a chaotic sandbox colony simulator in which you play god and make VTuber fans go to war"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "3271bc16c522",
+      "slug": "ffxiv-live-stream-covers-expansions",
+      "headline": "FFXIV Live Stream Covers Expansions",
+      "summary": "Square Enix presents live stream featuring FFXIV soundtrack",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/ffxiv-soundtrack-special-live-stream-covers-every-expansion/"
+        }
+      ],
+      "published_at": "2026-12-29T19:00:00.000Z",
+      "hype_signal": null,
+      "game": "final-fantasy-14",
+      "game_label": "Final Fantasy XIV",
+      "checked": false
+    },
+    "source_headlines": [
+      "FFXIV Soundtrack Special Live Stream Covers Every Expansion"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "61face78fe20",
+      "slug": "indie-game-marbles-on-stream-defies-ai-backlash",
+      "headline": "Indie Game Marbles on Stream Defies AI Backlash",
+      "summary": "Creator doubles down on AI use in indie game",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash"
+        }
+      ],
+      "published_at": "2026-12-29T16:55:07.000Z",
+      "hype_signal": null,
+      "game": "marbles-on-stream",
+      "game_label": "Marbles on Stream",
+      "checked": false
+    },
+    "source_headlines": [
+      "Marbles on Stream Dev Defiant in the Face of AI Backlash"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "dd30824e9668",
+      "slug": "meta-ai-boss-makes-disturbing-comments",
+      "headline": "Meta AI Boss Makes Disturbing Comments",
+      "summary": "Meta AI boss says people are stupid, worries tech giants will 'hollow out' society",
+      "category": "industry",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/meta-ai-boss-says-people-are-retards-worries-tech-giants-will-hollow-out-entirety-of-human-society-like-slurping-a-bone-marrow-2001014570"
+        }
+      ],
+      "published_at": "2026-12-29T22:30:26.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Meta AI Boss Says People Are ‘Retards,’ Worries Tech Giants Will Hollow Out Entirety Of Human Society ‘Like Slurping A Bone Marrow’"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "c71337f1dede",
+      "slug": "every-kid-had-this-gaming-experience",
+      "headline": "Every kid had this gaming experience",
+      "summary": "Polygon explores a common childhood gaming frustration",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/video/every-kid-had-this-experience/"
+        }
+      ],
+      "published_at": "2026-12-29T21:51:07.000Z",
+      "hype_signal": 80,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Every kid had this experience"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "fdf329b938b1",
+      "slug": "eggers-reveals-werewolf-transformation-technique",
+      "headline": "Eggers Reveals Werewolf Transformation Technique",
+      "summary": "Director Robert Eggers discusses the making of 'Werewolf's' opening scene with Polygon.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/werwulf-robert-eggers-aaron-taylor-johnson-transformation/"
+        }
+      ],
+      "published_at": "2026-12-29T18:00:21.000Z",
+      "hype_signal": null,
+      "game": "werewolf",
+      "game_label": "Werewolf",
+      "checked": false
+    },
+    "source_headlines": [
+      "Robert Eggers Reveals the Secret Behind ‘Werwulf’s Brutal Opening Scene"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "728e5282e6d8",
+      "slug": "steams-gaming-problem-curation-dilemma",
+      "headline": "Steam's Gaming Problem: Curation Dilemma",
+      "summary": "Steam has released over 35,000 games this year, raising questions about content curation.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/"
+        }
+      ],
+      "published_at": "2026-12-29T20:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " Steam slop is a problem, but stricter Valve curation is a fraught solution "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "bc65d67ab8e9",
+      "slug": "game-of-thrones-returns-in-2026",
+      "headline": "Game of Thrones Returns in 2026",
+      "summary": "Game of Thrones has announced a return in 2026, according to George R.R. Martin, proving the universe still has potential",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/entertainment/fantasy-shows/game-of-thrones-bounced-back-in-2026-and-its-proof-george-r-r-martins-universe-still-has-boundless-potential/"
+        }
+      ],
+      "published_at": "2026-12-29T19:00:00.000Z",
+      "hype_signal": 80,
+      "game": "game-of-thrones",
+      "game_label": "Game of Thrones",
+      "checked": false
+    },
+    "source_headlines": [
+      " Game of Thrones bounced back in 2026, and it's proof George R.R. Martin's universe still has boundless potential "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "173763a4ab3d",
+      "slug": "tomb-raider-3-brings-new-twist-to-original-story",
+      "headline": "Tomb Raider 3 Brings New Twist to Original Story",
+      "summary": "VGC previews 2027 Tomb Raider game, Lara's debut adventure with new addition",
+      "category": "upcoming",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/features/will-third-time-be-the-charm-for-tomb-raider-legacy-of-atlantis/"
+        }
+      ],
+      "published_at": "2026-12-29T14:00:17.000Z",
+      "hype_signal": null,
+      "game": "tomb-raider-legacy-of-atlantis",
+      "game_label": "Tomb Raider: Legacy of Atlantis",
+      "checked": false
+    },
+    "source_headlines": [
+      "Will third time be the charm for Tomb Raider: Legacy of Atlantis?"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "0b3986383e63",
+      "slug": "top-games-of-2026",
+      "headline": "Top Games of 2026",
+      "summary": "TheGamer reviewed notable games in 2026",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/thegamers-biggest-most-expansive-and-most-controversial-reviews-of-2026/"
+        }
+      ],
+      "published_at": "2026-12-29T22:00:21.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "TheGamer's Biggest Reviews Of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "48e37a6ebbfb",
+      "slug": "rome-total-war-fan-makes-bizarre-purchase-claim",
+      "headline": "Rome: Total War Fan Makes Bizarre Purchase Claim",
+      "summary": "Destructoid reader claims to have bought same game multiple times",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/rome-total-war-is-goated-or-how-i-bought-the-same-game-five-times/"
+        }
+      ],
+      "published_at": "2026-12-29T23:07:19.000Z",
+      "hype_signal": null,
+      "game": "rome-total-war",
+      "game_label": "Rome: Total War",
+      "checked": false
+    },
+    "source_headlines": [
+      "Rome: Total War is GOATed, or how I bought the same game five times"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "8a53d6719959",
+      "slug": "escape-from-tarkov-season-2-introduces-new-extraction-spots",
+      "headline": "Escape from Tarkov Season 2 Introduces New Extraction Spots",
+      "summary": "Escape from Tarkov Season 2 adds new escape locations",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/all-new-extraction-spots-in-escape-from-tarkov-season-2/"
+        }
+      ],
+      "published_at": "2026-12-29T19:56:57.000Z",
+      "hype_signal": null,
+      "game": "escape-from-tarkov",
+      "game_label": "Escape from Tarkov",
+      "checked": false
+    },
+    "source_headlines": [
+      "All new extraction spots in Escape from Tarkov Season 2"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "d442fa9e349a",
+      "slug": "sonic-4-movie-merch-hits-shelves-early",
+      "headline": "Sonic 4 Movie Merch Hits Shelves Early",
+      "summary": "Sonic the Hedgehog 4 Movie merchandise is available in stores, despite the film's release not until March",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/sonic-4-movie-toys-are-already-showing-up-in-stores"
+        }
+      ],
+      "published_at": "2026-12-29T21:00:00.000Z",
+      "hype_signal": null,
+      "game": "sonic-the-hedgehog-4-movie",
+      "game_label": "Sonic the Hedgehog 4 Movie",
+      "checked": false
+    },
+    "source_headlines": [
+      "Sonic 4 Movie Toys Are Already Showing Up In Stores"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "85d5451f8a46",
+      "slug": "new-balance-patch-coming-to-dragon-ball-fighterz",
+      "headline": "New Balance Patch Coming To Dragon Ball FighterZ",
+      "summary": "Bandai Namco teases new balance patch for Dragon Ball FighterZ, expected in 2027.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new-balance-patch"
+        }
+      ],
+      "published_at": "2026-12-29T02:00:00.000Z",
+      "hype_signal": null,
+      "game": "dragon-ball-fighterz",
+      "game_label": "Dragon Ball FighterZ",
+      "checked": false
+    },
+    "source_headlines": [
+      "Dragon Ball FighterZ Continues The Fight In 2027 With A New Balance Patch"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "2aaa42c70a4f",
+      "slug": "khayls-2026-ps5-game-picks",
+      "headline": "Khayl's 2026 PS5 Game Picks",
+      "summary": "Reviewer Khayl Adam shares top 5 PS5 game picks",
+      "category": "reviews",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-khayls-top-5-ps5-games-of-2026"
+        }
+      ],
+      "published_at": "2026-12-29T11:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Game of the Year: Khayl's Top 5 PS5 Games of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "4e1029bba5b0",
+      "slug": "new-xbox-games-launch-today",
+      "headline": "New Xbox Games Launch Today",
+      "summary": "Three new games release on Xbox, including Ghost Keeper, which bears resemblance to OG Xbox title Ghost Master",
+      "category": "releases",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/three-xbox-games-release-today-including-one-that-resembles-og-xbox-title-ghost-master-december-29"
+        }
+      ],
+      "published_at": "2026-12-29T11:00:00.000Z",
+      "hype_signal": 20,
+      "game": "ghost-keeper",
+      "game_label": "Ghost Keeper",
+      "checked": false
+    },
+    "source_headlines": [
+      "Three Xbox Games Release Today, Including One That Resembles OG Xbox Title 'Ghost Master' (December 29)"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "c884c170e870",
+      "slug": "farm-simulation-game-inspired-by-factorio",
+      "headline": "Farm Simulation Game Inspired by Factorio",
+      "summary": "The Farm Must Grow combines Factorio and Cookie Clicker elements",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/grow-and-automate-a-farm-in-the-upcoming-incremental-the-farm-must-grow/"
+        }
+      ],
+      "published_at": "2026-12-29T12:40:26.000Z",
+      "hype_signal": null,
+      "game": "the-farm-must-grow",
+      "game_label": "The Farm Must Grow",
+      "checked": false
+    },
+    "source_headlines": [
+      "Grow and automate a farm in the upcoming incremental The Farm Must Grow"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "15e907cbf0d0",
+      "slug": "ps5-linux-gets-big-firmware-support",
+      "headline": "PS5 Linux Gets Big Firmware Support",
+      "summary": "Linux on PS5 receives enhanced firmware support",
+      "category": "releases",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/linux-on-the-playstation-5-gets-a-big-firmware-support-boost-with-ps5-linux-loader-2-6/"
+        }
+      ],
+      "published_at": "2026-12-29T09:16:33.000Z",
+      "hype_signal": null,
+      "game": "ps5-linux-project",
+      "game_label": "ps5-linux project",
+      "checked": false
+    },
+    "source_headlines": [
+      "Linux on the PlayStation 5 gets a big firmware support boost with PS5 Linux Loader 2.6"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "fe79c29dccac",
+      "slug": "green-hell-vr-co-op-expands-to-steam",
+      "headline": "Green Hell VR Co-op Expands to Steam",
+      "summary": "Green Hell VR gains 4-player co-op on Steam with updated features.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/green-hell-vr-gets-4-player-co-op-more-on-pc-vr/"
+        }
+      ],
+      "published_at": "2026-12-08T11:16:50.000Z",
+      "hype_signal": 20,
+      "game": "green-hell-vr",
+      "game_label": "Green Hell VR",
+      "checked": false
+    },
+    "source_headlines": [
+      " Green Hell VR Gets 4-Player Co-Op &amp; More On PC VR "
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "cc7df899b066",
+      "slug": "remedys-control-franchise-director-discusses-genre-shift",
+      "headline": "Remedy's Control Franchise Director Discusses Genre Shift",
+      "summary": "Control Resonant director breaks down the series' genre switch, JRPG inspirations, and Manhattan's creation",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "RPG Site",
+          "url": "https://www.rpgsite.net/interview/21946-control-resonant-remedy-universe-rpg-director-interview"
+        }
+      ],
+      "published_at": "2026-12-29T10:00:00.000Z",
+      "hype_signal": null,
+      "game": "control-resonant",
+      "game_label": "Control Resonant",
+      "checked": false
+    },
+    "source_headlines": [
+      "\"Control is the RPG franchise for Remedy. I think we will keep surprising our audience with every game, with different angles and approaches\" - Control Resonant director on the genre switch, JRPG inspirations, exploring New York, and more"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "bd5317429bd6",
+      "slug": "dungeon-siege-fans-create-small-scale-mmo",
+      "headline": "Dungeon Siege Fans Create Small-Scale MMO",
+      "summary": "Dungeon Siege fans converted game into a small-scale MMO with peer-to-peer multiplayer",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/29/fans-turn-dungeon-siege-into-an-always-online-small-scale-mmo/"
+        }
+      ],
+      "published_at": "2026-12-29T20:00:35.000Z",
+      "hype_signal": null,
+      "game": "dungeon-siege",
+      "game_label": "Dungeon Siege",
+      "checked": false
+    },
+    "source_headlines": [
+      "Fans turn Dungeon Siege into an always-online small-scale MMO"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "946504550a68",
+      "slug": "last-of-us-fungus-causes-zombie-ants",
+      "headline": "Last of Us Fungus Causes Zombie Ants",
+      "summary": "A fungus found in The Last of Us causes zombie ants to lock onto leaves and remain there for months after death.",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/real-life-last-of-us-fungus-makes-zombie-ants-bite-onto-leaves-and-hang-there-for-months-after-death-3440101/"
+        }
+      ],
+      "published_at": "2026-12-29T20:39:31.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Real-life Last of Us fungus makes zombie ants bite onto leaves and hang there for months after death"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "28c8bbea917d",
+      "slug": "xbox-studios-unique-personalities-behind-games",
+      "headline": "XBOX Studios: Unique Personalities Behind Games",
+      "summary": "XBOX Studios have unique personalities, according to XBOX",
+      "category": "industry",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/"
+        }
+      ],
+      "published_at": "2026-12-29T16:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Behind Closed Doors: The Unique Personalities of XBOX Studios"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "f73a6f415949",
+      "slug": "global-entertainment-awards-open-nominations",
+      "headline": "Global Entertainment Awards Open Nominations",
+      "summary": "The Global Entertainment Awards now accepts entries for its 2027 edition",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/the-global-entertainment-awards-2027-where-games-marketing-takes-centre-stage/"
+        }
+      ],
+      "published_at": "2026-12-29T15:43:00.000Z",
+      "hype_signal": 0,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "The Global Entertainment Awards 2027: Where games marketing takes centre stage"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "1f0ac6363d08",
+      "slug": "marvel-contest-of-champions-new-record",
+      "headline": "Marvel Contest of Champions' New Record",
+      "summary": "Marvel Contest of Champions saw a surge in revenue and downloads after Avengers: Doomsday was released",
+      "category": "releases",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "GamesBeat",
+          "url": "https://gamesbeat.com/avengers-doomsday-release-coincides-with-surge-in-marvel-mobile-game-revenue-and-downloads/"
+        }
+      ],
+      "published_at": "2026-12-29T15:12:44.000Z",
+      "hype_signal": 50,
+      "game": "marvel-contest-of-champions",
+      "game_label": "Marvel Contest of Champions",
+      "checked": false
+    },
+    "source_headlines": [
+      "Avengers: Doomsday release coincides with surge in Marvel mobile game revenue and downloads"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "cf919a8be744",
+      "slug": "new-japanese-vn-misuzu-no-kuni-coming-to-steam",
+      "headline": "New Japanese VN Misuzu no Kuni Coming to Steam",
+      "summary": "A new visual novel titled Misuzu no Kuni is being released on Steam, set in a fantasy world inspired by Japanese culture.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Automaton",
+          "url": "https://automaton-media.com/en/news/misuzu-no-kuni-is-a-japanese-fantasy-vn-about-a-girl-labeled-no-longer-human-looking-for-a-better-life-in-the-land-of-tengu-steam-gems-from-japan-you-might-be-missing-out-on/"
+        }
+      ],
+      "published_at": "2026-12-28T13:00:00.000Z",
+      "hype_signal": 20,
+      "game": "misuzu-no-kuni",
+      "game_label": "Misuzu no Kuni",
+      "checked": false
+    },
+    "source_headlines": [
+      "Misuzu no Kuni is a Japanese fantasy VN about a girl labeled “no longer human” looking for a better life in the land of tengu: Steam gems from Japan you might be missing out on"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "6d05255aa9bf",
+      "slug": "girls-frontline-pre-registration-now-open",
+      "headline": "Girls' Frontline: Pre-registration Now Open",
+      "summary": "Pre-registration for Girls' Frontline: The Lunasia Covenant has started on the official site.",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/girls-frontline-the-lunasia-covenant-pre-registration-opens/"
+        }
+      ],
+      "published_at": "2026-12-29T22:00:00.000Z",
+      "hype_signal": null,
+      "game": "girls-frontline-the-lunasia-covenant",
+      "game_label": "Girls' Frontline: The Lunasia Covenant",
+      "checked": false
+    },
+    "source_headlines": [
+      "Girls’ Frontline: The Lunasia Covenant Pre-registration Opens"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
+      "id": "22473210abb3",
+      "slug": "pokopia-tops-2026-switch-downloads",
+      "headline": "Pokopia Tops 2026 Switch Downloads",
+      "summary": "Pokopia ranked 1st among 2026 Switch downloads",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/pokemon-pokopia-tops-the-2026-switch-2-downloads-ranking/"
+        }
+      ],
+      "published_at": "2026-12-29T18:00:18.000Z",
+      "hype_signal": null,
+      "game": "pokemon-pokopia",
+      "game_label": "Pokemon Pokopia",
+      "checked": false
+    },
+    "source_headlines": [
+      "Pokemon Pokopia Tops the 2026 Switch 2 Downloads Ranking"
+    ],
+    "flags": [],
+    "created_at": "2026-12-29T23:25:42.934Z"
+  },
+  {
+    "card": {
       "id": "3ef45065be15",
       "slug": "soulja-boy-creates-ai-video-game-inspired-by-gta-6",
       "headline": "Soulja Boy Creates AI Video Game Inspired by GTA 6",
@@ -924,6 +2369,10 @@
         {
           "name": "Gematsu",
           "url": "https://www.gematsu.com/2026/12/dragonsword-awakening-sales-top-500000"
+        },
+        {
+          "name": "RPG Site",
+          "url": "https://www.rpgsite.net/news/22011-dragonsword-awakening-sales-numbers-500k-pc-ps5-switch-2-ports"
         }
       ],
       "published_at": "2026-12-29T09:30:51.000Z",
@@ -1282,6 +2731,14 @@
         {
           "name": "DualShockers",
           "url": "https://www.dualshockers.com/final-fantasy-tactics-the-ivalice-chronicles-director-drops-surprise-2027-plans/"
+        },
+        {
+          "name": "Game Informer",
+          "url": "https://gameinformer.com/news/2026/12/29/final-fantasy-tactics-the-ivalice-chronicles-director-says-new-content-is-coming-in"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027"
         }
       ],
       "published_at": "2026-12-29T10:04:03.000Z",

@@ -25144,5 +25144,252 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-29T18:00:14.593Z"
+  },
+  {
+    "slug": "halo-the-master-chief-collection",
+    "name": "Halo: The Master Chief Collection",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/c24/c24f4434882ae9c2c8d9d38de82cb7a5.jpg",
+    "released": "2014-11-11",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox One"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/d21/d2161a641d149f3f97f3b7b7fe78327a.jpg",
+      "https://media.rawg.io/media/screenshots/cc5/cc579e5d43df76d637d534f8c76937cc.jpg",
+      "https://media.rawg.io/media/screenshots/78c/78ce8a488acbf24e0c7dda8efda27a08.jpg",
+      "https://media.rawg.io/media/screenshots/547/5478b1f78a8b9d58e3e8088d1ba422dc.jpg",
+      "https://media.rawg.io/media/screenshots/e9a/e9aef40ab7bb3b1cf90e683288387e16.jpg",
+      "https://media.rawg.io/media/screenshots/4e4/4e4797f106fe04b7cb79a08e70cdfd44.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-29T23:25:49.095Z"
+  },
+  {
+    "slug": "lumines-arise",
+    "name": "Lumines Arise",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/53c/53c49c187c4daf9462aaeb021010f1ce.jpg",
+    "released": "2025-11-11",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Casual",
+      "Puzzle"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/b2f/b2f3fb47b08251b361e4662087888639.jpg",
+      "https://media.rawg.io/media/screenshots/71e/71ee61dec92f2c6fb6808d6555eb1b3c.jpg",
+      "https://media.rawg.io/media/screenshots/d3f/d3fae31d81746b0aa89ddd560f936f1c.jpg",
+      "https://media.rawg.io/media/screenshots/243/243df1e168c47a849a15c43095d8f492.jpg",
+      "https://media.rawg.io/media/screenshots/dc6/dc6b7a62e08a6faef4a984f103041aac.jpg",
+      "https://media.rawg.io/media/screenshots/a5a/a5aa9d9b033b9a548a710fb564c60f49.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-29T23:25:50.558Z"
+  },
+  {
+    "slug": "werewolf",
+    "name": "Were.Wolf",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/91a/91aae8c2644f909be856a8b153a21b03.jpg",
+    "released": "2021-01-06",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Platformer"
+    ],
+    "platforms": [
+      "PC",
+      "macOS",
+      "Linux"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/31b/31b7f8682f1a5ec499ebaac887271663.jpg",
+      "https://media.rawg.io/media/screenshots/16b/16b8e599befdda115c98e4cc8501f535.jpg",
+      "https://media.rawg.io/media/screenshots/f93/f93b4d9f151f9e8a0d9ebfa0ce6af3b7.jpg",
+      "https://media.rawg.io/media/screenshots/cb9/cb9f23679826cee520728f663a4c84ba.jpg",
+      "https://media.rawg.io/media/screenshots/91a/91aae8c2644f909be856a8b153a21b03.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-29T23:25:52.663Z"
+  },
+  {
+    "slug": "game-of-thrones",
+    "name": "Game of Thrones",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/2cb/2cbb9a510aff96d89f8afe5d1c3ae835.jpg",
+    "released": "2012-05-15",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox 360",
+      "PlayStation 3"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/4ef/4ef1cb0e9dd39413baf03a3268203491.jpg",
+      "https://media.rawg.io/media/screenshots/6fc/6fc6773d881ce6449715c533f12766d2.jpg",
+      "https://media.rawg.io/media/screenshots/123/1235f0bc5409487672d47cfbda8ed721.jpg",
+      "https://media.rawg.io/media/screenshots/f0a/f0ade3c29ba81ec568807a32d368b4dc.jpg",
+      "https://media.rawg.io/media/screenshots/d08/d08fb0a32bdaa92e905773a2683db2d9.jpg",
+      "https://media.rawg.io/media/screenshots/3eb/3eb2072e02f00bdc579e25dd3817f0c9.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-29T23:25:53.506Z"
+  },
+  {
+    "slug": "rome-total-war",
+    "name": "ROME: Total War",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/d2a/d2a4b12c173f9ffba1c384a0607a3aea.jpg",
+    "released": "2004-09-22",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Strategy",
+      "Simulation"
+    ],
+    "platforms": [
+      "PC",
+      "iOS",
+      "Android",
+      "macOS"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/9a9/9a92fe6bc611c181835eb505cd65e9c0.jpg",
+      "https://media.rawg.io/media/screenshots/efa/efa7bcb24865a96775332a46aaadd4cc.jpg",
+      "https://media.rawg.io/media/screenshots/6fb/6fbc065a338f1599491f59324ab38101.jpg",
+      "https://media.rawg.io/media/screenshots/a48/a4833e1f49171b4b953689ba447c2760.jpg",
+      "https://media.rawg.io/media/screenshots/41b/41b9844721a821616f343b15e2428ac4.jpg",
+      "https://media.rawg.io/media/screenshots/065/06526caf94184d76f67b099c30ee7a06.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-29T23:25:54.278Z"
+  },
+  {
+    "slug": "dragon-ball-fighterz",
+    "name": "DRAGON BALL FighterZ",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/96b/96b9420bbd4bd1b79bf2a67f7779733a.jpg",
+    "released": "2018-01-25",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Action",
+      "Fighting"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "PlayStation 4",
+      "Nintendo Switch"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/0df/0df1f4c22cff98e978ae2fd946e07444.jpg",
+      "https://media.rawg.io/media/screenshots/279/2794b4ad4f479fe460f15ae056de181e.jpg",
+      "https://media.rawg.io/media/screenshots/d40/d4066178bd989a2d24abcdaff6400445.jpg",
+      "https://media.rawg.io/media/screenshots/4e2/4e2aa3396975a2371157220f8b1537fe.jpg",
+      "https://media.rawg.io/media/screenshots/93b/93b2e228e435fe99638272297063d58d.jpg",
+      "https://media.rawg.io/media/screenshots/06a/06a1eafc46a1ea197a655edde49391b5.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-29T23:25:55.711Z"
+  },
+  {
+    "slug": "green-hell-vr",
+    "name": "Green Hell VR",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/568/568785bf9cf7266da69469285dbc142e.jpg",
+    "released": "2022-06-09",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Indie",
+      "Adventure",
+      "Action",
+      "Simulation"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/30b/30bf360d593071df8c50f005ec4167f0.jpg",
+      "https://media.rawg.io/media/screenshots/591/591ecf7e63f73738ffda79386b698ef2.jpg",
+      "https://media.rawg.io/media/screenshots/7bb/7bb6f2000c038dd68591539d676468c5.jpg",
+      "https://media.rawg.io/media/screenshots/f03/f031659e31047a8b69d117583e746367.jpg",
+      "https://media.rawg.io/media/screenshots/257/25774024b5a68a87b09d76e4c263a27b.jpg",
+      "https://media.rawg.io/media/screenshots/602/602244a9d902281196b06992e915ce86.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-29T23:25:58.098Z"
+  },
+  {
+    "slug": "dungeon-siege",
+    "name": "Dungeon Siege",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/d79/d790c12a425f81fa079b973e5f8814d0.jpg",
+    "released": "2002-04-05",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "macOS"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/533/5337bdb9818fec9e5e7bc37c5338d566.jpg",
+      "https://media.rawg.io/media/screenshots/f0e/f0e1baf22deb6be511d00181ec054933.jpg",
+      "https://media.rawg.io/media/screenshots/7d0/7d08328c0d5856a64f790b8b711ec832.jpg",
+      "https://media.rawg.io/media/screenshots/b2d/b2dc71563a1898e869c39ee9eb70d586.jpg",
+      "https://media.rawg.io/media/screenshots/d79/d790c12a425f81fa079b973e5f8814d0.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-29T23:25:59.082Z"
+  },
+  {
+    "slug": "marvel-contest-of-champions",
+    "name": "MARVEL Contest of Champions",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/e8c/e8c34e51e5f78145586305c4f5310b81.jpg",
+    "released": "2014-12-10",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Adventure",
+      "Action",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "iOS",
+      "Android"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/7fd/7fd35f4afd262f00d693b3299bda695f.jpg",
+      "https://media.rawg.io/media/screenshots/a0a/a0a1c7a3a51f99d9e9b67d3f8d3f0fbd_6W0ELvL.jpg",
+      "https://media.rawg.io/media/screenshots/c89/c89d84183af12f44345a39d6505c792f.jpg",
+      "https://media.rawg.io/media/screenshots/2d8/2d8b7d8ecd6dc9f71e81a56b72156059.jpg",
+      "https://media.rawg.io/media/screenshots/4f1/4f1b32bf92eb1edb80822568abc02228_RVCKjDD.jpg",
+      "https://media.rawg.io/media/screenshots/2af/2afe73b1e62d04a7691b78c538202d92.jpeg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-29T23:25:59.746Z"
   }
 ]
