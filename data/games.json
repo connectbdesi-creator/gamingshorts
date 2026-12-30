@@ -164,7 +164,7 @@
     ],
     "screenshots": [],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:10.883Z"
+    "fetched_at": "2026-12-30T18:47:47.023Z"
   },
   {
     "slug": "metal-gear-solid",
@@ -390,7 +390,7 @@
       "https://media.rawg.io/media/screenshots/1f4/1f475f1671ad353617ef297024fafa11.jpeg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:11.340Z"
+    "fetched_at": "2026-12-30T18:47:47.335Z"
   },
   {
     "slug": "control",
@@ -446,7 +446,7 @@
       "https://media.rawg.io/media/screenshots/8c1/8c1d9d1bbadd3927a5005a6b1879d4d9.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:12.021Z"
+    "fetched_at": "2026-12-30T18:47:48.033Z"
   },
   {
     "slug": "the-elder-scrolls-4-oblivion",
@@ -532,7 +532,7 @@
       "https://media.rawg.io/media/screenshots/389/389b7d6dfc634460a28ff0011bc91a9c.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:12.781Z"
+    "fetched_at": "2026-12-30T18:47:48.537Z"
   },
   {
     "slug": "honkai-star-rail",
@@ -639,7 +639,7 @@
       "https://media.rawg.io/media/screenshots/ab1/ab1ae298a818be904320eb347aa5b93f.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:13.289Z"
+    "fetched_at": "2026-12-30T18:47:49.198Z"
   },
   {
     "slug": "sea-of-remnants",
@@ -667,7 +667,7 @@
       "https://media.rawg.io/media/screenshots/68f/68ffe28b113c128f6378451c58039e02.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:14.902Z"
+    "fetched_at": "2026-12-30T18:47:49.709Z"
   },
   {
     "slug": "afterworld",
@@ -712,7 +712,7 @@
       "https://media.rawg.io/media/screenshots/726/7264effcddc03c46cd68e561eeb00814.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:15.612Z"
+    "fetched_at": "2026-12-30T18:47:49.983Z"
   },
   {
     "slug": "gears-of-war-e-day",
@@ -786,7 +786,7 @@
       "https://media.rawg.io/media/screenshots/4d5/4d56eeee012e84180480474df83aafe1.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:17.588Z"
+    "fetched_at": "2026-12-30T18:47:50.397Z"
   },
   {
     "slug": "forza-horizon-6",
@@ -907,7 +907,7 @@
       "https://media.rawg.io/media/screenshots/5ea/5ea479b5e1d76762cc3376fbf056eae8.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:19.923Z"
+    "fetched_at": "2026-12-30T18:47:51.022Z"
   },
   {
     "slug": "crimson-desert",
@@ -994,7 +994,7 @@
       "https://media.rawg.io/media/screenshots/21f/21ffdb58671720697c5e7382b021755b.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:20.913Z"
+    "fetched_at": "2026-12-30T18:47:52.222Z"
   },
   {
     "slug": "aniimo",
@@ -1239,7 +1239,7 @@
       "https://media.rawg.io/media/screenshots/472/472189e44b839e676ba32c56f01dd1c5.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:23.817Z"
+    "fetched_at": "2026-12-30T18:47:52.774Z"
   },
   {
     "slug": "dragon-ball",
@@ -1255,7 +1255,7 @@
     "platforms": [],
     "screenshots": [],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:24.472Z"
+    "fetched_at": "2026-12-30T18:47:53.275Z"
   },
   {
     "slug": "kingdom-hearts",
@@ -1309,7 +1309,7 @@
       "https://media.rawg.io/media/screenshots/f91/f91b1a2e762b183bf540adddb631bf46.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:25.126Z"
+    "fetched_at": "2026-12-30T18:47:53.599Z"
   },
   {
     "slug": "pragmata",
@@ -1358,7 +1358,7 @@
       "https://media.rawg.io/media/screenshots/322/3225bdc4ee8f3c84a0e4059a7e649fe4.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:26.245Z"
+    "fetched_at": "2026-12-30T18:47:53.962Z"
   },
   {
     "slug": "the-witcher-3-wild-hunt",
@@ -1397,18 +1397,22 @@
     "name": "Persona 4 Revival",
     "description": null,
     "background_image": "https://media.rawg.io/media/screenshots/7ae/7ae90da8257556877d0e75f30e587abb.jpeg",
-    "released": null,
+    "released": "2027-02-18",
     "developers": [],
     "publishers": [],
     "genres": [
       "RPG"
     ],
-    "platforms": [],
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
     "screenshots": [
       "https://media.rawg.io/media/screenshots/7ae/7ae90da8257556877d0e75f30e587abb.jpeg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:27.050Z"
+    "fetched_at": "2026-12-30T18:47:54.625Z"
   },
   {
     "slug": "drapline",
@@ -1491,7 +1495,7 @@
       "https://media.rawg.io/media/screenshots/efa/efa4f91331940b078b8bca6e7f4a471b.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:28.051Z"
+    "fetched_at": "2026-12-30T18:47:55.318Z"
   },
   {
     "slug": "onimusha-way-of-the-sword",
@@ -1573,7 +1577,7 @@
       "https://media.rawg.io/media/screenshots/c56/c56fe0145a3e68010ebf3b7b68260315.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:28.588Z"
+    "fetched_at": "2026-12-30T18:47:57.627Z"
   },
   {
     "slug": "warlock",
@@ -2143,7 +2147,7 @@
       "https://media.rawg.io/media/screenshots/a4b/a4bf44cf18632db07ba929759ec041f3.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:30.554Z"
+    "fetched_at": "2026-12-30T18:47:58.090Z"
   },
   {
     "slug": "silent-hill",
@@ -2219,7 +2223,7 @@
       "https://media.rawg.io/media/screenshots/9f2/9f20a2fa3ecdd23aaa67b23a3f255c9a.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:32.388Z"
+    "fetched_at": "2026-12-30T18:47:58.616Z"
   },
   {
     "slug": "scott-pilgrim-ex",
@@ -2299,7 +2303,7 @@
       "https://media.rawg.io/media/screenshots/0ae/0ae34654385319030dae9890f1c7e4c6.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:33.158Z"
+    "fetched_at": "2026-12-30T18:47:59.255Z"
   },
   {
     "slug": "grand-theft-auto",
@@ -2654,7 +2658,7 @@
     ],
     "screenshots": [],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:33.774Z"
+    "fetched_at": "2026-12-30T18:47:59.767Z"
   },
   {
     "slug": "rayman-legends-retold",
@@ -2755,7 +2759,7 @@
     "platforms": [],
     "screenshots": [],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:34.406Z"
+    "fetched_at": "2026-12-30T18:48:00.127Z"
   },
   {
     "slug": "join-us",
@@ -2825,7 +2829,7 @@
       "https://media.rawg.io/media/screenshots/002/002bbf2bd221182361a9440741a827ba.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:36.005Z"
+    "fetched_at": "2026-12-30T18:48:00.618Z"
   },
   {
     "slug": "squadron-42",
@@ -22490,7 +22494,7 @@
       "https://media.rawg.io/media/screenshots/b49/b49f637b219e7a00144d5045d87d11ae.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-23T15:27:05.250Z"
+    "fetched_at": "2026-12-30T18:47:46.586Z"
   },
   {
     "slug": "star-citizen",
@@ -25352,5 +25356,137 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-30T11:26:58.349Z"
+  },
+  {
+    "slug": "underkeep",
+    "name": "Underkeep",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/b9a/b9a4c752f9d75ab908061b2287ca4700.jpg",
+    "released": "2026-11-04",
+    "developers": [],
+    "publishers": [],
+    "genres": [],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/76e/76e5e5e4009092aa46ec0e9f3ec2becb.jpg",
+      "https://media.rawg.io/media/screenshots/a94/a94846829c1a6298e3f88cc1d0688bac.jpg",
+      "https://media.rawg.io/media/screenshots/95e/95ed0f4d6f7618ee3e6fa3739c1df3a2.jpg",
+      "https://media.rawg.io/media/screenshots/043/04348a748b2ba238dbfe47e7770885db.jpg",
+      "https://media.rawg.io/media/screenshots/4fc/4fc87f279e2b709ed847eaa885196866.jpg",
+      "https://media.rawg.io/media/screenshots/fd0/fd050c2581790220f1bd6b1c283605a3.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-30T18:47:36.320Z"
+  },
+  {
+    "slug": "gambonanza",
+    "name": "Gambonanza",
+    "description": null,
+    "background_image": null,
+    "released": null,
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Indie"
+    ],
+    "platforms": [],
+    "screenshots": [],
+    "stores": [],
+    "fetched_at": "2026-12-30T18:47:37.543Z"
+  },
+  {
+    "slug": "thank-you-for-your-application",
+    "name": "Thank You For Your Application",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/5cc/5ccda1f0a7ac2b62ef0e63685de594b0.jpg",
+    "released": "2026-06-19",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Indie"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/b86/b865b75de58cb3f790c6ceafccf48215.jpg",
+      "https://media.rawg.io/media/screenshots/123/123b0402053f4a39ec686602a8a54d4b.jpg",
+      "https://media.rawg.io/media/screenshots/11a/11a8ce98bcda0f24a45a194b53dadabb.jpg",
+      "https://media.rawg.io/media/screenshots/82f/82f15cc6e5110e0f8af2b971465dbb0e.jpg",
+      "https://media.rawg.io/media/screenshots/842/842828791f111faebcff3003a47e4ba8.jpg",
+      "https://media.rawg.io/media/screenshots/5cc/5ccda1f0a7ac2b62ef0e63685de594b0.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-30T18:47:38.572Z"
+  },
+  {
+    "slug": "spymaster",
+    "name": "Spymaster",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/7c8/7c869fec0061cfce73faca240b77e1db.jpeg",
+    "released": "2014-09-10",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Strategy",
+      "Board Games"
+    ],
+    "platforms": [
+      "iOS"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/8f4/8f417c94e526ae95bf89aa6992367462.jpeg",
+      "https://media.rawg.io/media/screenshots/3fe/3fe24a46fcd991ae93313b46358f7074.jpeg",
+      "https://media.rawg.io/media/screenshots/a22/a22977cd94dfdd307cdd6033d5c96fc5.jpeg",
+      "https://media.rawg.io/media/screenshots/ca5/ca5f1d49999772ffbe4569b0f360fa02.jpeg",
+      "https://media.rawg.io/media/screenshots/7c8/7c869fec0061cfce73faca240b77e1db.jpeg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-30T18:47:39.471Z"
+  },
+  {
+    "slug": "hank-drowning-on-dry-land",
+    "name": "Hank: Drowning On Dry Land",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/067/06755e735cf8cf58200099da4facdbc7.jpg",
+    "released": "2026-01-12",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Indie",
+      "Adventure"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/bf9/bf97b4edf5a27548b4114ba5493a0f3c.jpg",
+      "https://media.rawg.io/media/screenshots/07a/07ad7b9d54138131617e030faf962e5b.jpg",
+      "https://media.rawg.io/media/screenshots/d62/d62362c3acde357fcda3b4609b288bb0.jpg",
+      "https://media.rawg.io/media/screenshots/c00/c0083aa00b8b8935ee6c16064802d62c.jpg",
+      "https://media.rawg.io/media/screenshots/067/06755e735cf8cf58200099da4facdbc7.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-30T18:47:41.334Z"
+  },
+  {
+    "slug": "perfect-tides-station-to-station",
+    "name": "Perfect Tides: Station to Station",
+    "description": null,
+    "background_image": null,
+    "released": "2026-01-22",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Indie"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [],
+    "stores": [],
+    "fetched_at": "2026-12-30T18:47:43.513Z"
   }
 ]
