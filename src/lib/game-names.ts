@@ -33,9 +33,8 @@ export function kebabCase(text: string): string {
     .toLowerCase()
     .normalize("NFKD")
     .replace(/[\u0300-\u036f]/g, "")
-    // Letters that normalize() leaves whole.
+    // normalize() leaves this letter whole.
     .replace(/ł/g, "l")
-    .replace(/ø/g, "o")
     .replace(/[^a-z0-9\s-]/g, "")
     .trim()
     .replace(/[\s-]+/g, "-")
