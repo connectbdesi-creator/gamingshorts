@@ -21,7 +21,7 @@ A video game news aggregator: each story is a summary of 60 words or fewer, with
 | `pnpm indexnow` | After a deploy: tell Bing and others about new stories |
 | `pnpm ingest` | Collect and draft once |
 | `pnpm review` | List drafts waiting for review |
-| `pnpm review decisions.json` | Approve, reject or add stories (format in `scripts/review.ts`) |
+| `pnpm review decisions.json` | Approve, reject or add stories, and mark the day's lead story (format in `scripts/review.ts`) |
 
 Settings are described in `.env.example`; all are optional. The site's name and address are set in `src/lib/site.ts`.
 
