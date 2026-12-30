@@ -112,3 +112,17 @@ test("the day's lead story goes first until the next day's stories arrive", () =
   assert.equal(first([story("small", "IGN", 1), story("lead", "Meduza", 1, true)]), "lead");
   assert.equal(first([story("today", "Meduza", 0), story("yesterday", "IGN", 24, true)]), "today");
 });
+
+test("an older game of the same name lends nothing to the new one", () => {
+  const rawg = { ...mergeCorrections([], [{ game: "Terranigma", source: { name: "Steam", url: "https://example.com" } }])[0], released: "1996-12-01", genres: ["RPG"], background_image: "https://example.com/old.jpg" };
+  const ours = { game: "Terranigma", released: "2027-01-14", source: { name: "Steam", url: "https://example.com" } };
+
+  const [remake] = mergeCorrections([rawg], [ours]);
+  assert.deepEqual([remake.released, remake.genres, remake.background_image], ["2027-01-14", [], null]);
+  const [window] = mergeCorrections([rawg], [{ ...ours, released: undefined, window: "summer 2027" }]);
+  assert.deepEqual(window.genres, []);
+  const [fullRelease] = mergeCorrections([rawg], [{ ...ours, rawg_date_is_early_access: true }]);
+  assert.deepEqual(fullRelease.genres, ["RPG"]);
+  const [standIn] = mergeCorrections([{ ...rawg, released: "2025-12-31" }], [ours]);
+  assert.deepEqual(standIn.genres, ["RPG"]);
+});

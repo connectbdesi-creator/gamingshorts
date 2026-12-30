@@ -45,12 +45,24 @@ export function hasDatePassed(date: string, now = new Date()): boolean {
   return date <= now.toISOString().slice(0, 10);
 }
 
+/**
+ * Whether RAWG's record is an older game of the same name: Terranigma (1996) for the 2027 remake. Then none of it fits,
+ * so the game keeps only our own details.
+ */
+function isOlderNamesake(rawg: GameInfo, { released, window, rawg_date_is_early_access }: GameCorrection): boolean {
+  const ours = released?.slice(0, 4) ?? window?.slice(-4);
+  if (!rawg.released || !ours || rawg_date_is_early_access) return false;
+  return Number(ours) - Number(rawg.released.slice(0, 4)) >= 2;
+}
+
 /** RAWG details with our own corrections on top. */
 export function mergeCorrections(games: GameInfo[], corrections: GameCorrection[], now = new Date()): GameInfo[] {
   const merged = new Map(games.map((g) => [g.slug, withoutPlaceholderDate(g, now)]));
-  for (const { game, released, window, platforms, source, ...extras } of corrections) {
+  for (const correction of corrections) {
+    const { game, released, window, platforms, source, ...extras } = correction;
     const slug = gameSlug(game);
-    const info = merged.get(slug) ?? blankGame(game);
+    const rawg = merged.get(slug);
+    const info = rawg && !isOlderNamesake(rawg, correction) ? rawg : blankGame(game);
     merged.set(slug, {
       ...info,
       ...extras,

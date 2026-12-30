@@ -52,5 +52,7 @@ export interface GameCorrection {
   note?: string;
   featured?: boolean;
   ports?: GamePort[];
+  /** RAWG's date is years earlier only because it counts early access. Without this we take it for an older game of the same name. */
+  rawg_date_is_early_access?: true;
   source: { name: string; url: string };
 }
