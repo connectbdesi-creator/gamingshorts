@@ -464,7 +464,7 @@
   },
   {
     "game": "Warhammer 40,000: Dark Heresy",
-    "released": "2027-01-28",
+    "released": "2027-02-25",
     "platforms": [
       "PC",
       "PlayStation 5",
@@ -2332,6 +2332,558 @@
     "source": {
       "name": "Gematsu",
       "url": "https://www.gematsu.com/2026/07/avatar-legends-the-fighting-game-for-xbox-series-delayed-to-september-3"
+    }
+  },
+  {
+    "game": "Guild Wars Afterlife",
+    "released": "2027-01-20",
+    "platforms": [
+      "PC"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5149500/ea29d1d69b4404b5704dd27ca07806d9d3c15887/header.jpg",
+      "credit": "ArenaNet, via Steam",
+      "credit_url": "https://store.steampowered.com/app/5149500/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5149500/"
+    }
+  },
+  {
+    "game": "Contraband Police: Crimson Fall",
+    "window": "spring 2027",
+    "platforms": [
+      "PC"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3439880/59f24cdb7e4d35bf1276321dc8a2297bed0ea421/header.jpg",
+      "credit": "PlayWay, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3439880/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3439880/"
+    }
+  },
+  {
+    "game": "Emberville",
+    "released": "2027-01-07",
+    "platforms": [
+      "PC"
+    ],
+    "note": "Early Access",
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2295170/99852482000e8eb5b7b75c52bf5f70406c6f6e5f/header.jpg",
+      "credit": "Cygnus Cross, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2295170/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2295170/"
+    }
+  },
+  {
+    "game": "BrokenLore: Ascend",
+    "released": "2027-01-14",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4051470/d32c6ea036f2ecaa3fa3d6991c8df7f59ec49bf0/header.jpg",
+      "credit": "Serafini Productions, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4051470/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4051470/"
+    }
+  },
+  {
+    "game": "13Z: The Zodiac Trials",
+    "released": "2027-01-14",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2348250/6d672f0cd7338ca0553112a0f89dcb5b9ef368fc/header.jpg",
+      "credit": "Mixed Realms, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2348250/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2348250/"
+    }
+  },
+  {
+    "game": "Titan Quest II",
+    "released": "2025-08-01",
+    "platforms": [
+      "PC"
+    ],
+    "note": "Early Access",
+    "ports": [
+      {
+        "released": "2027-01-19",
+        "platforms": [
+          "PC",
+          "PlayStation 5",
+          "Xbox Series S/X"
+        ],
+        "note": "Full release"
+      }
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1154030/69b13a9febee8c648340391d11e61ccea65c4628/header.jpg",
+      "credit": "THQ Nordic, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1154030/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1154030/"
+    }
+  },
+  {
+    "game": "Broken Sword - The Smoking Mirror: Reforged",
+    "released": "2027-01-21",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3335460/0cd54ae76e3999205b9bc04cd0528381bb8dab9e/header.jpg",
+      "credit": "Revolution Software, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3335460/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3335460/"
+    }
+  },
+  {
+    "game": "RollerCoaster Tycoon Wonderworks",
+    "released": "2027-01-21",
+    "platforms": [
+      "PC"
+    ],
+    "note": "Early Access",
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4734550/c88498e7a4f1d407f5e5b5d453d5e5bf197229ec/header.jpg",
+      "credit": "Atari, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4734550/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4734550/"
+    }
+  },
+  {
+    "game": "Starfinder: Afterlight",
+    "released": "2027-01-21",
+    "platforms": [
+      "PC"
+    ],
+    "note": "Early Access",
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3245640/5f1d0c5c410a378836a0cafe4518d053f2b4c47b/header.jpg",
+      "credit": "Epictellers Entertainment, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3245640/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3245640/"
+    }
+  },
+  {
+    "game": "Dungeons & Dragons: Long Rest Tavern",
+    "released": "2027-01-21",
+    "platforms": [
+      "PC"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2837690/b7091f5d930bc200586caac01f7fcc52034fcecc/header.jpg",
+      "credit": "Dotemu, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2837690/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2837690/"
+    }
+  },
+  {
+    "game": "Demon Tides",
+    "released": "2026-02-19",
+    "platforms": [
+      "PC"
+    ],
+    "ports": [
+      {
+        "released": "2027-01-21",
+        "platforms": [
+          "PlayStation 5",
+          "Nintendo Switch",
+          "Nintendo Switch 2"
+        ]
+      }
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2585890/3a852b4d723bb9ef49f38a65dec253d89bf9d030/header.jpg",
+      "credit": "Fabraz, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2585890/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2585890/"
+    }
+  },
+  {
+    "game": "Outward 2",
+    "released": "2027-02-08",
+    "platforms": [
+      "PC"
+    ],
+    "note": "Early Access",
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2849490/96df2ff0449622512e893565c48e767459680ab8/header.jpg",
+      "credit": "Nine Dots Publishing, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2849490/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2849490/"
+    }
+  },
+  {
+    "game": "Company of Heroes - Definitive Edition",
+    "released": "2027-02-11",
+    "platforms": [
+      "PC"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4691270/dfd016c3d497bd55a3f501ac38b013cb2e4c0461/header.jpg",
+      "credit": "Relic Entertainment, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4691270/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4691270/"
+    }
+  },
+  {
+    "game": "Monster Jam Mania",
+    "released": "2027-02-18",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3873070/2b25bf5c10065b7cd524503bcba2eeb7ffb33f56/header.jpg",
+      "credit": "Milestone, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3873070/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3873070/"
+    }
+  },
+  {
+    "game": "Acornia: Mirror Worlds",
+    "released": "2027-03-04",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3415640/bd8d7b25ba8133f36900936985c21336d9bfa0f5/header.jpg",
+      "credit": "Dotemu, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3415640/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3415640/"
+    }
+  },
+  {
+    "game": "Nautus",
+    "released": "2027-03-11",
+    "platforms": [
+      "PC"
+    ],
+    "note": "Early Access",
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2917940/4e7b18e1168542960caf6b4786548788729913e0/header.jpg",
+      "credit": "Arc Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2917940/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2917940/"
+    }
+  },
+  {
+    "game": "Toxic Crusaders",
+    "released": "2027-04-01",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2303850/620fc6abf701b34a21133c92b5a784bd63b452e7/header.jpg",
+      "credit": "Retroware, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2303850/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2303850/"
+    }
+  },
+  {
+    "game": "Erosion",
+    "released": "2027-04-02",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3211720/0015c8cda29ef3a45def0a8a5613b242e7097732/header.jpg",
+      "credit": "Lyrical Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3211720/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3211720/"
+    }
+  },
+  {
+    "game": "Psycho Dead",
+    "released": "2027-04-15",
+    "platforms": [
+      "PC",
+      "PlayStation 5"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3018390/4b11250ffea36ed6ca8a99bec99bd6dc3a3ec617/header.jpg",
+      "credit": "MOON CATALYST, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3018390/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3018390/"
+    }
+  },
+  {
+    "game": "Melty Blood: Twi-Lumina",
+    "released": "2027-04-22",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch 2"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4113000/475ef7b77db69201f849c024ac52b9d7cf90a983/header.jpg",
+      "credit": "Aniplex, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4113000/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4113000/"
+    }
+  },
+  {
+    "game": "Rustown",
+    "released": "2027-06-30",
+    "platforms": [
+      "PC",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4209850/ef788749d46584fffd1470802f9d3ee642106dd7/header.jpg",
+      "credit": "Plotrick, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4209850/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4209850/"
+    }
+  },
+  {
+    "game": "Clockwork Revolution",
+    "window": "2027",
+    "platforms": [
+      "PC",
+      "Xbox Series S/X"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2439280/19eb8ba017772920c7c6bf4287c0403b9675425d/header.jpg",
+      "credit": "Xbox Game Studios, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2439280/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2439280/"
+    }
+  },
+  {
+    "game": "DragonSword: Awakening",
+    "released": "2026-07-23",
+    "platforms": [
+      "PC"
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4570720/96a897e98f4472e656fbe6681191b3066cab6056/header.jpg",
+      "credit": "Hound13, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4570720/"
+    },
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4570720/"
+    }
+  },
+  {
+    "game": "Meccha Chameleon",
+    "released": "2026-06-10",
+    "platforms": [
+      "PC"
+    ],
+    "ports": [
+      {
+        "released": "2026-09-09",
+        "platforms": [
+          "Nintendo Switch 2"
+        ]
+      }
+    ],
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4704690/163e2a742e5fb8e1f5d1e3a890da98f04ab809d4/header.jpg",
+      "credit": "lemorion_1224, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4704690/"
+    },
+    "source": {
+      "name": "Instant Gaming News",
+      "url": "https://news.instant-gaming.com/en/articles/23791-meccha-chameleon-hits-22-million-in-sales-and-will-be-released-on-other-platforms-in-2027"
+    }
+  },
+  {
+    "game": "Tekken 8",
+    "released": "2024-01-26",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1778820/"
+    }
+  },
+  {
+    "game": "Mouse: P.I. For Hire",
+    "released": "2026-04-16",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X",
+      "Nintendo Switch 2"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2416450/"
+    }
+  },
+  {
+    "game": "Mount & Blade II: Bannerlord",
+    "released": "2022-10-25",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "PlayStation 4",
+      "Xbox Series S/X",
+      "Xbox One"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/261550/"
+    }
+  },
+  {
+    "game": "StarCraft II",
+    "released": "2010-07-27",
+    "platforms": [
+      "PC",
+      "macOS"
+    ],
+    "source": {
+      "name": "Blizzard",
+      "url": "https://starcraft2.blizzard.com/en-us/"
+    }
+  },
+  {
+    "game": "Hadean Tactics",
+    "released": "2023-08-24",
+    "platforms": [
+      "PC",
+      "macOS",
+      "Linux"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1260590/"
+    }
+  },
+  {
+    "game": "Halo: The Master Chief Collection",
+    "released": "2014-11-11",
+    "platforms": [
+      "Xbox One",
+      "Xbox Series S/X"
+    ],
+    "ports": [
+      {
+        "released": "2019-12-03",
+        "platforms": [
+          "PC"
+        ]
+      }
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/976730/"
+    }
+  },
+  {
+    "game": "Final Fantasy Tactics: The Ivalice Chronicles",
+    "released": "2025-09-30",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "PlayStation 4",
+      "Xbox Series S/X",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ],
+    "source": {
+      "name": "Gematsu",
+      "url": "https://www.gematsu.com/2025/06/final-fantasy-tactics-the-ivalice-chronicles-announced-for-ps5-xbox-series-switch-2-ps4-switch-and-pc"
     }
   }
 ]

@@ -52,6 +52,8 @@ export interface Card {
    * from the old automatic pipeline) are labelled and kept out of search.
    */
   checked: boolean;
+  /** The day's biggest story, chosen in review. It goes first on the homepage while it is fresh. */
+  lead?: true;
 }
 
 /** A drafted story waiting for review (data/pending.json). */

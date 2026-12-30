@@ -1,5 +1,815 @@
 [
   {
+    "id": "4be1487b397d",
+    "slug": "russia-labels-metro-studio-4a-games-undesirable-weeks-before-metro",
+    "headline": "Russia labels Metro studio 4A Games “undesirable” weeks before Metro 2039",
+    "summary": "Russia has added 4A Games, the studio behind the Metro series, to its list of “undesirable” organizations, without giving a reason. The listing doesn’t mention the games themselves, but outlets expect it to work as a ban there. The studio was founded in Kyiv and is now based in Malta. Metro 2039 is due on February 4.",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "Meduza",
+        "url": "https://meduza.io/en/news/2026/12/29/russia-declares-developer-of-metro-games-a-studio-founded-in-kyiv-undesirable",
+        "note": "Recalls that S.T.A.L.K.E.R. maker GSC Game World was given the same label in 2025."
+      },
+      {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30612/russia-labels-metro-studio-4a-games-undesirable-ahead-of-metro-2039",
+        "note": "Checked the register and the law, and says neither mentions video games. The studio and publisher hadn’t commented."
+      },
+      {
+        "name": "Game*Spark",
+        "url": "https://en.gamespark.jp/article/2026/12/30/3815.html",
+        "note": "Explains what the label means under Russian law, and how the invasion of Ukraine shaped the game’s story."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:25.232Z",
+    "hype_signal": null,
+    "game": "metro-2039",
+    "game_label": "Metro 2039",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2590240/876b7a38dd916f1a62585d87fd9900c47980f8b6/ss_876b7a38dd916f1a62585d87fd9900c47980f8b6.1920x1080.jpg",
+      "credit": "Deep Silver, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2590240/"
+    },
+    "lead": true
+  },
+  {
+    "id": "4666983a068b",
+    "slug": "gta-6-has-sold-an-estimated-654-million-copies-since-launch",
+    "headline": "GTA 6 has sold an estimated 65.4 million copies since launch",
+    "summary": "Grand Theft Auto VI has sold about 65.4 million copies on PS5 and Xbox since November 19, research firm Alinea Analytics estimates. About 2.5 million of those came between December 22 and 28, with December 26 the busiest day. These are Alinea’s own estimates. Rockstar and Take-Two haven’t published these figures.",
+    "category": "industry",
+    "platform_tags": [
+      "playstation",
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "Alinea Analytics",
+        "url": "https://alineaanalytics.substack.com/p/who-won-holiday-week-on-xbox-playstation",
+        "note": "The original estimates, which also cover Steam. Yearly sports games filled the rest of the console top five."
+      },
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/grand-theft-auto-vi-sold-65-4-million-copies-outselling-3-6x-combined/",
+        "note": "Compares GTA 6 with the week’s four next-biggest console games combined."
+      },
+      {
+        "name": "GGRecon",
+        "url": "https://www.ggrecon.com/articles/gta-6-boxing-day-sales-alinea-christmas-week/",
+        "note": "Has the daily player estimates: 17.4 million on PlayStation and 5.4 million on Xbox."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:24.232Z",
+    "hype_signal": null,
+    "game": "grand-theft-auto-6",
+    "game_label": "Grand Theft Auto VI",
+    "checked": true
+  },
+  {
+    "id": "551b95dced54",
+    "slug": "steam-names-its-top-games-of-2026-from-resident-evil-requiem-to-aion-2",
+    "headline": "Steam names its top games of 2026, from Resident Evil Requiem to Aion 2",
+    "summary": "Valve has published Steam’s Best of 2026 lists. The 12 top-earning new releases include Resident Evil Requiem, Slay the Spire 2, Phantom Blade Zero, Subnautica 2, Aion 2 and Forza Horizon 6. Games in each tier appear in random order, so Valve doesn’t name a number one. Other lists cover the most played games, Steam Deck, VR and demos.",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30640/crimson-desert-enhanced-and-aion-2-go-platinum-on-steam",
+        "note": "Has the full top tier of all eight lists."
+      },
+      {
+        "name": "Unboxholics",
+        "url": "https://unboxholics.com/en/news/gaming/141487-steam-best-of-2026-top-games-by-sales-and-players",
+        "note": "Explains the tiers: places 1 to 12 are Platinum, and 13 to 24 are Gold."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:23.232Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/53cc6faf8d70d29593495b2eaffc4c08761989ce/ss_53cc6faf8d70d29593495b2eaffc4c08761989ce.1920x1080.jpg",
+      "credit": "S-GAME, via Steam (Phantom Blade Zero shown)",
+      "credit_url": "https://store.steampowered.com/app/4115450/"
+    }
+  },
+  {
+    "id": "988174767413",
+    "slug": "warhammer-40000-dark-heresy-slips-to-february-25",
+    "headline": "Warhammer 40,000: Dark Heresy slips to February 25",
+    "summary": "Owlcat Games has delayed its role-playing game Warhammer 40,000: Dark Heresy from January 28 to February 25, 2027. The studio says it needs more time to polish the game and fix remaining issues. It is coming to PC, PS5 and Xbox Series X|S, with a Switch 2 version to be detailed later. The founders’ beta now closes on February 11.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/anticipated-warhammer-rpg-dark-heresy-retreats-from-january-release-date",
+        "note": "Thinks the later date may help, because January is already packed with releases."
+      },
+      {
+        "name": "RPG Site",
+        "url": "https://www.rpgsite.net/news/22010-warhammer-40k-dark-heresy-release-date-delayed-ps5-xbox-series-pc-steam-gog-switch-2",
+        "note": "Has the full list of platforms and the new dates for the beta and Founder’s Packs."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:22.232Z",
+    "hype_signal": 50,
+    "game": "warhammer-40000-dark-heresy",
+    "game_label": "Warhammer 40,000: Dark Heresy",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3710600/cdccddcdb50955d35623a7ffeeb6df5a443b57d6/ss_cdccddcdb50955d35623a7ffeeb6df5a443b57d6.1920x1080.jpg",
+      "credit": "Owlcat Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3710600/"
+    }
+  },
+  {
+    "id": "17c5010a12ad",
+    "slug": "paradox-tells-staff-that-using-ai-isnt-optional-report-says",
+    "headline": "Paradox tells staff that using AI isn’t optional, report says",
+    "summary": "Crusader Kings publisher Paradox told staff that using generative AI is “company direction, not a personal choice”, according to slides seen by Vertical Slice. Workers fear that refusing could hurt their pay or promotions. A spokesperson called some of the wording “unnecessarily aggressive”, but said Paradox does want its teams to use AI and have a plan for it.",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+        "note": "Notes that a new CEO is expected in January, and that it’s unknown what part company leaders played."
+      },
+      {
+        "name": "Aftermath",
+        "url": "https://aftermath.site/paradox-grand-strategy-ai/",
+        "note": "Reports how staff reacted, and an executive’s reply that one line was taken out of context."
+      },
+      {
+        "name": "Neowin",
+        "url": "https://www.neowin.net/news/paradox-reportedly-warns-staff-that-refusing-ai-has-consequences/",
+        "note": "Links it to the recent backlash over undisclosed AI in a Crusader Kings III add-on."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:21.232Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158310/2876207d25b4061a0ffd31deae7e80b6b8dc511f/ss_2876207d25b4061a0ffd31deae7e80b6b8dc511f.1920x1080.jpg",
+      "credit": "Paradox Interactive, via Steam (Crusader Kings III shown)",
+      "credit_url": "https://store.steampowered.com/app/1158310/"
+    }
+  },
+  {
+    "id": "d17e6902d538",
+    "slug": "ea-is-pulling-three-games-from-game-pass-ultimate-in-early-2027",
+    "headline": "EA is pulling three games from Game Pass Ultimate in early 2027",
+    "summary": "Three EA games will leave EA Play, and Xbox Game Pass Ultimate with it. Sea of Solitude goes on February 15 and Madden NFL 25 on March 16. College Football 25 is listed for January 14, though EA’s page also shows May 5. The 2026 editions of both football games are staying in the service.",
+    "category": "industry",
+    "platform_tags": [
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/three-ea-games-are-leaving-xbox-game-pass-ultimate-in-early-2027",
+        "note": "Points out that a Director’s Cut of Sea of Solitude is due on Xbox in spring."
+      },
+      {
+        "name": "Nacionale",
+        "url": "https://www.nacionale.com/en/articles/which-games-leaving-xbox-game-pass-december-31-2026-final-fantasy-mana-arkheron",
+        "note": "Suggests planning around the January date, and lists the eight games leaving on December 31."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:20.232Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1225590/ss_0ee6b41849de0debd5a6d4187fb95b82bdd8da11.1920x1080.jpg",
+      "credit": "Electronic Arts, via Steam (Sea of Solitude shown)",
+      "credit_url": "https://store.steampowered.com/app/1225590/"
+    }
+  },
+  {
+    "id": "250904f9680f",
+    "slug": "huge-game-of-thrones-mod-for-bannerlord-disappears-from-mod-sites",
+    "headline": "Huge Game of Thrones mod for Bannerlord disappears from mod sites",
+    "summary": "Realm of Thrones, a mod that turns Mount & Blade II: Bannerlord into Westeros, has been removed from Nexus Mods and ModDB. Neither site has said why. A team member and a moderator of its subreddit both point to a copyright claim by Warner Bros., but nobody has shown the letter. The creator has promised to keep going.",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down",
+        "note": "First reported that the mod had been taken down."
+      },
+      {
+        "name": "GamersExtra",
+        "url": "https://gamersextra.com/news/realm-of-thrones-mod-disappears-from-download-sites-amid-copyright-and-community-dispute/",
+        "note": "Separates what is confirmed from what is only claimed, including a dispute inside the community."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:19.232Z",
+    "hype_signal": null,
+    "game": "mount-blade-2-bannerlord",
+    "game_label": "Mount & Blade II: Bannerlord",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/261550/ss_9682cf43bf605e9c655c1dbb4b23d1aac73165dc.1920x1080.jpg",
+      "credit": "TaleWorlds Entertainment, via Steam (game without the mod shown)",
+      "credit_url": "https://store.steampowered.com/app/261550/"
+    }
+  },
+  {
+    "id": "9e1e000104bd",
+    "slug": "games-industry-could-lose-20000-jobs-in-2027-tracker-warns",
+    "headline": "Games industry could lose 20,000 jobs in 2027, tracker warns",
+    "summary": "The games industry cut 13,924 jobs in 2026, up 51% on 2025, according to layoff tracker Amir Satvat. An early forecast from Satvat puts 2027 at about 20,000, which would be the worst year since the count began in 2022. The tracker also counted 67 studio closures this year. Satvat hopes the forecast proves too high.",
+    "category": "industry",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "GamesBeat",
+        "url": "https://gamesbeat.com/gaming-layoffs-could-hit-20000-in-2027-amir-satvat/",
+        "note": "Breaks the cuts down by region: 58% of layoff rounds were in North America and 34% in Europe."
+      },
+      {
+        "name": "FluxGamer",
+        "url": "https://fluxgamer.com/games-industry-layoffs-2027-20000-forecast-amir-satvat/",
+        "note": "Compares each year since 2022, and notes that five big rounds made up 29% of the 2026 cuts."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:18.232Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Game_Developers_Conference_2013_-_Independent_Games_Festival_Expo.jpg/1280px-Game_Developers_Conference_2013_-_Independent_Games_Festival_Expo.jpg",
+      "credit": "Official GDC, CC BY 2.0, via Wikimedia Commons (Game Developers Conference 2013)",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Game_Developers_Conference_2013_-_Independent_Games_Festival_Expo.jpg"
+    }
+  },
+  {
+    "id": "800916ba0503",
+    "slug": "halo-players-warn-of-a-possible-security-hole-in-master-chief",
+    "headline": "Halo players warn of a possible security hole in Master Chief Collection on PC",
+    "summary": "A Halo: The Master Chief Collection player says an opponent ran commands on their PC during an online match, and is telling others to avoid multiplayer. There is no public proof, and some players doubt the game was the cause. Halo Studios hadn’t commented when these reports were published. Nothing suggests console players are at risk.",
+    "category": "leaks",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "DualShockers",
+        "url": "https://www.dualshockers.com/halo-the-master-chief-collection-players-warn-of-possible-pc-hijacking-exploit/",
+        "note": "Recalls similar security scares in Portal 2 and Call of Duty: WWII."
+      },
+      {
+        "name": "Windows Central",
+        "url": "https://www.windowscentral.com/gaming/halo/halo-mcc-players-are-being-warned-against-playing-multiplayer-on-pc-over-an-alleged-security-vulnerability",
+        "note": "Adds that a fan project says the game has had holes like this, though that doesn’t confirm the player’s report."
+      },
+      {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30611/do-not-play-mcc-multiplayer-now-halo-pc-player-warns-of-alleged-security-issue",
+        "note": "Traces the posts, and quotes Reddit moderators who call the report unverified."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:17.232Z",
+    "hype_signal": 30,
+    "game": "halo-the-master-chief-collection",
+    "game_label": "Halo: The Master Chief Collection",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/976730/ss_85da13aef2acd210f95f4b43540967f24d7bed6a.1920x1080.jpg",
+      "credit": "Xbox Game Studios, via Steam",
+      "credit_url": "https://store.steampowered.com/app/976730/"
+    }
+  },
+  {
+    "id": "089678661087",
+    "slug": "rumor-tekken-8-updates-may-wind-down-after-yujiro-hanma-arrives",
+    "headline": "Rumor: Tekken 8 updates may wind down after Yujiro Hanma arrives",
+    "summary": "Active work on Tekken 8 could be nearly over once guest fighter Yujiro Hanma is out in early 2027, claims fighting game YouTuber Rooflemonger, citing industry sources. The team would then move to another project. Bandai Namco hasn’t confirmed it. Producer Naoya Yasuda recently said only that Tekken is at a “major turning point” under a new system.",
+    "category": "leaks",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "Twisted Voxel",
+        "url": "https://twistedvoxel.com/tekken-8-development-ending-rumor/",
+        "note": "Has the YouTuber’s claim and Yasuda’s comments to Famitsu side by side."
+      },
+      {
+        "name": "KitGuru",
+        "url": "https://www.kitguru.net/gaming/mustafa-mahmoud/insider-claims-bandai-namco-is-wrapping-up-post-launch-support-for-tekken-8/",
+        "note": "Notes that finished content could still come out, and compares sales with Tekken 7."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:16.232Z",
+    "hype_signal": null,
+    "game": "tekken-8",
+    "game_label": "Tekken 8",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1778820/ss_7c55021d3ba8e4f14c6d9dbea9f19d9b7665d5f0.1920x1080.jpg",
+      "credit": "Bandai Namco, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1778820/"
+    }
+  },
+  {
+    "id": "9ec54a14a08e",
+    "slug": "guild-wars-new-expansion-afterlife-moves-back-a-week-to-january-20",
+    "headline": "Guild Wars’ new expansion, Afterlife, moves back a week to January 20",
+    "summary": "ArenaNet has moved Guild Wars Afterlife from January 13 to January 20, 2027. A ratings agency wants to rate Guild Wars Reforged again before it will look at the expansion, and the holidays make that slow. Everyone who preorders gets an extra character slot. This is an expansion for the original Guild Wars, not Guild Wars 2.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "CPG",
+        "url": "https://consolepcgaming.com/guild-wars-afterlife-january-20-preorder-free-character-slot/",
+        "note": "Has the director’s explanation of the ratings problem."
+      },
+      {
+        "name": "Instant Gaming News",
+        "url": "https://news.instant-gaming.com/en/articles/23787-guild-wars-afterlife-has-been-delayed-to-january-20-2027",
+        "note": "Confirms the free slot also covers people who had already preordered."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:15.232Z",
+    "hype_signal": null,
+    "game": "guild-wars-afterlife",
+    "game_label": "Guild Wars Afterlife",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5149500/5a73c9cc8f7ec4f67d28cc8b78f3988d66df8fac/ss_5a73c9cc8f7ec4f67d28cc8b78f3988d66df8fac.1920x1080.jpg",
+      "credit": "ArenaNet, via Steam",
+      "credit_url": "https://store.steampowered.com/app/5149500/"
+    }
+  },
+  {
+    "id": "18deca3eb9e0",
+    "slug": "dragonsword-awakening-heads-to-ps5-and-switch-2-after-500000-pc-sales",
+    "headline": "DragonSword: Awakening heads to PS5 and Switch 2 after 500,000 PC sales",
+    "summary": "Open-world action RPG DragonSword: Awakening has sold more than 500,000 copies on PC, and developer Hound13 says PlayStation 5 and Nintendo Switch 2 versions are on the way. Neither has a date yet. The studio is also working on Japanese voices and a new translation. The game reached Steam in July.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/dragonsword-awakening-sales-top-500000",
+        "note": "Has the message from CEO Park Jungsic, who thanks players for their support in difficult times."
+      },
+      {
+        "name": "RPG Site",
+        "url": "https://www.rpgsite.net/news/22011-dragonsword-awakening-sales-numbers-500k-pc-ps5-switch-2-ports",
+        "note": "Recalls that the game was first planned as free-to-play before becoming a one-time purchase."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:14.232Z",
+    "hype_signal": null,
+    "game": "dragonsword-awakening",
+    "game_label": "DragonSword: Awakening",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4570720/3465ef4d24f71d133cd345f7e6dcf3df89ff051a/ss_3465ef4d24f71d133cd345f7e6dcf3df89ff051a.1920x1080.jpg",
+      "credit": "Hound13, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4570720/"
+    }
+  },
+  {
+    "id": "67f80fbeb24b",
+    "slug": "final-fantasy-tactics-remaster-will-show-its-new-content-in-2027",
+    "headline": "Final Fantasy Tactics remaster will show its new content in 2027",
+    "summary": "The team behind Final Fantasy Tactics: The Ivalice Chronicles will reveal the content it has been preparing in 2027, director Kazutoyo Maehiro told Japan’s 4Gamer. Maehiro didn’t say what it is. Fans are hoping for extras from the 2007 PSP version, such as the Dark Knight job and Balthier, which the remaster left out.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Game Informer",
+        "url": "https://gameinformer.com/news/2026/12/29/final-fantasy-tactics-the-ivalice-chronicles-director-says-new-content-is-coming-in",
+        "note": "Has the full quote, and weighs up what the new content could be."
+      },
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
+        "note": "Looks back at this year’s updates, including New Game+ in June."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:13.232Z",
+    "hype_signal": 40,
+    "game": "final-fantasy-tactics-the-ivalice-chronicles",
+    "game_label": "Final Fantasy Tactics: The Ivalice Chronicles",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1004640/4b2d7d8241eadc57b122c0f019fa467f280e5dd7/ss_4b2d7d8241eadc57b122c0f019fa467f280e5dd7.1920x1080.jpg",
+      "credit": "Square Enix, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1004640/"
+    }
+  },
+  {
+    "id": "db0279324540",
+    "slug": "heroes-of-might-and-magic-iii-remake-holds-a-pvp-test-on-january-23",
+    "headline": "Heroes of Might and Magic III Remake holds a PvP test on January 23",
+    "summary": "Ubisoft will run a multiplayer-only test of Heroes of Might and Magic III Remake on Steam on January 23 and 24. Players can apply on its Steam page, but a spot isn’t guaranteed. Three maps and six factions are included, with no campaign. The full game is due in 2027 on PC, PS5 and Xbox Series X|S.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "VGTimes",
+        "url": "https://vgtimes.com/gaming-news/179008-heroes-of-might-and-magic-iii-remake-sets-january-pvp-test-dates.html",
+        "note": "Names the maps and factions, and sums up what the finished remake will add."
+      },
+      {
+        "name": "Turn Based Lovers",
+        "url": "https://turnbasedlovers.com/news/heroes-of-might-and-magic-iii-remake-opens-pvp-playtest-sign-ups-on-steam/",
+        "note": "Lists the PC specs, and points out that invited players need Ubisoft Connect."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:12.232Z",
+    "hype_signal": null,
+    "game": "heroes-of-might-and-magic-3-remake",
+    "game_label": "Heroes of Might and Magic III Remake",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3809850/3a2fecd9af3d0fd4a00d19e0132a68c04ab23401/ss_3a2fecd9af3d0fd4a00d19e0132a68c04ab23401.1920x1080.jpg",
+      "credit": "Ubisoft, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3809850/"
+    }
+  },
+  {
+    "id": "5461989adb62",
+    "slug": "border-inspection-sequel-contraband-police-crimson-fall-is-now-a-full",
+    "headline": "Border inspection sequel Contraband Police: Crimson Fall is now a full game",
+    "summary": "Crimson Fall started as an add-on for Contraband Police. It will now be a separate game that doesn’t need the original, planned for the second quarter of 2027 on PC. Set in 1983, it casts players as a war veteran running a border post. Two people can play its Endless Mode together.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "CPG",
+        "url": "https://consolepcgaming.com/contraband-police-crimson-fall-standalone-co-op-endless-mode/",
+        "note": "Says the first game also gets a major update on January 14."
+      },
+      {
+        "name": "Steam store page",
+        "url": "https://store.steampowered.com/app/3439880/",
+        "note": "Lists the new release window, the second quarter of 2027."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:11.232Z",
+    "hype_signal": null,
+    "game": "contraband-police-crimson-fall",
+    "game_label": "Contraband Police: Crimson Fall",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3439880/ss_f94ded9701bdd7fa94dd902ebdafdb9e77b5075c.1920x1080.jpg",
+      "credit": "PlayWay, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3439880/"
+    }
+  },
+  {
+    "id": "4bdaebb9fcf2",
+    "slug": "meccha-chameleon-passes-22-million-sales-as-its-maker-plans-a-new-game",
+    "headline": "Meccha Chameleon passes 22 million sales as its maker plans a new game",
+    "summary": "Hide-and-seek hit Meccha Chameleon has sold more than 22 million copies since June, its developer says. It is coming to more platforms in 2027, though none has been named. The developer is also making a new competitive game, with no details yet. Players paint their characters to blend into the room. It is out on PC and Switch 2.",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Game*Spark",
+        "url": "https://en.gamespark.jp/article/2026/12/30/3826.html",
+        "note": "Follows how the developer’s plans for other platforms have changed since September."
+      },
+      {
+        "name": "Instant Gaming News",
+        "url": "https://news.instant-gaming.com/en/articles/23791-meccha-chameleon-hits-22-million-in-sales-and-will-be-released-on-other-platforms-in-2027",
+        "note": "Recalls October’s update, which added maps, body types and a team mode."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:10.232Z",
+    "hype_signal": null,
+    "game": "meccha-chameleon",
+    "game_label": "Meccha Chameleon",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4704690/0383a711ed93bf8edd848df4b63b331fc44f3ad5/ss_0383a711ed93bf8edd848df4b63b331fc44f3ad5.1920x1080.jpg",
+      "credit": "lemorion_1224, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4704690/"
+    }
+  },
+  {
+    "id": "5cbbb58745fb",
+    "slug": "starcraft-ii-map-publishing-is-off-after-suspicious-files-reached",
+    "headline": "StarCraft II map publishing is off after suspicious files reached players’ PCs",
+    "summary": "Blizzard has switched off map publishing in StarCraft II’s Arcade while it looks into problems with some player-made maps. Suspicious files were stored on a small number of players’ computers, but Blizzard says it has found no evidence that they ran. It has banned the accounts and deleted the maps. There is no date for publishing to return.",
+    "category": "patches",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Blizzard",
+        "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+        "note": "The official notice, posted in the US on December 23."
+      },
+      {
+        "name": "Game*Spark",
+        "url": "https://en.gamespark.jp/article/2026/12/30/3818.html",
+        "note": "Explains that players’ security software raised alarms when they opened the Arcade screen."
+      },
+      {
+        "name": "GamerFuzion",
+        "url": "https://www.gamerfuzion.com/starcraft-2-arcade-malware-map-publishing-disabled-blizzard-statement-what-to-check/",
+        "note": "Separates what Blizzard has confirmed from what players reported."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:09.232Z",
+    "hype_signal": null,
+    "game": "starcraft-2",
+    "game_label": "StarCraft II",
+    "checked": true,
+    "image": {
+      "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt9c12f249ac15c7ec/bltbe2068a317e02d9f/6966bac0fb2fd910dbda4a26/og_image.webp",
+      "credit": "Blizzard Entertainment",
+      "credit_url": "https://starcraft2.blizzard.com/en-us/"
+    }
+  },
+  {
+    "id": "08a1211e836b",
+    "slug": "arknights-endfield-turns-one-with-a-big-free-update-on-january-7",
+    "headline": "Arknights: Endfield turns one with a big free update on January 7",
+    "summary": "Version 2.0 of Arknights: Endfield, called The Pallid’s End, arrives on January 7 as a free update. It opens a new region, Gypsosia, with four maps, and adds two playable characters, Warfarin and Namtch. A new roguelike mode lets players use characters they haven’t unlocked. An anniversary concert streams on YouTube on January 10.",
+    "category": "patches",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "RPG Site",
+        "url": "https://www.rpgsite.net/news/22009-arknights-endfield-version-2-0-release-date-new-gameplay-trailer-operators",
+        "note": "Covers the anniversary events, and says building factories takes less work in the new region."
+      },
+      {
+        "name": "Gamereactor",
+        "url": "https://www.gamereactor.eu/arknights-endfield-2-0-pallids-end-january-7/",
+        "note": "Describes how the two new characters fight, and the Rhodes Island ship as a moving base."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:08.232Z",
+    "hype_signal": 60,
+    "game": "arknights-endfield",
+    "game_label": "Arknights: Endfield",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4732690/e6fd3ed94afdcad339b14af8cbcc4a6e8c9c4bad/ss_e6fd3ed94afdcad339b14af8cbcc4a6e8c9c4bad.1920x1080.jpg",
+      "credit": "GRYPHLINE, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4732690/"
+    }
+  },
+  {
+    "id": "44f861cda3cb",
+    "slug": "spirit-aurora-and-the-mongolz-skip-counter-strikes-pgl-odz",
+    "headline": "Spirit, Aurora and The MongolZ skip Counter-Strike’s PGL Łódź",
+    "summary": "Three top-10 Counter-Strike 2 teams, Spirit, Aurora and The MongolZ, turned down invites to PGL Łódź 2027. Liquid and BIG are among the 14 teams that got in, along with FURIA and NAVI, finalists at the Singapore Major. The $1 million event in Poland runs from March 18 to 28. Its last days overlap with BLAST Open Singapore.",
+    "category": "esports",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Esports Insider",
+        "url": "https://esportsinsider.com/2026/12/spirit-aurora-and-the-mongolz-decline-pgl-lodz-2027-invites-as-big-takes-the-last-direct-place",
+        "note": "Explains how BIG, ranked about 20th, took the last direct place."
+      },
+      {
+        "name": "GINX",
+        "url": "https://www.ginx.tv/en/pgl-lodz-2027-14-teams-invited-team-liquid",
+        "note": "Lists all 14 teams, and notes that PGL hasn’t said who declined."
+      },
+      {
+        "name": "Esports.net",
+        "url": "https://www.esports.net/news/gaming/spirit-aurora-and-the-mongolz-decline-pgl-lodz-as-furia-and-navi-lead-14-invited-teams/",
+        "note": "Has the schedule, the qualifiers and PGL’s penalties for teams that pull out."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:07.232Z",
+    "hype_signal": null,
+    "game": "counter-strike-2",
+    "game_label": "Counter-Strike 2",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/ss_13bb35638c0267759276f511ee97064773b37a51.1920x1080.jpg",
+      "credit": "Valve, via Steam",
+      "credit_url": "https://store.steampowered.com/app/730/"
+    }
+  },
+  {
+    "id": "9f6b12ce048b",
+    "slug": "dota-2s-xtreme-gaming-win-in-shanghai-to-reach-dreamleague-season-31",
+    "headline": "Dota 2’s Xtreme Gaming win in Shanghai to reach DreamLeague Season 31",
+    "summary": "Xtreme Gaming beat Team Tidebound twice in two days to win ESL Challenger China Season 4, a Dota 2 event in Shanghai with a $150,000 prize pool. The final ended 3-1. The win earns them a place at DreamLeague Season 31, after they missed out on a direct invite. Tidebound’s coach, xiao8, used to coach Xtreme.",
+    "category": "esports",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Esports Insider",
+        "url": "https://esportsinsider.com/2026/12/xtreme-gaming-beat-tidebound-twice-in-two-days-to-take-esl-challenger-china-title",
+        "note": "Has the winning lineup and the route to DreamLeague for everyone else."
+      },
+      {
+        "name": "Cybersport.ru",
+        "url": "https://www.cybersport.ru/tags/dota-2/xtreme-gaming-stala-chempionom-esl-challenger-china-season-4-i-otobralas-na",
+        "note": "In Russian. Gives the final score and how the prize money was split."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:06.232Z",
+    "hype_signal": null,
+    "game": "dota-2",
+    "game_label": "Dota 2",
+    "checked": true,
+    "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/The_International_Dota_2_video_game_tournament.jpg/1280px-The_International_Dota_2_video_game_tournament.jpg",
+      "credit": "YJ, CC BY-SA 2.0, via Wikimedia Commons (an earlier Dota 2 event shown)",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:The_International_Dota_2_video_game_tournament.jpg"
+    }
+  },
+  {
+    "id": "e31aa7925570",
+    "slug": "valves-steam-frame-is-pc-gamers-best-vr-headset-of-2026",
+    "headline": "Valve’s Steam Frame is PC Gamer’s best VR headset of 2026",
+    "summary": "PC Gamer has named Valve’s Steam Frame the best VR headset of 2026. It praises the wireless design, though it also calls the headset “a jack of all trades and a master of none”, with a picture that doesn’t break records. Other reviewers liked its light weight and controllers, but found the battery life weak.",
+    "category": "reviews",
+    "platform_tags": [
+      "pc",
+      "vr"
+    ],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
+        "note": "Explains the pick, and names other headsets for tighter budgets or sharper pictures."
+      },
+      {
+        "name": "GamesRadar+",
+        "url": "https://www.gamesradar.com/hardware/vr/steam-frame-review/",
+        "note": "Its October review calls it “a Steam Deck you wear on your face”."
+      },
+      {
+        "name": "Tom’s Hardware",
+        "url": "https://www.tomshardware.com/virtual-reality/valve-steam-frame-review",
+        "note": "Liked the reliable wireless link, but saw some games slow down when run on the headset itself."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:05.232Z",
+    "hype_signal": 10,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Steam_Frame_with_controllers.jpg/1280px-Steam_Frame_with_controllers.jpg",
+      "credit": "Davepape, CC BY 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Steam_Frame_with_controllers.jpg"
+    }
+  },
+  {
+    "id": "fd87c948088b",
+    "slug": "mouse-pi-for-hire-is-players-indie-of-the-year-at-indiedb",
+    "headline": "Mouse: P.I. For Hire is players’ Indie of the Year at IndieDB",
+    "summary": "Cartoon shooter Mouse: P.I. For Hire has won the players’ vote in IndieDB’s 2026 Indie of the Year awards. Fan-made space combat game Fate of the Galaxy came second and Mewgenics third. Meccha Chameleon and Slay the Spire 2 also made the top 10. IndieDB counted 10,914 votes.",
+    "category": "reviews",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Games Press",
+        "url": "https://www.gamespress.com/As-2026-reaches-its-end-we-have-tallied-10914-votes-and-can-announce-t",
+        "note": "The awards announcement, with the full top 10."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:04.232Z",
+    "hype_signal": null,
+    "game": "mouse-pi-for-hire",
+    "game_label": "Mouse: P.I. For Hire",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2416450/1421d042bc447e6cc39ce8d794006dd4e6e9d19a/ss_1421d042bc447e6cc39ce8d794006dd4e6e9d19a.1920x1080.jpg",
+      "credit": "PlaySide, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2416450/"
+    }
+  },
+  {
+    "id": "6df3cce8a355",
+    "slug": "xboxs-red-and-gold-lunar-new-year-controller-is-out-january-26",
+    "headline": "Xbox’s red and gold Lunar New Year controller is out January 26",
+    "summary": "Microsoft has revealed a Lunar New Year edition of the Xbox Wireless Controller, in red with gold flecks and a metallic gold D-pad. It goes on sale worldwide on January 26. It is the fourth and last controller in the Breaker series, after Heart Breaker, Ice Breaker and Storm Breaker.",
+    "category": "releases",
+    "platform_tags": [
+      "xbox",
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+        "note": "The official announcement, with more pictures and a video."
+      },
+      {
+        "name": "Windows Central",
+        "url": "https://www.windowscentral.com/gaming/xbox/xbox-just-announced-a-new-controller-but-for-now-my-wallet-is-safe",
+        "note": "Points out that this isn’t the next Elite controller some fans are waiting for."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:03.232Z",
+    "hype_signal": 0,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Lunar_16x9-d87feaa6eb875be91ece-1600x900.jpg",
+      "credit": "Microsoft, via Xbox Wire",
+      "credit_url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/"
+    }
+  },
+  {
+    "id": "dededab58af1",
+    "slug": "deckbuilder-hadean-tactics-opens-sign-ups-for-iphone-and-android",
+    "headline": "Deckbuilder Hadean Tactics opens sign-ups for iPhone and Android",
+    "summary": "Hadean Tactics, a roguelike that mixes deckbuilding with battles that play out by themselves, is coming to iOS and Android. Players can pre-register now, but there is no release date yet. The mobile version includes the whole base game and works offline. The game came out on PC in August 2023.",
+    "category": "upcoming",
+    "platform_tags": [
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "Pocket Gamer",
+        "url": "https://www.pocketgamer.com/hadean-tactics/pre-registration-ios-android/",
+        "note": "Describes the three heroes, the weekly modes and the optional Moonhunter add-on."
+      }
+    ],
+    "published_at": "2026-12-30T10:52:02.232Z",
+    "hype_signal": null,
+    "game": "hadean-tactics",
+    "game_label": "Hadean Tactics",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1260590/ec561eb0dbdf876a84325de2649acc83cdd74f42/ss_ec561eb0dbdf876a84325de2649acc83cdd74f42.1920x1080.jpg",
+      "credit": "Emberfish Games, via Steam (PC version shown)",
+      "credit_url": "https://store.steampowered.com/app/1260590/"
+    }
+  },
+  {
     "id": "80aed76ddf37",
     "slug": "actor-sues-rockstar-over-likeness-to-gta-6s-boobie-ike",
     "headline": "Actor sues Rockstar over likeness to GTA 6’s Boobie Ike",
@@ -715,13 +1525,19 @@
         "name": "Dexerto",
         "url": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/",
         "note": "Recalls that Rockstar called the effect an artistic choice, but said a bug made it too strong at times."
+      },
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/rockstar-adds-highly-requested-vignette-removal-to-gta-6-but-theres-a-snag",
+        "note": "Quotes the option’s description, and says removing the dark edges is among fans’ most wanted changes."
       }
     ],
     "published_at": "2026-12-28T10:47:22.680Z",
     "hype_signal": 70,
     "game": "grand-theft-auto-6",
     "game_label": "Grand Theft Auto VI",
-    "checked": true
+    "checked": true,
+    "updated_at": "2026-12-30T10:52:25.232Z"
   },
   {
     "id": "23cc5c7fd0f2",

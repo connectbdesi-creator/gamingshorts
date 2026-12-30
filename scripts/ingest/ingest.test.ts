@@ -7,6 +7,7 @@ import { slugify } from "./slugify";
 import { isOut, mergeCorrections } from "@/lib/game-info";
 import { gameLabel, gameSlug } from "@/lib/game-names";
 import { isStoryIndexable } from "@/lib/indexing";
+import { rankByImportance } from "@/lib/scoring";
 import type { Card } from "@/types/card";
 import type { GameInfo } from "@/types/game-info";
 
@@ -100,4 +101,13 @@ test("only stories covered by two outlets are offered to search engines", () => 
   assert.equal(isStoryIndexable(story(["Kotaku", "Gematsu"])), true);
   assert.equal(isStoryIndexable(story(["Kotaku", "Kotaku"])), false);
   assert.equal(isStoryIndexable(story(["Kotaku", "Gematsu"], false)), false);
+});
+
+test("the day's lead story goes first until the next day's stories arrive", () => {
+  const now = Date.parse("2026-12-30T12:00:00Z");
+  const story = (id: string, name: string, hoursAgo: number, lead?: true) =>
+    ({ id, lead, sources: [{ name, url: "https://example.com" }], published_at: new Date(now - hoursAgo * 3_600_000).toISOString() }) as Card;
+  const first = (cards: Card[]) => rankByImportance(cards, now)[0].id;
+  assert.equal(first([story("small", "IGN", 1), story("lead", "Meduza", 1, true)]), "lead");
+  assert.equal(first([story("today", "Meduza", 0), story("yesterday", "IGN", 24, true)]), "today");
 });

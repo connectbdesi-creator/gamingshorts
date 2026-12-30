@@ -8,6 +8,7 @@
 // sources, image. A story needs an image ({ url, credit, credit_url }) unless RAWG has
 // a picture of its game: see "Pictures" in README.md. A story of our own, such as one from a member's tip, has no id:
 // { "action": "add", "headline", "summary", "category", "sources": [{ "name", "url" }], ... }
+// "lead": true marks the day's biggest story, which goes first on the homepage while it is fresh. One a day.
 // Each source can carry a "note": what that report adds, in our own words. A story from one outlet is published but
 // kept out of search until a second outlet covers it (src/lib/indexing.ts).
 // { "action": "update", "id", ...edits } corrects a published story or adds outlets to it. Its address stays the same.
@@ -31,6 +32,7 @@ interface Decision {
   game_label?: string | null;
   sources?: CardSource[];
   image?: CardImage;
+  lead?: true;
 }
 
 const cards = readJson<Card[]>(CARDS_PATH, []);
@@ -60,6 +62,7 @@ function applyEdits(card: Card, d: Decision): Card {
     sources: d.sources ?? card.sources,
     image: d.image ?? card.image,
     checked: true,
+    ...(d.lead ? { lead: true as const } : {}),
   };
   if (!edited.headline || !edited.summary) throw new Error(`${d.id}: headline and summary are required`);
   if (countWords(edited.summary) > MAX_SUMMARY_WORDS) {
@@ -101,6 +104,7 @@ function blankCard(d: Decision): Card {
 }
 
 function apply(decisions: Decision[]) {
+  if (decisions.filter((d) => d.lead).length > 1) throw new Error("only one story can lead");
   const now = Date.now();
   const published = new Map(cards.map((c) => [c.id, c]));
   const waiting = new Map(pending.map((s) => [s.card.id, s]));

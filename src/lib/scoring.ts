@@ -65,10 +65,14 @@ function recencyScore(card: Card, now: number): number {
 
 const WEIGHTS = { sourceQuality: 0.3, recency: 0.7 };
 
+// Beats the largest possible gap in source quality (0.3 x 0.3), and fades with age so the next day's stories pass it.
+const LEAD_BONUS = 0.1;
+
 function importance(card: Card, now: number): number {
+  const recency = recencyScore(card, now);
   return (
     sourceQualityScore(card) * WEIGHTS.sourceQuality +
-    recencyScore(card, now) * WEIGHTS.recency
+    recency * (WEIGHTS.recency + (card.lead ? LEAD_BONUS : 0))
   );
 }
 
