@@ -21078,7 +21078,7 @@
       "https://media.rawg.io/media/screenshots/dff/dff43018ce522a7a220104b2a6d27449.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-24T20:54:41.193Z"
+    "fetched_at": "2026-12-31T21:27:59.087Z"
   },
   {
     "slug": "fell-sell",
@@ -22964,7 +22964,7 @@
       "https://media.rawg.io/media/screenshots/533/5331ca8918d25591f6bed35d90933943.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-24T15:20:28.163Z"
+    "fetched_at": "2026-12-31T21:27:58.412Z"
   },
   {
     "slug": "divinity",
@@ -25251,5 +25251,159 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-31T14:52:51.634Z"
+  },
+  {
+    "slug": "for-the-ghosts",
+    "name": "For the GHOSTs",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/63f/63f4e9ddf203b3222a6c970ae4428665.jpg",
+    "released": "2024-01-07",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Adventure"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/a30/a30b935be3c4f2a65900f0658e3b1c01.jpg",
+      "https://media.rawg.io/media/screenshots/4ad/4ad91f0e3d7390b1d2abb2f867551a5f.jpg",
+      "https://media.rawg.io/media/screenshots/982/9820f74afdc8c44856173c6af22741ff.jpg",
+      "https://media.rawg.io/media/screenshots/a47/a474d0bd01542275d819c6c9443d579a.jpg",
+      "https://media.rawg.io/media/screenshots/b39/b39e48c5939a95e54c2faf76a35a5319.jpg",
+      "https://media.rawg.io/media/screenshots/ef6/ef6aeaa395f77a30bb92b02ed9fa916e.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-31T21:27:48.963Z"
+  },
+  {
+    "slug": "mercenaries",
+    "name": "Mercenaries",
+    "description": null,
+    "background_image": null,
+    "released": "2018-04-26",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Action"
+    ],
+    "platforms": [
+      "Xbox 360"
+    ],
+    "screenshots": [],
+    "stores": [],
+    "fetched_at": "2026-12-31T21:27:51.578Z"
+  },
+  {
+    "slug": "mother-3",
+    "name": "Mother 3",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/ab7/ab7f986a92bb56a7574ad8ad3d607227.jpg",
+    "released": "2006-04-20",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "RPG"
+    ],
+    "platforms": [
+      "Game Boy Advance"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/ae2/ae29a1668c4840a5aac6468c30350901.jpg",
+      "https://media.rawg.io/media/screenshots/1ca/1cada4941d34957fdff1ad149b93392e.jpg",
+      "https://media.rawg.io/media/screenshots/4f8/4f8142e47df2032d4b900337bd8ad54a.jpg",
+      "https://media.rawg.io/media/screenshots/411/41169e0773b78f361fa561478504c1b8.jpg",
+      "https://media.rawg.io/media/screenshots/7c4/7c450b142a1aa531a75c5d346b80a6d9.jpg",
+      "https://media.rawg.io/media/screenshots/6db/6db93c097e7d9d3cca0d55ac88d755d6.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-31T21:27:52.232Z"
+  },
+  {
+    "slug": "bitcraft-online",
+    "name": "BitCraft Online",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/ea7/ea7ceb6bb2fe310ccd8c94ec5dc5dc06.jpg",
+    "released": "2025-06-21",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Indie",
+      "Massively Multiplayer",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "macOS"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/69b/69b3ebf2a95f7bb267d4722058cca6c6.jpg",
+      "https://media.rawg.io/media/screenshots/c29/c29d8daf8cddcf999d491dcb58f40fb4.jpg",
+      "https://media.rawg.io/media/screenshots/951/9512b2241c213d1b6ddec1963bf995f9.jpg",
+      "https://media.rawg.io/media/screenshots/6f4/6f4aefc55c145d25a630502942394f48.jpg",
+      "https://media.rawg.io/media/screenshots/bb1/bb137c1bdcd05a8cd35f4da3664cc0ca.jpg",
+      "https://media.rawg.io/media/screenshots/c01/c01134538cdb499a804d20c71f61a24b.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-31T21:27:52.962Z"
+  },
+  {
+    "slug": "diablo-2",
+    "name": "Diablo II",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/8f7/8f79c37b124822e59af54023ae6bb384.jpg",
+    "released": "2000-06-29",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "macOS"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/673/673c02e24632bec64600280f37ea8b2e.jpg",
+      "https://media.rawg.io/media/screenshots/c1d/c1d072758cdabf9533e4b1a5c3f750ad.jpg",
+      "https://media.rawg.io/media/screenshots/2ac/2acc3992c4a2f08db25ece5b13bff71b.jpg",
+      "https://media.rawg.io/media/screenshots/bf8/bf8241b6cef49b4aaab370a42eac5f88.jpg",
+      "https://media.rawg.io/media/screenshots/bde/bde7c6888b34272c61c9038d7d089fae.jpg",
+      "https://media.rawg.io/media/screenshots/3ac/3acd644f2196dc6a4af4accb6bd7b238.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-31T21:27:54.538Z"
+  },
+  {
+    "slug": "sonic-mania",
+    "name": "Sonic Mania",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/bbf/bbf8d74ab64440ad76294cff2f4d9cfa.jpg",
+    "released": "2017-08-15",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Casual",
+      "Platformer",
+      "Adventure",
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "PlayStation 4",
+      "Nintendo Switch"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/40d/40dd1127a5ea6ed3a685043df6cd08a0.jpg",
+      "https://media.rawg.io/media/screenshots/24b/24b4503ee2ebde09fb5026e11956b304.jpg",
+      "https://media.rawg.io/media/screenshots/230/230e659226fc8f81804cea52aae5f770.jpg",
+      "https://media.rawg.io/media/screenshots/674/674cdb2d6c345e156e13777dd6335ca6.jpg",
+      "https://media.rawg.io/media/screenshots/dc2/dc25e6d40bb913d97b454e380ac0a798.jpg",
+      "https://media.rawg.io/media/screenshots/9c6/9c6f737d0217f3ba8181db0ed6bc5f0a.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2026-12-31T21:27:55.096Z"
   }
 ]
