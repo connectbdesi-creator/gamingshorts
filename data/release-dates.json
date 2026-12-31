@@ -2888,5 +2888,108 @@
       "name": "Gematsu",
       "url": "https://www.gematsu.com/2025/06/final-fantasy-tactics-the-ivalice-chronicles-announced-for-ps5-xbox-series-switch-2-ps4-switch-and-pc"
     }
+  },
+  {
+    "game": "Terminull Brigade",
+    "released": "2025-07-29",
+    "platforms": [
+      "PC"
+    ],
+    "ports": [
+      {
+        "released": "2025-12-07",
+        "platforms": [
+          "PlayStation 5",
+          "Xbox Series S/X"
+        ]
+      }
+    ],
+    "source": {
+      "name": "Inven Global",
+      "url": "https://www.invenglobal.com/articles/30674/not-even-an-evangelion-crossover-could-save-another-live-service-shooter-terminull-brigade"
+    }
+  },
+  {
+    "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+    "released": "2024-11-20",
+    "platforms": [
+      "PC",
+      "Xbox Series S/X"
+    ],
+    "ports": [
+      {
+        "released": "2025-11-20",
+        "platforms": [
+          "PlayStation 5"
+        ]
+      }
+    ],
+    "source": {
+      "name": "Gematsu",
+      "url": "https://www.gematsu.com/2025/08/stalker-2-heart-of-chornobyl-for-ps5-launches-november-20"
+    }
+  },
+  {
+    "game": "AI LIMIT",
+    "released": "2025-03-27",
+    "platforms": [
+      "PC",
+      "PlayStation 5"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2407270/"
+    }
+  },
+  {
+    "game": "Professor Layton and the New World of Steam",
+    "released": "2026-12-10",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ],
+    "source": {
+      "name": "Gematsu",
+      "url": "https://www.gematsu.com/2026/09/professor-layton-and-the-new-world-of-steam-launches-december-10"
+    }
+  },
+  {
+    "game": "Thick As Thieves",
+    "released": "2026-05-20",
+    "platforms": [
+      "PC"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3341000/"
+    }
+  },
+  {
+    "game": "Tomodachi Life: Living the Dream",
+    "released": "2026-04-16",
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "source": {
+      "name": "Nintendo",
+      "url": "https://www.nintendo.com/us/store/products/tomodachi-life-living-the-dream-switch/"
+    }
+  },
+  {
+    "game": "VRChat",
+    "released": "2017-02-01",
+    "platforms": [
+      "PC",
+      "Meta Quest",
+      "Android",
+      "iOS"
+    ],
+    "note": "Early Access",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/438100/"
+    }
   }
 ]
