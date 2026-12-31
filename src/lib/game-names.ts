@@ -55,3 +55,26 @@ export function gameSlug(label: string): string {
 export function gameLabel(label: string): string {
   return OFFICIAL_LABELS[gameSlug(label)] ?? label.trim();
 }
+
+/**
+ * Series, devices, services and studios that drafts sometimes name as the game. RAWG lists small unrelated games
+ * under these names, so their details are never used. Series whose first game has the same name (Fallout) don't belong.
+ */
+const NOT_ONE_GAME = new Set([
+  // Series and brands
+  "halo", "metro", "star-wars", "marvel", "pokemon", "mario", "super-mario", "3d-mario", "zelda", "sonic", "kirby", "lego",
+  "warhammer", "warhammer-40000", "dragon-ball", "one-piece", "jujutsu-kaisen", "solo-leveling", "iron-man", "wolverine",
+  "wonder-woman", "batgirl",
+  // Devices and services
+  "steam", "steam-machine", "steam-deck", "steam-frame", "playstation", "playstation-5", "playstation-6", "playstation-plus",
+  "ps5", "ps6", "xbox", "xbox-game-pass", "nintendo", "nintendo-switch", "nintendo-switch-2", "switch", "switch-2",
+  "game-boy", "gamecube", "pokemon-bank",
+  // Studios
+  "blizzard", "rare", "sucker-punch", "worlds-edge", "obsidian",
+  // What a draft says when there is no game
+  "none", "unknown",
+]);
+
+export function isOneGame(slug: string): boolean {
+  return !NOT_ONE_GAME.has(slug);
+}

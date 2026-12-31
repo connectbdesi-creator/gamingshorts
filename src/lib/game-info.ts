@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { gameSlug } from "@/lib/game-names";
+import { gameSlug, isOneGame } from "@/lib/game-names";
 import { smallImage } from "@/lib/images";
 import type { Card } from "@/types/card";
 import type { GameCorrection, GameInfo } from "@/types/game-info";
@@ -57,7 +57,7 @@ function isOlderNamesake(rawg: GameInfo, { released, window, rawg_date_is_early_
 
 /** RAWG details with our own corrections on top. */
 export function mergeCorrections(games: GameInfo[], corrections: GameCorrection[], now = new Date()): GameInfo[] {
-  const merged = new Map(games.map((g) => [g.slug, withoutPlaceholderDate(g, now)]));
+  const merged = new Map(games.filter((g) => isOneGame(g.slug)).map((g) => [g.slug, withoutPlaceholderDate(g, now)]));
   for (const correction of corrections) {
     const { game, released, window, platforms, source, ...extras } = correction;
     const slug = gameSlug(game);

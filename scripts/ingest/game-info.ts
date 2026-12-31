@@ -1,4 +1,4 @@
-import { gameSlug } from "@/lib/game-names";
+import { gameSlug, isOneGame } from "@/lib/game-names";
 import type { GameInfo } from "@/types/game-info";
 
 interface RawgGame {
@@ -47,7 +47,7 @@ async function rawgFetch<T>(path: string, apiKey: string): Promise<T | null> {
  */
 export async function fetchGameInfo(slug: string, name: string): Promise<GameInfo | null> {
   const apiKey = process.env.RAWG_API_KEY;
-  if (!apiKey) return null;
+  if (!apiKey || !isOneGame(slug)) return null;
 
   const search = await rawgFetch<RawgSearchResponse>(
     `/games?search=${encodeURIComponent(name)}&page_size=10`,

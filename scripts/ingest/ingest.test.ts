@@ -2,10 +2,11 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { findCopiedRun, isSameHeadline } from "./lib/copy-check";
+import { fetchGameInfo } from "./game-info";
 import { isClearlyNotGaming, isNotNews } from "./relevance";
 import { slugify } from "./slugify";
 import { isOut, mergeCorrections } from "@/lib/game-info";
-import { gameLabel, gameSlug } from "@/lib/game-names";
+import { gameLabel, gameSlug, isOneGame } from "@/lib/game-names";
 import { isStoryIndexable } from "@/lib/indexing";
 import { rankByImportance } from "@/lib/scoring";
 import type { Card } from "@/types/card";
@@ -125,4 +126,22 @@ test("an older game of the same name lends nothing to the new one", () => {
   assert.deepEqual(fullRelease.genres, ["RPG"]);
   const [standIn] = mergeCorrections([{ ...rawg, released: "2025-12-31" }], [ours]);
   assert.deepEqual(standIn.genres, ["RPG"]);
+});
+
+test("series, devices and studios never get an unrelated game's details", async (t) => {
+  const source = { name: "Xbox", url: "https://example.com" };
+  const rawg = { ...mergeCorrections([], [{ game: "Fallout", source }])[0], released: "2021-05-27", genres: ["RPG"] };
+  const halo = { ...rawg, slug: "halo", name: "Halo" };
+  assert.deepEqual(mergeCorrections([halo, rawg], []).map((g) => g.slug), ["fallout"]);
+  assert.deepEqual(mergeCorrections([halo], [{ game: "Halo", source }])[0].genres, []);
+
+  const key = process.env.RAWG_API_KEY;
+  process.env.RAWG_API_KEY = "test";
+  t.after(() => (key === undefined ? delete process.env.RAWG_API_KEY : (process.env.RAWG_API_KEY = key)));
+  const search = t.mock.method(globalThis, "fetch", async () => Response.json({ results: [{ id: 1, name: "Halo" }] }));
+  assert.equal(await fetchGameInfo("halo", "Halo"), null);
+  assert.equal(search.mock.callCount(), 0);
+
+  const games = JSON.parse(readFileSync("data/games.json", "utf8")) as GameInfo[];
+  assert.deepEqual(games.filter((g) => !isOneGame(g.slug)).map((g) => g.name), []);
 });

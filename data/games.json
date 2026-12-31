@@ -1028,36 +1028,6 @@
     "fetched_at": "2026-12-23T15:27:22.865Z"
   },
   {
-    "slug": "iron-man",
-    "name": "Iron Man",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/games/02d/02d9794a728e08aff562774535103fb8.jpg",
-    "released": "2008-05-02",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Shooter",
-      "Action"
-    ],
-    "platforms": [
-      "PC",
-      "Nintendo DS",
-      "Xbox 360",
-      "PlayStation 2",
-      "Wii"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/06e/06e307cf5188d3633fa860fe4a651783.jpg",
-      "https://media.rawg.io/media/screenshots/c63/c63106750944c79323b9f07b86b421f0.jpg",
-      "https://media.rawg.io/media/screenshots/3eb/3ebb000c8caa931ebeabff48aa935ac2.jpg",
-      "https://media.rawg.io/media/screenshots/c93/c93475bca6b169f5f2dbde33841d1a47.jpg",
-      "https://media.rawg.io/media/screenshots/b5c/b5c4b5664341e92872936632f6d8455b.jpg",
-      "https://media.rawg.io/media/screenshots/ddd/ddd6a12765b20a0f78a8b2a3cdac2744.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-08-26T08:34:05.986Z"
-  },
-  {
     "slug": "genshin-impact",
     "name": "Genshin Impact",
     "description": null,
@@ -1177,24 +1147,6 @@
     "fetched_at": "2026-08-26T08:34:17.898Z"
   },
   {
-    "slug": "metro",
-    "name": "Metro",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/762/762da370eb843c2000a9ed88a54a4f7d.jpg",
-    "released": "2020-03-19",
-    "developers": [],
-    "publishers": [],
-    "genres": [],
-    "platforms": [
-      "Web"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/762/762da370eb843c2000a9ed88a54a4f7d.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-08-26T08:34:18.461Z"
-  },
-  {
     "slug": "animal-crossing-new-horizons",
     "name": "Animal Crossing: New Horizons",
     "description": null,
@@ -1240,22 +1192,6 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-30T18:47:52.774Z"
-  },
-  {
-    "slug": "dragon-ball",
-    "name": "Dragon Ball",
-    "description": null,
-    "background_image": null,
-    "released": null,
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Adventure"
-    ],
-    "platforms": [],
-    "screenshots": [],
-    "stores": [],
-    "fetched_at": "2026-12-30T18:47:53.275Z"
   },
   {
     "slug": "kingdom-hearts",
@@ -1775,29 +1711,6 @@
     "fetched_at": "2026-08-26T15:02:03.532Z"
   },
   {
-    "slug": "xbox",
-    "name": "Xbox",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/12b/12b319e14994ce9dbe20cb45f9ecf3a0.jpg",
-    "released": "2013-11-19",
-    "developers": [],
-    "publishers": [],
-    "genres": [],
-    "platforms": [
-      "iOS"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/564/564b9c82fdc763530c8bdca586145f5e_xSVOw3o.jpg",
-      "https://media.rawg.io/media/screenshots/8cb/8cbeda2958b766348ff488ecbc91c312_oID32br.jpg",
-      "https://media.rawg.io/media/screenshots/df0/df01eae406a0ac8028d92ac9b0cc8c43_TDqmR8U.jpg",
-      "https://media.rawg.io/media/screenshots/673/673fe79e09cf283a9c1c95311d7fd75c.jpg",
-      "https://media.rawg.io/media/screenshots/fb3/fb33fcccaa7f450303d56d09c30621f6.jpg",
-      "https://media.rawg.io/media/screenshots/12b/12b319e14994ce9dbe20cb45f9ecf3a0.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-08-26T15:02:08.072Z"
-  },
-  {
     "slug": "mortal-shell-2",
     "name": "Mortal Shell II",
     "description": null,
@@ -2036,24 +1949,6 @@
     "fetched_at": "2026-08-26T20:04:27.765Z"
   },
   {
-    "slug": "one-piece",
-    "name": "One piece",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/525/525727aa07eb1c8bc5f871a4f1523a18.jpg",
-    "released": "2022-12-31",
-    "developers": [],
-    "publishers": [],
-    "genres": [],
-    "platforms": [
-      "PC"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/525/525727aa07eb1c8bc5f871a4f1523a18.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-08-27T07:33:55.446Z"
-  },
-  {
     "slug": "xenoblade-chronicles-2",
     "name": "Xenoblade Chronicles 2",
     "description": null,
@@ -2077,26 +1972,6 @@
     ],
     "stores": [],
     "fetched_at": "2026-08-27T07:33:56.235Z"
-  },
-  {
-    "slug": "jujutsu-kaisen",
-    "name": "Jujutsu Kaisen",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/25f/25fb20c3fdab4235e7e5e83df16654b3.jpg",
-    "released": "2022-12-20",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Action"
-    ],
-    "platforms": [
-      "Web"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/25f/25fb20c3fdab4235e7e5e83df16654b3.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-08-27T07:33:57.068Z"
   },
   {
     "slug": "brutal-legend",
@@ -2937,28 +2812,6 @@
     "fetched_at": "2026-08-29T19:51:55.226Z"
   },
   {
-    "slug": "game-boy",
-    "name": "Game Boy",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/594/594588a0680e5358802a76e8486245f6.jpg",
-    "released": "2016-10-09",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Platformer"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/c16/c16ab39572ad278b867be9ba19f02dd6.jpg",
-      "https://media.rawg.io/media/screenshots/f68/f68213f785224c2f0f6e163c103cca09.jpg",
-      "https://media.rawg.io/media/screenshots/594/594588a0680e5358802a76e8486245f6.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-08-29T21:51:36.491Z"
-  },
-  {
     "slug": "the-wolf-among-us-2",
     "name": "The Wolf Among Us 2",
     "description": null,
@@ -3692,30 +3545,6 @@
     "fetched_at": "2026-12-31T00:10:07.958Z"
   },
   {
-    "slug": "wonder-woman",
-    "name": "Wonder Woman",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/a8b/a8b0bfe9013bec7bafcf6b124d63eefb.jpg",
-    "released": "2021-12-05",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Action"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/591/59183fece8914c4156bc25b771d2ed7e.jpg",
-      "https://media.rawg.io/media/screenshots/8f0/8f0e2b1eac8fbf38b639a4fad781a8c3.jpg",
-      "https://media.rawg.io/media/screenshots/e87/e8741a21f579fccd5fbf72846d1e0d5f.jpg",
-      "https://media.rawg.io/media/screenshots/7de/7debbfdd6e316d8c3825ebccf24daf71.jpg",
-      "https://media.rawg.io/media/screenshots/a8b/a8b0bfe9013bec7bafcf6b124d63eefb.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-01T10:08:32.456Z"
-  },
-  {
     "slug": "counter-strike",
     "name": "Counter-Strike",
     "description": null,
@@ -3936,27 +3765,6 @@
     ],
     "stores": [],
     "fetched_at": "2026-09-01T15:09:31.508Z"
-  },
-  {
-    "slug": "xbox-game-pass",
-    "name": "Xbox Game Pass",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/caa/caaf57d8f29f88b32fa01833a85d2cd5.jpg",
-    "released": "2018-11-09",
-    "developers": [],
-    "publishers": [],
-    "genres": [],
-    "platforms": [
-      "iOS"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/d35/d35f0dbe5874a3aa83b4805466e5a93d.jpg",
-      "https://media.rawg.io/media/screenshots/3d9/3d9b28b0043dc0c9ede6ef55d16f27da.jpg",
-      "https://media.rawg.io/media/screenshots/c3f/c3fe15d616b213ebfc7508976b1d0d56.jpg",
-      "https://media.rawg.io/media/screenshots/caa/caaf57d8f29f88b32fa01833a85d2cd5.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-01T16:37:31.330Z"
   },
   {
     "slug": "godzilla-destroy-all-monsters-melee",
@@ -5316,27 +5124,6 @@
     "fetched_at": "2026-09-06T19:36:29.873Z"
   },
   {
-    "slug": "solo-leveling",
-    "name": "SOLO LEVELING",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/4cc/4cc64e6e3e89ca550609550706b05f26.jpg",
-    "released": "2022-06-20",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Action"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/f34/f341c845b5b101ab47872c6271f4025f.jpg",
-      "https://media.rawg.io/media/screenshots/4cc/4cc64e6e3e89ca550609550706b05f26.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-07T01:36:30.798Z"
-  },
-  {
     "slug": "airframe-ultra",
     "name": "Airframe Ultra",
     "description": null,
@@ -5441,31 +5228,6 @@
     ],
     "stores": [],
     "fetched_at": "2026-09-07T12:07:20.482Z"
-  },
-  {
-    "slug": "wolverine",
-    "name": "Wolverine",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/170/170beb9a1c97633f47c626d44ab522ff.jpg",
-    "released": "1991-10-01",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Action"
-    ],
-    "platforms": [
-      "NES"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/3cd/3cda3be179973e9ed0baef63b99a3e31.jpg",
-      "https://media.rawg.io/media/screenshots/275/2756b972dc7d16c0c29b6501a1c1366c.jpg",
-      "https://media.rawg.io/media/screenshots/96d/96d032c6fa5e7c5f547daf18e7189f52.jpg",
-      "https://media.rawg.io/media/screenshots/044/044701b212382069678a80cc11e1a3ec.jpg",
-      "https://media.rawg.io/media/screenshots/a33/a33682573d1090a4f90cd273d60d0e9b.jpg",
-      "https://media.rawg.io/media/screenshots/95b/95bf808bc6e2c5d4542c259c37992695.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-07T15:51:54.356Z"
   },
   {
     "slug": "ancestors-the-humankind-odyssey",
@@ -6186,24 +5948,6 @@
     "fetched_at": "2026-09-09T14:38:40.048Z"
   },
   {
-    "slug": "3d-mario",
-    "name": "3d mario",
-    "description": null,
-    "background_image": null,
-    "released": "2022-05-28",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Adventure"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "screenshots": [],
-    "stores": [],
-    "fetched_at": "2026-09-09T17:07:57.638Z"
-  },
-  {
     "slug": "sunset-overdrive",
     "name": "Sunset Overdrive",
     "description": null,
@@ -6616,26 +6360,6 @@
     "fetched_at": "2026-09-10T21:52:28.887Z"
   },
   {
-    "slug": "kirby",
-    "name": "Kirby",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/c7a/c7ae753a3b4a8cf413c6b0007afcadfa.jpg",
-    "released": "2023-02-17",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Platformer"
-    ],
-    "platforms": [
-      "Web"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/c7a/c7ae753a3b4a8cf413c6b0007afcadfa.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-11T05:51:47.149Z"
-  },
-  {
     "slug": "starfield",
     "name": "Starfield",
     "description": null,
@@ -6949,26 +6673,6 @@
     ],
     "stores": [],
     "fetched_at": "2026-09-12T09:51:24.036Z"
-  },
-  {
-    "slug": "blizzard",
-    "name": "Blizzard",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/2fe/2fec836fc3e9902d9a3f21bad71bd28c.jpg",
-    "released": "2016-12-31",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Sports"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/2fe/2fec836fc3e9902d9a3f21bad71bd28c.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-12T15:52:44.583Z"
   },
   {
     "slug": "runescape-dragonwilds",
@@ -7301,30 +7005,6 @@
     "fetched_at": "2026-09-13T23:50:28.054Z"
   },
   {
-    "slug": "gamecube",
-    "name": "GameCube",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/e0c/e0c355513446860f81ea81cd41c4b141.jpg",
-    "released": "2019-11-30",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Platformer"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/cc4/cc433cd6d19ccab84dc634c664410f99.jpg",
-      "https://media.rawg.io/media/screenshots/ab4/ab4a1ae34273279335b00420dc96f085.jpg",
-      "https://media.rawg.io/media/screenshots/0c0/0c09edaa24ba243bef3a8a11579bbaaf.jpg",
-      "https://media.rawg.io/media/screenshots/b3b/b3b33cfa8f01f1aeb9cd6a8ac49208c6.jpg",
-      "https://media.rawg.io/media/screenshots/e0c/e0c355513446860f81ea81cd41c4b141.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-14T11:38:47.716Z"
-  },
-  {
     "slug": "kemuri",
     "name": "kemuri",
     "description": null,
@@ -7593,25 +7273,6 @@
     ],
     "stores": [],
     "fetched_at": "2026-09-14T17:38:34.139Z"
-  },
-  {
-    "slug": "pokemon-bank",
-    "name": "Pokémon Bank",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/77b/77b47c41744597942ee09b19074c63d0.jpg",
-    "released": "2013-12-25",
-    "developers": [],
-    "publishers": [],
-    "genres": [],
-    "platforms": [
-      "Nintendo 3DS"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/a81/a81b74962ede86d090d8315d53a5bab3.jpg",
-      "https://media.rawg.io/media/screenshots/77b/77b47c41744597942ee09b19074c63d0.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-14T19:06:33.931Z"
   },
   {
     "slug": "kaz",
@@ -8488,24 +8149,6 @@
     "fetched_at": "2026-09-17T03:07:08.475Z"
   },
   {
-    "slug": "switch-2",
-    "name": "Switch II",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/0e9/0e937f1c855aed5186843a80837bfe37.jpg",
-    "released": "2017-07-08",
-    "developers": [],
-    "publishers": [],
-    "genres": [],
-    "platforms": [
-      "Web"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/0e9/0e937f1c855aed5186843a80837bfe37.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-17T06:06:36.047Z"
-  },
-  {
     "slug": "od",
     "name": "OD",
     "description": null,
@@ -8735,27 +8378,6 @@
     ],
     "stores": [],
     "fetched_at": "2026-09-17T21:38:07.025Z"
-  },
-  {
-    "slug": "sucker-punch",
-    "name": "Sucker Punch",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/e9b/e9b0705cf2087e8ef719db49f811ee77.jpg",
-    "released": "2015-08-24",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Action"
-    ],
-    "platforms": [
-      "PC",
-      "Web"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/e9b/e9b0705cf2087e8ef719db49f811ee77.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-18T09:37:30.668Z"
   },
   {
     "slug": "portal",
@@ -9156,29 +8778,6 @@
     "fetched_at": "2026-09-20T17:37:32.033Z"
   },
   {
-    "slug": "none",
-    "name": "None",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/4f8/4f85d3453ce0df6498e3653acb5ccefd.jpg",
-    "released": "2020-07-02",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Adventure"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/ba1/ba132a3cc081422e9648fbd570c9e7b3.jpg",
-      "https://media.rawg.io/media/screenshots/7d2/7d2f29b0cf144ed5468f6e612517ea6e.jpg",
-      "https://media.rawg.io/media/screenshots/0e2/0e21a0bb3385ffefd303d2a4795b160f.jpg",
-      "https://media.rawg.io/media/screenshots/4f8/4f85d3453ce0df6498e3653acb5ccefd.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-20T19:38:20.860Z"
-  },
-  {
     "slug": "cairn",
     "name": "Cairn",
     "description": null,
@@ -9453,26 +9052,6 @@
     "fetched_at": "2026-09-22T15:40:13.132Z"
   },
   {
-    "slug": "rare",
-    "name": "Rare",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/d42/d4265ca2cac5dd1626ded3f063ceb65f.jpg",
-    "released": "2020-11-20",
-    "developers": [],
-    "publishers": [],
-    "genres": [],
-    "platforms": [
-      "Web"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/bb0/bb0dfbf5050f0ace8bc86882e32a745e.jpg",
-      "https://media.rawg.io/media/screenshots/29d/29d04947b65fa5215548a62c84e685bb.jpg",
-      "https://media.rawg.io/media/screenshots/d42/d4265ca2cac5dd1626ded3f063ceb65f.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-22T15:40:14.241Z"
-  },
-  {
     "slug": "forza-horizon",
     "name": "Forza Horizon",
     "description": null,
@@ -9700,24 +9279,6 @@
     ],
     "stores": [],
     "fetched_at": "2026-09-23T12:07:58.143Z"
-  },
-  {
-    "slug": "worlds-edge",
-    "name": "World's Edge",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/94a/94acf3d90bebd8f180cee153e0a5cf62.jpg",
-    "released": "2021-02-13",
-    "developers": [],
-    "publishers": [],
-    "genres": [],
-    "platforms": [
-      "PC"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/94a/94acf3d90bebd8f180cee153e0a5cf62.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-23T13:07:17.786Z"
   },
   {
     "slug": "titan-quest-2",
@@ -9949,30 +9510,6 @@
     "fetched_at": "2026-09-24T11:37:40.883Z"
   },
   {
-    "slug": "obsidian",
-    "name": "Obsidian",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/abe/abe3abbc4458ff94515e7d0aae8edd0f.jpg",
-    "released": "1997-01-13",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Adventure"
-    ],
-    "platforms": [
-      "PC",
-      "macOS"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/65d/65dd3aadd24d512e88c8f64ec49cb970.jpg",
-      "https://media.rawg.io/media/screenshots/912/912ba26d3fa4d6d479bf7e685889e628.jpg",
-      "https://media.rawg.io/media/screenshots/1c3/1c3d666b4d83416a57ff466de5a0f696.jpg",
-      "https://media.rawg.io/media/screenshots/abe/abe3abbc4458ff94515e7d0aae8edd0f.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-24T13:39:48.796Z"
-  },
-  {
     "slug": "age-of-empires",
     "name": "Age of Empires",
     "description": null,
@@ -10100,28 +9637,6 @@
     ],
     "stores": [],
     "fetched_at": "2026-09-24T15:08:45.860Z"
-  },
-  {
-    "slug": "batgirl",
-    "name": "Batgirl",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/835/835c201134d1f24e9abb3336ef93fb9a.jpg",
-    "released": "2022-05-05",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Adventure"
-    ],
-    "platforms": [
-      "Web"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/a3e/a3edd13e9c0daf17e3471b0dd6b5d72c.jpg",
-      "https://media.rawg.io/media/screenshots/113/11367ed5fab0fa4ff94ebaf1c8aa5f52.jpg",
-      "https://media.rawg.io/media/screenshots/835/835c201134d1f24e9abb3336ef93fb9a.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-24T17:09:50.915Z"
   },
   {
     "slug": "wild-west-pioneers",
@@ -11015,24 +10530,6 @@
     "fetched_at": "2026-09-28T19:38:31.966Z"
   },
   {
-    "slug": "sonic",
-    "name": "SONIC",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/f84/f84eff0df81802ee885018eb4395e352.jpg",
-    "released": "2019-04-13",
-    "developers": [],
-    "publishers": [],
-    "genres": [],
-    "platforms": [
-      "PC"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/f84/f84eff0df81802ee885018eb4395e352.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-09-29T11:38:22.648Z"
-  },
-  {
     "slug": "teenage-mutant-ninja-turtles-splintered-fate",
     "name": "Teenage Mutant Ninja Turtles: Splintered Fate",
     "description": null,
@@ -11539,26 +11036,6 @@
     ],
     "stores": [],
     "fetched_at": "2026-09-30T16:07:56.174Z"
-  },
-  {
-    "slug": "switch",
-    "name": "switch.",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/8f8/8f81f2a060f337187838cd3e733eb45e.jpg",
-    "released": "2020-12-06",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Platformer"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/8f8/8f81f2a060f337187838cd3e733eb45e.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-10-01T09:37:13.956Z"
   },
   {
     "slug": "kena-scars-of-kosmora",
@@ -13257,27 +12734,6 @@
     ],
     "stores": [],
     "fetched_at": "2026-10-08T21:38:12.605Z"
-  },
-  {
-    "slug": "lego",
-    "name": "Lego",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/3a4/3a4dcd4d91823dcaa45790797a3fa65c.jpg",
-    "released": "2020-10-08",
-    "developers": [],
-    "publishers": [],
-    "genres": [
-      "Strategy",
-      "Adventure"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/3a4/3a4dcd4d91823dcaa45790797a3fa65c.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-10-09T05:36:08.398Z"
   },
   {
     "slug": "nier",
@@ -21914,24 +21370,6 @@
     "screenshots": [],
     "stores": [],
     "fetched_at": "2026-12-20T19:30:52.583Z"
-  },
-  {
-    "slug": "steam",
-    "name": "Steam",
-    "description": null,
-    "background_image": "https://media.rawg.io/media/screenshots/984/9842eb3b1e75a81de2fc6b72af5c6768.jpg",
-    "released": "2021-10-17",
-    "developers": [],
-    "publishers": [],
-    "genres": [],
-    "platforms": [
-      "PC"
-    ],
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/984/9842eb3b1e75a81de2fc6b72af5c6768.jpg"
-    ],
-    "stores": [],
-    "fetched_at": "2026-12-20T19:30:53.149Z"
   },
   {
     "slug": "soul-calibur",
