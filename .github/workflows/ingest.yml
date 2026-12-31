@@ -193,6 +193,9 @@ jobs:
       - name: Start Ollama server
         if: env.USE_OLLAMA == 'true'
         run: |
+          # The installer starts its own server, which doesn't use OLLAMA_MODELS.
+          # If it wins the port, every draft fails with "model not found".
+          sudo systemctl stop ollama || true
           ollama serve &
           for i in $(seq 1 30); do
             curl -sf http://localhost:11434/api/version && break
@@ -273,6 +276,9 @@ jobs:
       - name: Start Ollama server
         if: env.USE_OLLAMA == 'true'
         run: |
+          # The installer starts its own server, which doesn't use OLLAMA_MODELS.
+          # If it wins the port, every draft fails with "model not found".
+          sudo systemctl stop ollama || true
           ollama serve &
           for i in $(seq 1 30); do
             curl -sf http://localhost:11434/api/version && break
