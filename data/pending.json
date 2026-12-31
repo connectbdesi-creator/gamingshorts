@@ -1,1 +1,1832 @@
-[]
+[
+  {
+    "card": {
+      "id": "23d86f04879c",
+      "slug": "ps-plus-games-for-2027-revealed",
+      "headline": "PS Plus Games for 2027 Revealed",
+      "summary": "PlayStation has announced free games for PS Plus in January 2027",
+      "category": "releases",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed"
+        }
+      ],
+      "published_at": "2026-12-30T18:22:09.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "First PlayStation Plus Games for 2027 Confirmed"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "e7052aa63187",
+      "slug": "sunsoft-sold-1-million-copies-of-festers-quest",
+      "headline": "Sunsoft Sold 1 Million Copies of Fester's Quest",
+      "summary": "A million copies of Fester's Quest sold despite its poor quality, according to new research.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/sunsoft-had-no-choice-but-to-sell-a-million-copies-of-a-terrible-nes-game-heres-how-they-pulled-it-off-2001013113"
+        }
+      ],
+      "published_at": "2026-12-30T13:00:59.000Z",
+      "hype_signal": null,
+      "game": "festers-quest",
+      "game_label": "Fester's Quest",
+      "checked": false
+    },
+    "source_headlines": [
+      "Sunsoft Had No Choice But To Sell A Million Copies Of A Terrible NES Game, Here’s How They Pulled It Off"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "f508df3f9fa7",
+      "slug": "best-webcam-of-2026-is-yololiv-yolocam-s3",
+      "headline": "Best Webcam of 2026 is Yololiv Yolocam S3",
+      "summary": "PC Gamer selects Yolocam S3 as top webcam",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/webcams/pc-gamer-hardware-awards-the-best-webcam-of-2026-is-the-yololiv-yolocam-s3/"
+        }
+      ],
+      "published_at": "2026-12-30T12:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " PC Gamer Hardware Awards: The best webcam of 2026 is... the Yololiv Yolocam S3 "
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "40532fec110d",
+      "slug": "nomura-reveals-concern-over-ff7-death",
+      "headline": "Nomura Reveals Concern Over FF7 Death",
+      "summary": "Tetsuya Nomura says death scene was necessary for story",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-lead-who-suggested-the-jrpgs-famous-death-worried-that-hed-done-the-wrong-thing-but-the-devs-didnt-want-to-see-any-more-fake-outs/"
+        }
+      ],
+      "published_at": "2026-12-30T15:57:23.000Z",
+      "hype_signal": 20,
+      "game": "final-fantasy-7",
+      "game_label": "Final Fantasy 7",
+      "checked": false
+    },
+    "source_headlines": [
+      " Final Fantasy 7 lead who suggested the JRPG's famous death \"worried\" that he'd done the wrong thing "
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "443bc02a1e00",
+      "slug": "square-enix-prepares-for-kingdom-hearts-4",
+      "headline": "Square Enix Prepares for Kingdom Hearts 4",
+      "summary": "Square Enix's 2027 Disney crossover is expected to be highly anticipated, with Square Enix president Yosuke Matsuda expressing his confidence in the game's appeal.",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/features/kingdom-hearts-4-could-be-the-series-most-important-entry-since-the-original/"
+        }
+      ],
+      "published_at": "2026-12-30T14:00:03.000Z",
+      "hype_signal": 90,
+      "game": "kingdom-hearts-4",
+      "game_label": "Kingdom Hearts 4",
+      "checked": false
+    },
+    "source_headlines": [
+      "Kingdom Hearts 4 could be the series’ most important entry since the original"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "d25a7ac6f504",
+      "slug": "nomura-claims-ff7-remake-almost-happened",
+      "headline": "Nomura Claims FF7 Remake Almost Happened",
+      "summary": "Nomura recalls that a remake of Final Fantasy 7 almost happened, but fell apart due to manpower issues.",
+      "category": "releases",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/square-enix-first-final-fantasy-7-remake-attempt-fail/"
+        }
+      ],
+      "published_at": "2026-12-31T07:33:49.000Z",
+      "hype_signal": 60,
+      "game": "final-fantasy-7",
+      "game_label": "Final Fantasy 7",
+      "checked": false
+    },
+    "source_headlines": [
+      "Square Enix's First Final Fantasy 7 Remake Attempt Fell Apart Over Manpower, Nomura Recalls"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "876d9a114879",
+      "slug": "keighley-reveals-wuthering-waves-version-41-gameplay",
+      "headline": "Keighley Reveals Wuthering Waves Version 4.1 Gameplay",
+      "summary": "Geoff Keighley showcased gameplay from Wuthering Waves Version 4.1",
+      "category": "leaks",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/geoff-keighley-reveals-wuthering-waves-newest-combat-gameplay-amethyst/"
+        }
+      ],
+      "published_at": "2026-12-31T04:31:59.000Z",
+      "hype_signal": null,
+      "game": "wuthering-waves",
+      "game_label": "Wuthering Waves",
+      "checked": false
+    },
+    "source_headlines": [
+      "Wuthering Waves New Tune Concord Gameplay Is Revealed By Geoff Keighley"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "3818be40ca18",
+      "slug": "arknights-endfield-update-details",
+      "headline": "Arknights Endfield Update Details",
+      "summary": "Arknights Endfield 2.0 update includes release date and rewards.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/arknights-endfield-2-0-update-release-date-rewards-and-more/"
+        }
+      ],
+      "published_at": "2026-12-31T05:37:13.000Z",
+      "hype_signal": 20,
+      "game": "arknights-endfield",
+      "game_label": "Arknights Endfield",
+      "checked": false
+    },
+    "source_headlines": [
+      "Arknights Endfield 2.0 update: Release date, rewards, and more"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "3155d0953960",
+      "slug": "live-service-shooter-to-shut-down",
+      "headline": "Live Service Shooter to Shut Down",
+      "summary": "Another live service shooter will cease operations in 2027",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/another-live-service-shooter-confirmed-to-be-shutting-down-in-2027/"
+        }
+      ],
+      "published_at": "2026-12-30T22:53:07.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Another Live Service Shooter Confirmed To Be Shutting Down In 2027"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "be1429535d4c",
+      "slug": "xbox-to-host-69-arcade-archives-games",
+      "headline": "Xbox to Host 69 Arcade Archives Games",
+      "summary": "And Hamster Corporation is celebrating by announcing upcoming releases",
+      "category": "releases",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/69-arcade-archives-games-have-been-released-for-xbox-series-xs-in-2026"
+        }
+      ],
+      "published_at": "2026-12-28T12:30:00.000Z",
+      "hype_signal": 20,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "69 Arcade Archives Games Have Been Released For Xbox Series X|S In 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "7b364c14b06c",
+      "slug": "massivelyop-awards-worst-mmo-experiences",
+      "headline": "MassivelyOP Awards Worst MMO Experiences",
+      "summary": "MassivelyOP honors worst MMO experiences with annual Golden Yachties series.",
+      "category": "reviews",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/30/massivelyops-2026-golden-yachties-best-worst-thing-gamers-did-in-an-mmo-this-year/"
+        }
+      ],
+      "published_at": "2026-12-30T19:00:14.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "MassivelyOP’s 2026 Golden Yachties: Best worst thing gamers did in an MMO this year"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "f5c371f2a52d",
+      "slug": "gaming-execs-honoured-in-uk-new-year-honours",
+      "headline": "Gaming Execs Honoured in UK New Year Honours",
+      "summary": "Curve Games CEO Stuart Dinsey and TT Games VP Jonathan Smith received OBEs for their services to the games industry and charity.",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/stuart-dinsey-and-jonathan-smith-among-gaming-execs-in-new-year-honours-list/"
+        }
+      ],
+      "published_at": "2026-12-31T10:30:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Stuart Dinsey and Jonathan Smith among UK gaming execs in New Year Honours List"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "56e7328060b9",
+      "slug": "arknights-20-update-launches-january-7-2027",
+      "headline": "Arknights 2.0 Update Launches January 7, 2027",
+      "summary": "GRYPHLINE and Mountain Contour announce free-to-play 3D update",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/arknights-endfield-version-2-0-update-the-pallids-end-launches-january-7-2027"
+        }
+      ],
+      "published_at": "2026-12-29T14:00:33.000Z",
+      "hype_signal": null,
+      "game": "arknights-endfield-version-20",
+      "game_label": "Arknights: Endfield version 2.0",
+      "checked": false
+    },
+    "source_headlines": [
+      "Arknights: Endfield version 2.0 update ‘The Pallid’s End’ launches January 7, 2027"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "703e639e486a",
+      "slug": "warhammer-40000-animation-falls-flat",
+      "headline": "Warhammer 40,000 Animation Falls Flat",
+      "summary": "Astartes 2 underperformed despite high anticipation",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/astartes-2-was-the-most-anticipated-warhammer-40000-animation-of-all-time-so-why-did-it-fall-so-flat"
+        }
+      ],
+      "published_at": "2026-12-29T11:01:16.000Z",
+      "hype_signal": 60,
+      "game": "astartes-2",
+      "game_label": "Astartes 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "Astartes 2 Was the Most Anticipated Warhammer 40,000 Animation of All Time, So Why Did It Fall So Flat?"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "bcc4fc34a5db",
+      "slug": "10-fantasy-books-for-gamers",
+      "headline": "10 Fantasy Books for Gamers",
+      "summary": "Polygon recommends 10 fantasy books that are engaging",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "mobile",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/fantasy-books-page-turners-start-to-finish/"
+        }
+      ],
+      "published_at": "2026-12-31T10:37:21.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "10 Fantasy Books That Are Page-Turners From Start to Finish"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "2a4352ce6e73",
+      "slug": "director-discusses-dawnwalkers-time-mechanic",
+      "headline": "Director Discusses Dawnwalker's Time Mechanic",
+      "summary": "Konrad Tomaszkiewicz talks about Blood of Dawnwalker's time mechanic",
+      "category": "reviews",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/"
+        }
+      ],
+      "published_at": "2026-12-30T22:47:54.000Z",
+      "hype_signal": null,
+      "game": "blood-of-dawnwalker",
+      "game_label": "Blood of Dawnwalker",
+      "checked": false
+    },
+    "source_headlines": [
+      "The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "704ef96c1ce0",
+      "slug": "prophetic-gamer-predicts-2027-pc-gaming",
+      "headline": "Prophetic Gamer Predicts 2027 PC Gaming",
+      "summary": "A PC gamer claims to predict 2027 PC gaming trends",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/"
+        }
+      ],
+      "published_at": "2026-12-29T14:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027 "
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "e293d8ab0b22",
+      "slug": "gta-san-andreas-technical-director-criticizes-games-setting",
+      "headline": "GTA San Andreas Technical Director Criticizes Game's Setting",
+      "summary": "Technical director says GTA San Andreas's Liberty City feels like a provincial town",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/quote-of-the-day-from-gta-3-technical-director-its-just-not-new-york-it-was-all-smoke-and-mirrors/"
+        }
+      ],
+      "published_at": "2026-12-29T18:00:00.000Z",
+      "hype_signal": 50,
+      "game": "grand-theft-auto-san-andreas",
+      "game_label": "GTA San Andreas",
+      "checked": false
+    },
+    "source_headlines": [
+      " GTA San Andreas technical director: \"We were just trying to stay ahead of the pack\" "
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "97dddd391149",
+      "slug": "fallout-4s-secret-ending-found-by-dataminers",
+      "headline": "Fallout 4's Secret Ending Found by Dataminers",
+      "summary": "Dataminers discover hidden ending and quest in Fallout 4",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/fallout-4-cut-secret-ending/"
+        }
+      ],
+      "published_at": "2026-12-31T10:12:56.000Z",
+      "hype_signal": null,
+      "game": "fallout-4",
+      "game_label": "Fallout 4",
+      "checked": false
+    },
+    "source_headlines": [
+      "Fallout 4 Cut Secret Ending Has Been Discovered"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "8bda91d6e5f0",
+      "slug": "one-piece-chapter-1203-preview",
+      "headline": "One Piece Chapter 1203 Preview",
+      "summary": "One Piece chapter 1203 will feature Imu vs Elbaf, no details",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/one-piece-chapter-1203-release-date-spoilers/"
+        }
+      ],
+      "published_at": "2026-12-31T06:37:48.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "One Piece Chapter 1203 Preview: Elbaf Vs Imu"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "e160a82bc152",
+      "slug": "gaming-prodigies-to-watch",
+      "headline": "Gaming Prodigies to Watch",
+      "summary": "Insider Gaming lists 5 LoL players for 2027 season",
+      "category": "esports",
+      "platform_tags": [
+        "pc",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/lol-esports-players-to-watch-in-2027/"
+        }
+      ],
+      "published_at": "2026-12-30T09:00:00.000Z",
+      "hype_signal": 20,
+      "game": "league-of-legends",
+      "game_label": "League of Legends",
+      "checked": false
+    },
+    "source_headlines": [
+      "LoL Esports Players to Watch in 2027"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "e82b1f498643",
+      "slug": "fc-27-sbc-rewards-revealed",
+      "headline": "FC 27 SBC Rewards Revealed",
+      "summary": "Solutions for FC 27 Winter Wildcards Challenge 5 SBCs",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/fc-27-winter-wildcards-challenge-5-sbc-rewards-and-solutions/"
+        }
+      ],
+      "published_at": "2026-12-30T18:53:37.000Z",
+      "hype_signal": 0,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "FC 27 Winter Wildcards Challenge 5 SBC rewards and solutions"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "bf1da03f5957",
+      "slug": "hamster-corporation-ends-2026-with-kung-fu-taikun",
+      "headline": "Hamster Corporation Ends 2026 with Kung-Fu Taikun",
+      "summary": "Hamster Corporation released Arcade Archives Kung-Fu Taikun, an 1984 action game, as its final game of 2026.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026"
+        }
+      ],
+      "published_at": "2026-12-31T02:00:00.000Z",
+      "hype_signal": 0,
+      "game": "kung-fu-taikun",
+      "game_label": "Kung-Fu Taikun",
+      "checked": false
+    },
+    "source_headlines": [
+      "Hamster Corporation Releases Its Final Arcade Archives Game Of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "4f0abfe0b24f",
+      "slug": "nintendo-download-highlights-for-europe",
+      "headline": "Nintendo Download Highlights for Europe",
+      "summary": "Nintendo's December 31, 2026, European download highlights various titles",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/nintendo-download-december-31-2026-europe/"
+        }
+      ],
+      "published_at": "2026-12-31T09:45:05.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Nintendo Download – December 31, 2026 (Europe)"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "128100017314",
+      "slug": "mj-revisits-red-crystal-cave-in-project-gorgon",
+      "headline": "MJ Revisits Red Crystal Cave in Project Gorgon",
+      "summary": "MJ revisits the red crystal cave with a pet rat and two spider kids, seeking to complete objectives.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/30/the-stream-team-revisiting-the-red-crystal-cave-in-project-gorgon/"
+        }
+      ],
+      "published_at": "2026-12-31T00:55:27.000Z",
+      "hype_signal": null,
+      "game": "project-gorgon",
+      "game_label": "Project Gorgon",
+      "checked": false
+    },
+    "source_headlines": [
+      "The Stream Team: Revisiting the red crystal cave in Project Gorgon"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "d84fa38a6dbb",
+      "slug": "top-mmo-value-for-2027",
+      "headline": "Top MMO Value for 2027",
+      "summary": "MassivelyOP's annual column lists stable MMOs as top value",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/30/end-of-year-eleven-the-best-value-mmos-going-into-2027/"
+        }
+      ],
+      "published_at": "2026-12-30T18:00:25.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "End-of-year Eleven: The best value MMOs going into 2027"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "3357006a9970",
+      "slug": "rockstar-paid-64k-for-anti-gta-campaign",
+      "headline": "Rockstar Paid $64K for Anti-GTA Campaign",
+      "summary": "Ex-GTA developer claims Rockstar paid publicist to stir outrage over the 1997 game, reaching the House of Lords.",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/ex-gta-dev-says-rockstar-paid-someone-64k-to-campaign-against-the-game-to-boost-sales-3440323/"
+        }
+      ],
+      "published_at": "2026-12-30T17:57:55.000Z",
+      "hype_signal": null,
+      "game": "grand-theft-auto",
+      "game_label": "Grand Theft Auto",
+      "checked": false
+    },
+    "source_headlines": [
+      "Ex-GTA dev says Rockstar paid someone $64K to campaign “against the game” to boost sales"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "6886c98b4ae0",
+      "slug": "mobile-gaming-resolutions-for-2027",
+      "headline": "Mobile Gaming Resolutions for 2027",
+      "summary": "Game industry predictions and New Year's resolutions from PocketGamer.biz.",
+      "category": "industry",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/the-mobile-mavens-new-years-resolutions-for-2027-part-1/"
+        }
+      ],
+      "published_at": "2026-12-31T10:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "The Mobile Mavens’ New Year’s resolutions for 2027 | Part 1"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "ac4769780f22",
+      "slug": "siliconera-puts-switch-2-as-2026-game-of-the-year",
+      "headline": "Siliconera Puts Switch 2 as 2026 Game of the Year",
+      "summary": "Siliconera praises Switch 2 for delivering fully-baked experiences in 2026",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/siliconeras-switch-2-game-of-the-year-2026/"
+        }
+      ],
+      "published_at": "2026-12-30T20:00:00.000Z",
+      "hype_signal": 20,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Siliconera’s Switch 2 Game of the Year 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "2ec48b936c3b",
+      "slug": "resident-evil-like-game-teased",
+      "headline": "Resident Evil-Like Game Teased",
+      "summary": "Devs reveal plans for new game in The Queen's Domain universe, inspired by Resident Evil",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/queens-domain-2-isnt-happening-devs-say-but-they-want-to-make-a-resident-evil-like-in-the-same-universe-2001014916"
+        }
+      ],
+      "published_at": "2026-12-30T21:21:47.000Z",
+      "hype_signal": 20,
+      "game": "queens-domain-2",
+      "game_label": "Queen's Domain 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "Queen’s Domain 2 Isn’t Happening, Devs Say, But They Want To Make A Resident Evil-Like In The Same Universe"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "61e18ce11806",
+      "slug": "mtgs-draft-formats-2026-raise-concerns",
+      "headline": "MTG's Draft Formats 2026 Raise Concerns",
+      "summary": "MTG sets like Reality Fracture and Star Trek were released in 2026, highlighting a bigger problem",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/mtg-magic-the-gathering-2026-draft-limited-review/"
+        }
+      ],
+      "published_at": "2026-12-31T10:00:21.000Z",
+      "hype_signal": null,
+      "game": "magic-the-gathering",
+      "game_label": "Magic: The Gathering",
+      "checked": false
+    },
+    "source_headlines": [
+      "Magic: The Gathering’s Best and Worst Draft Formats of 2026 Expose a Bigger Problem"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "78df63c0cbfa",
+      "slug": "eurogamer-grand-theft-auto-6-shouldnt-be-last-game",
+      "headline": "Eurogamer: Grand Theft Auto 6 Shouldn't Be Last Game",
+      "summary": "Eurogamer editorial argues GTA 6 should continue series' open-world format",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind"
+        }
+      ],
+      "published_at": "2026-12-31T10:00:00.000Z",
+      "hype_signal": 0,
+      "game": "grand-theft-auto",
+      "game_label": "Grand Theft Auto",
+      "checked": false
+    },
+    "source_headlines": [
+      "We cannot allow Grand Theft Auto 6 to be the last game of its kind"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "c1686fbdd48f",
+      "slug": "rock-paper-shotgun-announces-christmas-cracker-2026",
+      "headline": "Rock Paper Shotgun Announces Christmas Cracker 2026",
+      "summary": "Rock Paper Shotgun's Christmas Cracker 2026 event has been announced.",
+      "category": "upcoming",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026"
+        }
+      ],
+      "published_at": "2026-12-31T10:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "The seventh RPS Christmas Cracker 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "c1dfcca9bf89",
+      "slug": "generative-ai-revolutionizes-game-development",
+      "headline": "Generative AI Revolutionizes Game Development",
+      "summary": "AI's impact on game dev, said to be significant",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "xbox",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/this-is-f-king-insane-what-does-generative-ai-mean-for-video-game-development/"
+        }
+      ],
+      "published_at": "2026-12-29T15:00:00.000Z",
+      "hype_signal": 60,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " \"This is f**king insane\": What does generative-AI mean for video game development? "
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "ddabfe651c1c",
+      "slug": "final-fantasy-13-mod-adds-co-op-gameplay",
+      "headline": "Final Fantasy 13 Mod Adds Co-op Gameplay",
+      "summary": "A mod is being developed to add co-op multiplayer to Final Fantasy 13, allowing players to control party members and explore the game world.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/final-fantasy-13-co-op-multiplayer-mod/"
+        }
+      ],
+      "published_at": "2026-12-31T09:33:24.000Z",
+      "hype_signal": 30,
+      "game": "final-fantasy-13",
+      "game_label": "Final Fantasy 13",
+      "checked": false
+    },
+    "source_headlines": [
+      "Final Fantasy 13 is Getting a Co-Op Mod"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "5379997a38ba",
+      "slug": "power-rangers-game-servers-shut-down",
+      "headline": "Power Rangers Game Servers Shut Down",
+      "summary": "Power Rangers game servers will shut down on December 31, ending online play. Players can still play offline.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/power-rangers-battle-for-the-grid-goes-offline-today-december-31/"
+        }
+      ],
+      "published_at": "2026-12-31T10:00:21.000Z",
+      "hype_signal": null,
+      "game": "power-rangers-battle-for-the-grid",
+      "game_label": "Power Rangers: Battle for the Grid",
+      "checked": false
+    },
+    "source_headlines": [
+      "Power Rangers: Battle For The Grid Servers Go Offline Today"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "81f908aeab27",
+      "slug": "silver-palace-cracks-down-on-cheating",
+      "headline": "Silver Palace Cracks Down on Cheating",
+      "summary": "Silver Palace has punished over 300,000 accounts for exploiting bugs and using third-party tools.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/silver-palace-isnt-playing-around-with-detectives-who-are-enabling-cheats/"
+        }
+      ],
+      "published_at": "2026-12-30T21:35:41.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Silver Palace Has Punished Over 300,000 Accounts For Cheating And Bug Exploits"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "ba9a2db82c76",
+      "slug": "grand-theft-auto-tops-steam-2026-most-played",
+      "headline": "Grand Theft Auto Tops Steam 2026 Most-Played",
+      "summary": "Grand Theft Auto is the most-played game on Steam for 2026, breaking records, according to Destructoid",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/grand-theft-auto-is-among-the-most-played-games-on-steam-in-2026-twice-over-so-i-shudder-to-think-of-the-records-it-will-break-next-year/"
+        }
+      ],
+      "published_at": "2026-12-30T18:46:23.000Z",
+      "hype_signal": 80,
+      "game": "grand-theft-auto",
+      "game_label": "Grand Theft Auto",
+      "checked": false
+    },
+    "source_headlines": [
+      "Grand Theft Auto is among the most-played games on Steam in 2026 twice over, so I shudder to think of the records it will break next year"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "53dd48cde4b5",
+      "slug": "underrated-ps5-rpgs-from-a-list-devs",
+      "headline": "Underrated PS5 RPGs from A-list Devs",
+      "summary": "DualShockers highlights 10 lesser-known PS5 RPGs developed by famous creators.",
+      "category": "releases",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/ittle-known-ps5-rpgs-from-famous-developers/"
+        }
+      ],
+      "published_at": "2026-12-30T16:30:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "10 Little-Known PS5 RPGs From Famous Developers"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "550ee8fa3f2b",
+      "slug": "sucker-punch-teases-ghost-of-yotei-legends-on-ps5",
+      "headline": "Sucker Punch Teases Ghost of Yotei Legends on PS5",
+      "summary": "Sucker Punch will give away Ghost of Yotei Legends to PS Plus Essential subscribers",
+      "category": "releases",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus"
+        }
+      ],
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "hype_signal": null,
+      "game": "ghost-of-yotei-legends",
+      "game_label": "Ghost of Yotei Legends",
+      "checked": false
+    },
+    "source_headlines": [
+      "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "ab96db625d6e",
+      "slug": "hand-drawn-action-rpg-brave-eduardo-announced",
+      "headline": "Hand-Drawn Action RPG Brave Eduardo Announced",
+      "summary": "Dot Dream Studio's action RPG Brave Eduardo, a teddy bear with a scythe, is coming to Nintendo Switch.",
+      "category": "upcoming",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/brave-eduardo-a-hand-drawn-action-rpg-announced-for-nintendo-switch/"
+        }
+      ],
+      "published_at": "2026-12-31T01:12:45.000Z",
+      "hype_signal": 30,
+      "game": "brave-eduardo",
+      "game_label": "Brave Eduardo",
+      "checked": false
+    },
+    "source_headlines": [
+      "Brave Eduardo, a hand-drawn action RPG, announced for Nintendo Switch"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "ff325233d499",
+      "slug": "ark-survival-ascended-completes-dragontopia-dlc",
+      "headline": "ARK: Survival Ascended Completes Dragontopia DLC",
+      "summary": "ARK: Survival Ascended finishes Dragontopia DLC content rollout",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/30/ark-survival-ascended-completes-content-for-dragontopia-dlc-and-brings-stage-one-of-galaxy-wars-dlc/"
+        }
+      ],
+      "published_at": "2026-12-30T20:00:35.000Z",
+      "hype_signal": null,
+      "game": "ark-survival-ascended-dragontopia-dlc",
+      "game_label": "ARK: Survival Ascended - Dragontopia DLC",
+      "checked": false
+    },
+    "source_headlines": [
+      "ARK: Survival Ascended completes content for Dragontopia DLC and brings ‘stage one’ of Galaxy Wars DLC"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "6160f89747ac",
+      "slug": "british-esports-secures-full-iesf-membership",
+      "headline": "British Esports Secures Full IESF Membership",
+      "summary": "UK organization joins international esports federation",
+      "category": "esports",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Esports Insider",
+          "url": "https://esportsinsider.com/2026/12/british-esports-wins-full-iesf-membership-and-a-vote-as-federation-rewrites-its-rules"
+        }
+      ],
+      "published_at": "2026-12-31T08:28:11.000Z",
+      "hype_signal": 0,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "British Esports wins full IESF membership and a vote as federation rewrites its rules"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.132Z"
+  },
+  {
+    "card": {
+      "id": "ab9a3a67e377",
+      "slug": "rare-pokemon-bank-giveaways-spark-early-closure-demand",
+      "headline": "Rare Pokemon Bank Giveaways Spark Early Closure Demand",
+      "summary": "Japanese fans fear rare monsters will be exploited if bank stays open past February deadline",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/pokemon/japanese-fans-want-pokemon-bank-shut-down-early-to-keep-rare-monsters-away-from-westerners-3440325/"
+        }
+      ],
+      "published_at": "2026-12-30T15:45:34.000Z",
+      "hype_signal": null,
+      "game": "pokemon-bank",
+      "game_label": "Pokemon Bank",
+      "checked": false
+    },
+    "source_headlines": [
+      "Japanese fans want Pokemon Bank shut down early to keep rare monsters away from westerners"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "c3b0d17f2c9e",
+      "slug": "hypehype-re-releases-badland-party-on-google-play",
+      "headline": "HypeHype Re-releases Badland Party on Google Play",
+      "summary": "Supercell-owned HypeHype brings back its 2013 hit Badland Party to Google Play, offering the free version with ads and in-app purchases.",
+      "category": "releases",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/hypehype-returns-to-its-roots-as-badland-party-comes-to-google-play/"
+        }
+      ],
+      "published_at": "2026-12-29T12:29:00.000Z",
+      "hype_signal": 50,
+      "game": "badland-party",
+      "game_label": "Badland Party",
+      "checked": false
+    },
+    "source_headlines": [
+      "HypeHype returns to its roots as Badland Party and Badland 2 come to Google Play"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "7b4de9a87946",
+      "slug": "twitchs-new-emotes-based-on-totalbiscuits-deceased-husband",
+      "headline": "Twitch's New Emotes Based on TotalBiscuit's Deceased Husband",
+      "summary": "Twitch introduces new emotes resembling TotalBiscuit's deceased husband, sparking criticism from his widow.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/totalbiscuits-widow-condems-twitchs-ghoulish-new-lootbox-style-emotes-based-on-her-deceased-husbands-likeness-2001014840"
+        }
+      ],
+      "published_at": "2026-12-30T19:49:10.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "TotalBiscuit’s Widow Condems Twitch’s ‘Ghoulish’ New Lootbox-Style Emotes Based On Her Deceased Husband’s Likeness [Update]"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "53333657e8b2",
+      "slug": "best-calvin-and-hobbes-quote-stands-the-test-of-time",
+      "headline": "Best Calvin and Hobbes Quote Stands the Test of Time",
+      "summary": "Polygon discusses the enduring popularity of a Calvin and Hobbes line, which remains a favorite among fans.",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/calvin-and-hobbes-best-quote-ever/"
+        }
+      ],
+      "published_at": "2026-12-31T09:04:21.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "31 Years Later, One 'Calvin and Hobbes' Line Remains The Greatest Quote In Comic Strip History"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "085f906f7bbb",
+      "slug": "steams-most-played-games-of-2026-revealed",
+      "headline": "Steam's Most Played Games of 2026 Revealed",
+      "summary": "Steam's Best of 2026 list shows most played games were older titles.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers"
+        }
+      ],
+      "published_at": "2026-12-30T15:01:40.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "f3f3e24d27a1",
+      "slug": "tv-show-finales-underwhelmed-in-2026",
+      "headline": "TV Show Finales Underwhelmed in 2026",
+      "summary": "Stranger Things, The Bear, and The Boys had mixed endings this year, according to GamesRadar+",
+      "category": "reviews",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/entertainment/sci-fi-shows/from-stranger-things-to-the-boys-2026-was-the-year-of-so-so-finales-for-long-running-shows/"
+        }
+      ],
+      "published_at": "2026-12-30T19:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " From Stranger Things to The Boys, 2026 was the year of so-so finales for long-running shows "
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "23914aa01f32",
+      "slug": "ff-tactics-lead-teases-new-rpg",
+      "headline": "FF Tactics Lead Teases New RPG",
+      "summary": "Final Fantasy Tactics lead Hironobu Sakaguchi claims to have ideas for new RPG",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/rpg/final-fantasy-tactics-lead-jokes-we-might-have-to-kill-god-in-his-next-rpg-if-i-eventually-run-out-of-ideas/"
+        }
+      ],
+      "published_at": "2026-12-29T13:13:53.000Z",
+      "hype_signal": 60,
+      "game": "final-fantasy-tactics",
+      "game_label": "Final Fantasy Tactics",
+      "checked": false
+    },
+    "source_headlines": [
+      " Final Fantasy Tactics lead \"might have to kill god\" in new RPG \"if I eventually run out of ideas\" "
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "b6fe9cc567f3",
+      "slug": "steam-unveils-400-new-games-in-2-days",
+      "headline": "Steam Unveils 400+ New Games in 2 Days",
+      "summary": "Steam added nearly 400 new games in two days, with 65% using AI in development or gameplay",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/steam-adds-400-games-2-days-65-percent-ai/"
+        }
+      ],
+      "published_at": "2026-12-31T08:27:00.000Z",
+      "hype_signal": 80,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Steam Adds Nearly 400 New Games In 2 Days, Over 65% Disclose AI Use"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "9f00bf2b632c",
+      "slug": "dave-the-diver-dlcs-to-be-delisted",
+      "headline": "Dave the Diver DLCs to be Delisted",
+      "summary": "Ichiban's Holiday and Godzilla DLCs will be removed from sale today.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/dave-the-diver-ichiban-godzilla-content-packs-delisted-december-31/"
+        }
+      ],
+      "published_at": "2026-12-31T10:00:21.000Z",
+      "hype_signal": null,
+      "game": "dave-the-diver",
+      "game_label": "Dave the Diver",
+      "checked": false
+    },
+    "source_headlines": [
+      "Dave The Diver Ichiban And Godzilla DLC Are Being Delisted Today"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "4644914f2cf5",
+      "slug": "games-id-love-to-see-become-esports",
+      "headline": "Games I'd Love to See Become Esports",
+      "summary": "Insider Gaming lists desired esports games for 2027",
+      "category": "esports",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/games-that-should-be-esports-in-2027/"
+        }
+      ],
+      "published_at": "2026-12-31T10:00:00.000Z",
+      "hype_signal": 20,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Games I’d Love to See Become Esports in 2027"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "ef1a090c7a02",
+      "slug": "fortnite-winterfest-exclusive-timings-revealed",
+      "headline": "Fortnite Winterfest Exclusive Timings Revealed",
+      "summary": "Fortnite Winterfest will have exclusive infinite hours from Jan. 2",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/fortnite-winterfest-infinite-hours-jan-2-timings-and-perks/"
+        }
+      ],
+      "published_at": "2026-12-31T07:52:57.000Z",
+      "hype_signal": null,
+      "game": "fortnite-winterfest",
+      "game_label": "Fortnite Winterfest",
+      "checked": false
+    },
+    "source_headlines": [
+      "Fortnite Winterfest Infinite Hours (Jan. 2) timings and perks"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "77d23ce83ce1",
+      "slug": "magic-the-gatherings-star-wars-crossover-sets-fans-on-edge",
+      "headline": "Magic: The Gathering’s Star Wars Crossover Sets Fans on Edge",
+      "summary": "Fans of Star Wars: Unlimited are worried about a new Magic: The Gathering set",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/magic-the-gathering-s-upcoming-set-has-star-wars-unlimited-fans-stressing/"
+        }
+      ],
+      "published_at": "2026-12-31T02:08:00.000Z",
+      "hype_signal": null,
+      "game": "star-wars-unlimited",
+      "game_label": "Star Wars: Unlimited",
+      "checked": false
+    },
+    "source_headlines": [
+      "Magic: The Gathering’s Upcoming Set Has Star Wars: Unlimited Fans Stressing"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "e746181989b9",
+      "slug": "stalker-2-unveils-new-chapter-with-uncertain-details",
+      "headline": "STALKER 2 Unveils New Chapter with Uncertain Details",
+      "summary": "STALKER 2 developer GSC Game World hinted at a mysterious new chapter, but no release date or details were provided.",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/stalker-2-teases-a-mysterious-new-chapter-that-could-make-fans-wishes-come-true/"
+        }
+      ],
+      "published_at": "2026-12-30T16:16:26.000Z",
+      "hype_signal": 70,
+      "game": "stalker-2",
+      "game_label": "STALKER 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "STALKER 2 Teases a Mysterious New Chapter That Could Make Fans’ Wishes Come True"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "a505e7262dcc",
+      "slug": "best-ps5-developer-of-2026",
+      "headline": "Best PS5 Developer of 2026",
+      "summary": "Push Square recognizes IO Interactive's top PS5 developers of 2026",
+      "category": "releases",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-developer-of-2026"
+        }
+      ],
+      "published_at": "2026-12-30T20:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Game of the Year: Best PS5 Developer of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "fc80a5ee9a59",
+      "slug": "tropico-6-bundle-offers-many-dlcs",
+      "headline": "Tropico 6 Bundle Offers Many DLCs",
+      "summary": "A bundle includes Tropico 6 and multiple DLC packs",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/get-plenty-of-sims-in-the-kalypso-tycoons-tropico-6-complete-friends-bundle/"
+        }
+      ],
+      "published_at": "2026-12-31T10:34:24.000Z",
+      "hype_signal": null,
+      "game": "tropico-6",
+      "game_label": "Tropico 6",
+      "checked": false
+    },
+    "source_headlines": [
+      "Get plenty of sims in the Kalypso Tycoons: Tropico 6 Complete & Friends Bundle"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "a29f5485c35f",
+      "slug": "tarkov-arena-sees-map-and-visual-updates",
+      "headline": "Tarkov: Arena Sees Map and Visual Updates",
+      "summary": "Escape from Tarkov: Arena receives new maps and visual updates",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/30/escape-from-tarkov-launches-its-second-season-tarkov-arena-adds-new-maps-and-visual-updates/"
+        }
+      ],
+      "published_at": "2026-12-30T19:30:26.000Z",
+      "hype_signal": null,
+      "game": "escape-from-tarkov-arena",
+      "game_label": "Escape from Tarkov: Arena",
+      "checked": false
+    },
+    "source_headlines": [
+      "Escape from Tarkov launches its second season, Tarkov: Arena adds new maps and visual updates"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "03c24a72757c",
+      "slug": "twitch-urged-to-ban-247-rerun-streams",
+      "headline": "Twitch urged to ban 24/7 rerun streams",
+      "summary": "Asmongold calls for Twitch ban on 24/7 rerun streams",
+      "category": "esports",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/"
+        }
+      ],
+      "published_at": "2026-12-31T09:58:59.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Asmongold wants Twitch to ban 24/7 rerun streams calling them “harmful”"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "b7dd4dcb40d1",
+      "slug": "runner-loses-title-over-missing-charging-cable",
+      "headline": "Runner Loses Title Over Missing Charging Cable",
+      "summary": "Chen Lin won a 100km race but lost her title due to a missing charging cable",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/entertainment/runner-wins-100km-race-but-loses-her-title-over-a-missing-charging-cable-3440301/"
+        }
+      ],
+      "published_at": "2026-12-30T15:30:46.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Runner wins 100km race but loses her title over a missing charging cable"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  },
+  {
+    "card": {
+      "id": "89914aeb9a3f",
+      "slug": "snap-to-pay-350m-for-child-safety-lawsuits",
+      "headline": "Snap to Pay $350M for Child Safety Lawsuits",
+      "summary": "Snap agrees to pay $350M to settle child safety lawsuits with 39 state and local attorneys general.",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "GamesBeat",
+          "url": "https://gamesbeat.com/snap-agrees-to-pay-350m-to-settle-child-safety-lawsuits/"
+        }
+      ],
+      "published_at": "2026-12-30T23:42:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Snap agrees to pay $350M to settle child safety lawsuits"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-31T11:09:19.133Z"
+  }
+]
