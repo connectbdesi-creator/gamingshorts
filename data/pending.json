@@ -1,6 +1,953 @@
 [
   {
     "card": {
+      "id": "e01ad8535f21",
+      "slug": "rockstar-told-cal-hampton-actor-to-delete-gta-6-mocap-selfie",
+      "headline": "Rockstar Told Cal Hampton Actor to Delete GTA 6 Mocap Selfie",
+      "summary": "Cal Hampton actor Bobby Moynihan shared a deleted GTA 6 mocap selfie, saying Rockstar told him to delete it",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar"
+        }
+      ],
+      "published_at": "2026-12-29T10:18:43.000Z",
+      "hype_signal": null,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "8cd3924c3818",
+      "slug": "ai-disclosures-found-in-65-of-new-steam-games",
+      "headline": "AI Disclosures Found in 65% of New Steam Games",
+      "summary": "AI disclosures are prevalent in new Steam game releases",
+      "category": "leaks",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/its-wild-watching-steam-become-useless-in-real-time-2001014839"
+        }
+      ],
+      "published_at": "2026-12-30T17:01:16.000Z",
+      "hype_signal": 30,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "It’s Wild Watching Steam Become Useless In Real Time"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "28ba680f1971",
+      "slug": "2026s-discontinued-games",
+      "headline": "2026's Discontinued Games",
+      "summary": "Several games were delisted from digital stores, including 'Crash Team Racing Nitro-Fueled' and 'Tomb Raider', due to lack of sales.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/all-delisted-games-2026/"
+        }
+      ],
+      "published_at": "2026-12-30T19:00:21.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Every Delisted Game in 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "a8babe802965",
+      "slug": "game-ui-database-creator-confronts-ai-copycat",
+      "headline": "Game UI Database Creator Confronts AI Copycat",
+      "summary": "Game UI Database creator disputes AI-generated copycat website",
+      "category": "leaks",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/"
+        }
+      ],
+      "published_at": "2026-12-31T03:06:04.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " 'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up "
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "d4681413f0ec",
+      "slug": "vrchat-shatters-record",
+      "headline": "VRChat Shatters Record",
+      "summary": "VRChat achieved a new peak concurrent player count on Steam",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/"
+        }
+      ],
+      "published_at": "2026-12-27T18:01:35.000Z",
+      "hype_signal": 0,
+      "game": "vrchat",
+      "game_label": "VRChat",
+      "checked": false
+    },
+    "source_headlines": [
+      " VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release "
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "dd7c7d6c4ee2",
+      "slug": "gta-6-pledges-weirder-games-ahead",
+      "headline": "GTA 6 Pledges Weirder Games Ahead",
+      "summary": "Rockstar's developer hopes other games will take inspiration from GTA 6's failure mechanics",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/devs-hope-gta-6-gives-other-games-the-confidence-to-be-weird-you-dont-have-to-sand-off-the-weirdness-or-the-meanness-or-the-stupid-s-in-order-to-have-broad-appeal/"
+        }
+      ],
+      "published_at": "2026-12-30T15:34:28.000Z",
+      "hype_signal": 80,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      " Devs hope GTA 6 gives other games the confidence to be weird "
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "cad9ea5a8347",
+      "slug": "russia-designates-metro-developer-undesirable",
+      "headline": "Russia Designates Metro Developer 'Undesirable'",
+      "summary": "Russia has labeled 4A Games, developer of the Metro series, as an 'undesirable organization', sparking questions about game use ahead of the next release.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/russia-names-metro-developer-undesirable-organization/"
+        }
+      ],
+      "published_at": "2026-12-31T04:07:11.000Z",
+      "hype_signal": 20,
+      "game": "metro",
+      "game_label": "Metro",
+      "checked": false
+    },
+    "source_headlines": [
+      "Russia Names Metro Developer an \"Undesirable Organization\""
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "9a500d2a9193",
+      "slug": "every-yellow-supply-crate-in-modern-warfare-4",
+      "headline": "Every Yellow Supply Crate in Modern Warfare 4",
+      "summary": "Destructoid reveals locations for hidden crates in Modern Warfare 4.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/all-yellow-supply-crate-locations-in-call-of-duty-modern-warfare-4-stranded/"
+        }
+      ],
+      "published_at": "2026-12-30T21:08:01.000Z",
+      "hype_signal": null,
+      "game": "call-of-duty-modern-warfare-4",
+      "game_label": "Call of Duty: Modern Warfare 4",
+      "checked": false
+    },
+    "source_headlines": [
+      "All Yellow Supply Crate Locations in Call of Duty: Modern Warfare 4 Stranded"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "9b56a9a2ada9",
+      "slug": "capcom-tops-publisher-list-for-2026",
+      "headline": "Capcom Tops Publisher List for 2026",
+      "summary": "Capcom released a diverse range of games in 2026, showcasing its commitment to ongoing titles.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Shacknews",
+          "url": "https://www.shacknews.com/article/151696/shacknews-best-publisher-of-2026-capcom"
+        }
+      ],
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Shacknews Best Publisher of 2026 - Capcom"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "ca6ab49c850c",
+      "slug": "spike-chunsoft-takes-firm-action-over-danganronpa-2x2-leak",
+      "headline": "Spike Chunsoft Takes Firm Action Over Danganronpa 2x2 Leak",
+      "summary": "Spike Chunsoft says do not watch footage of Danganronpa 2x2 leak",
+      "category": "leaks",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks"
+        }
+      ],
+      "published_at": "2026-12-31T01:00:00.000Z",
+      "hype_signal": 20,
+      "game": "danganronpa-2x2",
+      "game_label": "Danganronpa 2x2",
+      "checked": false
+    },
+    "source_headlines": [
+      "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "09751547e4a8",
+      "slug": "sammy-barkers-top-5-ps5-games-of-2026",
+      "headline": "Sammy Barker's Top 5 PS5 Games of 2026",
+      "summary": "Sammy Barker shares his top 5 PS5 games for 2026",
+      "category": "releases",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-sammys-top-5-ps5-games-of-2026"
+        }
+      ],
+      "published_at": "2026-12-30T11:00:00.000Z",
+      "hype_signal": null,
+      "game": "arknights-endfield",
+      "game_label": "Arknights: Endfield",
+      "checked": false
+    },
+    "source_headlines": [
+      "Game of the Year: Sammy's Top 5 PS5 Games of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "9bc317cdf96a",
+      "slug": "bigscreen-to-sell-valves-discontinued-vr-tracking",
+      "headline": "Bigscreen to Sell Valve's Discontinued VR Tracking",
+      "summary": "Bigscreen plans to sell Valve's discontinued Base Stations for VR tracking, amidst the company's move away from the technology.",
+      "category": "releases",
+      "platform_tags": [
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/steamvr-base-stations-will-live-on-thanks-to-bigscreen/"
+        }
+      ],
+      "published_at": "2026-12-30T16:17:13.000Z",
+      "hype_signal": 20,
+      "game": "steamvr-base-stations",
+      "game_label": "SteamVR Base Stations",
+      "checked": false
+    },
+    "source_headlines": [
+      "SteamVR Base Stations will live on thanks to Bigscreen"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "9451c9684104",
+      "slug": "dune-awakening-fans-seek-pvp-return",
+      "headline": "Dune: Awakening Fans Seek PvP Return",
+      "summary": "Fans of Dune: Awakening's Deep Desert split into PvE and PvP instances are signing a petition to bring back 'meaningful conflict'.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/30/dune-awakening-fans-sign-a-petition-agitating-for-the-return-of-optional-but-meaningful-pvp/"
+        }
+      ],
+      "published_at": "2026-12-31T00:00:17.000Z",
+      "hype_signal": 50,
+      "game": "dune-awakening",
+      "game_label": "Dune: Awakening",
+      "checked": false
+    },
+    "source_headlines": [
+      "Dune Awakening fans sign a petition agitating for the return of optional but ‘meaningful’ PvP"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "e637c03e4ca0",
+      "slug": "nyc-bar-apologizes-for-harry-potter-series",
+      "headline": "NYC Bar Apologizes for Harry Potter Series",
+      "summary": "A NYC bar apologized after staff received death threats for playing HBO's Harry Potter series at a customer's request.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/tv-movies/bar-apologizes-for-playing-hbos-harry-potter-series-after-receiving-death-threats-3440381/"
+        }
+      ],
+      "published_at": "2026-12-30T19:45:40.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Bar apologizes for playing HBO’s Harry Potter series after receiving death threats"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "a9249df004fb",
+      "slug": "dog-owner-devastated-after-pet-dies-on-flight",
+      "headline": "Dog owner devastated after pet dies on flight",
+      "summary": "A United Airlines passenger's dog died in cabin 22 minutes into Orlando to Houston flight.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/entertainment/dog-owner-distraught-after-pet-dies-in-united-airlines-cabin-22-minutes-into-flight-3440335/"
+        }
+      ],
+      "published_at": "2026-12-30T16:16:53.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Dog owner distraught after pet dies in United Airlines cabin 22 minutes into flight"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "d03d2b0f3574",
+      "slug": "steams-best-of-2026-charts-unveiled",
+      "headline": "Steam's Best of 2026 Charts Unveiled",
+      "summary": "Valve releases annual charts for top-selling and most-played games of 2026",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "GamesBeat",
+          "url": "https://gamesbeat.com/steam-2026-charts-highlighting-the-years-top-selling-and-most-played-games/"
+        }
+      ],
+      "published_at": "2026-12-30T17:09:20.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Steam reveals its Best of 2026 charts, highlighting the year’s top-selling and most-played games"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "22e41edbd0e7",
+      "slug": "danganronpa-2-chiaki-nanami-figure-unveiled",
+      "headline": "Danganronpa 2 Chiaki Nanami Figure Unveiled",
+      "summary": "A Danganronpa 2 figure based on Bilibili World 2025 art will release globally in October 2027.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/danganronpa-2-angel-chiaki-nanami-figure-lands-in-october/"
+        }
+      ],
+      "published_at": "2026-12-30T19:00:00.000Z",
+      "hype_signal": null,
+      "game": "danganronpa-2",
+      "game_label": "Danganronpa 2",
+      "checked": false
+    },
+    "source_headlines": [
+      "Danganronpa 2 Angel Chiaki Nanami Figure Lands in October"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "344f9a31b4e3",
+      "slug": "games-that-were-abandoned-or-disappeared",
+      "headline": "Games that Were Abandoned or Disappeared",
+      "summary": "Several games had their releases canceled or stopped in 2026",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/19-of-the-biggest-games-that-were-pronounced-dead-or-disappeared-forever-in-2026-2001014821"
+        }
+      ],
+      "published_at": "2026-12-30T21:30:42.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "19 Of The Biggest Games That Were Pronounced Dead Or Disappeared Forever In 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "0d11643b6e22",
+      "slug": "beloved-game-ui-database-stolen",
+      "headline": "Beloved Game UI Database Stolen",
+      "summary": "Popular game UI database had 6 years of work stolen, leaving creator feeling attacked",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812"
+        }
+      ],
+      "published_at": "2026-12-30T14:01:10.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Vibe-Coded Website Steals 6 Years Of Work From Beloved Game UI Database: ‘I Won’t Lie, This Felt Like A Knife In My Chest’"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "f248aa147f6c",
+      "slug": "aaron-johnsons-werewolf-transformation-not-cgi",
+      "headline": "Aaron Johnson's Werewolf Transformation Not CGI",
+      "summary": "Aaron Johnson's transformation in Werewolf of London remake is not CGI",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/video/werwulf-s-physical-transformation-is-not-cg/"
+        }
+      ],
+      "published_at": "2026-12-30T18:34:24.000Z",
+      "hype_signal": 80,
+      "game": "werewolf-of-london",
+      "game_label": "Werewolf of London",
+      "checked": false
+    },
+    "source_headlines": [
+      "Werwulf's physical transformation is NOT CG"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "f3173297ebfa",
+      "slug": "wow-taxi-mod-sparks-concern-over-real-money-incentives",
+      "headline": "WoW Taxi Mod Sparks Concern Over Real Money Incentives",
+      "summary": "A mod in World of Warcraft recreates gig work in Azeroth, sparking concerns over real money incentives.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/"
+        }
+      ],
+      "published_at": "2026-12-30T23:15:21.000Z",
+      "hype_signal": 50,
+      "game": "world-of-warcraft",
+      "game_label": "World of Warcraft",
+      "checked": false
+    },
+    "source_headlines": [
+      " WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters "
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "5ba70f6346c1",
+      "slug": "ff7-remake-team-was-1-person-team-in-early-days",
+      "headline": "FF7 Remake Team Was '1-Person Team' in Early Days",
+      "summary": "FF7 remake development was initially led by a single developer",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/final-fantasy/square-enix-tried-remaking-final-fantasy-7-years-before-the-current-trilogy-came-to-fruition-but-one-of-its-leads-was-effectively-a-1-person-team-i-hoped-i-could-somehow-get-it-moving/"
+        }
+      ],
+      "published_at": "2026-12-30T23:20:14.000Z",
+      "hype_signal": 40,
+      "game": "final-fantasy-7-remake",
+      "game_label": "Final Fantasy 7 Remake",
+      "checked": false
+    },
+    "source_headlines": [
+      " Final Fantasy 7 was almost remade years ago, but the lead was \"effectively a 1-person team\" "
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "6824aff8b3f6",
+      "slug": "zomboid-devs-accepted-steams-30-cut",
+      "headline": "Zomboid Devs Accepted Steam's 30% Cut",
+      "summary": "Project Zomboid lead admits to accepting Steam's 30% cut for server access",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/survival/i-think-valve-felt-sorry-for-us-project-zomboid-lead-never-begrudged-steams-30-percent-cut-because-valve-let-it-use-its-servers-after-the-indie-started-to-suffer-from-success/"
+        }
+      ],
+      "published_at": "2026-12-30T15:05:50.000Z",
+      "hype_signal": null,
+      "game": "project-zomboid",
+      "game_label": "Project Zomboid",
+      "checked": false
+    },
+    "source_headlines": [
+      " Project Zomboid lead \"never begrudged\" Steam's 30% cut because Valve let it use its servers "
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "325677ca4ac3",
+      "slug": "rob-run-server-wipe-reset-experience",
+      "headline": "Rob Run Server Wipe Reset Experience",
+      "summary": "Rob Run server wipe resets player progress, forcing restart in Looty Bay",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/rob-run-server-wipe-guide/"
+        }
+      ],
+      "published_at": "2026-12-31T05:19:10.000Z",
+      "hype_signal": 20,
+      "game": "rob-run",
+      "game_label": "Rob Run",
+      "checked": false
+    },
+    "source_headlines": [
+      "How Does A Server Wipe Work In Rob Run?"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "dd362642067c",
+      "slug": "dune-awakening-players-debate-pvp-and-pve",
+      "headline": "Dune Awakening Players Debate PvP and PvE",
+      "summary": "Dune Awakening players discuss PvP and PvE modes, with a petition circulating online.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/dune-awakening-pve-debate-rages-on-as-players-deploy-petition/"
+        }
+      ],
+      "published_at": "2026-12-31T02:12:00.000Z",
+      "hype_signal": 0,
+      "game": "dune-awakening",
+      "game_label": "Dune Awakening",
+      "checked": false
+    },
+    "source_headlines": [
+      "Dune Awakening PvE x PvP Debate Rages on as Players Deploy Petition"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "2dca8e5cc1ae",
+      "slug": "methodical-games-works-on-next-halo",
+      "headline": "Methodical Games Works on Next Halo",
+      "summary": "Methodical Games is developing Halo, possibly including new features",
+      "category": "upcoming",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/new-methodical-games-listings-reveal-potential-halo-features/"
+        }
+      ],
+      "published_at": "2026-12-30T18:42:00.000Z",
+      "hype_signal": 50,
+      "game": "halo",
+      "game_label": "Halo",
+      "checked": false
+    },
+    "source_headlines": [
+      "New Methodical Games Listings Reveal Potential Halo Features"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "55f9b50657f0",
+      "slug": "best-selling-physical-games-in-japan-2026",
+      "headline": "Best-Selling Physical Games in Japan 2026",
+      "summary": "Famitsu lists top-selling physical games in Japan for 2026",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026"
+        }
+      ],
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "hype_signal": null,
+      "game": "tomodachi-life-living-the-dream",
+      "game_label": "Tomodachi Life: Living the Dream",
+      "checked": false
+    },
+    "source_headlines": [
+      "Here Are Japan's Best-Selling Physical Games Of 2026"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "fed5171b0780",
+      "slug": "xbox-unveils-lunar-new-year-controller",
+      "headline": "Xbox Unveils Lunar New Year Controller",
+      "summary": "Xbox releases special edition controller",
+      "category": "releases",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-lunar-new-year-special-edition-controller"
+        }
+      ],
+      "published_at": "2026-12-29T17:45:00.000Z",
+      "hype_signal": 50,
+      "game": "lunar-new-year-special-edition-xbox-wireless-controller",
+      "game_label": "Lunar New Year Special Edition Xbox Wireless Controller",
+      "checked": false
+    },
+    "source_headlines": [
+      "Xbox Unveils Lunar New Year Special Edition Controller"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "21b53f2393bf",
+      "slug": "jsaux-unveils-steam-machine-chargeplate",
+      "headline": "JSAUX Unveils Steam Machine Chargeplate",
+      "summary": "JSAUX reveals community-designed Steam Machine Chargeplate",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/jsaux-revealed-the-steam-machine-chargeplate/"
+        }
+      ],
+      "published_at": "2026-12-29T10:32:10.000Z",
+      "hype_signal": null,
+      "game": "steam-machine",
+      "game_label": "Steam Machine",
+      "checked": false
+    },
+    "source_headlines": [
+      "JSAUX revealed the Steam Machine Chargeplate"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "b8aa3562d155",
+      "slug": "aion-2-runescape-4-released-in-october",
+      "headline": "Aion 2, RuneScape 4 Released in October",
+      "summary": "MassivelyOP reviews MMO launches in October 2026",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/30/mmo-year-in-review-october-2026/"
+        }
+      ],
+      "published_at": "2026-12-30T23:00:52.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "MMO Year in Review: Aion 2, RuneScape 4 (October 2026)"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "6cd765d828c8",
+      "slug": "florida-driver-arrested-for-excessive-fare",
+      "headline": "Florida Driver Arrested for Excessive Fare",
+      "summary": "Police say driver charged 90-year-old $26,500 for $18 ride, ran $25,000 payment",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/entertainment/florida-driver-arrested-after-allegedly-charging-90-year-old-26500-for-an-18-ride-3440383/"
+        }
+      ],
+      "published_at": "2026-12-30T19:26:44.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Florida driver arrested after allegedly charging 90-year-old $26,500 for an $18 ride"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
+      "id": "8f676a9327e4",
+      "slug": "line-games-secures-20m-funding",
+      "headline": "Line Games Secures $20M Funding",
+      "summary": "Line Games has secured $20m from Kakao Games to expand PC and console operations.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/line-games-raises-20m-from-kakao-games/"
+        }
+      ],
+      "published_at": "2026-12-29T13:07:00.000Z",
+      "hype_signal": null,
+      "game": "line-games",
+      "game_label": "Line Games",
+      "checked": false
+    },
+    "source_headlines": [
+      "Line Games raises $20m from Kakao Games"
+    ],
+    "flags": [],
+    "created_at": "2026-12-31T06:11:50.392Z"
+  },
+  {
+    "card": {
       "id": "10ea6067714a",
       "slug": "gta-6-fans-predict-single-player-dlc",
       "headline": "GTA 6 Fans Predict Single-Player DLC",
@@ -1398,6 +2345,10 @@
         {
           "name": "Polygon",
           "url": "https://www.polygon.com/playstation-plus-january-2027-games-announced-ps4-ps5-free-essential/"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/playstation-plus-monthly-games-lineup-for-january-2027-announced"
         }
       ],
       "published_at": "2026-12-30T17:31:37.000Z",
@@ -1606,6 +2557,10 @@
         {
           "name": "Siliconera",
           "url": "https://www.siliconera.com/3-5-zenless-zone-zero-trailer-teases-free-outfit-vote-and-new-characters/"
+        },
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/zenless-zone-zero-3-5-release-countdown-exact-date-and-time/"
         }
       ],
       "published_at": "2026-12-30T16:00:00.000Z",
@@ -2511,6 +3466,10 @@
         {
           "name": "Insider Gaming",
           "url": "https://insider-gaming.com/stalker-2-dlc-trailer-uploaded-gsc-game-world/"
+        },
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/stalker-2-official-dlc-trailer-announcement-theories/"
         }
       ],
       "published_at": "2026-12-30T13:00:00.000Z",
