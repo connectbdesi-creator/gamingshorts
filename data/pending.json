@@ -1,6 +1,1112 @@
 [
   {
     "card": {
+      "id": "d390e113a188",
+      "slug": "free-steam-games-this-week",
+      "headline": "Free Steam Games This Week",
+      "summary": "Steam offers various free games this week",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-jan-1-7/"
+        }
+      ],
+      "published_at": "2027-01-01T22:00:21.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Every Free Game on Steam Right Now (Jan. 1-7)"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.872Z"
+  },
+  {
+    "card": {
+      "id": "697c51823448",
+      "slug": "crimson-deserts-2026-success",
+      "headline": "Crimson Desert's 2026 Success",
+      "summary": "Crimson Desert had a positive 2026, making a major impact on one of its platforms.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/crimson-desert-takes-home-big-record/"
+        }
+      ],
+      "published_at": "2027-01-01T23:00:33.000Z",
+      "hype_signal": 50,
+      "game": "crimson-desert",
+      "game_label": "Crimson Desert",
+      "checked": false
+    },
+    "source_headlines": [
+      "Crimson Desert Takes Home Big 2026 Record"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.872Z"
+  },
+  {
+    "card": {
+      "id": "eadf79d9e5b4",
+      "slug": "spare-the-foes-regret-later-in-new-steam-rpg",
+      "headline": "Spare the Foes, Regret Later in New Steam RPG",
+      "summary": "New Steam action RPG lets players spare enemies, but some may return",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/steam-rpg-like-fable-assassins-creed-tales-edge/"
+        }
+      ],
+      "published_at": "2027-01-01T20:11:19.000Z",
+      "hype_signal": 20,
+      "game": "new-steam-rpg",
+      "game_label": "New Steam RPG",
+      "checked": false
+    },
+    "source_headlines": [
+      "New Steam RPG Blends Fable and Assassin's Creed in a Dark Fantasy World"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.872Z"
+  },
+  {
+    "card": {
+      "id": "17146e6a7292",
+      "slug": "red-roses-release-materials-available",
+      "headline": "Red Rose's Release Materials Available",
+      "summary": "Players can now collect materials needed for Red Rose's release in Silver Palace",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/detectives-can-already-begin-preparations-for-silver-palaces-red-rose-character-builder/"
+        }
+      ],
+      "published_at": "2027-01-01T19:33:48.000Z",
+      "hype_signal": null,
+      "game": "red-rose",
+      "game_label": "Red Rose",
+      "checked": false
+    },
+    "source_headlines": [
+      "Silver Palace Unlocks Character Builder For Players Expecting Red Rose"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.872Z"
+  },
+  {
+    "card": {
+      "id": "16fde5258b40",
+      "slug": "2027-game-lineup-unveiled",
+      "headline": "2027 Game Lineup Unveiled",
+      "summary": "Insider Gaming lists 16 upcoming games releasing in 2027, including titles from various developers.",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/biggest-games-releasing-2027/"
+        }
+      ],
+      "published_at": "2027-01-01T18:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "16 Biggest Games Releasing in 2027"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.872Z"
+  },
+  {
+    "card": {
+      "id": "b47e1ef435c9",
+      "slug": "ffvii-leads-share-memories-of-the-original-game",
+      "headline": "FFVII Leads Share Memories of the Original Game",
+      "summary": "Game Informer interviews FFVII director and other key developers about their memories of the original game.",
+      "category": "releases",
+      "platform_tags": [
+        "playstation",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Game Informer",
+          "url": "https://gameinformer.com/exclusive/2027/01/01/final-fantasy-vii-blood-types-fatherhood-simpler-times-and-more-memories-from"
+        }
+      ],
+      "published_at": "2027-01-01T18:00:00.000Z",
+      "hype_signal": 80,
+      "game": "final-fantasy-7-revelation",
+      "game_label": "Final Fantasy VII Revelation",
+      "checked": false
+    },
+    "source_headlines": [
+      "Final Fantasy VII: Blood Types, Fatherhood, Simpler Times, And More Memories From The Original Game's Leads\n"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.872Z"
+  },
+  {
+    "card": {
+      "id": "a0fd4177dca8",
+      "slug": "fc-27-players-riding-high",
+      "headline": "FC 27 Players Riding High",
+      "summary": "Destructoid features top players on FC 27",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/best-players-for-fc-27-hot-streak-evolution/"
+        }
+      ],
+      "published_at": "2027-01-01T18:29:37.000Z",
+      "hype_signal": 20,
+      "game": "fc-27",
+      "game_label": "FC 27",
+      "checked": false
+    },
+    "source_headlines": [
+      "Best players for FC 27 Hot Streak Evolution"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.872Z"
+  },
+  {
+    "card": {
+      "id": "1ab595f36e9a",
+      "slug": "games-set-during-new-years",
+      "headline": "Games Set During New Year's",
+      "summary": "10 games set during New Year's Eve or Day",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/games-set-during-new-years/"
+        }
+      ],
+      "published_at": "2027-01-01T18:30:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "10 Games Set During New Year’s"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.872Z"
+  },
+  {
+    "card": {
+      "id": "58d16e2b0d02",
+      "slug": "world-of-warcrafts-december-2026-review",
+      "headline": "World of Warcraft's December 2026 Review",
+      "summary": "MassivelyOP reviews December 2026 for World of Warcraft",
+      "category": "reviews",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2027/01/01/mmo-year-in-review-december-2026/"
+        }
+      ],
+      "published_at": "2027-01-01T23:00:37.000Z",
+      "hype_signal": null,
+      "game": "world-of-warcraft",
+      "game_label": "World of Warcraft",
+      "checked": false
+    },
+    "source_headlines": [
+      "MMO Year in Review: Sunsets and sunrises (December 2026)"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.872Z"
+  },
+  {
+    "card": {
+      "id": "b53699b3e080",
+      "slug": "youtube-personality-ryan-trahan-announces-retirement",
+      "headline": "YouTube Personality Ryan Trahan Announces Retirement",
+      "summary": "Ryan Trahan is retiring from YouTube after 10 years and aims to raise $10M for Make-A-Wish by 2027",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/youtube/ryan-trahan-is-quitting-youtube-after-10-years-with-one-last-10m-challenge-3441388/"
+        }
+      ],
+      "published_at": "2027-01-01T19:45:51.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Ryan Trahan is quitting YouTube after 10 years with one last $10M challenge"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.872Z"
+  },
+  {
+    "card": {
+      "id": "6cef58ce5ac2",
+      "slug": "new-horse-girl-maurice-released",
+      "headline": "New Horse Girl Maurice Released",
+      "summary": "Umamusume has released Maurice, a new horse girl, to start 2027",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/umamusume-kicks-off-2027-with-new-horse-girl-maurice-3441193/"
+        }
+      ],
+      "published_at": "2027-01-01T12:44:53.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Umamusume kicks off 2027 with new horse girl Maurice"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.872Z"
+  },
+  {
+    "card": {
+      "id": "7a9554f483ff",
+      "slug": "ces-2027-gaming-monitors-uncovered",
+      "headline": "CES 2027 Gaming Monitors Uncovered",
+      "summary": "CES 2027 to feature next-gen Intel and AMD CPUs, new OLED gaming monitors, and more.",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/"
+        }
+      ],
+      "published_at": "2027-01-01T18:00:00.000Z",
+      "hype_signal": 70,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot "
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.872Z"
+  },
+  {
+    "card": {
+      "id": "ac8fff425b8b",
+      "slug": "classic-pc-game-now-free",
+      "headline": "Classic PC Game Now Free",
+      "summary": "GOG users can claim a mid-2010s game for free",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/11-year-old-pc-game-free-to-claim/"
+        }
+      ],
+      "published_at": "2027-01-01T21:44:09.000Z",
+      "hype_signal": 0,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "11-Year-Old PC Game is Now Free to Claim"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.872Z"
+  },
+  {
+    "card": {
+      "id": "b302ade35c69",
+      "slug": "lindsey-stirling-teases-collaboration",
+      "headline": "Lindsey Stirling Teases Collaboration",
+      "summary": "Lindsey Stirling reveals surprise collaboration with Silver Palace.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/silver-palace-teams-up-with-violinist-lindsey-stirling-to-deliver-a-beautiful-performance-as-cinderella/"
+        }
+      ],
+      "published_at": "2027-01-01T21:52:54.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Lindsey Stirling Surprises Fans With A Collaboration For Silver Palace"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.872Z"
+  },
+  {
+    "card": {
+      "id": "a0ef18501d32",
+      "slug": "deadlock-gets-pokemon-trainer-skin",
+      "headline": "Deadlock Gets Pokémon Trainer Skin",
+      "summary": "Deadlock mod offers a Pokémon trainer skin, perfect for Nintendo fans",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/deadlock-pokemon-themed-graves-skin-fan-made-mod/"
+        }
+      ],
+      "published_at": "2027-01-01T19:00:21.000Z",
+      "hype_signal": 30,
+      "game": "deadlock",
+      "game_label": "Deadlock",
+      "checked": false
+    },
+    "source_headlines": [
+      "Mega Banette Deadlock Mod Offers A Pokemon Trainer Skin For Graves"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "aebd7eba1e2c",
+      "slug": "free-fire-max-diamond-codes-for-january-2027",
+      "headline": "Free Fire MAX Diamond Codes for January 2027",
+      "summary": "Insider Gaming has published a guide with codes for Free Fire MAX Diamonds.",
+      "category": "releases",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/how-to-get-free-diamonds-in-free-fire-max-guide/"
+        }
+      ],
+      "published_at": "2027-01-01T15:04:09.000Z",
+      "hype_signal": null,
+      "game": "free-fire-max",
+      "game_label": "Free Fire MAX",
+      "checked": false
+    },
+    "source_headlines": [
+      "Free Diamonds in Free Fire MAX—All Codes for January 2027"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "f28f2fa9c2fe",
+      "slug": "fc-27-ultimate-gauntlet-7-rewards-revealed",
+      "headline": "FC 27 Ultimate Gauntlet 7 Rewards Revealed",
+      "summary": "Destructoid shares FC 27 Ultimate Gauntlet 7 rewards and tasks",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/fc-27-ultimate-gauntlet-7-rewards-and-tasks/"
+        }
+      ],
+      "published_at": "2027-01-01T20:20:50.000Z",
+      "hype_signal": null,
+      "game": "fc-27-ultimate-gauntlet-7",
+      "game_label": "FC 27 Ultimate Gauntlet 7",
+      "checked": false
+    },
+    "source_headlines": [
+      "FC 27 Ultimate Gauntlet 7 rewards and tasks"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "94eae9193618",
+      "slug": "dualshockers-new-years-resolutions-for-gamers",
+      "headline": "DualShockers' New Year's Resolutions for Gamers",
+      "summary": "Outlet shares gaming-related New Year's resolutions for 2027",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/great-gaming-related-new-years-resolutions-2027/"
+        }
+      ],
+      "published_at": "2027-01-01T22:30:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "10 Great Gaming-Related New Years Resolutions to Start Off 2027"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "d8951b2807c8",
+      "slug": "black-desert-pc-makes-fitness-tweaks",
+      "headline": "Black Desert PC Makes Fitness Tweaks",
+      "summary": "Black Desert PC adjusts fitness levels for characters",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2027/01/01/black-desert-pc-applies-pve-centric-class-tweaks-and-makes-it-easier-for-characters-to-get-fit/"
+        }
+      ],
+      "published_at": "2027-01-01T21:00:39.000Z",
+      "hype_signal": null,
+      "game": "black-desert",
+      "game_label": "Black Desert",
+      "checked": false
+    },
+    "source_headlines": [
+      "Black Desert PC applies PvE-centric class tweaks and makes it easier for characters to get fit"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "e1ddbf2812be",
+      "slug": "discover-hidden-steam-gems-in-japan",
+      "headline": "Discover Hidden Steam Gems in Japan",
+      "summary": "Burial of Shortcake is a thriller VN about a man burying his mother's corpse, available on Steam",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Automaton",
+          "url": "https://automaton-media.com/en/column/thriller-vn-burial-of-shortcake-depicts-a-web-of-tragedies-that-befall-a-man-who-attempts-to-bury-the-corpse-of-his-mother-steam-gems-from-japan-you-might-be-missing-out-on/"
+        }
+      ],
+      "published_at": "2027-01-01T13:00:00.000Z",
+      "hype_signal": null,
+      "game": "burial-of-shortcake",
+      "game_label": "Burial of Shortcake",
+      "checked": false
+    },
+    "source_headlines": [
+      "Thriller VN Burial of Shortcake depicts a web of tragedies that befall a man who attempts to bury the corpse of his mother: Steam gems from Japan you might be missing out on"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "7f69a6b0b52a",
+      "slug": "hunter-x-hunter-groups-stronger-than-phantom-troupe",
+      "headline": "Hunter X Hunter Groups Stronger Than Phantom Troupe",
+      "summary": "Reportedly stronger than Phantom Troupe",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/hunter-x-hunter-groups-stronger-phantom-troupe/"
+        }
+      ],
+      "published_at": "2027-01-01T21:32:20.000Z",
+      "hype_signal": 20,
+      "game": "hunter-x-hunter",
+      "game_label": "Hunter X Hunter",
+      "checked": false
+    },
+    "source_headlines": [
+      "Hunter X Hunter: 7 Groups That Are Stronger Than Phantom Troupe"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "4604c0be5f9b",
+      "slug": "zenless-zone-zero-fans-react-to-new-characters",
+      "headline": "Zenless Zone Zero Fans React to New Characters",
+      "summary": "Fans mixedly react to new characters in Zenless Zone Zero's V3.5 livestream.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/fans-long-for-zenless-zone-zeros-once-unique-identity-back-in-version-10/"
+        }
+      ],
+      "published_at": "2027-01-01T20:33:26.000Z",
+      "hype_signal": null,
+      "game": "zenless-zone-zero",
+      "game_label": "Zenless Zone Zero",
+      "checked": false
+    },
+    "source_headlines": [
+      "Zenless Zone Zero Fans Are Disappointed With Future Character’s Surprise Reveal"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "f6ff1ef18f7e",
+      "slug": "xbox-ceo-predicts-ai-advancements-by-2027",
+      "headline": "Xbox CEO Predicts AI Advancements by 2027",
+      "summary": "Asha Sharma, Xbox CEO, claims gaming will drive AI advancements in 2027",
+      "category": "industry",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post/"
+        }
+      ],
+      "published_at": "2027-01-01T21:27:16.000Z",
+      "hype_signal": 20,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "XBOX CEO Believes Gaming Will Drive ‘Superintelligent’ AI in 2027"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "585fb58c723d",
+      "slug": "russian-government-slams-metro-2039-developer",
+      "headline": "Russian Government Slams Metro 2039 Developer",
+      "summary": "4A Games and Metro 2039 deemed 'undesirable' by Russia",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/metro-2039-devs-undesirable-russian-government/"
+        }
+      ],
+      "published_at": "2027-01-01T14:56:28.000Z",
+      "hype_signal": null,
+      "game": "metro-2039",
+      "game_label": "Metro 2039",
+      "checked": false
+    },
+    "source_headlines": [
+      "Metro 2039 Dev Labeled ‘Undesirable’ by Russian Government a Month From Launch"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "e338aa3af347",
+      "slug": "fc-27-new-years-day-challenge-sbc-solutions",
+      "headline": "FC 27 New Year's Day Challenge SBC Solutions",
+      "summary": "SBC rewards and solutions for FC 27 New Year's Day Challenge",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/fc-27-new-years-day-challenge-sbc-rewards-and-solutions/"
+        }
+      ],
+      "published_at": "2027-01-01T19:44:57.000Z",
+      "hype_signal": 50,
+      "game": "fc-27",
+      "game_label": "FC 27",
+      "checked": false
+    },
+    "source_headlines": [
+      "FC 27 New Year’s Day Challenge SBC rewards and solutions"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "f81e3161a247",
+      "slug": "microsoft-ceo-to-unveil-ai-plans-for-xbox",
+      "headline": "Microsoft CEO to Unveil AI Plans for XBOX",
+      "summary": "Microsoft CEO reveals AI integration for XBOX in 2024",
+      "category": "industry",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/microsoft-ceo-reveals-plans-for-ai-in-videogames-this-year/"
+        }
+      ],
+      "published_at": "2027-01-01T21:22:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Microsoft CEO Reveals Plans for AI in Videogames This Year"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "2601ebf7b02f",
+      "slug": "arknights-endfield-updates-with-new-content",
+      "headline": "Arknights: Endfield Updates with New Content",
+      "summary": "New update adds Roman-inspired sandbox and new management simulation minigames, available in a 2-hour livestream.",
+      "category": "releases",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2027/01/ps5s-arknights-endfield-doubles-down-on-management-sim-in-sequel-sized-update"
+        }
+      ],
+      "published_at": "2027-01-01T19:00:00.000Z",
+      "hype_signal": 50,
+      "game": "arknights-endfield",
+      "game_label": "Arknights: Endfield",
+      "checked": false
+    },
+    "source_headlines": [
+      "PS5's Arknights: Endfield Doubles Down on Management Sim in Sequel-Sized Update"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "e2c40a9db461",
+      "slug": "ops-2026-golden-yachties",
+      "headline": "OP's 2026 Golden Yachties",
+      "summary": "Annual 'awards' for MMORPGs, no actual winner",
+      "category": "reviews",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2027/01/01/massivelyops-2026-golden-yachties-best-worst-transmedia-synergy/"
+        }
+      ],
+      "published_at": "2027-01-01T19:00:16.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "MassivelyOP’s 2026 Golden Yachties: Best worst transmedia synergy"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "fe69cb51bd13",
+      "slug": "siliconeras-top-game-of-2026",
+      "headline": "Siliconera's Top Game of 2026",
+      "summary": "Siliconera's staff favorite game of 2026",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/siliconeras-best-overall-game-of-the-year-2026/"
+        }
+      ],
+      "published_at": "2027-01-01T20:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Siliconera’s Best Overall Game of the Year 2026"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "2949fba88f65",
+      "slug": "how-red-dead-redemptions-deaths-make-a-difference",
+      "headline": "How Red Dead Redemption's Deaths Make a Difference",
+      "summary": "Game developers can create impactful death moments by balancing difficulty and reward",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/the-meaning-of-death-dying-is-an-inevitable-part-of-games-but-when-it-happens-so-often-how-can-devs-make-it-have-an-impact/"
+        }
+      ],
+      "published_at": "2027-01-01T18:00:00.000Z",
+      "hype_signal": 0,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " Dying is an inevitable part of games - but when it happens so often, how can devs make it have an impact? "
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "e6855584f62e",
+      "slug": "solo-leveling-karma-update-announces-languages",
+      "headline": "Solo Leveling Karma Update Announces Languages",
+      "summary": "Solo Leveling Karma supports 13 languages ahead of 2027 release",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/solo-leveling-karma-13-supported-languages-update/"
+        }
+      ],
+      "published_at": "2027-01-01T21:00:19.000Z",
+      "hype_signal": 20,
+      "game": "solo-leveling-karma",
+      "game_label": "Solo Leveling Karma",
+      "checked": false
+    },
+    "source_headlines": [
+      "New Solo Leveling Karma Update Confirms 13 Supported Languages Ahead of 2027 Release"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "e1274dfe24e7",
+      "slug": "new-lego-sets-coming-in-january-2027",
+      "headline": "New Lego Sets Coming in January 2027",
+      "summary": "Lego sets from Mario and Marvel Rivals",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/every-lego-set-releasing-january-2027/"
+        }
+      ],
+      "published_at": "2027-01-01T19:40:14.000Z",
+      "hype_signal": 50,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Every New Lego Set Releasing In January 2027"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "1115f608e951",
+      "slug": "battlestate-games-forces-spt-closure",
+      "headline": "Battlestate Games Forces SPT Closure",
+      "summary": "Battlestate Games issued a cease-and-desist order, shutting down SPT project",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/"
+        }
+      ],
+      "published_at": "2027-01-01T21:03:51.000Z",
+      "hype_signal": null,
+      "game": "spt",
+      "game_label": "SPT",
+      "checked": false
+    },
+    "source_headlines": [
+      "SPT Shutting Down As Battlestate Games Serves Cease-and-Desist Order"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "0e6bb7afdb31",
+      "slug": "upcoming-games-in-2027-schedule",
+      "headline": "Upcoming Games in 2027 Schedule",
+      "summary": "Game Informer lists upcoming 2027 games with release dates",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Game Informer",
+          "url": "https://gameinformer.com/2027"
+        }
+      ],
+      "published_at": "2027-01-01T19:50:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "2027 Video Game Release Schedule\n"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "90b861853c05",
+      "slug": "fc-27-second-wind-evolution-top-players-revealed",
+      "headline": "FC 27 Second Wind Evolution Top Players Revealed",
+      "summary": "Destructoid shares top players for FC 27 Second Wind Evolution",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/best-players-for-the-fc-27-second-wind-evolution/"
+        }
+      ],
+      "published_at": "2027-01-01T18:59:16.000Z",
+      "hype_signal": 10,
+      "game": "fc-27-second-wind-evolution",
+      "game_label": "FC 27 Second Wind Evolution",
+      "checked": false
+    },
+    "source_headlines": [
+      "Best players for the FC 27 Second Wind Evolution"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "db28a407adc9",
+      "slug": "dark-roguelike-card-game-announced",
+      "headline": "Dark Roguelike Card Game Announced",
+      "summary": "JanduSoft partners with Boomfire Games to release Cards After Midnight on Nintendo Switch in 2027",
+      "category": "upcoming",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/cards-after-midnight-announced-for-nintendo-switch/"
+        }
+      ],
+      "published_at": "2027-01-01T20:22:09.000Z",
+      "hype_signal": 20,
+      "game": "cards-after-midnight",
+      "game_label": "Cards After Midnight",
+      "checked": false
+    },
+    "source_headlines": [
+      "Cards After Midnight announced for Nintendo Switch"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
+      "id": "73235e2a378c",
+      "slug": "roblox-settles-child-safety-lawsuit",
+      "headline": "Roblox settles child safety lawsuit",
+      "summary": "Roblox settles child endangerment lawsuit, avoiding accountability",
+      "category": "releases",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/29/roblox-warns-against-selective-enforcement-of-child-safety-after-settling-a-child-endangerment-lawsuit/"
+        }
+      ],
+      "published_at": "2026-12-29T15:30:33.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Roblox warns against ‘selective enforcement’ of child safety after settling a child endangerment lawsuit"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T23:30:02.873Z"
+  },
+  {
+    "card": {
       "id": "1d1857f8d61d",
       "slug": "bloodborne-tops-pc-gamers-list",
       "headline": "Bloodborne Tops PC Gamer's List",
@@ -135,6 +1241,10 @@
         {
           "name": "Insider Gaming",
           "url": "https://insider-gaming.com/skyblivion-release-date-revealed-new-video/"
+        },
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/"
         }
       ],
       "published_at": "2027-01-01T16:13:25.000Z",
@@ -929,6 +2039,18 @@
         {
           "name": "PlayStation Blog",
           "url": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/"
+        },
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/most-anticipated-games-2027/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027"
+        },
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/dualshockers-most-anticipated-games-of-2027/"
         }
       ],
       "published_at": "2027-01-01T16:00:00.000Z",
