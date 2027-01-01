@@ -3029,12 +3029,22 @@
   },
   {
     "game": "BitCraft Online",
-    "released": "2026-11-13",
+    "released": "2025-06-21",
     "platforms": [
       "PC",
       "macOS"
     ],
-    "note": "Early Access began June 21, 2025",
+    "note": "Early Access",
+    "ports": [
+      {
+        "released": "2026-11-13",
+        "platforms": [
+          "PC",
+          "macOS"
+        ],
+        "note": "Full release"
+      }
+    ],
     "source": {
       "name": "Steam",
       "url": "https://store.steampowered.com/app/3454650/"
