@@ -45,6 +45,16 @@ test("our release dates win over RAWG's", () => {
   assert.equal(mergeCorrections([], [{ game: "New Game", released: "2027-01-14", source }])[0].slug, "new-game");
 });
 
+// Game pages put the note inside a sentence ("came out in Early Access on …"), so free text breaks it.
+test("release date notes are only the two fixed phrases", () => {
+  type Entry = { game: string; note?: string; ports?: { note?: string }[] };
+  const dates = JSON.parse(readFileSync("data/release-dates.json", "utf8")) as Entry[];
+  const wrong = dates.filter(
+    (d) => (d.note ?? "Early Access") !== "Early Access" || d.ports?.some((p) => (p.note ?? "Full release") !== "Full release"),
+  );
+  assert.deepEqual(wrong.map((d) => d.game), []);
+});
+
 test("every spelling of a game leads to one page", () => {
   for (const name of ["GTA 6", "GTA VI", "Grand Theft Auto 6", "Grand Theft Auto VI"]) {
     assert.equal(gameSlug(name), "grand-theft-auto-6");
