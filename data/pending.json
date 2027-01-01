@@ -1,6 +1,750 @@
 [
   {
     "card": {
+      "id": "e2508dacb88c",
+      "slug": "wattersons-cynical-take-on-new-years-resolutions",
+      "headline": "Watterson's 'Cynical' Take on New Year's Resolutions",
+      "summary": "Bill Watterson shares 2 Calvin and Hobbes comics",
+      "category": "reviews",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/"
+        }
+      ],
+      "published_at": "2027-01-01T09:00:20.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to New Year’s Resolutions"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.156Z"
+  },
+  {
+    "card": {
+      "id": "a92c114dd909",
+      "slug": "werwulf-director-credited-to-childhood-trauma",
+      "headline": "Werwulf Director Credited to Childhood Trauma",
+      "summary": "Werwulf director Robert Eggers attributes protagonist's dark background to medieval werewolf lore and personal experiences with childhood trauma and shame",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/entertainment/horror-movies/robert-eggers-research-into-medieval-werewolf-lore-led-him-to-explore-childhood-trauma-and-immense-shame-in-werwulf-i-was-reading-between-the-lines/"
+        }
+      ],
+      "published_at": "2027-01-01T08:00:00.000Z",
+      "hype_signal": null,
+      "game": "werwulf",
+      "game_label": "Werwulf",
+      "checked": false
+    },
+    "source_headlines": [
+      " Robert Eggers' research into medieval werewolf lore led him to explore \"childhood trauma\" and \"shame\" in Werwulf "
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.156Z"
+  },
+  {
+    "card": {
+      "id": "605315740597",
+      "slug": "gta-6-paying-eddie-acosta-cost",
+      "headline": "GTA 6 Paying Eddie Acosta Cost",
+      "summary": "Paying Eddie Acosta money in GTA 6 pays off in game, while refusing doesn't",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-pay-eddie-acosta-money-or-not-choice/"
+        }
+      ],
+      "published_at": "2027-01-01T04:58:57.000Z",
+      "hype_signal": 50,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "Should You Pay Eddie Acosta Money in GTA 6?"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.156Z"
+  },
+  {
+    "card": {
+      "id": "4e7a3b77d8df",
+      "slug": "twisted-wonderlands-main-story-completed-reward",
+      "headline": "Twisted-Wonderland's Main Story Completed Reward",
+      "summary": "Disney Twisted-Wonderland is offering rewards for completing its main story during New Year's planning.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/twisted-wonderland-is-heaping-on-the-rewards-while-preparing-for-new-years-event/"
+        }
+      ],
+      "published_at": "2027-01-01T03:48:23.000Z",
+      "hype_signal": null,
+      "game": "disney-twisted-wonderland-the-game",
+      "game_label": "Disney Twisted-Wonderland The Game",
+      "checked": false
+    },
+    "source_headlines": [
+      "Twisted-Wonderland Offers Rewards For Completing Main Story Amidst New Year’s Planning"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.156Z"
+  },
+  {
+    "card": {
+      "id": "e085b297f1ae",
+      "slug": "bitcraft-developer-to-end-active-development",
+      "headline": "BitCraft Developer to End Active Development",
+      "summary": "Developer is ending development next month, leaving community to keep updates",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/bitcraft-development-is-ending-but-the-community-will-keep-the-updates-coming/"
+        }
+      ],
+      "published_at": "2026-12-31T16:46:00.000Z",
+      "hype_signal": 20,
+      "game": "bitcraft",
+      "game_label": "BitCraft",
+      "checked": false
+    },
+    "source_headlines": [
+      "BitCraft Development is Ending, But the Community Will Keep the Updates Coming"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.156Z"
+  },
+  {
+    "card": {
+      "id": "1b83689c9c23",
+      "slug": "nintendo-life-wishes-fans-a-happy-2027",
+      "headline": "Nintendo Life Wishes Fans a Happy 2027",
+      "summary": "Nintendo Life reflects on 2026's challenges for the industry",
+      "category": "industry",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/editorial-happy-2027-from-team-nintendo-life"
+        }
+      ],
+      "published_at": "2027-01-01T09:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Editorial: Happy 2027 From Team Nintendo Life"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.156Z"
+  },
+  {
+    "card": {
+      "id": "0a30bb689649",
+      "slug": "mmo-burnout-2026-edition",
+      "headline": "MMO Burnout: 2026 Edition",
+      "summary": "MassivelyOP shares their frustration with MMOs, citing selective reading habits among fans.",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/31/goodbye-to-all-the-reasons-we-cant-have-nice-things-in-mmos-2026-edition/"
+        }
+      ],
+      "published_at": "2027-01-01T02:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Goodbye to all the reasons we can’t have nice things in MMOs, 2026 edition"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.156Z"
+  },
+  {
+    "card": {
+      "id": "cbd61640c106",
+      "slug": "adventurequest-worlds-infinity-update",
+      "headline": "AdventureQuest Worlds: Infinity Update",
+      "summary": "Development of AdventureQuest Worlds: Infinity has brought new classes and items",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/29/adventurequest-worlds-infinity-adds-new-classes-and-items-as-artix-preps-for-its-25th-anniversary/"
+        }
+      ],
+      "published_at": "2026-12-29T17:30:48.000Z",
+      "hype_signal": null,
+      "game": "adventurequest-worlds-infinity",
+      "game_label": "AdventureQuest Worlds: Infinity",
+      "checked": false
+    },
+    "source_headlines": [
+      "AdventureQuest Worlds: Infinity adds new classes and items as Artix preps for its 25th anniversary"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.156Z"
+  },
+  {
+    "card": {
+      "id": "c8d4bf635b8f",
+      "slug": "youtuber-any-austin-admits-ai-use-for-gta-6-transport-app",
+      "headline": "YouTuber Any Austin Admits AI Use for GTA 6 Transport App",
+      "summary": "YouTuber Any Austin has acknowledged using AI for a GTA 6 transport app",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/entertainment/youtuber-any-austin-responds-to-criticism-for-using-ai-to-make-gta-6-bus-app-3440162/"
+        }
+      ],
+      "published_at": "2026-12-30T11:55:22.000Z",
+      "hype_signal": null,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "YouTuber Any Austin responds to criticism for using AI to make GTA 6 bus app"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "53901b8ec8eb",
+      "slug": "shigeru-miyamoto-weighs-in-on-game-industry",
+      "headline": "Shigeru Miyamoto Weighs in on Game Industry",
+      "summary": "Former PS boss Shawn Layden says Miyamoto's guidance is key.",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/platforms/nintendo/in-gaming-all-roads-lead-from-nintendos-shigeru-miyamoto-says-ex-playstation-boss-an-inspiration-to-everybody-in-the-industry/"
+        }
+      ],
+      "published_at": "2026-12-29T09:00:00.000Z",
+      "hype_signal": 20,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " In gaming, \"all roads lead\" from Nintendo's Shigeru Miyamoto, says ex-PlayStation boss "
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "ae7952cfd192",
+      "slug": "floating-beta-gun-discovered-in-gta-6",
+      "headline": "Floating Beta Gun Discovered in GTA 6",
+      "summary": "A player found a beta weapon in GTA 6 that appears to have been forgotten by developers.",
+      "category": "leaks",
+      "platform_tags": [
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-beta-floating-gun/"
+        }
+      ],
+      "published_at": "2027-01-01T04:35:29.000Z",
+      "hype_signal": 30,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "GTA 6 Player Finds Floating Beta Gun Developers Forgot About"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "e15ead2b2f58",
+      "slug": "love-and-deepspace-rating-surges-back-to-40",
+      "headline": "Love and Deepspace Rating Surges Back to 4.0",
+      "summary": "Google Play Store rating for Love and Deepspace jumps to 4.0",
+      "category": "releases",
+      "platform_tags": [
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/love-and-deepspaces-rating-has-made-miraculous-recovery-overnight/"
+        }
+      ],
+      "published_at": "2026-12-31T23:32:18.000Z",
+      "hype_signal": 0,
+      "game": "love-and-deepspace",
+      "game_label": "Love and Deepspace",
+      "checked": false
+    },
+    "source_headlines": [
+      "Love And Deepspace’s Rating In Select Stores Has Jumped Back Up To 4.0"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "ba3ebfde56ef",
+      "slug": "missing-anime-kid-to-get-biopic",
+      "headline": "Missing Anime Kid to Get Biopic",
+      "summary": "Biopic about missing Japanese boy to be released",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/missing-anime-kid-whose-parents-never-called-police-comes-to-screen/"
+        }
+      ],
+      "published_at": "2026-12-31T16:35:00.000Z",
+      "hype_signal": 50,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Missing Anime Kid Whose Parents Never Called Police Comes to Screen"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "cff2de6be283",
+      "slug": "xboxs-26th-year-promises-stability-and-innovation",
+      "headline": "Xbox's 26th Year Promises Stability and Innovation",
+      "summary": "Xbox is entering its 26th year with promises of stability, new console features, and upcoming games like Fable and Clockwork Revolution.",
+      "category": "upcoming",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2027/01/happy-new-year"
+        }
+      ],
+      "published_at": "2027-01-01T05:00:00.000Z",
+      "hype_signal": 60,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Happy New Year!"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "90b5fc3bb8c0",
+      "slug": "ops-2026-golden-yachties-most-unhinged-mmo-dev",
+      "headline": "OP's 2026 Golden Yachties: Most Unhinged MMO Dev",
+      "summary": "MassivelyOP recognizes most outrageous MMO developer action of 2026",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/29/massivelyops-2026-golden-yachties-most-delightfully-unhinged-thing-an-mmo-dev-did-this-year/"
+        }
+      ],
+      "published_at": "2026-12-29T19:00:13.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "MassivelyOP’s 2026 Golden Yachties: Most delightfully unhinged thing an MMO dev did this year"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "2347c4a995bc",
+      "slug": "lynn-vision-cs2-team-shut-down",
+      "headline": "Lynn Vision CS2 Team Shut Down",
+      "summary": "Chinese CS2 team Lynn Vision shuts after 5 Majors due to lack of profit, leaving CS2 team sustainability in doubt.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Esports Insider",
+          "url": "https://esportsinsider.com/2027/01/lynn-vision-shuts-after-five-cs2-majors-as-owner-says-it-never-made-a-profit-on-his-watch"
+        }
+      ],
+      "published_at": "2027-01-01T07:18:25.000Z",
+      "hype_signal": null,
+      "game": "lynn-vision",
+      "game_label": "Lynn Vision",
+      "checked": false
+    },
+    "source_headlines": [
+      "Lynn Vision shuts after five CS2 Majors as owner says it never made a profit on his watch"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "bdc787dfbb82",
+      "slug": "low-stats-unlock-hilarious-endings-in-10-rpgs",
+      "headline": "Low Stats Unlock Hilarious Endings in 10 RPGs",
+      "summary": "10 RPGs with funny dialogue and secret endings when character stats are low",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/rpgs-where-low-stats-unlock-secret-dialogue-and-hilarious-endings/"
+        }
+      ],
+      "published_at": "2026-12-31T16:30:00.000Z",
+      "hype_signal": null,
+      "game": "10-rpgs",
+      "game_label": "10 RPGs",
+      "checked": false
+    },
+    "source_headlines": [
+      "10 RPGs Where Low Stats Unlock Secret Dialogue and Hilarious Endings"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "9b573744debd",
+      "slug": "red-dunes-games-announce-hellheart-breaker",
+      "headline": "Red Dunes Games Announce HellHeart Breaker",
+      "summary": "New dungeon crawler roguelite HellHeart Breaker coming to Nintendo Switch, developed by Red Dunes Games, the same studio behind Cuisineer.",
+      "category": "releases",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/hellheart-breaker-coming-to-nintendo-switch/"
+        }
+      ],
+      "published_at": "2027-01-01T04:19:22.000Z",
+      "hype_signal": null,
+      "game": "hellheart-breaker",
+      "game_label": "HellHeart Breaker",
+      "checked": false
+    },
+    "source_headlines": [
+      "HellHeart Breaker coming to Nintendo Switch"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "92ceead9b33a",
+      "slug": "once-human-tweak-unique-weapons",
+      "headline": "Once Human Tweak Unique Weapons",
+      "summary": "Update to tweak 3 weapons, improve server hosting",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/29/once-human-tweaks-unique-weapons-and-teases-improvements-for-custom-server-hosting/"
+        }
+      ],
+      "published_at": "2026-12-29T18:30:13.000Z",
+      "hype_signal": 0,
+      "game": "once-human",
+      "game_label": "Once Human",
+      "checked": false
+    },
+    "source_headlines": [
+      "Once Human tweaks unique weapons and teases improvements for custom server hosting"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "d941d4053db2",
+      "slug": "lebron-james-records-milestones",
+      "headline": "LeBron James Records Milestones",
+      "summary": "LeBron James reached multiple records as he turned 42.",
+      "category": "releases",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/sports/lebron-james-breaks-multiple-records-on-the-eve-of-his-42nd-birthday-3440218/"
+        }
+      ],
+      "published_at": "2026-12-30T13:49:21.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "LeBron James breaks multiple records on the eve of his 42nd birthday"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "6aa4f1d0c803",
+      "slug": "nomura-clarifies-clouds-design-change",
+      "headline": "Nomura Clarifies Cloud's Design Change",
+      "summary": "Tetsuya Nomura explains why Cloud's design changed in FF7, citing creative direction and team feedback",
+      "category": "releases",
+      "platform_tags": [
+        "playstation",
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/final-fantasy-7-cloud-black-hair-changed-why/"
+        }
+      ],
+      "published_at": "2027-01-01T03:45:15.000Z",
+      "hype_signal": 20,
+      "game": "final-fantasy-7",
+      "game_label": "Final Fantasy 7",
+      "checked": false
+    },
+    "source_headlines": [
+      "Final Fantasy 7 Character Designer Tetsuya Nomura Explains Why Cloud's Look Changed"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "19fad23ad63d",
+      "slug": "co-op-horror-game-scp-insanity-revealed",
+      "headline": "Co-op Horror Game SCP: Insanity Revealed",
+      "summary": "New co-op horror game announced",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/scp-insanity-2027-release-trailer-co-op-horror/"
+        }
+      ],
+      "published_at": "2026-12-31T21:28:09.000Z",
+      "hype_signal": 30,
+      "game": "scp-insanity",
+      "game_label": "SCP: Insanity",
+      "checked": false
+    },
+    "source_headlines": [
+      "SCP: Insanity Revealed As A 4-Player Survival Horror Experience"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "1dd6c864b801",
+      "slug": "new-gaming-laptops-focus-on-display-quality",
+      "headline": "New Gaming Laptops Focus on Display Quality",
+      "summary": "New gaming laptops prioritize display quality over processing power",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/gaming-laptop-breakthrough/"
+        }
+      ],
+      "published_at": "2027-01-01T05:07:00.000Z",
+      "hype_signal": 60,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "The Next Gaming Laptop Breakthrough Isn’t Just About More Power - It’s About What You See"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "df3f0b735276",
+      "slug": "gog-launches-own-gaming-awards",
+      "headline": "GOG Launches Own Gaming Awards",
+      "summary": "GOG announces its own awards program with blackjack and mail ballots for voting, no further details provided.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/gog-launches-its-own-awards-with-blackjack-and-mail-ballots/"
+        }
+      ],
+      "published_at": "2026-12-31T15:14:00.000Z",
+      "hype_signal": 20,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "GOG Launches its Own Awards, With Blackjack and Mail Ballots"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
+      "id": "0e2340b62829",
+      "slug": "fitxr-expands-vr-fitness-offerings",
+      "headline": "FitXR Expands VR Fitness Offerings",
+      "summary": "Fitness app FitXR adds hand-tracking studios, generative workouts, and mobile health integrations",
+      "category": "releases",
+      "platform_tags": [
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/fitxr-adds-new-hands-first-studios-generative-workouts-more-in-major-update/"
+        }
+      ],
+      "published_at": "2027-01-01T08:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " FitXR Adds New Hands-First Studios, Generative Workouts, More In Major Update "
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T09:41:44.157Z"
+  },
+  {
+    "card": {
       "id": "6dae6fd9e292",
       "slug": "eye-of-sauron-spotted-in-fortnite",
       "headline": "Eye of Sauron spotted in Fortnite",
