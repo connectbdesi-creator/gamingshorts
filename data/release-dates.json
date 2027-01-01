@@ -2991,5 +2991,95 @@
       "name": "Steam",
       "url": "https://store.steampowered.com/app/438100/"
     }
+  },
+  {
+    "game": "SCP: Insanity",
+    "window": "early 2027",
+    "platforms": [
+      "PC"
+    ],
+    "note": "Early Access",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5284520/"
+    },
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5284520/f86d64daa98225cb9c5e521adcf7e52712a66150/ss_f86d64daa98225cb9c5e521adcf7e52712a66150.1920x1080.jpg",
+      "credit": "Restless Mind Studio, via Steam",
+      "credit_url": "https://store.steampowered.com/app/5284520/"
+    }
+  },
+  {
+    "game": "Dead Zone Revive",
+    "released": "2026-12-23",
+    "platforms": [
+      "PC",
+      "macOS",
+      "Linux"
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3919900/"
+    },
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3919900/2a2ae7a7cbe09f94b60d7f172bd268301dd08ba0/ss_2a2ae7a7cbe09f94b60d7f172bd268301dd08ba0.1920x1080.jpg",
+      "credit": "Ruby Realms Studios, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3919900/"
+    }
+  },
+  {
+    "game": "BitCraft Online",
+    "released": "2026-11-13",
+    "platforms": [
+      "PC",
+      "macOS"
+    ],
+    "note": "Early Access began June 21, 2025",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3454650/"
+    }
+  },
+  {
+    "game": "Hell Let Loose",
+    "released": "2021-07-27",
+    "platforms": [
+      "PC"
+    ],
+    "ports": [
+      {
+        "released": "2021-10-05",
+        "platforms": [
+          "PlayStation 5",
+          "Xbox Series S/X"
+        ]
+      }
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/686810/"
+    }
+  },
+  {
+    "game": "Digimon Story Time Stranger",
+    "released": "2025-10-02",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series S/X"
+    ],
+    "ports": [
+      {
+        "released": "2026-07-10",
+        "platforms": [
+          "Nintendo Switch",
+          "Nintendo Switch 2"
+        ]
+      }
+    ],
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1984270/"
+    }
   }
 ]

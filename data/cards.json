@@ -1,5 +1,701 @@
 [
   {
+    "id": "ef62019868b6",
+    "slug": "sony-sues-the-us-government-to-get-its-tariff-money-back",
+    "headline": "Sony sues the US government to get its tariff money back",
+    "summary": "PlayStation maker Sony Interactive Entertainment filed a lawsuit against the US government on December 28. It wants a refund, with interest, of import duties the Supreme Court struck down in February 2026. The filing doesn’t say how much Sony paid. A separate case, in which players asked for a share of any refund, was dismissed on December 19.",
+    "category": "industry",
+    "platform_tags": [
+      "playstation"
+    ],
+    "sources": [
+      {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
+        "note": "Explains that Sony wants a broad ruling covering every import, whatever date it entered the country."
+      },
+      {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/sony-suing-us-government/",
+        "note": "Has the background, from the Supreme Court’s 6-3 vote to the PS5 price rises."
+      },
+      {
+        "name": "TheGamer",
+        "url": "https://www.thegamer.com/sony-lawsuit-trump-administration-tariff-refund/",
+        "note": "Points out that players shouldn’t expect any of the money."
+      },
+      {
+        "name": "DualShockers",
+        "url": "https://www.dualshockers.com/sony-sues-u-s-government-in-pursuit-of-tariff-refunds/",
+        "note": "Sums up the filing and what Sony is asking the court for."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:51.528Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://blog.playstation.com/tachyon/2023/10/cd56722db7b991b3d7a33f1bafd55f80d0ac553d.png?resize=1088%2C612&crop_strategy=smart",
+      "credit": "PlayStation Blog",
+      "credit_url": "https://blog.playstation.com/2023/10/10/new-look-for-ps5-console-this-holiday-season/"
+    },
+    "lead": true
+  },
+  {
+    "id": "7a23fe7e63dc",
+    "slug": "hideo-kojima-says-od-enters-a-crucial-phase-in-2027",
+    "headline": "Hideo Kojima says OD enters a “crucial phase” in 2027",
+    "summary": "Kojima Productions will start putting its horror game OD together on real hardware this year, Hideo Kojima wrote in a New Year message. Kojima called it a “crucial phase” and said there is still a little recording to do. Xbox is publishing the game, which still has no release date. Work on PHYSINT, the studio’s stealth action game, continues alongside.",
+    "category": "upcoming",
+    "platform_tags": [
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "ComicBook.com",
+        "url": "https://comicbook.com/gaming/news/hideo-kojima-od-game-2027-update/",
+        "note": "Carries the message and recaps what is known about OD."
+      },
+      {
+        "name": "Happy Gamer",
+        "url": "https://happygamer.com/kojima-od-2027-update-hardware-physint-202878/",
+        "note": "Looks at what “actual hardware” could mean for the game’s progress."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:50.528Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2025/09/OD_KK_KJP10th_thumbnail-a3cd3d2729f109ba260d.jpg",
+      "credit": "Kojima Productions, via Xbox Wire",
+      "credit_url": "https://news.xbox.com/en-us/tag/od/"
+    }
+  },
+  {
+    "id": "326cf2f13c9a",
+    "slug": "path-of-exile-2-made-an-estimated-81-million-on-steam-in-18-days-after",
+    "headline": "Path of Exile 2 made an estimated $81 million on Steam in 18 days after going free",
+    "summary": "Path of Exile 2 has earned about $81 million on Steam since it became free to play on December 11, Alinea Analytics estimates. The firm also counts an average of 1.8 million daily players across all platforms from December 22 to 28. Grinding Gear Games hasn’t published sales figures, but it reported a peak of 958,000 players at once.",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30690/81-million-in-18-days-path-of-exile-2-thrives-after-going-free-to-play",
+        "note": "Goes through the numbers since the switch to free to play."
+      },
+      {
+        "name": "Alinea Analytics",
+        "url": "https://alineaanalytics.substack.com/p/who-won-holiday-week-on-xbox-playstation",
+        "note": "The original estimate. Ranks the game second on Steam for holiday week revenue, behind Counter-Strike 2."
+      },
+      {
+        "name": "Enduins",
+        "url": "https://www.enduins.com/gaming/path-of-exile-2-earns-estimated-81-million-in-18-days-after-going-free-to-play",
+        "note": "Covers the same estimate along with the studio’s own player count."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:49.528Z",
+    "hype_signal": null,
+    "game": "path-of-exile-2",
+    "game_label": "Path of Exile 2",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/29a8f70e50291aa9fab22a51ec8334f3eedeb267/ss_29a8f70e50291aa9fab22a51ec8334f3eedeb267.1920x1080.jpg",
+      "credit": "Grinding Gear Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2694490/"
+    }
+  },
+  {
+    "id": "4f8bd5091aef",
+    "slug": "job-ads-for-the-next-halo-point-to-solo-and-co-op-play",
+    "headline": "Job ads for the next Halo point to solo and co-op play",
+    "summary": "Methodical Games, the Activision studio making a new Halo, is hiring, and its job ads mention solo and co-op play plus first-person combat, traversal and vehicles. They neither confirm nor rule out competitive multiplayer. The studio calls the project “the next great Halo game”. It has no title, release date or confirmed platforms yet.",
+    "category": "upcoming",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "Methodical Games",
+        "url": "https://careers.activision.com/methodicalgames",
+        "note": "The studio’s own careers page."
+      },
+      {
+        "name": "Twisted Voxel",
+        "url": "https://twistedvoxel.com/next-halo-job-listings-campaign-multiplayer/",
+        "note": "Goes through the eight open jobs and what each one hints at."
+      },
+      {
+        "name": "OC3D",
+        "url": "https://overclock3d.net/news/software/methodical-games-job-listing-unveils-next-halo-details/",
+        "note": "Thinks the game is probably still years away."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:48.528Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1240440/8f26ccb1035f6244fa8207a95435666d57e9c77f/ss_8f26ccb1035f6244fa8207a95435666d57e9c77f.1920x1080.jpg",
+      "credit": "Xbox Game Studios, via Steam (Halo Infinite shown)",
+      "credit_url": "https://store.steampowered.com/app/1240440/"
+    }
+  },
+  {
+    "id": "5dda4023ad09",
+    "slug": "slitterhead-and-dead-island-2-get-switch-2-ratings-in-taiwan",
+    "headline": "Slitterhead and Dead Island 2 get Switch 2 ratings in Taiwan",
+    "summary": "Taiwan’s ratings board has listed Switch 2 versions of two horror games: Slitterhead, from Silent Hill creator Keiichiro Toyama, and Dead Island 2. Neither version has been announced. A rating usually means a release is being prepared, but it isn’t a promise, and no dates are known.",
+    "category": "leaks",
+    "platform_tags": [
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
+        "note": "Looks at Slitterhead and its body-swapping action."
+      },
+      {
+        "name": "Nintendo Everything",
+        "url": "https://nintendoeverything.com/dead-island-2-seemingly-leaked-for-nintendo-switch-2/",
+        "note": "Covers the Dead Island 2 listing and notes this board has revealed ports early before."
+      },
+      {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/dead-island-slitterhead-horror-games-leaked-switch-2/",
+        "note": "Has both games in one place, and credits the people who spotted them."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:47.528Z",
+    "hype_signal": 20,
+    "game": "slitterhead",
+    "game_label": "Slitterhead",
+    "checked": true
+  },
+  {
+    "id": "d9ed13310ffe",
+    "slug": "mercenaries-the-2005-open-world-shooter-may-be-coming-to-pc",
+    "headline": "Mercenaries, the 2005 open-world shooter, may be coming to PC",
+    "summary": "A listing in Microsoft’s store catalog includes a Windows version of Mercenaries: Playground of Destruction, the LucasArts game from 2005. Microsoft began bringing older Xbox games to PC in July 2026, and this could be next. Nothing has been announced, and a catalog entry can change or disappear.",
+    "category": "leaks",
+    "platform_tags": [
+      "pc",
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "Twisted Voxel",
+        "url": "https://twistedvoxel.com/mercenaries-playground-of-destruction-pc/",
+        "note": "Goes through the catalog entry and how the PC program has grown since July."
+      },
+      {
+        "name": "DualShockers",
+        "url": "https://www.dualshockers.com/mercenaries-could-finally-get-an-official-pc-release-after-21-years/",
+        "note": "Looks back at the game and why fans want it on PC."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:46.528Z",
+    "hype_signal": null,
+    "game": "mercenaries-playground-of-destruction",
+    "game_label": "Mercenaries: Playground of Destruction",
+    "checked": true,
+    "image": {
+      "url": "https://store-images.s-microsoft.com/image/apps.50338.64349971641539857.18ce194a-3280-4ba2-96c0-e81ca96f894d.2cc35875-2ed0-4103-bdff-6f90dda8016b?q=90&w=1280&h=720",
+      "credit": "LucasArts, via Xbox",
+      "credit_url": "https://www.xbox.com/en-US/games/store/mercenaries-playground-of-destruction/c0kb8ngfn0ts"
+    }
+  },
+  {
+    "id": "7fa0ed72e449",
+    "slug": "bitcraft-online-ends-active-development-on-january-31-but-the-servers",
+    "headline": "BitCraft Online ends active development on January 31, but the servers stay up",
+    "summary": "Clockwork Labs will stop active work on its sandbox MMO BitCraft Online on January 31, saying it “hasn’t been the commercial success that we all hoped for”. The last official update, 1.2, arrives January 21. After that, players will make monthly updates. The game’s assets will become open source, as its code already is.",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "MassivelyOP",
+        "url": "https://massivelyop.com/2026/12/31/bitcraft-ends-active-development-on-january-31-but-will-still-receive-community-built-updates/",
+        "note": "Has the studio’s announcement and the plan for player-made updates."
+      },
+      {
+        "name": "DualShockers",
+        "url": "https://www.dualshockers.com/bitcraft-development-is-ending-but-the-community-will-keep-the-updates-coming/",
+        "note": "Adds that a team of eight has run the game for the past year, and that players will be able to host their own servers."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:45.528Z",
+    "hype_signal": null,
+    "game": "bitcraft-online",
+    "game_label": "BitCraft Online",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3454650/e69d389e938e758f0e1cf6e22708db4c4a0a656f/ss_e69d389e938e758f0e1cf6e22708db4c4a0a656f.1920x1080.jpg",
+      "credit": "Clockwork Labs, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3454650/"
+    }
+  },
+  {
+    "id": "2347c4a995bc",
+    "slug": "chinese-counter-strike-team-lynn-vision-shuts-down-after-nearly-ten",
+    "headline": "Chinese Counter-Strike team Lynn Vision shuts down after nearly ten years",
+    "summary": "Lynn Vision is closing after owner Jiaxin “SoulJeff” Deng stopped funding it. Deng says it never made a profit under their ownership. Founded in 2017, the team played in five Counter-Strike 2 Majors. The core of the roster is expected to join streamer Yu Qilin’s team, while z4kr moves to TYLOO.",
+    "category": "esports",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Esports Insider",
+        "url": "https://esportsinsider.com/2027/01/lynn-vision-shuts-after-five-cs2-majors-as-owner-says-it-never-made-a-profit-on-his-watch",
+        "note": "Has the owner’s statement about money and the team’s history."
+      },
+      {
+        "name": "EGamersWorld",
+        "url": "https://egamersworld.com/counterstrike/news/39471/lynn-vision-ceases-to-exist-the-teams-core-is-set--saDqL-RES",
+        "note": "Says the core is going to Yu Qilin’s Team Kilin, and counts about $765,000 in career prize money."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:44.528Z",
+    "hype_signal": null,
+    "game": "counter-strike-2",
+    "game_label": "Counter-Strike 2",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/ss_76f6730dbb911650ba1f41c8e5b4bac638b5beea.1920x1080.jpg",
+      "credit": "Valve, via Steam",
+      "credit_url": "https://store.steampowered.com/app/730/"
+    }
+  },
+  {
+    "id": "c05ff689a867",
+    "slug": "world-champions-t1-leave-overwatch-less-than-a-month-after-the-title",
+    "headline": "World champions T1 leave Overwatch less than a month after the title",
+    "summary": "T1 have let their Overwatch team go, just weeks after winning the world championship. They beat ZETA DIVISION 4-3 in Guangzhou, China, on December 6. T1 gave no reason. China’s JD Gaming announced its own exit from Overwatch only hours later.",
+    "category": "esports",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30686/t1-drops-its-overwatch-team-less-than-a-month-after-winning-the-world-title",
+        "note": "Lists who is leaving, including Proud, the final’s best player."
+      },
+      {
+        "name": "OWTV",
+        "url": "https://owtv.gg/news/t1-leave-overwatch-esports",
+        "note": "Traces T1’s path from a fifth-to-sixth place finish in 2025 to three straight titles."
+      },
+      {
+        "name": "TalkEsport",
+        "url": "https://www.talkesport.com/news/esports/t1-jd-gaming-leave-overwatch-world-champions-disband/",
+        "note": "Covers both exits and what Blizzard has planned for 2027."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:43.528Z",
+    "hype_signal": null,
+    "game": "overwatch-2",
+    "game_label": "Overwatch 2",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/c48aa3d3379473f92df5f2665e1a28144900b1f8/ss_c48aa3d3379473f92df5f2665e1a28144900b1f8.1920x1080.jpg",
+      "credit": "Blizzard, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2357570/"
+    }
+  },
+  {
+    "id": "420814a42abd",
+    "slug": "server-host-qonzer-closes-taking-hell-let-loose-community-servers-with",
+    "headline": "Server host Qonzer closes, taking Hell Let Loose community servers with it",
+    "summary": "Qonzer, a UK company that rents out game servers, has been forced into liquidation and stopped trading at midnight on December 31. Community servers for Hell Let Loose and Wardogs that were rented there are affected. Qonzer expected them to stay up for 24 to 48 hours after its notice, and told owners to save backups right away.",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Qonzer",
+        "url": "https://qonzer.com/holding.html",
+        "note": "The company’s own closing notice."
+      },
+      {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30689/forced-into-liquidation-server-host-for-hell-let-loose-and-wardogs-communities-shuts-down",
+        "note": "Lists the other hosts that each game’s team has approved."
+      },
+      {
+        "name": "DualShockers",
+        "url": "https://www.dualshockers.com/hell-let-loose-wardogs-servers-face-armageddon-hosting-company-suddenly-closes/",
+        "note": "Covers Qonzer’s reasons, such as rising costs, and the trouble for owners who paid months ahead."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:42.528Z",
+    "hype_signal": null,
+    "game": "hell-let-loose",
+    "game_label": "Hell Let Loose",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/686810/ss_f0fa9e773551614a2fe2439f29ad6f74e0937120.1920x1080.jpg",
+      "credit": "Team17, via Steam",
+      "credit_url": "https://store.steampowered.com/app/686810/"
+    }
+  },
+  {
+    "id": "778dd8c41ac6",
+    "slug": "digimon-story-time-strangers-team-works-on-its-dlc-as-if-we-were",
+    "headline": "Digimon Story Time Stranger’s team works on its DLC “as if we were making half a new game”",
+    "summary": "Digimon Story Time Stranger’s expansion, A Hero’s Eternal Legacy, is due in 2027 with more than 50 added Digimon and a new hero, Yuta Misono. Producer Ryosuke Hara told Japanese site 4Gamer the team works with the enthusiasm it would bring to half a new game. That describes the effort, not a promised length.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "DualShockers",
+        "url": "https://www.dualshockers.com/digimon-story-time-stranger-dlc-shapes-up-to-be-half-as-big-as-the-main-game-says-producer/",
+        "note": "Has the details on the new hero and the Digimon count."
+      },
+      {
+        "name": "Nintendo Wire",
+        "url": "https://nintendowire.com/news/2026/12/31/digimon-story-time-strangers-upcoming-dlc-was-approached-like-half-of-a-new-game/",
+        "note": "Has the full quote in English, and mentions a new realm called Iliad."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:41.528Z",
+    "hype_signal": 30,
+    "game": "digimon-story-time-stranger",
+    "game_label": "Digimon Story Time Stranger",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1984270/ss_8ab66d309e4a8b18eb41c4eeb2eb88b668ab01cc.1920x1080.jpg",
+      "credit": "Bandai Namco, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1984270/"
+    }
+  },
+  {
+    "id": "81f908aeab27",
+    "slug": "silver-palace-punishes-more-than-317000-accounts-for-cheating-and-bug",
+    "headline": "Silver Palace punishes more than 317,000 accounts for cheating and bug abuse",
+    "summary": "Detective RPG Silver Palace has penalized 317,320 accounts for cheating or abusing bugs, about two weeks after its December 14 launch. Punishments are either a 30-day suspension or a permanent ban. Items gained by cheating are taken away. Developer Elementa hasn’t said how many accounts got which punishment.",
+    "category": "patches",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "TheGamer",
+        "url": "https://www.thegamer.com/silver-palace-isnt-playing-around-with-detectives-who-are-enabling-cheats/",
+        "note": "Explains what counts as cheating, and sets the number against the game’s 11 million downloads."
+      },
+      {
+        "name": "Fextralife",
+        "url": "https://fextralife.com/silver-palace-317320-accounts-penalized-cheating/",
+        "note": "Compares it with earlier notices, which covered 24,278 accounts."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:40.528Z",
+    "hype_signal": null,
+    "game": "silver-palace",
+    "game_label": "Silver Palace",
+    "checked": true
+  },
+  {
+    "id": "ccbae89356cb",
+    "slug": "queens-domain-wont-get-a-sequel-but-its-world-will-return",
+    "headline": "Queen’s Domain won’t get a sequel, but its world will return",
+    "summary": "The makers of Queen’s Domain have agreed not to make a direct sequel. Eric Berger of Freshly Baked Games told Polygon that all of the studio’s games will share one connected universe. Berger and Bradley Boothe would like to make a survival-action game inspired by Resident Evil 4 and 5. Queen’s Domain has sold about 500,000 copies.",
+    "category": "upcoming",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/queens-domain-sequel-is-unlikely-but-next-game-will-take-place-in-connected-universe",
+        "note": "Has the sales figure, and says a Queen’s Domain character may be central to the next game."
+      },
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+        "note": "Explains the studio’s early decision not to make sequels."
+      },
+      {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/queens-domain-2-isnt-happening-devs-say-but-they-want-to-make-a-resident-evil-like-in-the-same-universe-2001014916",
+        "note": "Guesses which character could return, and has more on the Resident Evil idea."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:39.528Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/cebd8ec0eead3f1f81591c1eae7d9b49169a6a07/ss_cebd8ec0eead3f1f81591c1eae7d9b49169a6a07.1920x1080.jpg",
+      "credit": "Future Friends Games, via Steam (Queen’s Domain shown)",
+      "credit_url": "https://store.steampowered.com/app/1799840/"
+    }
+  },
+  {
+    "id": "d570d6e39a80",
+    "slug": "konami-is-working-toward-second-and-third-waves-of-silent-hill-games",
+    "headline": "Konami is working toward second and third waves of Silent Hill games",
+    "summary": "Silent Hill producer Motoi Okamoto says Konami is building toward a second and a third wave of games in the horror series. The first wave was the Silent Hill 2 remake, Silent Hill f and Townfall. So far only one more game has been announced, Bloober Team’s remake of the original. Okamoto gave no titles or dates.",
+    "category": "upcoming",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "DualShockers",
+        "url": "https://www.dualshockers.com/silent-hill-s-comeback-is-far-from-over-and-konami-has-more-games-planned/",
+        "note": "Notes that Konami has now delivered every game it announced for its 2022 revival."
+      },
+      {
+        "name": "ComicBook.com",
+        "url": "https://comicbook.com/gaming/news/silent-hill-games-future-konami-tease/",
+        "note": "Expects plans for the second wave to be unveiled in 2027."
+      },
+      {
+        "name": "Rely on Horror",
+        "url": "https://www.relyonhorror.com/latest-news/silent-hill-more-games-in-franchise-confirmed",
+        "note": "Quotes the producer: the series is “far from over”."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:38.528Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2947440/93e420a6665b42229735a3495b86bd35b7cb8c53/ss_93e420a6665b42229735a3495b86bd35b7cb8c53.1920x1080.jpg",
+      "credit": "Konami, via Steam (Silent Hill f shown)",
+      "credit_url": "https://store.steampowered.com/app/2947440/"
+    }
+  },
+  {
+    "id": "19fad23ad63d",
+    "slug": "scp-insanity-is-a-co-op-horror-game-where-you-cant-trust-what-you-see",
+    "headline": "SCP: Insanity is a co-op horror game where you can’t trust what you see",
+    "summary": "SCP: Insanity has been announced for PC, a four-player horror game set in the SCP universe. As reality breaks down, players see hallucinations, objects duplicate and threats turn invisible. Restless Mind Studio, a solo developer, plans an Early Access launch on Steam in the first quarter of 2027 and expects it to last 12 to 18 months.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "TheGamer",
+        "url": "https://www.thegamer.com/scp-insanity-2027-release-trailer-co-op-horror/",
+        "note": "Gives the early 2027 window. The developer says no generative AI was used."
+      },
+      {
+        "name": "VGTimes",
+        "url": "https://vgtimes.com/gaming-news/179195-co-op-horror-game-scp-insanity-announced.html",
+        "note": "Explains the tools for spotting illusions, and says the game has been in the works for over three years."
+      },
+      {
+        "name": "Steam store page",
+        "url": "https://store.steampowered.com/app/5284520/SCP_Insanity/",
+        "note": "Has the Early Access plan, and says you can also play alone."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:37.528Z",
+    "hype_signal": 30,
+    "game": "scp-insanity",
+    "game_label": "SCP: Insanity",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5284520/f86d64daa98225cb9c5e521adcf7e52712a66150/ss_f86d64daa98225cb9c5e521adcf7e52712a66150.1920x1080.jpg",
+      "credit": "Restless Mind Studio, via Steam",
+      "credit_url": "https://store.steampowered.com/app/5284520/"
+    }
+  },
+  {
+    "id": "30a59eb2390e",
+    "slug": "world-of-warcrafts-uber-style-add-on-wuber-is-retired",
+    "headline": "World of Warcraft’s Uber-style add-on Wuber is retired",
+    "summary": "Wuber, a fan-made add-on for World of Warcraft: Forever, got its final update on December 31. It let players pay warlocks gold to teleport them, and passed 1.6 million downloads in just over a month. Critics had found code that favored some drivers. The developer gave no reason for stopping. The add-on still works, and its code is public.",
+    "category": "patches",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Dexerto",
+        "url": "https://www.dexerto.com/gaming/world-of-warcraft-uber-mod-shuts-down-after-pay-to-win-claims-3440490/",
+        "note": "Goes through the accusations, and says a fan has already released a continuation."
+      },
+      {
+        "name": "Game Rant",
+        "url": "https://gamerant.com/world-warcraft-forever-wuber-add-on-retired-1-6-million/",
+        "note": "Explains how warlocks earned gold with it, and mentions a copycat called Wyft."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:36.528Z",
+    "hype_signal": null,
+    "game": "world-of-warcraft",
+    "game_label": "World of Warcraft",
+    "checked": true
+  },
+  {
+    "id": "1db2d7de8a74",
+    "slug": "steam-passed-35000-new-games-in-2026",
+    "headline": "Steam passed 35,000 new games in 2026",
+    "summary": "Steam added 35,874 games in 2026 by December 29, according to tracker SteamDB. That’s up from 21,134 in all of 2025. November alone brought 5,565. Players still spent most of their time elsewhere: games released in 2026 got 10% of all playtime on Steam.",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "GamesBeat",
+        "url": "https://gamesbeat.com/steam-recorded-more-than-35000-game-releases-in-2026-according-to-steamdb/",
+        "note": "Has the yearly and monthly counts, and the playtime comparison."
+      },
+      {
+        "name": "Automaton",
+        "url": "https://automaton-media.com/en/news/out-of-35000-new-steam-releases-this-year-1-in-10-is-an-incremental-game-why-are-the-big-numbers-going-up/",
+        "note": "Finds that about one in ten, 3,543 games, was an incremental game."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:35.528Z",
+    "hype_signal": 0,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://cdn.fastly.steamstatic.com/store/about/social-og.jpg",
+      "credit": "Valve, Steam",
+      "credit_url": "https://store.steampowered.com/about/"
+    }
+  },
+  {
+    "id": "c3b0d17f2c9e",
+    "slug": "badland-party-comes-to-android-and-badland-2-returns",
+    "headline": "Badland Party comes to Android, and Badland 2 returns",
+    "summary": "Two games from the shadowy platformer series Badland are on Google Play: Badland Party, a multiplayer game that was once only on Apple Arcade, and the returning Badland 2. Both are free with ads, from series creator HypeHype, formerly Frogmind. Badland Party left Apple Arcade in 2025, and no new iPhone version has been announced.",
+    "category": "releases",
+    "platform_tags": [
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "PocketGamer.biz",
+        "url": "https://www.pocketgamer.biz/hypehype-returns-to-its-roots-as-badland-party-comes-to-google-play/",
+        "note": "Explains how HypeHype, backed by Supercell, got back to its first series."
+      },
+      {
+        "name": "GamingonPhone",
+        "url": "https://gamingonphone.com/news/badland-returns-on-android-with-badland-2-and-a-separate-party-multiplayer-adventure/",
+        "note": "Describes how the two games differ."
+      },
+      {
+        "name": "Pocket Gamer",
+        "url": "https://www.pocketgamer.com/badland-party-multiplayer/now-available-on-android/",
+        "note": "Looks at playing Badland Party with friends."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:34.528Z",
+    "hype_signal": 50,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/269670/ss_09c957d2804fe014facbb6c163beecb755f047b8.1920x1080.jpg",
+      "credit": "Frogmind, via Steam (Badland: Game of the Year Edition shown)",
+      "credit_url": "https://store.steampowered.com/app/269670/"
+    }
+  },
+  {
+    "id": "a0dea47f595e",
+    "slug": "dead-zone-revive-brings-a-2012-flash-zombie-game-back-free-on-steam",
+    "headline": "Dead Zone Revive brings a 2012 Flash zombie game back, free on Steam",
+    "summary": "The Last Stand: Dead Zone, a browser zombie game from 2012 that closed in 2021, is back as Dead Zone Revive. Fans rebuilt it with the original creator’s approval. It came out on Steam on December 23, is free, and doesn’t sell advantages. You gather survivors, build a base and send them out for supplies.",
+    "category": "releases",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "GamingOnLinux",
+        "url": "https://www.gamingonlinux.com/2026/12/2012-flash-game-the-last-stand-the-dead-zone-returns-on-steam-as-dead-zone-revive/",
+        "note": "Reports early user reviews at 90% positive."
+      },
+      {
+        "name": "SavePoint",
+        "url": "https://savepointmag.com/2026/12/28/dead-zone-revive-the-last-stand-free-steam-no-pay-to-win/",
+        "note": "Tells how fuel, once a paid currency, is now earned by playing. Also mentions occasional server dropouts."
+      },
+      {
+        "name": "Game*Spark",
+        "url": "https://en.gamespark.jp/article/2026/12/25/3732.html",
+        "note": "Says a non-profit fan community made the remake, and that players can raid each other’s bases."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:33.528Z",
+    "hype_signal": null,
+    "game": "dead-zone-revive",
+    "game_label": "Dead Zone Revive",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3919900/2a2ae7a7cbe09f94b60d7f172bd268301dd08ba0/ss_2a2ae7a7cbe09f94b60d7f172bd268301dd08ba0.1920x1080.jpg",
+      "credit": "Ruby Realms Studios, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3919900/"
+    }
+  },
+  {
+    "id": "9f00bf2b632c",
+    "slug": "dave-the-diver-loses-its-godzilla-and-like-a-dragon-dlc-with-official",
+    "headline": "Dave the Diver loses its Godzilla and Like a Dragon DLC, with official mods on the way",
+    "summary": "Dave the Diver’s Godzilla and Like a Dragon DLC left stores on December 31 because of limited licensing agreements. Anyone who already has them can keep playing them. Mintrocket also plans an official mod kit for the PC version in early 2027.",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "switch",
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "TheGamer",
+        "url": "https://www.thegamer.com/dave-the-diver-ichiban-godzilla-content-packs-delisted-december-31/",
+        "note": "Points out that the Godzilla pack has been removed once before, so it could return."
+      },
+      {
+        "name": "SavePoint",
+        "url": "https://savepointmag.com/2026/12/19/dave-the-diver-official-mods-like-a-dragon-godzilla-dlc-delisted/",
+        "note": "Has the plans for mod support and for the last crossover, with Subnautica 2."
+      },
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/dave-the-divers-godzilla-dlc-free-before-ps5-delisting",
+        "note": "Explains how the packs worked on PS5, where Godzilla was free."
+      }
+    ],
+    "published_at": "2027-01-01T10:50:32.528Z",
+    "hype_signal": null,
+    "game": "dave-the-diver",
+    "game_label": "Dave the Diver",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1868140/ss_7c86a17d545b6260ecdcfdd62622e49dcc9011bd.1920x1080.jpg",
+      "credit": "Mintrocket, via Steam",
+      "credit_url": "https://store.steampowered.com/app/1868140/"
+    }
+  },
+  {
     "id": "17e9a5a31b71",
     "slug": "playstation-plus-opens-2027-with-ghost-of-yotei-legends-and-kena",
     "headline": "PlayStation Plus opens 2027 with Ghost of Yōtei Legends and Kena",
@@ -5122,7 +5818,7 @@
     "id": "0696121faf75",
     "slug": "lck-moves-to-sell-dplus-kias-league-spot-over-unpaid-wages",
     "headline": "LCK wins the right to sell Dplus KIA’s league spot over unpaid wages",
-    "summary": "League of Legends’ Korean league, the LCK, can now sell Dplus KIA’s spot, under a December 30 agreement with team operator AD Esports. The operator had missed a final deadline to pay players and coaches. Money from the sale goes to them first. The LCK will favor a buyer who keeps the current contracts and team brand.",
+    "summary": "League of Legends’ Korean league, the LCK, is taking bids for Dplus KIA’s spot until January 22. Team operator AD Esports had missed a final deadline to pay players and coaches, and has given the league authority to sell. Money owed to them comes first. The LCK will favor a buyer who keeps the current contracts and team brand.",
     "category": "esports",
     "platform_tags": [
       "pc"
@@ -5152,6 +5848,11 @@
         "name": "Inven Global",
         "url": "https://www.invenglobal.com/articles/30657/lck-secures-sale-rights-for-dplus-kias-league-slot",
         "note": "December 30: has the terms of the agreement, including monthly checks on what the team still owes."
+      },
+      {
+        "name": "CPG",
+        "url": "https://consolepcgaming.com/lck-opens-bidding-for-dplus-kias-slot-and-sets-a-january-22-deadline/",
+        "note": "Has the sale’s timetable: bids are due January 22 and a buyer should be picked by mid-February."
       }
     ],
     "published_at": "2026-12-23T10:49:26.906Z",
@@ -5159,7 +5860,7 @@
     "game": "league-of-legends",
     "game_label": "League of Legends",
     "checked": true,
-    "updated_at": "2026-12-31T10:48:57.128Z"
+    "updated_at": "2027-01-01T10:50:51.528Z"
   },
   {
     "id": "5643757efade",
