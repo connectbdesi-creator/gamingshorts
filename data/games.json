@@ -23220,7 +23220,7 @@
       "https://media.rawg.io/media/screenshots/03f/03fed7156a7898f84724b27baa194eb3.jpg"
     ],
     "stores": [],
-    "fetched_at": "2026-12-25T01:19:26.923Z"
+    "fetched_at": "2027-01-01T02:04:09.461Z"
   },
   {
     "slug": "project-gorgon",
@@ -25405,5 +25405,62 @@
     ],
     "stores": [],
     "fetched_at": "2026-12-31T21:27:55.096Z"
+  },
+  {
+    "slug": "dungeons-dragons-online",
+    "name": "Dungeons & Dragons Online",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/screenshots/a9e/a9e717295c03af6550b66163ed3cc6f3.jpg",
+    "released": "2012-06-25",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Massively Multiplayer",
+      "Adventure",
+      "Action",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "macOS"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/206/206781463fea730d5f8a7908b5ce21ae.jpg",
+      "https://media.rawg.io/media/screenshots/1c9/1c9125423a1e0dcbb6c6979703ffab5a.jpg",
+      "https://media.rawg.io/media/screenshots/4dd/4ddb465d3cc19bb57830ee1a14319783.jpg",
+      "https://media.rawg.io/media/screenshots/17b/17b1b9d64d7adedc2e4a2993a877f710.jpg",
+      "https://media.rawg.io/media/screenshots/6ff/6ff205f2a698c68df456459f3a362dda.jpg",
+      "https://media.rawg.io/media/screenshots/846/84688e6e4bc322e71b160b8c22d5a1a2.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2027-01-01T02:04:02.768Z"
+  },
+  {
+    "slug": "dino-crisis",
+    "name": "Dino Crisis",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/838/838b3e1f39cb8e60c9287cc88607bf52.jpg",
+    "released": "1999-07-01",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Dreamcast"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/f38/f3889df5e203e23e59da3edc7381cb33.jpg",
+      "https://media.rawg.io/media/screenshots/570/570939b77914a247b4b8b2eb01e4ec5f.jpg",
+      "https://media.rawg.io/media/screenshots/a81/a81116ddbfc9400aee671893d2927f72_76d6myQ.jpg",
+      "https://media.rawg.io/media/screenshots/81d/81dc55b5179a4f09b468095af17c3c88.jpg",
+      "https://media.rawg.io/media/screenshots/5d4/5d43397057694d3e4314b68948db2cfe.jpg",
+      "https://media.rawg.io/media/screenshots/b41/b41f1e03f2d162e0f5e3a368e8536343.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2027-01-01T02:04:04.676Z"
   }
 ]

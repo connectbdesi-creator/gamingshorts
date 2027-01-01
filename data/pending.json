@@ -1,6 +1,883 @@
 [
   {
     "card": {
+      "id": "6dae6fd9e292",
+      "slug": "eye-of-sauron-spotted-in-fortnite",
+      "headline": "Eye of Sauron spotted in Fortnite",
+      "summary": "Fortnite's Infinite Season 1 features Eye of Sauron and One Ring",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/"
+        }
+      ],
+      "published_at": "2026-12-31T22:05:32.000Z",
+      "hype_signal": 20,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "20fe3a1219c2",
+      "slug": "gta-6-hides-fan-requested-vignetting-option",
+      "headline": "GTA 6 Hides Fan-Requested Vignetting Option",
+      "summary": "GTA 6 dataminer finds feature to reduce vignetting, but it's not available yet",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/grand-theft-auto-6-update-reduce-vignette-feature-revealed-datamine/"
+        }
+      ],
+      "published_at": "2026-12-31T17:14:15.000Z",
+      "hype_signal": 40,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "5066e997212b",
+      "slug": "lego-january-2027-lineup-revealed",
+      "headline": "Lego January 2027 Lineup Revealed",
+      "summary": "Over 150 Lego sets launching in January 2027, including sets based on Dune, Star Wars, and Super Mario",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/toys-collectibles/lego-january-2027-releases/"
+        }
+      ],
+      "published_at": "2026-12-29T12:00:00.000Z",
+      "hype_signal": 40,
+      "game": "lego",
+      "game_label": "Lego",
+      "checked": false
+    },
+    "source_headlines": [
+      " All new Lego January 2027 releases, from Dune and Star Wars to a Super Mario revamp "
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "83a1462b76b4",
+      "slug": "petit-planet-hosts-ny-firework-show",
+      "headline": "Petit Planet Hosts NY Firework Show",
+      "summary": "Petit Planet celebrating New Year with fireworks display",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/petit-planet-is-breaking-in-the-new-year-with-fireworks-event-set-to-go-off-at-midnight/"
+        }
+      ],
+      "published_at": "2027-01-01T01:38:14.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Petit Planet Celebrates New Year With A Special Event And Fireworks Display"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "685125d78b10",
+      "slug": "sony-fires-back-at-us-government",
+      "headline": "Sony Fires Back at US Government",
+      "summary": "PlayStation hits back at US government over tariff lawsuit",
+      "category": "industry",
+      "platform_tags": [
+        "playstation"
+      ],
+      "sources": [
+        {
+          "name": "TheGamer",
+          "url": "https://www.thegamer.com/sony-lawsuit-trump-administration-tariff-refund/"
+        }
+      ],
+      "published_at": "2026-12-31T22:29:37.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "How Does Sony’s Tariff Lawsuit Affect PlayStation Owners"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "368869f0ec99",
+      "slug": "cyark-launches-free-vr-tours",
+      "headline": "CyArk Launches Free VR Tours",
+      "summary": "CyArk's WebXR platform, Tapestry, offers 13 free guided virtual tours on Meta Quest and Apple Vision Pro",
+      "category": "releases",
+      "platform_tags": [
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/tapestry-brings-virtual-tours-to-meta-quest-apple-vision-pro/"
+        }
+      ],
+      "published_at": "2026-12-31T23:29:15.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " Tapestry Brings Virtual Tours To Meta Quest &amp; Apple Vision Pro "
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "c4c6dfd2f0da",
+      "slug": "gamers-gaming-habits-revealed",
+      "headline": "Gamers' Gaming Habits Revealed",
+      "summary": "Gamers' daily gaming habits are predictable and limited to 2 hours.",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/30/the-daily-grind-how-many-hours-do-you-pour-into-mmos-each-week/"
+        }
+      ],
+      "published_at": "2026-12-30T13:00:57.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "The Daily Grind: How many hours do you pour into MMOs each week?"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "b9a608729b4e",
+      "slug": "2026s-most-played-games",
+      "headline": "2026's Most Played Games",
+      "summary": "Polygon lists top games played in 2026",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/most-played-video-games-2026-hours/"
+        }
+      ],
+      "published_at": "2026-12-31T22:00:21.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "The Video Games We Played the Most in 2026"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "9e5d37d8d273",
+      "slug": "hyperkins-competitor-controller-gets-fallout-game",
+      "headline": "Hyperkin's Competitor controller gets Fallout game",
+      "summary": "Hyperkin's new controller has a Fallout New Vegas-themed colorway, included with purchase",
+      "category": "releases",
+      "platform_tags": [
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/hardware/gaming-controllers/everybodys-favorite-dualsense-imitator-has-a-new-colorway-based-on-a-fallout-new-vegas-mod-and-you-get-a-free-copy-of-the-game-if-you-buy-it/"
+        }
+      ],
+      "published_at": "2026-12-29T11:00:00.000Z",
+      "hype_signal": 40,
+      "game": "hyperkin-competitor",
+      "game_label": "Hyperkin Competitor",
+      "checked": false
+    },
+    "source_headlines": [
+      " Everybody's favorite DualSense imitator has a new colorway based on a Fallout New Vegas mod "
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "e001d1803aa2",
+      "slug": "ff14-teases-new-housing-feature",
+      "headline": "FF14 Teases New Housing Feature",
+      "summary": "Final Fantasy 14 to get new housing feature, expansions",
+      "category": "leaks",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/final-fantasy-14-housing-shared-feature/"
+        }
+      ],
+      "published_at": "2027-01-01T00:07:25.000Z",
+      "hype_signal": null,
+      "game": "final-fantasy-14",
+      "game_label": "Final Fantasy 14",
+      "checked": false
+    },
+    "source_headlines": [
+      "New Housing Feature Teased for Final Fantasy 14"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "e431a0e01da6",
+      "slug": "silksong-voice-actors-next-game-reveals-purpose",
+      "headline": "Silksong Voice Actor's Next Game Reveals Purpose",
+      "summary": "Voice actor's next game has a heartwarming story purpose.",
+      "category": "upcoming",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/silksong-voice-actor-upcoming-game-very-endearing-purpose/"
+        }
+      ],
+      "published_at": "2026-12-31T17:52:00.000Z",
+      "hype_signal": 60,
+      "game": "silksong",
+      "game_label": "Silksong",
+      "checked": false
+    },
+    "source_headlines": [
+      "Silksong Voice Actor's Next Game Has A Very Endearing Purpose"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "fb144abb40ea",
+      "slug": "ddo-players-face-last-stand-against-netherese",
+      "headline": "DDO Players Face Last Stand Against Netherese",
+      "summary": "Players in Dungeons & Dragons Online are gearing up for a final battle against the Netherese forces in Granwell Keep.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/31/the-stream-team-its-the-end-of-the-road-for-ddos-the-netherese-legacy/"
+        }
+      ],
+      "published_at": "2027-01-01T00:55:31.000Z",
+      "hype_signal": null,
+      "game": "dungeons-dragons-online",
+      "game_label": "Dungeons & Dragons Online",
+      "checked": false
+    },
+    "source_headlines": [
+      "The Stream Team: It’s The End of the Road for DDO’s The Netherese Legacy"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "e0a75b18084c",
+      "slug": "op-podcast-recommends-14-mmos",
+      "headline": "OP Podcast Recommends 14 MMOs",
+      "summary": "Massively OP Podcast highlights overlooked MMOs",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/29/massively-op-podcasts-14-mmos-that-it-recommended-to-you-in-2026/"
+        }
+      ],
+      "published_at": "2026-12-29T22:00:11.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Massively OP Podcast’s 14 MMOs that it recommended to you in 2026"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "0cdcd85cb0c1",
+      "slug": "2026-events-browser-game-teaser",
+      "headline": "2026 Events Browser Game Teaser",
+      "summary": "Free browser game tests 2026 event recall",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/free-browser-game-tests-how-well-you-remember-random-events-from-2026-3440202/"
+        }
+      ],
+      "published_at": "2026-12-30T14:54:11.000Z",
+      "hype_signal": 20,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Free browser game tests how well you remember random events from 2026"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "42c48e8cc182",
+      "slug": "asus-rogs-high-performance-displays",
+      "headline": "ASUS ROG’s High-Performance Displays",
+      "summary": "ASUS ROG showcases Nebula display tech in laptops, highlighting improved performance",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/asus-rog-nebula-zephyrus-g14-g16-laptop-next-evolution-screen/"
+        }
+      ],
+      "published_at": "2026-12-31T18:30:21.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "The Next Evolution in Laptop Tech Starts With Your Screen"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "0acd36c37d31",
+      "slug": "resident-evil-requiem-tops-2026-review-list",
+      "headline": "Resident Evil Requiem Tops 2026 Review List",
+      "summary": "Resident Evil Requiem is considered a winner of 2026 in the year-end review list, despite not winning a Game Award.",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/resident-evil/resident-evil-requiem-is-still-a-winner-of-2026-in-my-eyes-and-it-doesnt-need-physical-trophies-to-prove-it/"
+        }
+      ],
+      "published_at": "2026-12-31T18:00:00.000Z",
+      "hype_signal": 90,
+      "game": "resident-evil-requiem",
+      "game_label": "Resident Evil Requiem",
+      "checked": false
+    },
+    "source_headlines": [
+      " Resident Evil Requiem is still a winner of 2026 in my eyes, and it doesn't need physical trophies to prove it "
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "a8ef395c9f7f",
+      "slug": "ff7-dev-frets-over-villain-realism",
+      "headline": "FF7 Dev Frets Over Villain Realism",
+      "summary": "FF7 dev expresses concern over villain inspiration in real life",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7s-cartoonish-villain-characters-have-arguably-started-to-appear-in-the-real-world-since-its-release-29-years-ago-dev-says/"
+        }
+      ],
+      "published_at": "2026-12-29T10:00:00.000Z",
+      "hype_signal": null,
+      "game": "final-fantasy-7",
+      "game_label": "Final Fantasy 7",
+      "checked": false
+    },
+    "source_headlines": [
+      " Final Fantasy 7 dev says its \"cartoonish\" villains have arguably started to appear in the real world "
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "df6478d3e2dc",
+      "slug": "should-you-spend-10-on-efootball-2027-pack",
+      "headline": "Should You Spend $10 on eFootball 2027 Pack?",
+      "summary": "Destructoid asks readers if opening a pack worth the money",
+      "category": "reviews",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/should-you-open-the-world-classic-all-stars-pack-in-efootball-2027/"
+        }
+      ],
+      "published_at": "2026-12-31T17:13:13.000Z",
+      "hype_signal": 60,
+      "game": "efootball-2027",
+      "game_label": "eFootball 2027",
+      "checked": false
+    },
+    "source_headlines": [
+      "Should you open the World Classic All-Stars Pack in eFootball 2027"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "294240229293",
+      "slug": "epic-games-store-gives-away-popular-co-op-game",
+      "headline": "Epic Games Store Gives Away Popular Co-op Game",
+      "summary": "Epic Games Store will give away a popular co-op shooter in 2026",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/epic-games-store-payday-3-popular-co-op-shooter-free-2026/"
+        }
+      ],
+      "published_at": "2026-12-31T17:42:00.000Z",
+      "hype_signal": 20,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Epic Games Store Reveals Popular Co-Op Shooter as Last Freebie of 2026"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.173Z"
+  },
+  {
+    "card": {
+      "id": "8236e1b84a81",
+      "slug": "world-of-warcraft-forever-dominates-mmo-scene",
+      "headline": "World of Warcraft Forever Dominates MMO Scene",
+      "summary": "World of Warcraft Forever and Guild Wars Reforged received notable attention in 2026, with the former's release cementing its top MMORPG status and the latter announcing a new expansion.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/31/mmo-year-in-review-november-2026/"
+        }
+      ],
+      "published_at": "2026-12-31T23:00:53.000Z",
+      "hype_signal": 80,
+      "game": "world-of-warcraft-forever",
+      "game_label": "World of Warcraft Forever",
+      "checked": false
+    },
+    "source_headlines": [
+      "MMO Year in Review: Gonna live forever (November 2026)"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.174Z"
+  },
+  {
+    "card": {
+      "id": "e25ff178225b",
+      "slug": "super-mario-bros-glitch-enables-1-minute-gameplay",
+      "headline": "Super Mario Bros Glitch Enables 1-Minute Gameplay",
+      "summary": "Researchers found a glitch allowing Super Mario Bros to be beaten in under a minute on the NES",
+      "category": "leaks",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/ai-discovers-super-mario-bros-glitch-to-beat-41-year-old-nes-game-in-under-a-minute-3440205/"
+        }
+      ],
+      "published_at": "2026-12-30T14:34:51.000Z",
+      "hype_signal": 60,
+      "game": "super-mario-bros",
+      "game_label": "Super Mario Bros",
+      "checked": false
+    },
+    "source_headlines": [
+      "AI discovers Super Mario Bros glitch to beat 41-year-old NES game in under a minute"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.174Z"
+  },
+  {
+    "card": {
+      "id": "6c1e933bbaee",
+      "slug": "industry-outlook-slightly-improves",
+      "headline": "Industry Outlook Slightly Improves",
+      "summary": "Polygon discusses the complex state of video games in 2026, highlighting challenges faced by the industry.",
+      "category": "industry",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/video-game-industry-2026-analysis/"
+        }
+      ],
+      "published_at": "2026-12-31T17:30:20.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "What Can We Learn From the State of Video Games in 2026? Nothing!"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.174Z"
+  },
+  {
+    "card": {
+      "id": "c3c6d262f4b4",
+      "slug": "rockstar-devs-rejected-san-andreas-inspired-driving",
+      "headline": "Rockstar devs rejected San Andreas-inspired driving",
+      "summary": "GTA 4 lead developer says team laughed off idea, citing 'Driver' as inspiration",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-4-devs-were-told-to-make-driving-feel-more-like-san-andreas-but-laughed-off-the-idea-in-seconds-lead-says-it-doesnt-feel-like-a-real-car-at-all-its-completely-fudged/"
+        }
+      ],
+      "published_at": "2026-12-31T16:00:00.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      " GTA 4 devs were told to make driving more like San Andreas, but laughed the idea off, lead says "
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.174Z"
+  },
+  {
+    "card": {
+      "id": "c9fa31512a1d",
+      "slug": "dino-crisis-mod-review",
+      "headline": "Dino Crisis Mod Review",
+      "summary": "A new mod for the original Dino Crisis game offers improved models, lighting, and animations, making it a promising alternative to a remake.",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/dino-crisis-hd-mod-remake/"
+        }
+      ],
+      "published_at": "2027-01-01T01:14:31.000Z",
+      "hype_signal": null,
+      "game": "dino-crisis",
+      "game_label": "Dino Crisis",
+      "checked": false
+    },
+    "source_headlines": [
+      "New Dino Crisis Mod Is the Next-Best Thing to a Remake"
+    ],
+    "flags": [
+      "Wording is too close to the source"
+    ],
+    "created_at": "2027-01-01T02:04:01.174Z"
+  },
+  {
+    "card": {
+      "id": "58de2122b337",
+      "slug": "meccha-chameleon-sells-22-million-copies",
+      "headline": "Meccha Chameleon Sells 22 Million Copies",
+      "summary": "Indie game Meccha Chameleon sold over 22 million copies this year",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/meccha-chameleon-22-million-copies/"
+        }
+      ],
+      "published_at": "2026-12-31T16:52:07.000Z",
+      "hype_signal": null,
+      "game": "meccha-chameleon",
+      "game_label": "Meccha Chameleon",
+      "checked": false
+    },
+    "source_headlines": [
+      "Meccha Chameleon was the supreme indie this year with over 22 million copies sold"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.174Z"
+  },
+  {
+    "card": {
+      "id": "b78a343f51f7",
+      "slug": "2026s-most-memorable-gaming-moments",
+      "headline": "2026's Most Memorable Gaming Moments",
+      "summary": "Top gaming moments of the year highlight innovations and controversies",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "DualShockers",
+          "url": "https://www.dualshockers.com/biggest-gaming-moments-that-defined-2026/"
+        }
+      ],
+      "published_at": "2026-12-31T22:30:00.000Z",
+      "hype_signal": 60,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "10 Biggest Gaming Moments That Defined 2026"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.174Z"
+  },
+  {
+    "card": {
+      "id": "63973885815d",
+      "slug": "climate-resistance-rpg-ithaca-coming-to-switch-2",
+      "headline": "Climate Resistance RPG Ithaca Coming to Switch 2",
+      "summary": "Developer Pixel Hunt announces new narrative road-trip RPG Ithaca, a climate resistance game, for Nintendo Switch 2, with no release date announced yet.",
+      "category": "upcoming",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/narrative-road-trip-rpg-ithaca-announced-for-nintendo-switch-2/"
+        }
+      ],
+      "published_at": "2026-12-31T23:00:04.000Z",
+      "hype_signal": 20,
+      "game": "ithaca",
+      "game_label": "Ithaca",
+      "checked": false
+    },
+    "source_headlines": [
+      "Narrative road-trip RPG Ithaca announced for Nintendo Switch 2"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.174Z"
+  },
+  {
+    "card": {
+      "id": "2a773fc547a5",
+      "slug": "loftia-wraps-up-2026-with-updates",
+      "headline": "Loftia Wraps Up 2026 with Updates",
+      "summary": "Loftia MMO gets fixes and adjustments",
+      "category": "patches",
+      "platform_tags": [
+        "pc",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2026/12/30/loftia-closes-out-its-2026-with-another-round-of-fixes-and-adjustments-before-a-short-break/"
+        }
+      ],
+      "published_at": "2026-12-30T14:00:28.000Z",
+      "hype_signal": null,
+      "game": "loftia",
+      "game_label": "Loftia",
+      "checked": false
+    },
+    "source_headlines": [
+      "Loftia closes out its 2026 with another round of fixes and adjustments before a short break"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.174Z"
+  },
+  {
+    "card": {
+      "id": "83d200eac7c7",
+      "slug": "gta-6-chapter-3-heist-cutscene-missed",
+      "headline": "GTA 6 Chapter 3 Heist Cutscene Missed",
+      "summary": "GTA 6 players can kill off a character during a heist, with a secret cutscene included.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gta/gta-6-chapter-3-has-a-secret-character-death-cutscene-that-most-players-completely-missed-3440312/"
+        }
+      ],
+      "published_at": "2026-12-30T15:25:17.000Z",
+      "hype_signal": null,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "GTA 6 Chapter 3 has a secret character death cutscene that most players completely missed"
+    ],
+    "flags": [],
+    "created_at": "2027-01-01T02:04:01.174Z"
+  },
+  {
+    "card": {
       "id": "5a28d154ead5",
       "slug": "gta-6-players-claim-rockstar-will-add-vignette-toggle",
       "headline": "GTA 6 Players Claim Rockstar Will Add Vignette Toggle",
@@ -2729,6 +3606,10 @@
         {
           "name": "Shacknews",
           "url": "https://www.shacknews.com/article/151770/shacknews-top-26-games-of-the-year-2026"
+        },
+        {
+          "name": "Game Developer",
+          "url": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up"
         }
       ],
       "published_at": "2026-12-31T21:00:00.000Z",
