@@ -1,6 +1,416 @@
 [
   {
     "card": {
+      "id": "4eb31fa91ede",
+      "slug": "mewgenics-combat-bug-leads-to-new-insights",
+      "headline": "Mewgenics Combat Bug Leads to New Insights",
+      "summary": "Game creators used rain bug to redefine boss throwing mechanics, gaining new understanding.",
+      "category": "releases",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat/"
+        }
+      ],
+      "published_at": "2027-01-02T03:17:23.000Z",
+      "hype_signal": null,
+      "game": "mewgenics",
+      "game_label": "Mewgenics",
+      "checked": false
+    },
+    "source_headlines": [
+      "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics"
+    ],
+    "flags": [],
+    "created_at": "2027-01-02T03:46:30.154Z"
+  },
+  {
+    "card": {
+      "id": "0dac86c21ca4",
+      "slug": "rockstar-leaker-still-at-large",
+      "headline": "Rockstar Leaker Still at Large",
+      "summary": "GTA 6 leaker Cyberleek remains free after releasing in-development footage in 2023.",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-leaker-cyberleek-still-not-caught/"
+        }
+      ],
+      "published_at": "2027-01-02T03:11:10.000Z",
+      "hype_signal": null,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "GTA 6 Leaker Cyberleek Still Hasn't Been Caught"
+    ],
+    "flags": [],
+    "created_at": "2027-01-02T03:46:30.154Z"
+  },
+  {
+    "card": {
+      "id": "8e5f2958d07c",
+      "slug": "find-alvan-west-in-gta-6s-ghost-location",
+      "headline": "Find Alvan West in GTA 6's Ghost Location",
+      "summary": "Alvan West's location in GTA 6 is revealed",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-alvan-west-location-ghost-encounter/"
+        }
+      ],
+      "published_at": "2027-01-02T00:56:13.000Z",
+      "hype_signal": null,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "Alvan West's Ghost Location in GTA 6"
+    ],
+    "flags": [],
+    "created_at": "2027-01-02T03:46:30.154Z"
+  },
+  {
+    "card": {
+      "id": "759dec05d001",
+      "slug": "graham-banas-talks-007-first-light",
+      "headline": "Graham Banas talks 007 First Light",
+      "summary": "Graham Banas discusses playing 007 First Light, looking forward to new Bond game",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-665"
+        }
+      ],
+      "published_at": "2027-01-02T00:00:00.000Z",
+      "hype_signal": 10,
+      "game": "007-first-light",
+      "game_label": "007 First Light",
+      "checked": false
+    },
+    "source_headlines": [
+      "Talking Point: What Are You Playing This Weekend? - Issue 665"
+    ],
+    "flags": [],
+    "created_at": "2027-01-02T03:46:30.154Z"
+  },
+  {
+    "card": {
+      "id": "6dce084d43c0",
+      "slug": "riot-games-cracks-down-on-ai-cheating-in-tft",
+      "headline": "Riot Games Cracks Down on AI Cheating in TFT",
+      "summary": "Riot Games to punish players using AI tools in Teamfight Tactics esports",
+      "category": "esports",
+      "platform_tags": [
+        "pc"
+      ],
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/riot-games-promises-ai-cheating-crackdown-as-tft-devs-look-to-overhaul-gameplay-3441122/"
+        }
+      ],
+      "published_at": "2027-01-01T10:29:28.000Z",
+      "hype_signal": 20,
+      "game": "teamfight-tactics",
+      "game_label": "Teamfight Tactics",
+      "checked": false
+    },
+    "source_headlines": [
+      "Riot Games promises AI cheating crackdown as TFT devs look to overhaul gameplay"
+    ],
+    "flags": [],
+    "created_at": "2027-01-02T03:46:30.154Z"
+  },
+  {
+    "card": {
+      "id": "f1f16c8f2f68",
+      "slug": "nintendo-saved-zelda-franchise-with-breath-of-the-wild",
+      "headline": "Nintendo Saved Zelda Franchise with Breath of the Wild",
+      "summary": "Former marketing leads say Breath of the Wild revived Zelda's fortunes.",
+      "category": "leaks",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series/"
+        }
+      ],
+      "published_at": "2027-01-02T03:15:20.000Z",
+      "hype_signal": null,
+      "game": "zelda-breath-of-the-wild",
+      "game_label": "Zelda: Breath of the Wild",
+      "checked": false
+    },
+    "source_headlines": [
+      "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise"
+    ],
+    "flags": [],
+    "created_at": "2027-01-02T03:46:30.154Z"
+  },
+  {
+    "card": {
+      "id": "9d7ebc53fbdd",
+      "slug": "new-shows-take-the-throne-from-the-pitt",
+      "headline": "New Shows Take the Throne from The Pitt",
+      "summary": "Several shows offer real-time gameplay and medical emergencies, surpassing The Pitt's addictive nature",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "xbox",
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/shows-like-the-pitt-more-addictive/"
+        }
+      ],
+      "published_at": "2027-01-02T02:00:19.000Z",
+      "hype_signal": null,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "6 Shows Like The Pitt, but Even More Addictive"
+    ],
+    "flags": [],
+    "created_at": "2027-01-02T03:46:30.154Z"
+  },
+  {
+    "card": {
+      "id": "90bc5987555f",
+      "slug": "melty-blood-twi-lumina-switch-launch-date-revealed",
+      "headline": "Melty Blood: Twi-Lumina Switch Launch Date Revealed",
+      "summary": "2D fighter Melty Blood: Twi-Lumina launches on Switch April",
+      "category": "upcoming",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2027/01/video-melty-blood-twi-lumina-official-opening-animation-unveiled"
+        }
+      ],
+      "published_at": "2027-01-02T02:00:00.000Z",
+      "hype_signal": 20,
+      "game": "melty-blood-twi-lumina",
+      "game_label": "Melty Blood: Twi-Lumina",
+      "checked": false
+    },
+    "source_headlines": [
+      "Video: Melty Blood: Twi-Lumina Official Opening Animation Unveiled"
+    ],
+    "flags": [],
+    "created_at": "2027-01-02T03:46:30.154Z"
+  },
+  {
+    "card": {
+      "id": "659ea735fe05",
+      "slug": "lego-star-wars-rumor-of-switch-port",
+      "headline": "LEGO Star Wars: Rumor of Switch Port",
+      "summary": "Fans speculate about a potential LEGO Star Wars port for Nintendo Switch",
+      "category": "leaks",
+      "platform_tags": [
+        "switch"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/rumor-lego-star-wars-the-skywalker-saga-spotted-for-nintendo-switch-2/"
+        }
+      ],
+      "published_at": "2027-01-01T23:17:41.000Z",
+      "hype_signal": 40,
+      "game": "lego-star-wars-the-skywalker-saga",
+      "game_label": "LEGO Star Wars: The Skywalker Saga",
+      "checked": false
+    },
+    "source_headlines": [
+      "Rumor: LEGO Star Wars: The Skywalker Saga spotted for Nintendo Switch 2"
+    ],
+    "flags": [],
+    "created_at": "2027-01-02T03:46:30.154Z"
+  },
+  {
+    "card": {
+      "id": "042c08072397",
+      "slug": "new-doom-and-wolfenstein-games-coming",
+      "headline": "New Doom and Wolfenstein Games Coming",
+      "summary": "id Software and MachineGames developing new games for Xbox",
+      "category": "upcoming",
+      "platform_tags": [
+        "xbox"
+      ],
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/"
+        }
+      ],
+      "published_at": "2027-01-02T02:30:20.000Z",
+      "hype_signal": 40,
+      "game": "wolfenstein-3",
+      "game_label": "Wolfenstein 3",
+      "checked": false
+    },
+    "source_headlines": [
+      "New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox"
+    ],
+    "flags": [],
+    "created_at": "2027-01-02T03:46:30.155Z"
+  },
+  {
+    "card": {
+      "id": "29027f18b0ad",
+      "slug": "mjs-new-years-adventure-in-aq3d",
+      "headline": "MJ's New Year's Adventure in AQ3D",
+      "summary": "MJ plans to play AdventureQuest 3D without goals on New Year's",
+      "category": "releases",
+      "platform_tags": [
+        "pc",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2027/01/01/the-stream-team-starting-the-new-year-in-adventurequest-3d/"
+        }
+      ],
+      "published_at": "2027-01-02T00:55:46.000Z",
+      "hype_signal": null,
+      "game": "adventurequest-3d",
+      "game_label": "AdventureQuest 3D",
+      "checked": false
+    },
+    "source_headlines": [
+      "The Stream Team: Starting the new year in AdventureQuest 3D"
+    ],
+    "flags": [],
+    "created_at": "2027-01-02T03:46:30.155Z"
+  },
+  {
+    "card": {
+      "id": "caa821a9908f",
+      "slug": "gta-6-serial-killer-location-leaked",
+      "headline": "GTA 6 Serial Killer Location Leaked",
+      "summary": "Serial killer locations in GTA 6 discovered in Key Lento",
+      "category": "leaks",
+      "platform_tags": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "vr"
+      ],
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/gta-6-key-lento-serial-killer-locations/"
+        }
+      ],
+      "published_at": "2027-01-02T01:05:55.000Z",
+      "hype_signal": 0,
+      "game": "grand-theft-auto-6",
+      "game_label": "Grand Theft Auto VI",
+      "checked": false
+    },
+    "source_headlines": [
+      "Key Lento Serial Killer Locations in GTA 6"
+    ],
+    "flags": [],
+    "created_at": "2027-01-02T03:46:30.155Z"
+  },
+  {
+    "card": {
+      "id": "1b68bfaa85dc",
+      "slug": "lego-and-pokemon-collaborate-on-new-smart-play-set",
+      "headline": "LEGO and Pokémon Collaborate on New Smart Play Set",
+      "summary": "LEGO and Pokémon confirmed new sets for 2027, and another might have been leaked",
+      "category": "leaks",
+      "platform_tags": [
+        "switch",
+        "mobile"
+      ],
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked"
+        }
+      ],
+      "published_at": "2027-01-02T00:00:00.000Z",
+      "hype_signal": 20,
+      "game": null,
+      "game_label": null,
+      "checked": false
+    },
+    "source_headlines": [
+      "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked"
+    ],
+    "flags": [],
+    "created_at": "2027-01-02T03:46:30.155Z"
+  },
+  {
+    "card": {
+      "id": "360ac78a3627",
+      "slug": "loftia-closes-out-year-with-fixes-before-break-adventurequest-worlds",
+      "headline": "Loftia Closes Out Year with Fixes Before Break, AdventureQuest Worlds: Infinity Prepares 25-Year Celebration",
+      "summary": "Loftia ends year on a fix note, closes for winter break. AdventureQuest Worlds: Infinity marks 25 years with upcoming celebration.",
+      "category": "releases",
+      "platform_tags": [],
+      "sources": [
+        {
+          "name": "MassivelyOP",
+          "url": "https://massivelyop.com/2027/01/01/betawatch-loftia-takes-a-break-and-adventurequest-worlds-infinity-prepares-for-a-25-year-celebration/"
+        }
+      ],
+      "published_at": "2027-01-02T00:00:04.000Z",
+      "hype_signal": null,
+      "game": "adventurequest-worlds-infinity",
+      "game_label": "AdventureQuest Worlds: Infinity",
+      "checked": false
+    },
+    "source_headlines": [
+      "Betawatch: Loftia takes a break and AdventureQuest Worlds: Infinity prepares for a 25-year celebration"
+    ],
+    "flags": [],
+    "created_at": "2027-01-02T03:46:30.155Z"
+  },
+  {
+    "card": {
       "id": "d390e113a188",
       "slug": "free-steam-games-this-week",
       "headline": "Free Steam Games This Week",
@@ -1245,6 +1655,10 @@
         {
           "name": "PC Gamer",
           "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/"
+        },
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/skyblivion-gets-a-release-date-after-14-years-of-development-3441121/"
         }
       ],
       "published_at": "2027-01-01T16:13:25.000Z",
@@ -1981,6 +2395,10 @@
         {
           "name": "Nintendo Everything",
           "url": "https://nintendoeverything.com/the-new-denpa-men-getting-offline-release/"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version"
         }
       ],
       "published_at": "2027-01-01T13:25:00.000Z",
