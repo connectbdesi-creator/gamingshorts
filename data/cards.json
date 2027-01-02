@@ -1,5 +1,698 @@
 [
   {
+    "id": "f8c4ebc1c179",
+    "slug": "skyblivion-the-fan-remake-of-oblivion-is-out-march-20",
+    "headline": "Skyblivion, the fan remake of Oblivion, is out March 20",
+    "summary": "After more than 14 years of work, Skyblivion has a release date: March 20, 2027, the 21st anniversary of The Elder Scrolls IV: Oblivion. Volunteers rebuilt the whole game in Skyrim’s engine. It’s a free PC mod, but you need to own both Skyrim Special Edition and Oblivion’s Game of the Year Deluxe edition.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+        "note": "Describes the half-hour video, and compares the mod with Bethesda’s own 2025 remaster."
+      },
+      {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/skyblivion-release-date-revealed-new-video/",
+        "note": "Covers the announcement and the team’s final video before launch."
+      },
+      {
+        "name": "Dexerto",
+        "url": "https://www.dexerto.com/gaming/skyblivion-gets-a-release-date-after-14-years-of-development-3441121/",
+        "note": "Sums up the project’s long road to a date."
+      },
+      {
+        "name": "Twisted Voxel",
+        "url": "https://twistedvoxel.com/skyblivion-release-date-march-2027/",
+        "note": "Lists what you need to own, and says the Shivering Isles expansion comes after launch."
+      },
+      {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/skyblivion-hand-placed-oblivion-remake-march-20-2027/",
+        "note": "Explains that the world was placed by hand, with nothing procedurally generated."
+      }
+    ],
+    "published_at": "2027-01-02T10:51:05.596Z",
+    "hype_signal": 80,
+    "game": "skyblivion",
+    "game_label": "Skyblivion",
+    "checked": true,
+    "image": {
+      "url": "https://skyblivion.com/wp-content/uploads/2027/01/Skyblivion_Summit_Thumbnail.jpg",
+      "credit": "TES Renewal, skyblivion.com",
+      "credit_url": "https://skyblivion.com/"
+    },
+    "lead": true
+  },
+  {
+    "id": "6a9bcdccc110",
+    "slug": "vrchat-passes-200000-players-on-new-years-eve-then-its-servers-fail",
+    "headline": "VRChat passes 200,000 players on New Year’s Eve, then its servers fail",
+    "summary": "More than 200,000 people were in VRChat at once on New Year’s Eve, a record, for a concert by rapper bbno$ and streamer Ironmouse. Trouble began about a minute after midnight Eastern time and was fixed about an hour later. VRChat joked that bbno$ “kinda took down our servers”, and the rapper replied “my bad”.",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "vr",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "vr.org",
+        "url": "https://vr.org/articles/this-week-in-vr-2027-01-01",
+        "note": "Has the player counts, the earlier record of about 158,000 and a timeline of the outage."
+      },
+      {
+        "name": "Dexerto",
+        "url": "https://www.dexerto.com/gaming/bbno-apologizes-after-new-years-concert-with-ironmouse-crashes-vrchat-servers-3441283/",
+        "note": "Covers the concert, the exchange with bbno$ and players who got locked out."
+      }
+    ],
+    "published_at": "2027-01-02T10:51:04.596Z",
+    "hype_signal": null,
+    "game": "vrchat",
+    "game_label": "VRChat",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/438100/ss_869211a61f76ff08db693092b43678278c396249.1920x1080.jpg",
+      "credit": "VRChat Inc., via Steam",
+      "credit_url": "https://store.steampowered.com/app/438100/"
+    }
+  },
+  {
+    "id": "6bbf44989029",
+    "slug": "dead-island-3-studio-drops-the-2028-window-from-its-accounts",
+    "headline": "Dead Island 3 studio drops the 2028 window from its accounts",
+    "summary": "Dambuster Studios’ new company accounts no longer say when Dead Island 3 is due. They mention only “the next mainline game in the Dead Island series”, while last year’s said early to mid-2028. Nobody has announced a delay, and the game hasn’t been formally revealed.",
+    "category": "upcoming",
+    "platform_tags": [],
+    "sources": [
+      {
+        "name": "TalkEsport",
+        "url": "https://www.talkesport.com/news/dead-island-3-release-window-dambuster-accounts/",
+        "note": "Compares the two filings and what each one says."
+      },
+      {
+        "name": "VGC",
+        "url": "https://www.videogameschronicle.com/news/dead-island-3-is-in-development-and-targeting-a-2028-release-financial-docs-reveal/",
+        "note": "From December 2025: how the 2028 window first came out."
+      }
+    ],
+    "published_at": "2027-01-02T10:51:03.596Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/934700/ss_4a2cb7f338dcceab89e2204116b8276b54f4092a.1920x1080.jpg",
+      "credit": "Deep Silver, via Steam (Dead Island 2 shown)",
+      "credit_url": "https://store.steampowered.com/app/934700/"
+    }
+  },
+  {
+    "id": "e2e6f704ea58",
+    "slug": "the-simpsons-hit-run-remaster-gets-a-teen-rating",
+    "headline": "The Simpsons: Hit & Run remaster gets a Teen rating",
+    "summary": "The US ratings board has rated the new version of The Simpsons: Hit & Run T for Teen, for crude humor, fantasy violence, mild blood and mild language. It lists no online features or in-game purchases. Activision plans to release the game in summer 2027 and to show more on April 19.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "ESRB",
+        "url": "https://www.esrb.org/ratings/41752/the-simpsonstm-hit-run/",
+        "note": "The rating itself, with examples of what’s in the game."
+      },
+      {
+        "name": "Twisted Voxel",
+        "url": "https://twistedvoxel.com/the-simpsons-hit-run-remaster-esrb-rating/",
+        "note": "Goes through the rating and what is known about the remaster."
+      },
+      {
+        "name": "play3.de",
+        "url": "https://www.play3.de/2027/01/01/the-simpsons-hit-run-erste-altersfreigabe-verraet-details-zum-remake-fuer-ps5-co/",
+        "note": "In German. Covers the same details for PS5 players."
+      }
+    ],
+    "published_at": "2027-01-02T10:51:02.596Z",
+    "hype_signal": null,
+    "game": "the-simpsons-hit-run",
+    "game_label": "The Simpsons: Hit & Run",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4231510/f4ae1646df1992173cbd523f93df64579116edad/ss_f4ae1646df1992173cbd523f93df64579116edad.1920x1080.jpg",
+      "credit": "Activision, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4231510/"
+    }
+  },
+  {
+    "id": "93cab1cd9062",
+    "slug": "spyro-a-realm-beyond-is-rated-e10-with-in-game-purchases-listed",
+    "headline": "Spyro: A Realm Beyond is rated E10+, with in-game purchases listed",
+    "summary": "Spyro: A Realm Beyond has its US age rating: E10+, for players 10 and up. The listing also notes in-game purchases, without saying what will be for sale. Toys for Bob’s open-world adventure is out April 2, and will be on Game Pass at launch.",
+    "category": "upcoming",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "ESRB",
+        "url": "https://www.esrb.org/ratings/41676/spyrotm-a-realm-beyond/",
+        "note": "The rating itself, which also describes some of the jokes and missions."
+      },
+      {
+        "name": "Twisted Voxel",
+        "url": "https://twistedvoxel.com/spyro-a-realm-beyond-esrb-rating/",
+        "note": "Goes through the listing and the purchases notice."
+      },
+      {
+        "name": "play3.de",
+        "url": "https://www.play3.de/2027/01/01/spyro-a-realm-beyond-esrb-einstufung-verraet-mehr-details-zum-open-world-abenteuer/",
+        "note": "In German. Recaps what the rating says about the game."
+      }
+    ],
+    "published_at": "2027-01-02T10:51:01.596Z",
+    "hype_signal": null,
+    "game": "spyro-a-realm-beyond",
+    "game_label": "Spyro: A Realm Beyond",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4245560/a712693800c50a8a8a6671eceb50d3e14afbeb56/ss_a712693800c50a8a8a6671eceb50d3e14afbeb56.1920x1080.jpg",
+      "credit": "Activision, via Steam",
+      "credit_url": "https://store.steampowered.com/app/4245560/"
+    }
+  },
+  {
+    "id": "4bd328d6dc23",
+    "slug": "rumor-the-next-nintendo-direct-is-in-february-without-3d-mario",
+    "headline": "Rumor: the next Nintendo Direct is in February, without 3D Mario",
+    "summary": "Nintendo’s next Direct showcase will be in February, leaker Nash Weedle claims, without naming a day. The leaker isn’t sure whether it will focus on partners’ games, but says a rumored new 3D Mario won’t be there. Nintendo hasn’t confirmed any of this. Its only announced Direct is a short one for Metroid Ravenous on January 7.",
+    "category": "leaks",
+    "platform_tags": [
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "ComicBook.com",
+        "url": "https://comicbook.com/gaming/news/nintendo-direct-switch-2-2027/",
+        "note": "Has the claim, and works out which part of February is most likely."
+      },
+      {
+        "name": "3DMGame",
+        "url": "https://en.3dmgame.com/news/15165",
+        "note": "Covers what the leaker said about Mario."
+      }
+    ],
+    "published_at": "2027-01-02T10:51:00.596Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Nintendo_Switch_2_in_Docking_Console.jpg/1280px-Nintendo_Switch_2_in_Docking_Console.jpg",
+      "credit": "Crisco 1492, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg"
+    }
+  },
+  {
+    "id": "659ea735fe05",
+    "slug": "lego-star-wars-the-skywalker-saga-may-be-coming-to-switch-2",
+    "headline": "LEGO Star Wars: The Skywalker Saga may be coming to Switch 2",
+    "summary": "A Reddit user says they saw dummy boxes for a Switch 2 version of LEGO Star Wars: The Skywalker Saga at a GameStop. Nothing has been announced, and no store has been found listing it for sale. The game, which covers all nine main films, came out in 2022 on other consoles, including the first Switch.",
+    "category": "leaks",
+    "platform_tags": [
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Nintendo Everything",
+        "url": "https://nintendoeverything.com/rumor-lego-star-wars-the-skywalker-saga-spotted-for-nintendo-switch-2/",
+        "note": "Reported the sighting."
+      },
+      {
+        "name": "Twisted Voxel",
+        "url": "https://twistedvoxel.com/lego-star-wars-the-skywalker-saga-switch-2/",
+        "note": "Describes the sighting, and notes the first Switch version already runs on Switch 2."
+      },
+      {
+        "name": "GameLoop",
+        "url": "https://gameloop.gg/articles/lego-star-wars-skywalker-saga-switch-2-box-shows-physical-listing-release/",
+        "note": "Checked stores and found no listing. Also recalls an earlier hint from a 2025 event."
+      }
+    ],
+    "published_at": "2027-01-02T10:50:59.596Z",
+    "hype_signal": 40,
+    "game": "lego-star-wars-the-skywalker-saga",
+    "game_label": "LEGO Star Wars: The Skywalker Saga",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/920210/ss_11724e6828790b387c50faca84ac7b1117a7077c.1920x1080.jpg",
+      "credit": "Warner Bros. Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/920210/"
+    }
+  },
+  {
+    "id": "1115f608e951",
+    "slug": "offline-tarkov-mod-spt-closes-january-14-after-a-legal-notice",
+    "headline": "Offline Tarkov mod SPT closes January 14 after a legal notice",
+    "summary": "SPT, the free mod that lets people play Escape from Tarkov alone and offline, is shutting down on January 14. Its team received a cease-and-desist letter from Battlestate Games. They dispute the claims, but say a court fight would cost too much. Copies already installed will keep working.",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/",
+        "note": "Quotes the team on why it isn’t fighting the letter."
+      },
+      {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30699/escape-from-tarkov-players-rally-around-spt-as-single-player-mod-closes",
+        "note": "Covers players’ support for the mod, and the team’s request not to harass anyone."
+      },
+      {
+        "name": "Pixel Herald",
+        "url": "https://pixelherald.com/spt-shuts-down-january-14-after-battlestate-legal-notice/",
+        "note": "Explains what closes on January 14 and what doesn’t."
+      }
+    ],
+    "published_at": "2027-01-02T10:50:58.596Z",
+    "hype_signal": null,
+    "game": "escape-from-tarkov",
+    "game_label": "Escape from Tarkov",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/ce1407465e6207a69dafd22e7e071097c4a56757/ss_ce1407465e6207a69dafd22e7e071097c4a56757.1920x1080.jpg",
+      "credit": "Battlestate Games, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3932890/"
+    }
+  },
+  {
+    "id": "6dce084d43c0",
+    "slug": "riot-promises-zero-tolerance-for-ai-cheating-in-teamfight-tactics",
+    "headline": "Riot promises “zero tolerance” for AI cheating in Teamfight Tactics",
+    "summary": "Riot Games says anyone using AI to play Teamfight Tactics for them faces “heavy punishment”. It came after a player complained about a suspicious opponent. A separate AI bot recently topped China’s mobile ranked ladder. Riot is also weighing changes to the game, such as more randomness, and will discuss options in January.",
+    "category": "esports",
+    "platform_tags": [
+      "pc",
+      "mobile"
+    ],
+    "sources": [
+      {
+        "name": "Dexerto",
+        "url": "https://www.dexerto.com/gaming/riot-games-promises-ai-cheating-crackdown-as-tft-devs-look-to-overhaul-gameplay-3441122/",
+        "note": "Quotes Riot’s esports and game leads on punishments and possible changes."
+      },
+      {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30695/teamfight-tactics-ai-tops-chinas-mobile-ranked-ladder",
+        "note": "Tells how the bot climbed the ladder using the same team of champions."
+      },
+      {
+        "name": "TalkEsport",
+        "url": "https://www.talkesport.com/news/tft-ai-cheating-riot-warning/",
+        "note": "Sums up the warning to competitive players."
+      }
+    ],
+    "published_at": "2027-01-02T10:50:57.596Z",
+    "hype_signal": 20,
+    "game": "teamfight-tactics",
+    "game_label": "Teamfight Tactics",
+    "checked": true,
+    "image": {
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/79c0eb347500c3dd8cc7ce7cf606f76c03054a06-1920x1080.jpg?w=1280&fm=jpg&q=80",
+      "credit": "Riot Games",
+      "credit_url": "https://teamfighttactics.leagueoflegends.com/en-us/"
+    }
+  },
+  {
+    "id": "dee28a5bf0a1",
+    "slug": "inzoi-will-sell-paid-mods-from-february-22",
+    "headline": "inZOI will sell paid mods from February 22",
+    "summary": "Life sim inZOI gets premium mods on February 22, through the mod site CurseForge. Creators keep 80% of net revenue, and publisher Krafton says it takes nothing. Each paid mod comes with a 24-hour free trial, and free mods stay. The plan has drawn debate, partly because the game is still in Early Access.",
+    "category": "patches",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "GamesBeat",
+        "url": "https://gamesbeat.com/krafton-and-overwolf-debut-premium-mods-in-inzoi-via-curseforge/",
+        "note": "Has the announcement from Krafton and CurseForge owner Overwolf."
+      },
+      {
+        "name": "Pixel Herald",
+        "url": "https://pixelherald.com/inzoi-paid-mods-launch-february-22-with-free-trials/",
+        "note": "Explains the free trials and the goal of keeping most mods free."
+      },
+      {
+        "name": "Player.One",
+        "url": "https://www.player.one/inzoi-paid-mods-launch-february-22-199-499-price-tiers-165058",
+        "note": "Works out what creators actually receive after fees, and mentions the debate."
+      }
+    ],
+    "published_at": "2027-01-02T10:50:56.596Z",
+    "hype_signal": 20,
+    "game": "inzoi",
+    "game_label": "inZOI",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2456740/469235dbddf6335d6e975a4bf45e3a3769de4607/ss_469235dbddf6335d6e975a4bf45e3a3769de4607.1920x1080.jpg",
+      "credit": "Krafton, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2456740/"
+    }
+  },
+  {
+    "id": "13d2f98c4054",
+    "slug": "about-six-in-ten-new-steam-games-in-december-disclosed-ai-use",
+    "headline": "About six in ten new Steam games in December disclosed AI use",
+    "summary": "Of 4,704 games released on Steam from December 1 to 30, 2,784 said they used generative AI, about 59%. Developers report this themselves, and the use can be small. Former Bungie developer Tuncer Deniz calls it “a flood” that buries real indie games. Across all of 2026, SteamDB puts the share at about 45%, double that of 2025.",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30692/its-a-flood-former-bungie-developer-says-ai-disclosing-games-are-burying-indies-on-steam",
+        "note": "Quotes Deniz, and did its own count of 190 new games: 66% disclosed AI."
+      },
+      {
+        "name": "Pasquale Pillitteri",
+        "url": "https://pasqualepillitteri.it/en/news/50966/steam-ai-games-record-december",
+        "note": "Did the December count, and explains what the disclosure does and doesn’t cover."
+      },
+      {
+        "name": "Kotaku",
+        "url": "https://kotaku.com/its-wild-watching-steam-become-useless-in-real-time-2001014839",
+        "note": "Counted a few days of releases and argues Steam is getting harder to use."
+      }
+    ],
+    "published_at": "2027-01-02T10:50:55.596Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://cdn.fastly.steamstatic.com/steamdeck/images/social_media_image.jpg",
+      "credit": "Valve (Steam Deck shown)",
+      "credit_url": "https://store.steampowered.com/steamdeck"
+    }
+  },
+  {
+    "id": "f6ff1ef18f7e",
+    "slug": "xbox-chief-asha-sharma-expects-gaming-to-get-much-bigger-with-ai",
+    "headline": "Xbox chief Asha Sharma expects gaming to “get much bigger” with AI",
+    "summary": "In a New Year post on X, Xbox CEO Asha Sharma said making games will get easier, and the change will be hard. Sharma wrote that game discovery is “already breaking” and reaching players costs more. The post also said December may have seen more games made than the industry’s whole history before 2026, without figures.",
+    "category": "industry",
+    "platform_tags": [
+      "xbox"
+    ],
+    "sources": [
+      {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/xbox-ceo-asha-sharma-video-game-ai-2027-post/",
+        "note": "Carries the post and its main points."
+      },
+      {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30698/i-think-gaming-will-get-much-bigger-xbox-chief-gives-2027-ai-outlook",
+        "note": "Goes through the outlook for 2027 point by point."
+      },
+      {
+        "name": "DualShockers",
+        "url": "https://www.dualshockers.com/microsoft-ceo-reveals-plans-for-ai-in-videogames-this-year/",
+        "note": "Finds the post “incredibly vague”, and describes a lukewarm response."
+      }
+    ],
+    "published_at": "2027-01-02T10:50:54.596Z",
+    "hype_signal": 20,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Asha_Sharma_CEO_of_XBOX_at_2026_XBOX_Showcase.jpg/1280px-Asha_Sharma_CEO_of_XBOX_at_2026_XBOX_Showcase.jpg",
+      "credit": "Jasonglewis, CC0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Asha_Sharma_CEO_of_XBOX_at_2026_XBOX_Showcase.jpg"
+    }
+  },
+  {
+    "id": "344e0505a53e",
+    "slug": "final-fantasy-xi-plans-new-stories-and-solo-battles-for-2027",
+    "headline": "Final Fantasy XI plans new stories and solo battles for 2027",
+    "summary": "Final Fantasy XI turns 25 in May, and Square Enix is still adding to it. In a New Year letter, producer and director Yoji Fujito said new stories, battles for solo players and a way to replay missions are planned for 2027. Warping around the world will also be simplified. None of it has a date yet.",
+    "category": "patches",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Square Enix",
+        "url": "https://www.playonline.com/pcd2/topics/ff11us/detail/40509/detail.html",
+        "note": "The full letter from Fujito."
+      },
+      {
+        "name": "Nova Crystallis",
+        "url": "https://novacrystallis.com/2027/01/final-fantasy-xi-staff-planning-new-stories-and-battle-content-in-2027-building-towards-30th-anniversary/",
+        "note": "Picks out the plans, and the team’s aim of reaching the 30th anniversary."
+      },
+      {
+        "name": "Game*Spark",
+        "url": "https://en.gamespark.jp/article/2027/01/01/3863.html",
+        "note": "Covers the letter and the anniversary year."
+      }
+    ],
+    "published_at": "2027-01-02T10:50:53.596Z",
+    "hype_signal": null,
+    "game": "final-fantasy-11",
+    "game_label": "Final Fantasy XI",
+    "checked": true,
+    "image": {
+      "url": "https://www.finalfantasyxi.com/assets/images/na/share/ogp_na.png",
+      "credit": "Square Enix",
+      "credit_url": "https://www.finalfantasyxi.com/"
+    }
+  },
+  {
+    "id": "aabd7e1415a6",
+    "slug": "player-loses-lawsuit-over-a-banned-final-fantasy-xiv-character-name",
+    "headline": "Player loses lawsuit over a banned Final Fantasy XIV character name",
+    "summary": "A court in Taiwan has ruled against a Final Fantasy XIV player who sued after a three-day suspension over a character’s name. The player wanted NT$480,000 in damages from UserJoy, which runs the game’s Traditional Chinese version. The court sided with the operator, but didn’t rule that the name was obscene.",
+    "category": "industry",
+    "platform_tags": [
+      "pc"
+    ],
+    "sources": [
+      {
+        "name": "Game*Spark",
+        "url": "https://en.gamespark.jp/article/2027/01/01/3861.html",
+        "note": "Went through the ruling, and has both sides’ arguments."
+      },
+      {
+        "name": "Pixel Herald",
+        "url": "https://pixelherald.com/final-fantasy-xiv-did-taiwans-court-call-the-character-name-obscene-no/",
+        "note": "Corrects claims about what the court said."
+      }
+    ],
+    "published_at": "2027-01-02T10:50:52.596Z",
+    "hype_signal": null,
+    "game": "final-fantasy-14",
+    "game_label": "Final Fantasy XIV",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/39210/ss_79bd130929eb3d0ca61c6fa54a8d42340142bca1.1920x1080.jpg",
+      "credit": "Square Enix, via Steam",
+      "credit_url": "https://store.steampowered.com/app/39210/"
+    }
+  },
+  {
+    "id": "f9ca6243bb02",
+    "slug": "the-new-denpa-men-is-coming-back-as-an-offline-game",
+    "headline": "The New Denpa Men is coming back as an offline game",
+    "summary": "The New Denpa Men, a free online RPG for Switch and Switch 2, is getting an offline version after its online service ended on December 7. Studio Heartbeat is handling it. Progress from the online game won’t carry over, and there’s no release date or list of platforms yet.",
+    "category": "upcoming",
+    "platform_tags": [
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version",
+        "note": "Has the announcement and a reminder of what the game is."
+      },
+      {
+        "name": "Nintendo Everything",
+        "url": "https://nintendoeverything.com/the-new-denpa-men-getting-offline-release/",
+        "note": "Also reported the announcement."
+      },
+      {
+        "name": "Otaku Authority",
+        "url": "https://theotakuauthority.com/the-new-denpa-men-returning-with-an-offline-release/",
+        "note": "Explains what is known about the offline version."
+      }
+    ],
+    "published_at": "2027-01-02T10:50:51.596Z",
+    "hype_signal": 20,
+    "game": "the-new-denpa-men",
+    "game_label": "The New Denpa Men",
+    "checked": true,
+    "image": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_jpg/store/software/switch2/70010000114738/0204a369e50830cde025e41e097fcf1b648af58bed17fb7c672109acc59b035c",
+      "credit": "Nintendo eShop",
+      "credit_url": "https://www.nintendo.com/us/store/products/the-new-denpa-men-switch-2/"
+    }
+  },
+  {
+    "id": "5d6ffcd92216",
+    "slug": "nba-2k25s-online-modes-are-gone-as-its-servers-close",
+    "headline": "NBA 2K25’s online modes are gone as its servers close",
+    "summary": "The servers for NBA 2K25 have shut down, a little over two years after launch. MyCAREER, MyTEAM and every online mode are gone. Play Now, MyNBA and The W still work offline, though the Switch version keeps only Play Now. The game left stores on October 30.",
+    "category": "industry",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "xbox",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Player.One",
+        "url": "https://www.player.one/nba-2k25-servers-shut-down-what-still-works-after-january-1-165055",
+        "note": "Lists what still works and what doesn’t."
+      },
+      {
+        "name": "TalkEsport",
+        "url": "https://www.talkesport.com/news/gaming/nba-2k25-offline-modes-server-shutdown/",
+        "note": "Goes mode by mode, and looks ahead to NBA 2K26’s own closing date."
+      },
+      {
+        "name": "GameDaily",
+        "url": "https://gamedaily.com/games/nba-2k25-servers-shut-down-january-2027",
+        "note": "Covers the closure and what it means for players."
+      }
+    ],
+    "published_at": "2027-01-02T10:50:50.596Z",
+    "hype_signal": null,
+    "game": "nba-2k25",
+    "game_label": "NBA 2K25",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2878980/ss_53d356c675679bf18c50aa65ebcbc7c3857669d1.1920x1080.jpg",
+      "credit": "2K, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2878980/"
+    }
+  },
+  {
+    "id": "1908f7f534d1",
+    "slug": "gunman-contracts-gets-a-free-nightclub-mission",
+    "headline": "Gunman Contracts gets a free nightclub mission",
+    "summary": "Gunman Contracts: Stand Alone, a PC shooter for VR or a normal screen, has a fourth contract set in a nightclub. The free update came out on December 30, with a new submachine gun, a pistol and two challenge maps. One developer, ANB_Seth, makes the game, which began as a Half-Life: Alyx mod.",
+    "category": "patches",
+    "platform_tags": [
+      "pc",
+      "vr"
+    ],
+    "sources": [
+      {
+        "name": "MIXED",
+        "url": "https://mixed-news.com/en/gunman-contracts-stand-alone-contract-4-nightclub-vr-update/",
+        "note": "Describes the new mission and weapons."
+      },
+      {
+        "name": "UploadVR",
+        "url": "https://www.uploadvr.com/gunman-contracts-stand-alone-free-update-brings-new-contract-more-this-month/",
+        "note": "Announced the update, with background on the game."
+      }
+    ],
+    "published_at": "2027-01-02T10:50:49.596Z",
+    "hype_signal": null,
+    "game": "gunman-contracts-stand-alone",
+    "game_label": "Gunman Contracts: Stand Alone",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2421750/acd9ed7037b223e5bff2e899bc4df55fa2e20aca/ss_acd9ed7037b223e5bff2e899bc4df55fa2e20aca.1920x1080.jpg",
+      "credit": "ANB_Seth, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2421750/"
+    }
+  },
+  {
+    "id": "01f5a85d62fb",
+    "slug": "red-art-games-will-print-playstation-discs-first-before-sony-stops",
+    "headline": "Red Art Games will print PlayStation discs first, before Sony stops them",
+    "summary": "Red Art Games, which makes boxed versions of smaller games, is putting its PlayStation releases first in 2027. Sony will stop making discs for new games in January 2028. CEO Michael Binkowski says that means some Switch versions will come out later. Dates are to follow from January.",
+    "category": "industry",
+    "platform_tags": [
+      "playstation",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Twisted Voxel",
+        "url": "https://twistedvoxel.com/red-art-games-playstation-releases-2027/",
+        "note": "Has the message from the company’s CEO."
+      },
+      {
+        "name": "Noisy Pixel",
+        "url": "https://noisypixel.net/red-art-games-playstation-physical-releases-2027-switch-delays/",
+        "note": "Says customers tired of waiting for an order can contact the company’s support."
+      }
+    ],
+    "published_at": "2027-01-02T10:50:48.596Z",
+    "hype_signal": null,
+    "game": null,
+    "game_label": null,
+    "checked": true,
+    "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/PS5_Ultra_HD_Blu-ray_Disc.png/960px-PS5_Ultra_HD_Blu-ray_Disc.png",
+      "credit": "Aomaf, CC0, via Wikimedia Commons (PS5 disc)",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:PS5_Ultra_HD_Blu-ray_Disc.png"
+    }
+  },
+  {
+    "id": "ce66ed08caec",
+    "slug": "stardust-wish-of-witch-looks-lovely-but-drags-reviews-say",
+    "headline": "Stardust: Wish of Witch looks lovely but drags, reviews say",
+    "summary": "Stardust: Wish of Witch, a tactical RPG from Kniv Studio, is getting so-so reviews. Siliconera gave it 6 out of 10 and RPGamer 2.5 out of 5. Both praise the character art. Siliconera finds the game padded and repetitive, and RPGamer calls its menus finicky and its fights slow.",
+    "category": "reviews",
+    "platform_tags": [
+      "pc",
+      "playstation",
+      "switch"
+    ],
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/review-stardust-wish-of-witch-feels-a-bit-over-padded/",
+        "note": "6/10. Played on Switch 2."
+      },
+      {
+        "name": "RPGamer",
+        "url": "https://rpgamer.com/review/stardust-wish-of-witch-review/",
+        "note": "2.5/5. Played on PC."
+      }
+    ],
+    "published_at": "2027-01-02T10:50:47.596Z",
+    "hype_signal": 20,
+    "game": "stardust-wish-of-witch",
+    "game_label": "Stardust: Wish of Witch",
+    "checked": true,
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3936730/a3018e54478fbf06e9f9b71df97335e524c26cab/ss_a3018e54478fbf06e9f9b71df97335e524c26cab.1920x1080.jpg",
+      "credit": "Kniv Studio, via Steam",
+      "credit_url": "https://store.steampowered.com/app/3936730/"
+    }
+  },
+  {
     "id": "ef62019868b6",
     "slug": "sony-sues-the-us-government-to-get-its-tariff-money-back",
     "headline": "Sony sues the US government to get its tariff money back",
@@ -2957,6 +3650,11 @@
         "name": "Famitsu",
         "url": "https://www.famitsu.com/article/202612/98738",
         "note": "In Japanese. Covers its own December 27 livestream, where Nagoshi appeared."
+      },
+      {
+        "name": "VGC",
+        "url": "https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/",
+        "note": "Has the apology from the Famitsu stream, and quotes Nagoshi on “returning to one’s roots”."
       }
     ],
     "published_at": "2026-12-28T10:47:20.680Z",
@@ -2968,7 +3666,8 @@
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4146000/177fded10e987c75c725899925dbf31cf32ef588/ss_177fded10e987c75c725899925dbf31cf32ef588.1920x1080.jpg",
       "credit": "Nagoshi Studio, via Steam",
       "credit_url": "https://store.steampowered.com/app/4146000/"
-    }
+    },
+    "updated_at": "2027-01-02T10:51:05.596Z"
   },
   {
     "id": "3bd560c113f3",
@@ -5853,6 +6552,11 @@
         "name": "CPG",
         "url": "https://consolepcgaming.com/lck-opens-bidding-for-dplus-kias-slot-and-sets-a-january-22-deadline/",
         "note": "Has the sale’s timetable: bids are due January 22 and a buyer should be picked by mid-February."
+      },
+      {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30696/dplus-kia-leaves-fans-waiting-for-answers-on-unpaid-wages",
+        "note": "December 31: the team apologized, but left fans’ main questions open."
       }
     ],
     "published_at": "2026-12-23T10:49:26.906Z",
@@ -5860,7 +6564,7 @@
     "game": "league-of-legends",
     "game_label": "League of Legends",
     "checked": true,
-    "updated_at": "2027-01-01T10:50:51.528Z"
+    "updated_at": "2027-01-02T10:51:05.596Z"
   },
   {
     "id": "5643757efade",

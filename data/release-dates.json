@@ -3091,5 +3091,86 @@
       "name": "Steam",
       "url": "https://store.steampowered.com/app/1984270/"
     }
+  },
+  {
+    "game": "Skyblivion",
+    "released": "2027-03-20",
+    "platforms": [
+      "PC"
+    ],
+    "featured": true,
+    "source": {
+      "name": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/"
+    },
+    "image": {
+      "url": "https://skyblivion.com/wp-content/uploads/2027/01/Skyblivion_Summit_Thumbnail.jpg",
+      "credit": "TES Renewal, skyblivion.com",
+      "credit_url": "https://skyblivion.com/"
+    }
+  },
+  {
+    "game": "Gunman Contracts: Stand Alone",
+    "released": "2026-09-10",
+    "platforms": [
+      "PC"
+    ],
+    "note": "Early Access",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2421750/"
+    },
+    "image": {
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2421750/acd9ed7037b223e5bff2e899bc4df55fa2e20aca/ss_acd9ed7037b223e5bff2e899bc4df55fa2e20aca.1920x1080.jpg",
+      "credit": "ANB_Seth, via Steam",
+      "credit_url": "https://store.steampowered.com/app/2421750/"
+    }
+  },
+  {
+    "game": "inZOI",
+    "released": "2025-03-28",
+    "platforms": [
+      "PC"
+    ],
+    "note": "Early Access",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/2456740/"
+    }
+  },
+  {
+    "game": "NBA 2K25",
+    "released": "2024-09-06",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "PlayStation 4",
+      "Xbox Series S/X",
+      "Xbox One",
+      "Nintendo Switch"
+    ],
+    "source": {
+      "name": "Gematsu",
+      "url": "https://gematsu.com/2024/07/nba-2k25-announced-for-ps5-xbox-series-ps4-xbox-one-switch-and-pc"
+    }
+  },
+  {
+    "game": "Final Fantasy XI",
+    "released": "2002-05-16",
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "ports": [
+      {
+        "released": "2002-11-07",
+        "platforms": [
+          "PC"
+        ]
+      }
+    ],
+    "source": {
+      "name": "Square Enix",
+      "url": "https://www.playonline.com/pcd2/topics/ff11us/detail/40509/detail.html"
+    }
   }
 ]
