@@ -25625,5 +25625,67 @@
     ],
     "stores": [],
     "fetched_at": "2027-01-02T03:46:34.700Z"
+  },
+  {
+    "slug": "mortal-kombat-2",
+    "name": "Mortal Kombat 2",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/0df/0dfe8852fa43d58cbdeb973765a9828d.jpg",
+    "released": "1993-06-25",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Arcade",
+      "Fighting"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation 3",
+      "PlayStation",
+      "Game Boy",
+      "SNES",
+      "Commodore / Amiga",
+      "Genesis",
+      "SEGA Saturn",
+      "SEGA 32X",
+      "SEGA Master System",
+      "Game Gear"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/1a0/1a01071b0289a2ad461601e37534cc1e_nINoIzS.jpg",
+      "https://media.rawg.io/media/screenshots/e5e/e5ed274ee4ace81a64ae0c0ade5543e2.jpg",
+      "https://media.rawg.io/media/screenshots/ead/eadc7153504fcf309c641bed7e441a82.jpg",
+      "https://media.rawg.io/media/screenshots/700/700dbf592cdc809e0687693a19aa2332.jpg",
+      "https://media.rawg.io/media/screenshots/3ef/3ef968046ac381e9e7f09626b1114b77.jpg",
+      "https://media.rawg.io/media/screenshots/daa/daa08b6f60d59903b6eb791b123256be.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2027-01-02T11:16:29.540Z"
+  },
+  {
+    "slug": "postal-3",
+    "name": "Postal 3",
+    "description": null,
+    "background_image": "https://media.rawg.io/media/games/66a/66ac0adcf70fa59638db9fbba39c345a.jpg",
+    "released": "2011-11-25",
+    "developers": [],
+    "publishers": [],
+    "genres": [
+      "Shooter",
+      "Action"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/8f9/8f9ec715235a925fc510bcd872f46975.jpg",
+      "https://media.rawg.io/media/screenshots/f21/f2187222f3b3e5effe1373cb40f6e21f.jpg",
+      "https://media.rawg.io/media/screenshots/237/237ff5190c527e73f8468e37071dbe43.jpg",
+      "https://media.rawg.io/media/screenshots/a6f/a6f55b96fe5f8fdf1c3ef9d2a2f4792d.jpg",
+      "https://media.rawg.io/media/screenshots/9b5/9b5d1b25d645b8537ce4d11bcec80d51.jpg",
+      "https://media.rawg.io/media/screenshots/af9/af91bd25da8879efcd83d0df6b8f8716.jpg"
+    ],
+    "stores": [],
+    "fetched_at": "2027-01-02T11:16:30.296Z"
   }
 ]
