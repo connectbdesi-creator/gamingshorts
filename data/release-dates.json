@@ -3133,6 +3133,14 @@
       "PC"
     ],
     "note": "Early Access",
+    "ports": [
+      {
+        "released": "2025-08-20",
+        "platforms": [
+          "macOS"
+        ]
+      }
+    ],
     "source": {
       "name": "Steam",
       "url": "https://store.steampowered.com/app/2456740/"
@@ -3171,6 +3179,47 @@
     "source": {
       "name": "Square Enix",
       "url": "https://www.playonline.com/pcd2/topics/ff11us/detail/40509/detail.html"
+    }
+  },
+  {
+    "game": "Teamfight Tactics",
+    "released": "2019-06-26",
+    "platforms": [
+      "PC",
+      "macOS"
+    ],
+    "ports": [
+      {
+        "released": "2020-03-19",
+        "platforms": [
+          "iOS",
+          "Android"
+        ]
+      }
+    ],
+    "source": {
+      "name": "WIN.gg",
+      "url": "https://win.gg/news/teamfight-tactics-is-live-in-north-america-and-europe-on-june-26/"
+    }
+  },
+  {
+    "game": "Stardust: Wish of Witch",
+    "released": "2026-05-28",
+    "platforms": [
+      "PC"
+    ],
+    "ports": [
+      {
+        "released": "2026-12-14",
+        "platforms": [
+          "PlayStation 5",
+          "Nintendo Switch 2"
+        ]
+      }
+    ],
+    "source": {
+      "name": "Gematsu",
+      "url": "https://gematsu.com/2026/11/stardust-wish-of-witch-for-ps5-switch-2-launches-december-14"
     }
   }
 ]
